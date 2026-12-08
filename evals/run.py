@@ -3,6 +3,7 @@
 
 import argparse
 from datetime import datetime, timezone
+from functools import partial
 import json
 import os
 import re
@@ -16,6 +17,8 @@ import tempfile
 import time
 
 import beacon
+import pause_keyboard
+from native_eval import require_sandbox
 from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
@@ -103,9 +106,19 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    prompt = beacon.PROMPTS[case] if variant else PROMPTS[case]
     if variant:
+        prompt = beacon.PROMPTS[case]
+        make_game = partial(beacon.prepare, candidate=variant == "candidate")
+        evaluate = partial(beacon.grade, case, cli=cli)
         result["variant"] = variant
+    elif case == pause_keyboard.NAME:
+        prompt = pause_keyboard.PROMPT
+        make_game = partial(pause_keyboard.prepare, faulty=True)
+        evaluate = partial(pause_keyboard.grade, cli=cli)
+    else:
+        prompt = PROMPTS[case]
+        make_game = partial(prepare, case)
+        evaluate = partial(grade, case)
     (evidence / "prompt.txt").write_text(prompt)
     try:
         if discovery_error:
@@ -118,11 +131,11 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             raise FileNotFoundError("The toolkit setup executable is missing")
         if case == "ui-story" and not godot_binary():
             raise FileNotFoundError("Godot is required to exercise the real gallery")
-        if variant:
-            beacon.require_sandbox(cli)
+        if variant or case == pause_keyboard.NAME:
+            require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
-            before = beacon.prepare(work, variant == "candidate") if variant else prepare(case, work)
+            before = make_game(work)
             command = [cli, "exec", "--sandbox", "workspace-write", "--skip-git-repo-check", "--json",
                        "-c", 'approval_policy="never"']
             for option in ("--ephemeral", "--ignore-user-config"):
@@ -147,13 +160,12 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 skill = "setup-game" if case.startswith("setup-") else "game-asset-development"
                 completed, read = observed_turn(evidence / "events.jsonl", skill, work)
                 result["project_skill_use"] = read or "unverified"
+                if case == pause_keyboard.NAME:
+                    result["routing_status"] = "PASS" if read else "BLOCKED"
             if code or not completed:
                 raise RuntimeError("Codex did not complete a turn. See events.jsonl and codex.stderr.")
             try:
-                if variant:
-                    checks = beacon.grade(case, work, before, evidence, cli)
-                else:
-                    checks = grade(case, work, before, evidence)
+                checks = evaluate(work, before, evidence)
             except (ValueError, KeyError, TypeError, OSError, StopIteration) as error:
                 checks = [{"assertion": "valid, readable task artifacts", "pass": False, "detail": str(error)}]
             result["assertions"] = checks
@@ -174,7 +186,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--pilot", choices=["beacon"], help="compare control and candidate on two gameplay tasks")
+    selection.add_argument("--pilot", choices=["beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
     selection.add_argument("--case", choices=tuple(PROMPTS), action="append", help="run a named task (repeatable)")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
     parser.add_argument("--codex", default=os.environ.get("CODEX_BIN", "codex"))
@@ -186,6 +198,7 @@ def main():
         for case, prompt in PROMPTS.items():
             print(f"{case}\n  {prompt}")
         print("--pilot beacon: paired beacon and adjacent HUD tasks")
+        print("--pilot pause-keyboard: resume play and record a signal with the keyboard")
         return 0
     if args.timeout <= 0:
         parser.error("--timeout must be positive")
@@ -210,8 +223,13 @@ def main():
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     if args.pilot:
-        tasks = [(case, variant) for case in beacon.PROMPTS for variant in ("control", "candidate")]
-        report["fixture_sha256"] = {name: digest(beacon.FIXTURE / name) for name in ("game.gd", "run.gd", "journey.md")}
+        if args.pilot == pause_keyboard.NAME:
+            tasks = [(pause_keyboard.NAME, None)]
+            fixtures = [pause_keyboard.FIXTURE / name for name in pause_keyboard.FILES]
+        else:
+            tasks = [(case, variant) for case in beacon.PROMPTS for variant in ("control", "candidate")]
+            fixtures = [beacon.FIXTURE / name for name in ("game.gd", "run.gd", "journey.md")]
+        report["fixture_sha256"] = {path.name: digest(path) for path in fixtures}
         godot = godot_binary()
         if godot:
             try:

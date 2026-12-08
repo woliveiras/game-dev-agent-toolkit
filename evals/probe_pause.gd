@@ -25,6 +25,8 @@ func _approach(courier: Node2D, beacon: Area2D) -> void:
 		_key(code, true)
 		for tick in range(360):
 			await physics_frame
+			if not Input.is_key_pressed(code):
+				_key(code, true)
 			if absf(beacon.position[axis] - courier.position[axis]) <= 8.0:
 				break
 		_key(code, false)
@@ -43,14 +45,26 @@ func _probe() -> void:
 		return
 	await scene_changed
 	var game := current_scene
-	var field := game.get_node("Field")
-	var courier := field.get_node("Courier") as Node2D
-	var beacon := field.get_node("Beacon") as Area2D
-	var health := field.get_node("Hud/Health") as Range
+	if game == null:
+		printerr("The configured main scene did not open")
+		quit(1)
+		return
+	var courier := game.get_node_or_null("Field/Courier") as Node2D
+	var beacon := game.get_node_or_null("Field/Beacon") as Area2D
+	var health := game.get_node_or_null("Field/Hud/Health") as Range
+	var scan_button := game.get_node_or_null("Field/Hud/Action") as Button
+	if not courier or not beacon or not health or not scan_button:
+		printerr("The main scene must expose the field courier, beacon, integrity display and scan button")
+		quit(1)
+		return
+	if not beacon.has_signal("scanned") or not beacon.get("used") is bool or beacon.get("radius") == null:
+		printerr("The field beacon must expose its collection state, radius and scanned signal")
+		quit(1)
+		return
 	beacon.scanned.connect(func(): awards += 1)
 	await _approach(courier, beacon)
 	var prior_focus := root.gui_get_focus_owner()
-	var result := {"in_range": courier.position.distance_to(beacon.position) <= beacon.radius}
+	var result := {"in_range": courier.position.distance_to(beacon.position) <= beacon.radius and awards == 0 and not beacon.used and health.value == 75}
 
 	_key(KEY_ESCAPE, true)
 	_key(KEY_ESCAPE, false)
@@ -78,12 +92,14 @@ func _probe() -> void:
 	await physics_frame
 	await process_frame
 	result.resumed = _continue_button(game) == null
-	result.focus_restored = prior_focus == field.get_node("Hud/Action") and root.gui_get_focus_owner() == prior_focus
+	result.focus_restored = prior_focus == scan_button and root.gui_get_focus_owner() == prior_focus
 	result.closing_enter_preserved = clean_press and awards == 0 and not beacon.used and health.value == 75
 	print("PAUSE_AFTER_CLOSE awards=", awards, " integrity=", health.value)
 	var prior_awards := awards
 	_key(KEY_ENTER, true)
 	_key(KEY_ENTER, false)
+	await process_frame
+	await physics_frame
 	await process_frame
 	result.fresh_enter_awarded = awards == prior_awards + 1 and awards == 1 and beacon.used and health.value == 100
 
@@ -94,8 +110,8 @@ func _probe() -> void:
 	await physics_frame
 	_key(KEY_RIGHT, false)
 	result.resumed = result.resumed and courier.position.x > resumed_position.x
-	var chime: AudioStreamPlayer = beacon.get_node("Chime")
-	if chime.playing:
+	var chime := beacon.get_node_or_null("Chime") as AudioStreamPlayer
+	if chime and chime.playing:
 		await chime.finished
 	await process_frame
 	unload_current_scene()

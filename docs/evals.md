@@ -48,3 +48,11 @@ Run `python3 evals/run.py --pilot beacon --output ./beacon-round-1` for one comp
 The report records task assertions and the routing result separately. A verified full project-local read is required for the positive candidate case. A detected full read fails a negative case. A possible read or insufficient trace leaves routing blocked. The negative observation describes the recorded tool activity. The pilot lets the usual installed skills remain discoverable in both arms. It measures the additional project reference.
 
 Running model-modified code requires a working `codex sandbox` and Godot. A preflight checks that the sandbox can write inside a disposable game and cannot write to its parent. The grader runs each native process with network access disabled and temporary editor state. An unsupported sandbox blocks the pilot. Each case saves model events, a patch of the submitted project sources and native grader logs in its report directory. Review the assertions, logs and changes together before adopting new guidance.
+
+## Keyboard focus when resuming play
+
+Run `python3 evals/run.py --pilot pause-keyboard` to give local Codex a player's report about an unintended beacon scan. The runner installs the demo in a temporary game, adds a pause scene with the input defect and uses the project's installed guidance. The pause scene belongs to the evaluation.
+
+The native observer walks the courier into scan range with the arrow keys. Escape opens the menu and gives **Continue** keyboard focus. After pressing, holding and releasing Enter, focus must return to the original **Scan beacon** button and the HUD must still show 75. A separate Enter must record the beacon once and raise the HUD to 100. Movement must resume. Together these observations detect both a key that leaks into gameplay and a repair that swallows the player's next action.
+
+The grader runs the submitted integration suite on the agent’s repair, then replays its tests on the corrected reference and the faulty fixture. The tests must pass on both repairs and fail a clean assertion on the original defect. The report tracks the game observations and the trace of the project-local `game-asset-development` skill separately. To exercise the fixture and grading controls without a model turn, run `python3 -m unittest discover -s tests -p test_pause_eval.py -v`.
