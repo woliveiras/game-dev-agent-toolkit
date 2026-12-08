@@ -8,12 +8,11 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = ROOT / "template/tools"
 sys.path.insert(0, str(TOOLS))
-from engine import Blocked, executable
+from engine import Blocked, EngineError, call, executable
 
 
 class QualityGatesTests(unittest.TestCase):
@@ -90,6 +89,42 @@ class QualityGatesTests(unittest.TestCase):
         production.write_text('extends Node\nconst LAB := "res://playgrounds/hub.tscn"\n')
         report = self.gate("production", expected=1)
         self.assertIn("test_dependency.gd references development", " ".join(report["gates"][6]["items"]))
+
+    def test_out_of_tree_main_script_cannot_refer_to_hub(self):
+        self.require_engine()
+        world = self.game / "world"
+        world.mkdir()
+        (world / "live.tscn").write_text('[gd_scene load_steps=2 format=3]\n'
+            '[ext_resource type="Script" path="res://world/boot.gd" id="1"]\n'
+            '[node name="Live" type="Node2D"]\nscript = ExtResource("1")\n')
+        (world / "boot.gd").write_text('extends Node2D\nfunc debug_mode():\n'
+                                      '    return load("res://playgrounds/hub.tscn")\n')
+        project = self.game / "project.godot"
+        project.write_text(project.read_text().replace("res://scenes/game.tscn", "res://world/live.tscn"))
+        report = self.gate("production", expected=1)
+        self.assertIn("world/boot.gd references development", " ".join(report["gates"][6]["items"]))
+
+    def test_user_data_permissions_block_but_parse_errors_still_fail(self):
+        log = self.game / "import.log"
+        denied = "ERROR: Could not create directory: '/restricted/Godot/app_userdata/Game'."
+        editor = "ERROR: Cannot save file '/restricted/Godot/editor_settings-4.tres'."
+        for message in (denied, editor):
+            with self.assertRaises(Blocked):
+                call(sys.executable, ["-c", f"print({message!r})"], self.game, log, 10)
+        combo = denied + "\nSCRIPT ERROR: Parse Error: Unknown constant."
+        with self.assertRaises(EngineError):
+            call(sys.executable, ["-c", f"print({combo!r})"], self.game, log, 10)
+
+    def test_ui_validation_applies_new_stories_to_the_live_component(self):
+        self.require_engine()
+        entry = self.catalog["components"][0]
+        entry["stories"].append({"id": "quarter", "properties": {"value": 25}})
+        self.save_catalog()
+        self.gate("validate-ui")
+        entry["stories"][-1]["properties"] = {"unrecognized_health_property": 25}
+        self.save_catalog()
+        report = self.gate("validate-ui", expected=1)
+        self.assertIn("FAIL", [gate["status"] for gate in report["gates"]])
 
     def test_zero_discovered_tests_fail(self):
         self.require_engine()

@@ -82,11 +82,13 @@ def catalog_checks(root, catalog, policy, coverage=False):
     return items, errors
 
 
-def script_boundaries(root, policy):
+def script_boundaries(root, policy, game_dependencies):
     errors = []
     # ResourceLoader resolves serialized dependencies. This additionally catches
     # script-only load() and FileAccess literals which are not exported dependencies.
-    for path in inventory(root, policy["production_roots"], {".gd", ".cs"}):
+    scripts = inventory(root, policy["production_roots"], {".gd", ".cs"})
+    scripts.update(uri for uri in game_dependencies if Path(uri).suffix.lower() in {".gd", ".cs"})
+    for path in sorted(scripts):
         source = local_path(root, path).read_text(encoding="utf-8")
         for dev_dir in policy["development_roots"]:
             if re.search(r"""["']res://""" + re.escape(dev_dir) + "/", source):

@@ -19,7 +19,7 @@ GATES = ("Asset validation", "Playground coverage", "Component testing", "Integr
          "Visual validation", "Project health", "Production isolation", "Human review")
 COMMANDS = {
     "quality-gate": range(1, 9), "validate": range(1, 9), "validate-assets": (1, 2),
-    "validate-ui": (2, 3), "test": (3, 4), "test-unit": (3,), "test-integration": (4,),
+    "validate-ui": (2, 3, 6), "test": (3, 4), "test-unit": (3,), "test-integration": (4,),
     "test-visual": (5,), "screenshots": (5,), "health": (6,), "production": (7,), "review": (8,),
 }
 PRIORITY = {"SKIPPED": 0, "PASS": 1, "PENDING_REVIEW": 2, "BLOCKED": 3, "FAIL": 4}
@@ -97,9 +97,9 @@ class Run:
     def production(self, result):
         policy = self.policy
         self.do_import()
-        boundary_errors = script_boundaries(self.root, policy)
         audit = self.marker(self.engine("boundaries", ["--headless", "--script", "res://tools/audit.gd",
                                                        "--", json.dumps(policy)]), "AUDIT")
+        boundary_errors = script_boundaries(self.root, policy, audit["required"])
         boundary_errors.extend(audit["errors"])
         result.items.extend(audit["checked"])
         if boundary_errors:

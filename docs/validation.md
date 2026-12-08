@@ -6,7 +6,7 @@ Run these commands in the generated project. CI can invoke the same project-loca
 | --- | --- |
 | `./game-dev doctor` | Read the detected editor and Python versions |
 | `./game-dev validate-assets` | Asset contracts, imports, metadata and catalog coverage |
-| `./game-dev validate-ui` | Catalog stories and isolated component tests |
+| `./game-dev validate-ui` | Catalog coverage, component tests and smoke checks that apply every story to its real component |
 | `./game-dev test-unit` / `test-integration` / `test` | Named native Godot suites |
 | `./game-dev health` | Import and smoke tests for the running project and its permanent playgrounds |
 | `./game-dev screenshots --case health-critical` | Capture one candidate in a real window |
@@ -16,7 +16,7 @@ Run these commands in the generated project. CI can invoke the same project-loca
 | `./game-dev quality-gate` or `./game-dev validate` | Run all eight gates |
 | `./game-dev playground ui --fixture health:critical` | Open the interactive gallery at a specific state |
 
-The eight gate records in `.game-dev/reports/latest.json` contain the checked items, duration, status and relative evidence paths. Godot logs and an immutable copy of each engine-backed run's report live in a sibling `run-*` directory. Engine errors and timed-out processes fail the check. A native test runner must print exactly one `HARNESS_CHECKS N` line and exit successfully after at least one assertion. Change the per-process time limit with `--timeout SECONDS`. Interactive playgrounds stay open until closed.
+The eight gate records in `.game-dev/reports/latest.json` contain the checked items, duration, status and relative evidence paths. Godot logs and an immutable copy of each engine-backed run's report live in a sibling `run-*` directory. Engine errors and timed-out processes fail the check. A host that prevents Godot from writing its own user-data directory or editor settings blocks the affected gate. A native test runner must print exactly one `HARNESS_CHECKS N` line and exit successfully after at least one assertion. Change the per-process time limit with `--timeout SECONDS`. Interactive playgrounds stay open until closed.
 
 | Overall status | Exit | Meaning |
 | --- | --- | --- |
