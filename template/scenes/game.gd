@@ -4,7 +4,8 @@ const Tokens = preload("res://ui/themes/tokens.gd")
 const Pulse = preload("res://entities/pulse.tscn")
 @export var interactive := true
 var field_seed := 42
-var initialized := false
+var layout_size := Vector2.ZERO
+var beacon_anchor := Vector2.ZERO
 
 func _ready() -> void:
 	$Hud.scan_requested.connect(scan)
@@ -16,24 +17,32 @@ func reset(seed_value: int) -> void:
 	field_seed = seed_value
 	var rng := RandomNumberGenerator.new()
 	rng.seed = field_seed
-	$Courier.position = Vector2(0.36, 0.54) * size
+	beacon_anchor = Vector2(rng.randf_range(0.5, 0.76), rng.randf_range(0.36, 0.68))
+	layout_size = Vector2.ZERO
 	$Courier.walk(Vector2.ZERO, 0)
-	$Beacon.position = Vector2(rng.randf_range(0.5, 0.76), rng.randf_range(0.36, 0.68)) * size
 	$Beacon.used = false
 	$Beacon/Sprite.modulate = Color.WHITE
 	$Hud.message = "Locate the beacon"
 	$Hud.integrity = 75
 	for effect in $Effects.get_children():
 		effect.queue_free()
-	initialized = true
-	queue_redraw()
+	_fit_positions()
 
 func _fit_positions() -> void:
-	if initialized:
-		reset(field_seed)
+	if size.x <= 0 or size.y <= 0:
+		return
+	var courier_anchor := Vector2(0.36, 0.54)
+	if layout_size != Vector2.ZERO:
+		courier_anchor = $Courier.position / layout_size
+	$Courier.position = courier_anchor * size
+	$Beacon.position = beacon_anchor * size
+	for pulse in $Effects.get_children():
+		pulse.position = $Beacon.position
+	layout_size = size
+	queue_redraw()
 
 func _physics_process(delta: float) -> void:
-	if not interactive:
+	if not interactive or size.x <= 0 or size.y <= 0:
 		return
 	var direction := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 	$Courier.walk(direction, delta)

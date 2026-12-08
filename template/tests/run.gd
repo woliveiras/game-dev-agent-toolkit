@@ -42,7 +42,82 @@ func _integration() -> void:
 	check(field.get_node("Beacon").position == target and not field.get_node("Beacon").used, "Resetting the same seed reproduces the fresh encounter")
 	await create_timer(0.55).timeout
 	field.free()
+	await _player_scan_after_resize()
 	_lab_fixtures()
+
+func _player_scan_after_resize() -> void:
+	var field = load("res://scenes/game.tscn").instantiate()
+	root.add_child(field)
+	field.set_anchors_preset(Control.PRESET_TOP_LEFT)
+	field.size = Vector2(960, 640)
+	field.reset(42)
+	var courier = field.get_node("Courier")
+	var beacon = field.get_node("Beacon")
+	var hud = field.get_node("Hud")
+	var scans := [0]
+	beacon.scanned.connect(func(): scans[0] += 1)
+
+	var start: Vector2 = courier.position
+	_send_key(KEY_RIGHT, true)
+	await physics_frame
+	await physics_frame
+	_send_key(KEY_RIGHT, false)
+	var moved_right: bool = courier.position.x > start.x
+	check(moved_right, "The right arrow moves the courier to the right")
+	if not moved_right:
+		field.free()
+		return
+	var stopped: Vector2 = courier.position
+	await physics_frame
+	check(courier.position.is_equal_approx(stopped), "Releasing the arrow stops the courier")
+
+	await _approach_beacon(courier, beacon)
+	_press_scan()
+	check(scans[0] == 1 and beacon.used and hud.integrity == 100, "The player can record the beacon with Enter")
+	field.size = Vector2(800, 600)
+	check(beacon.used and hud.integrity == 100 and hud.message == "Signal recorded", "Resizing preserves the recorded beacon and HUD")
+	check(courier.position.distance_to(beacon.position) <= beacon.radius, "The courier remains near the beacon when the field shrinks")
+	await _approach_beacon(courier, beacon)
+	_press_scan()
+	check(scans[0] == 1, "Scanning the recorded beacon in range after a resize awards no second collection")
+	var scans_before_reset: int = scans[0]
+	field.reset(42)
+	check(not beacon.used and hud.integrity == 75, "An explicit reset restores the fresh encounter")
+	await _approach_beacon(courier, beacon)
+	_press_scan()
+	check(scans[0] == scans_before_reset + 1 and beacon.used and hud.integrity == 100, "The player can record the beacon again after an explicit reset")
+	var chime: AudioStreamPlayer = beacon.get_node("Chime")
+	if chime.playing:
+		await chime.finished
+	await process_frame
+	field.free()
+
+func _approach_beacon(courier: Node2D, beacon: Area2D) -> void:
+	for axis in [Vector2.AXIS_X, Vector2.AXIS_Y]:
+		var distance: float = beacon.position[axis] - courier.position[axis]
+		if absf(distance) <= 8.0:
+			continue
+		var key := KEY_RIGHT if distance > 0 else KEY_LEFT
+		if axis == Vector2.AXIS_Y:
+			key = KEY_DOWN if distance > 0 else KEY_UP
+		_send_key(key, true)
+		for tick in range(360):
+			await physics_frame
+			if absf(beacon.position[axis] - courier.position[axis]) <= 8.0:
+				break
+		_send_key(key, false)
+	check(courier.position.distance_to(beacon.position) <= beacon.radius, "The courier is inside scan range before pressing Enter")
+
+func _press_scan() -> void:
+	_send_key(KEY_ENTER, true)
+	_send_key(KEY_ENTER, false)
+
+func _send_key(key: Key, pressed: bool) -> void:
+	var event := InputEventKey.new()
+	event.keycode = key
+	event.pressed = pressed
+	Input.parse_input_event(event)
+	Input.flush_buffered_events()
 
 func _lab_fixtures() -> void:
 	var lab = load("res://playgrounds/animations.tscn").instantiate()
