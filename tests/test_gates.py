@@ -44,6 +44,14 @@ class QualityGatesTests(unittest.TestCase):
         self.assertIn("assets/missing.png", " ".join(report["gates"][0]["items"]))
         self.assertEqual("SKIPPED", report["gates"][4]["status"])
 
+    def test_null_license_requires_explicit_metadata(self):
+        self.catalog["assets"][0]["license"] = None
+        self.save_catalog()
+        report = self.gate("validate-assets", expected=1)
+        self.assertIn("missing license", " ".join(report["gates"][0]["items"]))
+        review = self.gate("review", expected=3)
+        self.assertIn("unknown license", " ".join(review["gates"][7]["items"]))
+
     def test_missing_stories_and_unregistered_asset(self):
         hero = self.game / self.catalog["assets"][0]["path"][6:]
         shutil.copy(hero, hero.with_name("unregistered.png"))
@@ -61,6 +69,9 @@ class QualityGatesTests(unittest.TestCase):
             data = (self.game / row["path"][6:]).read_bytes()
             row.update(license="test-only", human_review={"status":"approved", "reviewer":"Fixture",
                        "sha256":hashlib.sha256(data).hexdigest()})
+        for entry in self.catalog.get("reviews", []):
+            data = (self.game / entry["path"][6:]).read_bytes()
+            entry.update(reviewer="Fixture", sha256=hashlib.sha256(data).hexdigest())
         self.save_catalog()
         self.assertEqual(self.gate("review")["gates"][7]["status"], "PASS")
         path = self.game / self.catalog["assets"][0]["path"][6:]

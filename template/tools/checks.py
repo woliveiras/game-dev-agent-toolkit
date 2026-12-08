@@ -50,7 +50,10 @@ def catalog_checks(root, catalog, policy, coverage=False):
                 if not coverage:
                     for field in ("name", "category", "author", "license", "source",
                                   "provenance", "tool", "validation", "human_review"):
-                        if not str(row.get(field, "")).strip():
+                        value = row.get(field)
+                        if field == "human_review" and isinstance(value, dict) and value.get("status"):
+                            continue
+                        if not isinstance(value, str) or not value.strip():
                             errors.append(f"Asset {key}: missing {field}")
                     allowed = policy["license_allowlist"]
                     if allowed and row.get("license") not in allowed:
@@ -108,7 +111,8 @@ def review_items(root, catalog):
                 or not str(review.get("reviewer", "")).strip() or review.get("sha256") != digest):
             pending.append(f"Asset {asset['id']} needs review ({digest})")
         for field in ("license", "provenance"):
-            if str(asset.get(field, "")).lower().strip() in {"", "unknown"}:
+            value = asset.get(field)
+            if not isinstance(value, str) or value.strip().lower() in {"", "unknown"}:
                 pending.append(f"Asset {asset['id']} has unknown {field}")
     for change in catalog.get("reviews", []):
         path = local_path(root, change["path"])
