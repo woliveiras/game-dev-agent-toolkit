@@ -52,14 +52,14 @@ func redraw_cards() -> void:
 		var node = stage.show_scene(entry.scene, zoom if zoom > 0 else float(entry.get("game_scale", 1)))
 		if node:
 			node.process_mode = Node.PROCESS_MODE_DISABLED
-			if entry.id == "pulse":
-				node.progress = 0.35
+			for property in entry.get("preview_properties", {}):
+				node.set(property, entry.preview_properties[property])
 		label(card, entry.name, 19)
 		label(card, "%s  ·  %s" % [entry.id, entry.category], 14)
 		var resource := load(entry.path)
 		if resource is Texture2D:
 			label(card, "%d × %d px" % [resource.get_width(), resource.get_height()], 13)
-	status.text = "%d matching assets" % gallery.get_child_count()
+	status.text = "No assets registered" if catalog.assets.is_empty() else "%d matching assets" % gallery.get_child_count()
 
 func apply_capture(fixture: String) -> bool:
 	for entry in catalog.assets:

@@ -89,6 +89,11 @@ class Run:
     def native(self, mode, result):
         self.do_import()
         text = self.engine("test-" + mode, ["--headless", "--script", "res://tests/run.gd", "--", mode])
+        skipped = re.findall(r"^HARNESS_SKIPPED (.+)$", text, re.MULTILINE)
+        if mode in ("components", "integration") and len(skipped) == 1 and "HARNESS_CHECKS " not in text:
+            result.status = "SKIPPED"
+            result.items.extend(skipped)
+            return
         counts = re.findall(r"^HARNESS_CHECKS (\d+)$", text, re.MULTILINE)
         if len(counts) != 1 or int(counts[0]) < 1:
             raise EngineError(f"No completed assertions for {mode}.")
@@ -157,11 +162,14 @@ class Run:
             for item in errors:
                 result.record("FAIL", item)
             if number == 1 and not errors:
-                self.native("assets", result)
+                if self.catalog["assets"]:
+                    self.native("assets", result)
+                else:
+                    result.status = "SKIPPED"
+                    result.items.append("No assets registered. Playground coverage checks the asset directories.")
         elif number in (3, 4, 6):
             self.native({3: "components", 4: "integration", 6: "health"}[number], result)
         elif number == 5:
-            self.do_import()
             capture_only = self.args.command == "screenshots"
             visual_gate(self, result, capture_only)
             if capture_only and result.status == "PASS":
@@ -170,6 +178,10 @@ class Run:
         elif number == 7:
             self.production(result)
         else:
+            if not self.catalog["assets"] and not self.catalog.get("reviews"):
+                result.status = "SKIPPED"
+                result.items.append("No assets or project decisions awaiting review.")
+                return
             pending = review_items(self.root, self.catalog)
             for message in pending:
                 result.record("PENDING_REVIEW", message)
@@ -202,7 +214,8 @@ class Run:
                 for item in result.items:
                     print("   " + item)
         status = max((r.status for r in results), key=PRIORITY.get)
-        if self.args.command == "screenshots" and status == "SKIPPED":
+        if self.args.command == "screenshots" and status == "SKIPPED" and any(
+                path.endswith(".png") for path in results[4].evidence):
             status = "PASS"  # The capture job completed; the comparison gate is still skipped.
         report = {"command": self.args.command, "status": status, "gates": [vars(r) for r in results]}
         write_json(self.reports / "latest.json", report)

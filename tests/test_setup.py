@@ -13,6 +13,7 @@ class ProjectSetupTest(unittest.TestCase):
         self.root = Path(temporary.name)
         self.source = self.root / "kit"
         self.project = self.root / "a game with spaces"
+        (self.source / "starter").mkdir(parents=True)
         self.write("VERSION", "1.0\n")
         self.write("template/project.godot", 'config_version=5\n[application]\nconfig/name="Toolkit Demo"\n')
         self.write("template/AGENTS.md", "Project rules.\n")
@@ -74,7 +75,7 @@ class ProjectSetupTest(unittest.TestCase):
         self.write("template/scenes/game.tscn", 'path="res://entities/actor.tscn"')
         self.write("template/entities/actor.tscn", "Actor")
         self.write("template/playgrounds/catalog.json", '{"scene":"res://scenes/game.tscn"}')
-        self.setup()
+        self.setup(demo=True)
         self.assertEqual((self.project / "scenes/game.tscn").read_text(), "Existing player scene")
         example = self.project / "playgrounds/demo/scenes/game.tscn"
         self.assertIn("res://playgrounds/demo/entities/actor.tscn", example.read_text())

@@ -1,6 +1,6 @@
 # Godot game development harness
 
-Open `project.godot` in the editor to play the game. The starter is a field survey in which a courier approaches a beacon and scans it. The Developer Hub opens separately and lets you inspect the same character, beacon, effect, sound, theme and HUD.
+Open `project.godot` in the editor to work on the game. A new project starts with an empty 2D scene. The Developer Hub opens separately and discovers the resources you register. The optional `setup-game init --demo` profile includes a playable field survey and populated fixtures.
 
 ```sh
 ./game-dev playground hub
@@ -17,7 +17,7 @@ Use the agent skills in `.agents/skills/` and the workflow in `AGENTS.md`. A use
 
 ## Register project resources
 
-Start with [the playground guide](playgrounds/README.md) and `playgrounds/catalog.json`. Create reusable scenes under the relevant production directories. Labs load their production scene or resource directly. In an existing game the example resources live under `playgrounds/demo/`; extend the registry with the game's own scenes.
+Start with [the playground guide](playgrounds/README.md) and `playgrounds/catalog.json`. Create reusable scenes under the relevant production directories. Labs load their production scene or resource directly. In an existing game, register the scenes that the game already uses.
 
 ## Run checks
 

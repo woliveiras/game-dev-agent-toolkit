@@ -82,6 +82,7 @@
     },
     {
       "id": "pulse",
+      "preview_properties": {"progress": 0.35},
       "name": "Scan pulse",
       "category": "Effects",
       "path": "res://entities/pulse.gd",

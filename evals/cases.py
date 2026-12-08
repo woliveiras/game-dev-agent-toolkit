@@ -175,6 +175,8 @@ def grade_setup(case, work, before):
                 digest(target / ".agents" / "skills" / s / "SKILL.md") == digest(ROOT / "skills" / s / "SKILL.md")
                 for s in SKILLS)),
             check("playgrounds catalog installed", (target / "playgrounds" / "catalog.json").is_file()),
+            check("adoption leaves the example out", not (target / "playgrounds/demo").exists()
+                  and read_json(target / "playgrounds/catalog.json")["assets"] == []),
             check("gate runner installed", (target / "game-dev").is_file()),
             check("agent ran project verification", gate_attempted(target)),
             check("existing project managed", (target / ".game-dev/manifest.json").is_file()

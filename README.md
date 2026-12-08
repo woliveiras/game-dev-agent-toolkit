@@ -1,6 +1,6 @@
 # Game Development Agent Toolkit
 
-Start a Godot game with a playable 2D example, two Codex skills and a permanent set of scenes for inspecting assets, animations, UI, sound and gameplay. A game keeps its own editable copy of the harness. Local validation runs with Python and Godot.
+Start a minimal Godot game with two Codex skills and a permanent set of scenes for inspecting assets, animations, UI, sound and gameplay. A game keeps its own editable copy of the harness. Local validation runs with Python and Godot.
 
 ## Install from this checkout
 
@@ -22,7 +22,7 @@ setup-game init
 codex
 ```
 
-The directory supplies the project name. You can also run `setup-game init --name "Signal Field" --path "./Signal Field"`. Open `project.godot` in the editor and run the main scene to play the example. Run `./game-dev playground hub` to open the development tools directly.
+The directory supplies the project name. You can also run `setup-game init --name "Signal Field" --path "./Signal Field"`. The default player scene is an empty Node2D. Open `project.godot` to build your game. For a populated example, run `setup-game init --demo --path "./Field Survey Demo"` in a separate directory. Run `./game-dev playground hub` to open the development tools directly.
 
 Try asking the agent to add movement, attack and defeat animations to a character. The project instructions require the asset skill. It checks existing resources, defines the character's contract, exercises the actual character scene in the Animation Lab and Gameplay Gym, captures evidence and tests the production integration. The project decides which animations and states belong to each entity.
 
@@ -36,7 +36,7 @@ setup-game init --existing
 setup-game validate
 ```
 
-The setup keeps the game's settings, main scene, existing README and export presets. It appends a delimited section to project instructions and ignore rules. Sample scenes live under `playgrounds/demo/` in an existing game. Register the game's own assets, screens and test cases and set its production roots and export preset in `tools/validation.json`. A populated game can immediately surface missing coverage. The included demo tests exercise the example contract.
+The setup keeps the game's settings, main scene, existing README and export presets. It appends a delimited section to project instructions and ignore rules. Adoption installs empty galleries. If you explicitly include `--demo` during adoption, the example lives under `playgrounds/demo/` and stays outside the production export. Register the game's own assets, screens and test cases and set its production roots and export preset in `tools/validation.json`. A populated game can immediately surface missing coverage. Updates remember your original choice. Games initialized before 0.2.0 retain their demonstration and local edits.
 
 To take a newer toolkit revision, update this checkout, then run `setup-game update --dry-run` and `setup-game update` in the game. The installer records hashes, versions and ownership in `.game-dev/manifest.json`. An untouched managed file can be upgraded. A local edit survives when the upstream file is unchanged. If both sides changed, setup lists the conflicting paths before writing. Compare the project file with its source in this checkout and merge the desired upstream changes locally. Run `setup-game update --accept-merged PATH --dry-run` to preview, then repeat without `--dry-run` to keep that exact merged file and acknowledge the new upstream revision. Repeat the flag for each resolved path. A retired template file stays in the game and is released from management. Commit the manifest, project-local skills and the game's own edits together.
 

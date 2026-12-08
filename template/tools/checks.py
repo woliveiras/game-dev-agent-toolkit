@@ -63,6 +63,14 @@ def catalog_checks(root, catalog, policy, coverage=False):
                     errors.append(f"{group}/{key}: missing {field} {row[field]}")
     if coverage:
         labs = {lab["scene"] for lab in catalog["labs"]}
+        for lab in catalog["labs"]:
+            scenarios = lab.get("scenarios", [])
+            ids = [row["id"] for row in scenarios]
+            if len(set(ids)) != len(ids) or not all(IDENTIFIER.fullmatch(key) for key in ids):
+                errors.append(f"{lab['id']}: invalid or duplicate scenario IDs")
+            for row in scenarios:
+                if not local_path(root, row["scene"]).is_file():
+                    errors.append(f"{lab['id']}: missing scenario scene {row['scene']}")
         for asset in catalog["assets"]:
             if asset["lab"] not in labs:
                 errors.append(f"Asset {asset['id']} references an unregistered lab")

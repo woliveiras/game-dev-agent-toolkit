@@ -38,6 +38,83 @@ class ProjectCommandsTest(unittest.TestCase):
         self.assertTrue((self.game / ".agents/skills/setup-game/SKILL.md").is_file())
         self.assertTrue((self.game / "docs/development/validation.md").is_file())
 
+    def test_demo_requires_opt_in_and_upgrades_preserve_the_installed_profile(self):
+        self.command("setup-game", "init", "--demo", "--dry-run", "--path", self.game)
+        self.assertFalse(self.game.exists())
+        self.command("setup-game", "init", "--demo", "--path", self.game)
+        self.assertTrue((self.game / "entities/courier.tscn").is_file())
+        self.assertIn("res://scenes/game.tscn", (self.game / "project.godot").read_text())
+        manifest = self.game / ".game-dev/manifest.json"
+        state = json.loads(manifest.read_text())
+        self.assertTrue(state.pop("demo"))
+        manifest.write_text(json.dumps(state))  # Earlier releases always included the example.
+        self.command("setup-game", "update", cwd=self.game)
+        self.assertTrue(json.loads(manifest.read_text())["demo"])
+        self.assertTrue((self.game / "assets/audio/chime.wav").is_file())
+        self.assertIn("Already up to date", self.command("setup-game", "init", cwd=self.game))
+
+    def test_empty_game_skips_absent_content_and_detects_first_unregistered_files(self):
+        self.command("setup-game", "init", "--path", self.game)
+        catalog_path = self.game / "playgrounds/catalog.json"
+        catalog = json.loads(catalog_path.read_text())
+        self.assertEqual(len(catalog["labs"]), 7)
+        self.assertEqual(catalog["assets"], [])
+        self.assertEqual(catalog["components"], [])
+        self.assertEqual(catalog["reviews"], [])
+        self.assertFalse((self.game / "entities/courier.tscn").exists())
+        self.assertFalse((self.game / "scenes/game.tscn").exists())
+        self.assertFalse((self.game / "ui").exists())
+        self.command("setup-game", "init", "--demo", "--path", self.game, code=1)
+        self.command(self.game / "game-dev", "validate-assets")
+        self.command(self.game / "game-dev", "test-visual")
+        report_path = self.game / ".game-dev/reports/latest.json"
+        self.assertEqual(json.loads(report_path.read_text())["gates"][4]["status"], "SKIPPED")
+        self.command(self.game / "game-dev", "test-visual", "--case", "absent", code=1)
+        self.command(self.game / "game-dev", "review")
+        self.assertEqual(json.loads(report_path.read_text())["gates"][7]["status"], "SKIPPED")
+        assets = self.game / "assets"
+        assets.mkdir()
+        (assets / "first.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8"/>')
+        components = self.game / "ui/components"
+        components.mkdir(parents=True)
+        (components / "meter.tscn").write_text('[gd_scene format=3]\n[node name="Meter" type="ProgressBar"]\n')
+        output = self.command(self.game / "game-dev", "validate-assets", code=1)
+        self.assertIn("Unregistered asset: res://assets/first.svg", output)
+        self.assertIn("Component without stories: res://ui/components/meter.tscn", output)
+
+    def test_first_component_scenario_and_project_tests_run_in_the_starter(self):
+        self.command("setup-game", "init", "--path", self.game)
+        doctor = subprocess.run(["setup-game", "doctor"], cwd=self.game, env=self.env,
+                                capture_output=True, timeout=30)
+        if doctor.returncode == 2:
+            self.skipTest("Godot editor unavailable for registered fixtures")
+        components = self.game / "ui/components"
+        components.mkdir(parents=True)
+        (components / "meter.tscn").write_text('[gd_scene format=3]\n[node name="Meter" type="ProgressBar"]\n')
+        catalog_path = self.game / "playgrounds/catalog.json"
+        catalog = json.loads(catalog_path.read_text())
+        entry = {"id": "meter", "name": "Meter", "category": "Status",
+                 "scene": "res://ui/components/meter.tscn", "stories": []}
+        catalog["components"].append(entry)
+        catalog_path.write_text(json.dumps(catalog))
+        self.assertIn("missing stories", self.command(self.game / "game-dev", "validate-assets", code=1))
+        entry["stories"].append({"id": "half", "properties": {"value": 50}})
+        gym = next(lab for lab in catalog["labs"] if lab["id"] == "gameplay")
+        gym["scenarios"] = [{"id": "initial-room", "scene": "res://scenes/main.tscn"}]
+        catalog_path.write_text(json.dumps(catalog))
+        suite = self.game / "tests/integration.gd"
+        suite.write_text('extends RefCounted\nfunc run(tree, assertion):\n'
+                         '    var main = load(ProjectSettings.get_setting("application/run/main_scene")).instantiate()\n'
+                         '    tree.root.add_child(main)\n'
+                         '    assertion.call(main.is_node_ready(), "Main scene starts")\n    main.free()\n')
+        self.command(self.game / "game-dev", "test")
+        report_path = self.game / ".game-dev/reports/latest.json"
+        self.assertEqual([g["status"] for g in json.loads(report_path.read_text())["gates"][2:4]],
+                         ["PASS", "PASS"])
+        self.command(self.game / "game-dev", "health")
+        suite.write_text("extends RefCounted\nfunc run(_tree, _assertion):\n    pass\n")
+        self.command(self.game / "game-dev", "test-integration", code=1)
+
     def test_existing_game_plays_its_original_scene_and_runs_the_isolated_suite(self):
         self.game.mkdir()
         original = 'config_version=5\n[application]\nconfig/name="Existing"\nrun/main_scene="res://world.tscn"\n[rendering]\nrenderer/rendering_method="gl_compatibility"\n'
@@ -54,9 +131,11 @@ class ProjectCommandsTest(unittest.TestCase):
         if doctor.returncode == 2:
             self.skipTest("Godot editor unavailable for brownfield integration")
         self.assertEqual(doctor.returncode, 0)
+        self.assertFalse((self.game / "playgrounds/demo").exists())
+        self.assertFalse((self.game / "scenes/main.tscn").exists())
         self.command(self.game / "game-dev", "test")
         report = json.loads((self.game / ".game-dev/reports/latest.json").read_text())
-        self.assertEqual([g["status"] for g in report["gates"] if g["id"] in (3, 4)], ["PASS", "PASS"])
+        self.assertEqual([g["status"] for g in report["gates"] if g["id"] in (3, 4)], ["SKIPPED", "SKIPPED"])
         self.command(self.game / "game-dev", "health")
         self.assertIn("Already up to date", self.command("setup-game", "update", "--dry-run", cwd=self.game))
 

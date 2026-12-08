@@ -16,7 +16,7 @@ Run these commands in the generated project. CI can invoke the same project-loca
 | `./game-dev quality-gate` or `./game-dev validate` | Run all eight gates |
 | `./game-dev playground ui --fixture health:critical` | Open the interactive gallery at a specific state |
 
-The eight gate records in `.game-dev/reports/latest.json` contain the checked items, duration, status and relative evidence paths. Godot logs and an immutable copy of each engine-backed run's report live in a sibling `run-*` directory. Engine errors and timed-out processes fail the check. A host that prevents Godot from writing its own user-data directory or editor settings blocks the affected gate. A native test runner must print exactly one `HARNESS_CHECKS N` line and exit successfully after at least one assertion. Change the per-process time limit with `--timeout SECONDS`. Interactive playgrounds stay open until closed.
+The eight gate records in `.game-dev/reports/latest.json` contain the checked items, duration, status and relative evidence paths. Godot logs and an immutable copy of each engine-backed run's report live in a sibling `run-*` directory. Engine errors and timed-out processes fail the check. A host that prevents Godot from writing its own user-data directory or editor settings blocks the affected gate. For an executed suite, the native test runner must print exactly one `HARNESS_CHECKS N` line and exit successfully after at least one assertion. Change the per-process time limit with `--timeout SECONDS`. Interactive playgrounds stay open until closed.
 
 | Overall status | Exit | Meaning |
 | --- | --- | --- |
@@ -24,9 +24,15 @@ The eight gate records in `.game-dev/reports/latest.json` contain the checked it
 | FAIL | 1 | At least one check found an error |
 | BLOCKED | 2 | A prerequisite is unavailable |
 | PENDING_REVIEW | 3 | The checks produced work awaiting a human decision |
-| SKIPPED | — | A gate was outside the selected command |
+| SKIPPED | 0 when all selected gates skip | Outside the command, or no applicable content or suite |
 
 A capture-only job can complete successfully with the visual comparison gate marked SKIPPED. Automation should test both the command and its selected gates when interpreting a report.
+
+## Starting from an empty game
+
+The health gate launches the real main scene, hub and registered labs. Playground coverage scans the configured asset and UI directories, including when their catalogs are still empty. A new sprite without a catalog entry or a reusable component without stories fails coverage. With no assets, tests, visual fixtures or reviews to evaluate, the corresponding gate reports SKIPPED with its reason. Registering a UI story automatically adds a visual case.
+
+In the minimal profile, component tests exercise the registered stories on the real controls. To add project assertions, create `tests/unit.gd` or `tests/integration.gd` extending `RefCounted`. Implement `func run(tree: SceneTree, assertion: Callable) -> void`, exercise the production behavior, and call `assertion.call(condition, "Expected behavior")`. A present suite must execute at least one assertion. The demo profile also includes tests specific to the field survey. Named capture commands below use the demo's fixture IDs.
 
 ## Project contracts
 

@@ -1,6 +1,6 @@
 # Extending the playgrounds
 
-Open `res://playgrounds/hub.tscn` in the editor or run `./game-dev playground hub`. The hub reads `playgrounds/catalog.json` at startup. The example uses original, AI-assisted demonstration resources. Their authorship, origin and pending license review are recorded in the catalog. Set release policy and obtain the necessary rights before distributing final art or audio.
+Open `res://playgrounds/hub.tscn` in the editor or run `./game-dev playground hub`. The hub reads `playgrounds/catalog.json` at startup. With `setup-game init --demo`, the catalog includes original, AI-assisted demonstration resources. Their authorship, origin and pending license review are recorded in the catalog. Set release policy and obtain the necessary rights before distributing final art or audio.
 
 ## Assets and animations
 
@@ -27,7 +27,7 @@ A capture fixture for a sprite clip has the form `entity:clip:zero_based_frame`,
 
 ## Components and screens
 
-Place UI scenes in the game's production directories. Reuse shared type variations and controls from `ui/themes/field.tres`. Palette, scale, timing and spacing values are in `ui/themes/tokens.gd`; adjust these resources when adapting the demo. Production scenes emit signals and accept explicit data, so fixtures can control them without a game session.
+Place UI scenes in the game's production directories. Use the game's theme for its controls. In the demo, the shared theme and tokens live in `ui/themes/`. The minimal starter keeps the lab styling under `playgrounds/themes/`. Production scenes emit signals and accept explicit data, so fixtures can control them without a game session.
 
 Register an entry in `components` or `screens` with its unique `id`, `name`, `category`, `scene` and `stories`. A story uses Godot properties already exposed by the real Control. The example includes a focused and a hover fixture in addition to interactive input. The gallery applies an optional `focus` or `hover` flag while preparing that fixture. The hover fixture sends a local pointer event to the isolated viewport and exercises the native button state. Example:
 
@@ -38,6 +38,8 @@ Register an entry in `components` or `screens` with its unique `id`, `name`, `ca
 The gallery exposes numeric, text and Boolean fixture properties for live editing. Reset reconstructs the story. Set the preview window, scale and locale to inspect layout and available translations. Without a project translation catalog, switching locale uses the fallback text. For composed screens, the same properties can carry state such as integrity and mission text. Add fixtures for supported small screens, long localized text, invalid input and other relevant boundaries. Check keyboard or controller focus and real touch on supported targets. `health:critical` directly selects one component story. Every registered fixture is also instantiated during the native health suite, which checks its production scene and property values.
 
 ## New labs and replayable scenarios
+
+In the minimal starter, add a scenario to the `gameplay` or `performance` lab entry in `playgrounds/catalog.json`, for example `"scenarios": [{"id":"movement", "scene":"res://scenes/movement.tscn"}]`. Use a real project scene at that path. The lab can open and restart it, and the health suite exercises each registered scenario. For a reproducible capture, put deterministic initial conditions in the scene.
 
 Add a standalone scene and a lab entry with `id`, `name` and `scene`. The hub discovers it automatically. A lab can extend `res://playgrounds/lab.gd`; set the root's `lab_id` and implement `build()`. Register reusable gameplay scenes, scripts and resources in the game and reference those same files in the gym. Give repeatable scenarios an explicit seed, initial state and parameters. The sample gym runs the actual field scene, supports speed changes, teleporting to the beacon and resetting the encounter. Audio Lab plays the registered sound through a local gain control. Performance Lab measures actual process time and frame rate for a selected count of real courier instances.
 

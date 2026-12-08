@@ -6,6 +6,7 @@ import fcntl
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import tempfile
 
@@ -41,24 +42,60 @@ def read_file(root, name):
     return path.read_bytes() if path.exists() else None
 
 
-def source_files(source):
-    locations = [(source / "template", Path("."))]
-    locations.extend((source / "skills" / skill, Path(".agents/skills") / skill) for skill in SKILLS)
-    for folder, target in locations:
-        if not folder.is_dir():
-            raise Conflict(f"Missing distribution directory: {folder.name}")
-        for path in sorted(folder.rglob("*")):
-            relative = path.relative_to(folder)
-            if set(relative.parts) & IGNORED or path.suffix == ".pyc":
-                continue
-            if path.is_file():
-                yield (target / relative).as_posix(), path
+EXAMPLE_ROOTS = ("assets", "entities", "scenes", "ui", "systems")
+
+
+def files_in(folder):
+    if not folder.is_dir():
+        raise Conflict(f"Missing distribution directory: {folder.name}")
+    for path in sorted(folder.rglob("*")):
+        relative = path.relative_to(folder)
+        if set(relative.parts) & IGNORED or path.suffix == ".pyc":
+            continue
+        if path.is_file():
+            yield relative.as_posix(), path
+
+
+def project_files(source, demo, existing):
+    files = dict(files_in(source / "template"))
+    if not demo:
+        # Keep the labs' styling private to the harness. A game's own UI and
+        # settings remain under its control, including in an adopted project.
+        common = {}
+        for name, path in files.items():
+            if name.startswith("ui/themes/"):
+                common["playgrounds/themes/" + name[len("ui/themes/"):]] = path
+            elif name.split("/")[0] not in EXAMPLE_ROOTS and name not in (
+                "playgrounds/gameplay.gd", "playgrounds/gameplay.gd.uid",
+                "playgrounds/performance.gd", "playgrounds/performance.gd.uid",
+            ):
+                common[name] = path
+        common.update(files_in(source / "starter"))
+        if existing:
+            common.pop("scenes/main.tscn", None)
+        files = common
+    for skill in SKILLS:
+        for name, path in files_in(source / "skills" / skill):
+            files[f".agents/skills/{skill}/{name}"] = path
     guide = source / "docs/validation.md"
     if guide.is_file():
-        yield "docs/development/validation.md", guide
+        files["docs/development/validation.md"] = guide
+    return files.items()
 
 
-EXAMPLE_ROOTS = ("assets", "entities", "scenes", "ui", "systems")
+def starter_content(relative, data):
+    if relative == "playgrounds/catalog.json":
+        catalog = json.loads(data)
+        for group in ("assets", "components", "screens", "reviews"):
+            catalog[group] = []
+        return (json.dumps(catalog, indent=2) + "\n").encode()
+    if relative == "tools/validation.json":
+        policy = json.loads(data)
+        policy["visual"]["cases"] = []
+        return (json.dumps(policy, indent=2) + "\n").encode()
+    if relative.startswith("playgrounds/") and relative.endswith(".gd"):
+        return data.replace(b"res://ui/themes/", b"res://playgrounds/themes/")
+    return data
 
 
 def existing_layout(relative, data):
@@ -159,16 +196,21 @@ def load_manifest(data):
         state = json.loads(data)
         if (state["schema"] == 1 and state["mode"] in ("new", "existing")
                 and isinstance(state["name"], str) and isinstance(state["files"], dict)
-                and isinstance(state["preserved"], list)):
+                and isinstance(state["preserved"], list) and isinstance(state.get("demo", True), bool)):
             return state
     except (ValueError, KeyError, TypeError):
         pass
     raise Conflict(f"{MANIFEST}: unsupported or invalid installation manifest")
 
 
-def project_plan(source, root, name, existing, update, accept_merged):
+def project_plan(source, root, name, existing, update, accept_merged, demo):
     previous_bytes = read_file(root, MANIFEST)
     state = load_manifest(previous_bytes)
+    if state:
+        # Installations predating opt-in demos always shipped the field survey.
+        if demo and not state.get("demo", True):
+            raise Conflict("This project uses the minimal starter. Choose a new directory for the demo.")
+        demo = state.get("demo", True)
     if update and not state:
         raise Conflict("Update needs an installed project. Use init to inspect this directory.")
     project_settings = read_file(root, "project.godot")
@@ -194,9 +236,11 @@ def project_plan(source, root, name, existing, update, accept_merged):
     actions = []
     conflicts = []
     accepted = set()
-    for relative, source_path in source_files(source):
+    for relative, source_path in project_files(source, demo, mode == "existing"):
         desired = source_path.read_bytes()
-        if mode == "existing":
+        if not demo:
+            desired = starter_content(relative, desired)
+        elif mode == "existing":
             relative, desired = existing_layout(relative, desired)
         local = read_file(root, relative)
         previous = owned.get(relative)
@@ -204,9 +248,8 @@ def project_plan(source, root, name, existing, update, accept_merged):
             preserved.add(relative)
             continue
         if relative == "project.godot":
-            desired = desired.replace(b'config/name="Toolkit Demo"', b"config/name=" + json.dumps(
-                project_name, ensure_ascii=False
-            ).encode())
+            setting = b"config/name=" + json.dumps(project_name, ensure_ascii=False).encode()
+            desired = re.sub(rb"^config/name=.*$", lambda _: setting, desired, count=1, flags=re.MULTILINE)
         if relative in MARKERS:
             try:
                 desired, hashes[relative], kept = rules_block(relative, local, desired, previous,
@@ -251,7 +294,7 @@ def project_plan(source, root, name, existing, update, accept_merged):
     manifest = {
         "schema": 1, "toolkit_version": version, "template_version": version,
         "skill_versions": {skill: version for skill in SKILLS}, "engine": "godot",
-        "name": project_name, "mode": mode,
+        "name": project_name, "mode": mode, "demo": demo,
         "features": ["skills", "developer-hub", "playgrounds", "quality-gates"],
         "files": hashes, "preserved": sorted(preserved),
     }
@@ -262,19 +305,19 @@ def project_plan(source, root, name, existing, update, accept_merged):
     return actions, changes
 
 
-def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=()):
+def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=(), demo=False):
     root = Path(project).expanduser().resolve()
-    distribution_roots = {(source / name).resolve() for name in ("template", "skills")}
+    distribution_roots = {(source / name).resolve() for name in ("template", "starter", "skills")}
     if root == source.resolve() or distribution_roots.intersection((root, *root.parents)):
-        raise Conflict("Choose a game directory outside the toolkit's template, skills and checkout root")
+        raise Conflict("Choose a game directory outside the toolkit's distribution sources and checkout root")
     if root.exists() and not root.is_dir():
         raise Conflict("Project path must be a directory")
-    actions, changes = project_plan(source, root, name, existing, update, set(accept_merged))
+    actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo)
     if dry_run or not changes:
         return actions
     root.mkdir(exist_ok=True, parents=True)
     with directory_lock(root):
-        actions, changes = project_plan(source, root, name, existing, update, set(accept_merged))
+        actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo)
         apply_plan(root, changes)
     return actions
 

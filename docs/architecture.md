@@ -8,7 +8,7 @@ The scaffold targets the Godot 4 resource format and GDScript. Python's standard
 
 ## Runtime and validation
 
-The template doubles as the runnable demonstration. Labs instantiate the same scenes, resources and UI controls used by the game. Project-specific policies and examples live beside the game. Local checks and CI can call the same project command. The production export is inspected separately from the source project.
+The checkout keeps the runnable demonstration in `template/` for teaching and regression tests. By default the installer combines its shared tools and labs with the minimal entry points in `starter/`. The demo is an explicit choice on initialization. The installation manifest remembers this choice for updates. Labs instantiate the same scenes, resources and UI controls used by the game. Project-specific policies and examples live beside the game. Local checks and CI can call the same project command. The production export is inspected separately from the source project.
 
 The template uses Godot scene-tree scripts for its small behavioral suite. GUT provides GDScript unit tests, doubles and a runner. GdUnit4 also provides scene testing and editor integration. Both publish license and compatibility information with their releases. A new game can run the included suite without installing an editor add-on or reconciling its release with the editor. Existing games can keep their test framework and run their own suites alongside the harness. [GUT](https://github.com/bitwes/Gut) · [GdUnit4](https://github.com/godot-gdunit-labs/gdUnit4)
 

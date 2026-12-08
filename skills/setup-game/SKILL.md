@@ -11,8 +11,9 @@ Use the real `setup-game` executable. Inspect `setup-game --help` if its interfa
 
 | Destination | Action |
 | --- | --- |
-| New game | Run `setup-game init`. Supply `--name` or `--path` only when needed. Godot is implicit. |
-| Existing Godot project | Inspect `setup-game init --existing --dry-run` in the destination. Apply the safe changes with `setup-game init --existing` when installation is requested. |
+| New game | Run `setup-game init`. Supply `--name` or `--path` only when needed. The main scene and catalogs start empty. |
+| Playable example requested | Run `setup-game init --demo` in the requested destination. |
+| Existing Godot project | Inspect `setup-game init --existing --dry-run` in the destination. Apply the safe changes with `setup-game init --existing` when installation is requested. Include the demo only on explicit request. |
 | Managed game | Inspect `setup-game update --dry-run`. Run `setup-game update` for an authorized upgrade. |
 
 A preview request ends after the dry run and its report. Preserve custom instructions, existing skills, source files and locally edited managed files. Report the conflicting paths and the available merge choices. Request a decision only for a conflicting change that would discard user work. Keep setup local to the requested target. Do not edit shell profiles or install unrelated tools.

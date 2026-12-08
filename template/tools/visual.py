@@ -31,7 +31,7 @@ def verify_policy(policy):
         raise ValueError("Invalid capture size.")
     cases = policy["cases"]
     ids = [row["id"] for row in cases]
-    if not ids or not all(IDENTIFIER.fullmatch(k) for k in ids) or len(set(ids)) != len(ids):
+    if not all(IDENTIFIER.fullmatch(k) for k in ids) or len(set(ids)) != len(ids):
         raise ValueError("Visual cases require unique IDs.")
 
 
@@ -99,7 +99,12 @@ def visual_gate(run, result, screenshots_only=False):
         raise ValueError("A visual case ID collides with an automatically discovered scenario.")
     cases = [row for row in registered if not run.args.case or row["id"] == run.args.case]
     if not cases:
-        raise ValueError(f"Unknown visual case {run.args.case!r}")
+        if run.args.case:
+            raise ValueError(f"Unknown visual case {run.args.case!r}")
+        result.status = "SKIPPED"
+        result.items.append("No visual cases or UI stories registered.")
+        return
+    run.do_import()
     for case in cases:
         try:
             profile, actual = capture(run, visual, case)
