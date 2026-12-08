@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/pause_survey.gd" id="Pause"]
+[ext_resource type="PackedScene" path="res://scenes/game.tscn" id="Field"]
+
+[node name="PauseSurvey" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("Pause")
+
+[node name="Field" parent="." instance=ExtResource("Field")]
+layout_mode = 1
+
+[node name="PauseHint" type="Label" parent="."]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -140.0
+offset_top = 18.0
+offset_right = -20.0
+horizontal_alignment = 2
+text = "Esc to pause"
+
+[node name="PauseMenu" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -90.0
+offset_top = -27.0
+offset_right = 90.0
+offset_bottom = 27.0
+
+[node name="Continue" type="Button" parent="PauseMenu"]
+layout_mode = 2
+focus_neighbor_left = NodePath(".")
+focus_neighbor_right = NodePath(".")
+focus_neighbor_top = NodePath(".")
+focus_neighbor_bottom = NodePath(".")
+focus_next = NodePath(".")
+focus_previous = NodePath(".")
+text = "Continue"
