@@ -1,0 +1,131 @@
+"""Exercise the generated project's public commands against disposable games."""
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+TOOLS = ROOT / "template/tools"
+sys.path.insert(0, str(TOOLS))
+from engine import Blocked, executable
+
+
+class QualityGatesTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(prefix="gate tests ")
+        self.addCleanup(self.temp.cleanup)
+        self.game = Path(self.temp.name) / "game project"
+        shutil.copytree(ROOT / "template", self.game,
+                        ignore=shutil.ignore_patterns(".godot", "__pycache__", ".game-dev"))
+        self.catalog_file = self.game / "playgrounds/catalog.json"
+        self.catalog = json.loads(self.catalog_file.read_text())
+
+    def gate(self, *args, expected=0, env=None):
+        completed = subprocess.run([sys.executable, "tools/gates.py", *args], cwd=self.game,
+                                   capture_output=True, text=True, timeout=180, env=env)
+        self.assertEqual(completed.returncode, expected, completed.stdout + completed.stderr)
+        path = self.game / ".game-dev/reports/latest.json"
+        return json.loads(path.read_text()) if path.exists() else None
+
+    def save_catalog(self):
+        self.catalog_file.write_text(json.dumps(self.catalog))
+
+    def test_asset_reference_and_metadata_diagnostics(self):
+        self.catalog["assets"][0].update(path="res://assets/missing.png", author="")
+        self.save_catalog()
+        report = self.gate("validate-assets", expected=1)
+        self.assertEqual(["FAIL", "FAIL"], [gate["status"] for gate in report["gates"][:2]])
+        self.assertIn("missing author", " ".join(report["gates"][0]["items"]))
+        self.assertIn("assets/missing.png", " ".join(report["gates"][0]["items"]))
+        self.assertEqual("SKIPPED", report["gates"][4]["status"])
+
+    def test_missing_stories_and_unregistered_asset(self):
+        hero = self.game / self.catalog["assets"][0]["path"][6:]
+        shutil.copy(hero, hero.with_name("unregistered.png"))
+        self.catalog["components"][0]["stories"] = []
+        self.save_catalog()
+        env = dict(os.environ, GODOT_BIN=str(self.game / "unavailable"))
+        report = self.gate("validate-ui", expected=1, env=env)
+        failures = " ".join(report["gates"][1]["items"])
+        self.assertIn("Unregistered asset", failures)
+        self.assertIn("missing stories", failures)
+        self.assertEqual(report["gates"][2]["status"], "BLOCKED")
+
+    def test_review_bound_to_reviewed_bytes(self):
+        for row in self.catalog["assets"]:
+            data = (self.game / row["path"][6:]).read_bytes()
+            row.update(license="test-only", human_review={"status":"approved", "reviewer":"Fixture",
+                       "sha256":hashlib.sha256(data).hexdigest()})
+        self.save_catalog()
+        self.assertEqual(self.gate("review")["gates"][7]["status"], "PASS")
+        path = self.game / self.catalog["assets"][0]["path"][6:]
+        path.write_bytes(path.read_bytes() + b"changed")
+        self.assertEqual(self.gate("review", expected=3)["gates"][7]["status"], "PENDING_REVIEW")
+
+    def test_no_engine_is_blocked(self):
+        env = dict(os.environ, GODOT_BIN=str(self.game / "unavailable"))
+        report = self.gate("test", expected=2, env=env)
+        self.assertEqual(["BLOCKED", "BLOCKED"], [gate["status"] for gate in report["gates"][2:4]])
+
+    def require_engine(self):
+        try:
+            executable()
+        except Blocked as exc:
+            self.skipTest(str(exc))
+
+    def test_missing_graphical_display_is_blocked(self):
+        self.require_engine()
+        report = self.gate("test-visual", expected=2, env=dict(os.environ, GAME_DEV_NO_DISPLAY="1"))
+        self.assertEqual(report["gates"][4]["status"], "BLOCKED")
+
+    def test_production_cannot_reference_development_scripts(self):
+        self.require_engine()
+        production = self.game / "scenes/test_dependency.gd"
+        production.write_text('extends Node\nconst LAB := "res://playgrounds/hub.tscn"\n')
+        report = self.gate("production", expected=1)
+        self.assertIn("test_dependency.gd references development", " ".join(report["gates"][6]["items"]))
+
+    def test_zero_discovered_tests_fail(self):
+        self.require_engine()
+        (self.game / "tests/run.gd").write_text('extends SceneTree\nfunc _initialize():\n    quit(0)\n')
+        report = self.gate("test-unit", expected=1)
+        self.assertIn("No completed assertions", " ".join(report["gates"][2]["items"]))
+
+    @unittest.skipUnless(os.environ.get("GAME_DEV_TEST_EXPORT") == "1", "Requires matching Web release templates")
+    def test_export_isolation_checks_actual_pack(self):
+        self.require_engine()
+        report = self.gate("production")
+        evidence = report["gates"][6]["evidence"]
+        pack = json.loads((self.game / next(path for path in evidence if path.endswith("production.json"))).read_text())
+        self.assertTrue(pack["main"])
+        self.assertIn("index.wasm", pack["release_files"])
+        preset = self.game / "export_presets.cfg"
+        preset.write_text("\n".join('exclude_filter=""' if line.startswith("exclude_filter=") else line
+                                     for line in preset.read_text().splitlines()) + "\n")
+        report = self.gate("production", expected=1)
+        self.assertIn("Development content shipped", " ".join(report["gates"][6]["items"]))
+
+    @unittest.skipUnless(os.environ.get("GAME_DEV_TEST_GRAPHICS") == "1", "Requires a graphical display")
+    def test_pixels_approval_reproduction_and_deliberate_regression(self):
+        self.require_engine()
+        key = "courier-asset"
+        report = self.gate("test-visual", "--case", key, expected=3)
+        info = json.loads((self.game / ".game-dev/visual/latest" / (key + ".json")).read_text())
+        args = ["approve-baseline", "--case", key, "--reviewer", "Synthetic fixture reviewer", "--sha256"]
+        self.gate(*args, "0" * 64, expected=1)
+        self.gate(*args, info["sha256"])
+        self.gate("test-visual", "--case", key)
+        # A visible change to the actual fixture, with the approved pixels untouched.
+        stage = self.game / "playgrounds/assets.gd"
+        stage.write_text(stage.read_text().replace('query = fixture', 'modulate = Color(1, 0.1, 0.1)\n\t\t\tquery = fixture'))
+        report = self.gate("test-visual", "--case", key, expected=1)
+        diff = next(path for path in report["gates"][4]["evidence"] if "/diff/" in path)
+        self.assertTrue((self.game / diff).is_file())
+        baseline = self.game / "tests/visual/baseline" / info["profile"] / (key + ".png")
+        self.assertEqual(hashlib.sha256(baseline.read_bytes()).hexdigest(), info["sha256"])

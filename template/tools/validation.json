@@ -1,0 +1,22 @@
+{
+  "asset_roots": ["assets"],
+  "component_roots": ["ui/components"],
+  "production_roots": ["assets", "entities", "scenes", "systems", "ui"],
+  "development_roots": ["playgrounds", "tests", "tools", "docs", ".agents", ".game-dev", ".game-toolkit"],
+  "license_allowlist": [],
+  "export_preset": "Toolkit Production",
+  "export_filename": "index.html",
+  "visual": {
+    "width": 960, "height": 640, "renderer": "gl_compatibility",
+    "channel_tolerance": 0, "max_changed_ratio": 0,
+    "rationale": "Fixed fixtures and matching capture environments use exact decoded pixels by default.",
+    "cases": [
+      {"id":"courier-asset", "scene":"res://playgrounds/assets.tscn", "fixture":"courier"},
+      {"id":"courier-move", "scene":"res://playgrounds/animations.tscn", "fixture":"courier:move:1"},
+      {"id":"health-critical", "scene":"res://playgrounds/components.tscn", "fixture":"health:critical"},
+      {"id":"action-disabled", "scene":"res://playgrounds/components.tscn", "fixture":"action:disabled"},
+      {"id":"hud-field", "scene":"res://playgrounds/screens.tscn", "fixture":"hud:field"},
+      {"id":"movement-seed", "scene":"res://playgrounds/gameplay.tscn", "fixture":"42"}
+    ]
+  }
+}

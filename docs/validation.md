@@ -1,0 +1,60 @@
+# Validating a Godot game
+
+Run these commands in the generated project. CI can invoke the same project-local executable. Set `GODOT_BIN` to an editor executable if it is outside the search path. The default executable discovery also recognizes the standard macOS app location.
+
+| Command | What it exercises |
+| --- | --- |
+| `./game-dev doctor` | Read the detected editor and Python versions |
+| `./game-dev validate-assets` | Asset contracts, imports, metadata and catalog coverage |
+| `./game-dev validate-ui` | Catalog stories and isolated component tests |
+| `./game-dev test-unit` / `test-integration` / `test` | Named native Godot suites |
+| `./game-dev health` | Import and smoke tests for the running project and its permanent playgrounds |
+| `./game-dev screenshots --case health-critical` | Capture one candidate in a real window |
+| `./game-dev test-visual` | Capture and compare all registered fixtures |
+| `./game-dev production` | Export a release, inspect its PCK and load production resources from that pack |
+| `./game-dev review` | Inspect recorded human decisions and source digests |
+| `./game-dev quality-gate` or `./game-dev validate` | Run all eight gates |
+| `./game-dev playground ui --fixture health:critical` | Open the interactive gallery at a specific state |
+
+The eight gate records in `.game-dev/reports/latest.json` contain the checked items, duration, status and relative evidence paths. Godot logs and an immutable copy of each engine-backed run's report live in a sibling `run-*` directory. Engine errors and timed-out processes fail the check. A native test runner must print exactly one `HARNESS_CHECKS N` line and exit successfully after at least one assertion. Change the per-process time limit with `--timeout SECONDS`. Interactive playgrounds stay open until closed.
+
+| Overall status | Exit | Meaning |
+| --- | --- | --- |
+| PASS | 0 | All selected checks completed successfully |
+| FAIL | 1 | At least one check found an error |
+| BLOCKED | 2 | A prerequisite is unavailable |
+| PENDING_REVIEW | 3 | The checks produced work awaiting a human decision |
+| SKIPPED | — | A gate was outside the selected command |
+
+A capture-only job can complete successfully with the visual comparison gate marked SKIPPED. Automation should test both the command and its selected gates when interpreting a report.
+
+## Project contracts
+
+Configure the asset, UI component, production and development directories in `tools/validation.json`. Use project-relative paths. New reusable media under `asset_roots` must be registered by source path in `playgrounds/catalog.json`. A component scene under `component_roots` needs at least one story. Set an entry's optional `required_states` to the story IDs required by its contract. Use an explicit `license_allowlist` to enforce the project's license policy. Unknown licenses remain open human-review items.
+
+Asset validation also executes Godot's `assets` suite against real imported resources. Extend the suites in `tests/run.gd` when adding a mechanic or state transition. Add an integration scenario for interactions across instances or scenes. The normal player entry point and the labs use the same production scenes.
+
+For a reviewed asset set `human_review` to an object containing `status: "approved"`, `reviewer` and the SHA-256 digest of its source in `sha256`. Replacement bytes reopen review. Store unresolved decisions as `"pending"`. For subjective changes beyond registered assets, add an item to the catalog's optional `reviews` list, for example `{"path":"res://ui/themes/field.tres","reason":"Palette change"}`. Add the reviewer's name and the exact reviewed digest after an explicit decision. Listen to the audio and inspect animation motion when the change involves those qualities.
+
+## Visual evidence and baseline approval
+
+The visual policy defines the requested window size, renderer and capture cases. Each case names a real scene and a fixture. The scene's `apply_capture(case_id: String) -> bool` sets the deterministic state and rejects unknown fixtures. The runner seeds randomness, uses a fixed frame rate, freezes the scene and waits for post-draw signals before reading the viewport. UI and screen stories also become visual cases on registration. A frame sequence can be captured by registering consecutive frame fixtures and running `screenshots`. For example, use `courier:move:0` and `courier:move:1` for the two movement frames.
+
+Capturing requires a working graphical session or a virtual display with the configured renderer. Use `GAME_DEV_NO_DISPLAY=1` on a headless worker to record the blocker. Headless checks can still decode and compare captured images. Keep fonts, viewport, seed, input state and renderer stable. The profile includes the actual viewport dimensions, platform, engine, adapter and rendering method. A new combination creates a separate set of candidates.
+
+1. Run `./game-dev screenshots --case health-critical`. Open the PNG under `.game-dev/visual/<profile>/actual/` and inspect the component and its state. The adjacent JSON contains the fixture, environment and candidate SHA-256.
+2. Run `./game-dev test-visual --case health-critical`. An unreviewed candidate is PENDING_REVIEW. With an approved reference the report links the baseline, candidate and diff. Magenta pixels mark differences. A dimension change always fails.
+3. After the reviewer approves the exact candidate, run `./game-dev approve-baseline --case health-critical --reviewer "Reviewer name" --sha256 REVIEWED_DIGEST`. Commit the PNG and JSON receipt under `tests/visual/baseline/<profile>/`.
+4. Run `./game-dev test-visual --case health-critical` again. The gate checks the receipt and compares decoded RGBA pixels. Every comparison writes a diff under `.game-dev/visual/<profile>/diff/`.
+
+The default tolerance is exact pixels inside a matching profile. Valid tolerances are integer `channel_tolerance` from 0 to 255 and `max_changed_ratio` from 0 to 1. Record a rationale in the visual policy and review tolerance changes independently of a failing candidate. Changing the fixture associated with a baseline requires a fresh approval.
+
+## Release isolation
+
+The generated Web preset excludes playgrounds, tests, tools, instructions, evidence and project-local skills. Use matching export templates for the editor running the export. For another production preset use `./game-dev production --preset "My release" --export-filename game.x86_64` or edit the corresponding fields in `tools/validation.json`. Use a target that produces an external PCK for this inspector. Targets producing only a bundle, embedded pack or signed package need a target-specific inspector and are reported as BLOCKED. The temporary release is local and is deleted after inspection.
+
+The gate resolves main-scene and autoload dependencies with Godot, audits the configured production roots, exports with the selected real preset, and mounts the resulting PCK in a separate engine process. It walks the packed paths, checks required resources and imported assets, and instantiates the main scene. The report retains the pack digest and file inventory. Extend the integration tests to exercise runtime-computed resource paths used by your game. Run target-specific input, performance and platform tests separately.
+
+## Toolkit regression tests
+
+From the toolkit checkout run `python3 -m unittest discover -s tests -p test_gates.py -v`. Set `GAME_DEV_TEST_EXPORT=1` and `GAME_DEV_TEST_GRAPHICS=1` to run the real export and screenshot regression tests on a suitable host. The tests change only temporary games. They simulate missing resources, missing stories, unregistered assets, improper dependencies, missing test discovery, missing displays, changed review bytes, leaked exported content, and deliberate visible regressions.
