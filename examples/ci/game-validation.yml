@@ -1,0 +1,22 @@
+name: Game validation
+on: workflow_dispatch
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: [self-hosted, godot]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run project quality gates
+        run: ./game-dev quality-gate
+      - name: Keep the gate report, logs and images
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: game-validation
+          include-hidden-files: true
+          path: |
+            .game-dev/reports/
+            .game-dev/visual/

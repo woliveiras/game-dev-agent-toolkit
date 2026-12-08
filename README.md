@@ -55,6 +55,8 @@ To take a newer toolkit revision, update this checkout, then run `setup-game upd
 
 Games discover the editor through `GODOT_BIN`, PATH or the conventional macOS application bundle. To use a different installation, set `GODOT_BIN` to its executable. Each project includes an English `AGENTS.md`, the skills in `.agents/skills/`, the catalog in `playgrounds/catalog.json` and a production export preset for the starter. For CI, configure the editor, rendering environment and export templates, then invoke the same project commands used locally. Keep report and image files as artifacts even when a command exits nonzero.
 
+For a GitHub-hosted game repository, an [example manual CI workflow](examples/ci/game-validation.yml) runs the project command and retains its evidence on failure or review. To use it, copy it into the game's `.github/workflows/` and select a runner with Godot, matching export templates and a graphics session. The example uses a self-hosted runner labeled `godot`. [Checkout action](https://github.com/actions/checkout) · [Artifact upload action](https://github.com/actions/upload-artifact)
+
 ## Maintain the toolkit
 
 Run the deterministic tests from the checkout with `python3 -m unittest discover -s tests -v`. Run the rendered and release checks on an initialized game. Run the separate skill eval suite when changing agent behavior. Model-backed evals execute in disposable workspaces and are separate from the game's runtime.
