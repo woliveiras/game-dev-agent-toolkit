@@ -70,3 +70,7 @@ Run the deterministic tests from the checkout with `python3 -m unittest discover
 - [Architecture and framework decisions](docs/architecture.md)
 - [Observed local tools](docs/discovery.md)
 - [Verification results, exported pack and screenshots](evidence/README.md)
+
+## License
+
+The toolkit is released under the [MIT License](LICENSE). You can use it in commercial or open-source games and choose a license for your own work. When redistributing copies or substantial portions of the toolkit, include its copyright and permission notice.
