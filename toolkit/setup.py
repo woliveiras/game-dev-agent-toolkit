@@ -53,6 +53,9 @@ def source_files(source):
                 continue
             if path.is_file():
                 yield (target / relative).as_posix(), path
+    guide = source / "docs/validation.md"
+    if guide.is_file():
+        yield "docs/development/validation.md", guide
 
 
 EXAMPLE_ROOTS = ("assets", "entities", "scenes", "ui", "systems")

@@ -1,0 +1,67 @@
+# Game Development Agent Toolkit
+
+Start a Godot game with a playable 2D example, two Codex skills and a permanent set of scenes for inspecting assets, animations, UI, sound and gameplay. A game keeps its own editable copy of the harness. Local validation runs with Python and Godot.
+
+## Install from this checkout
+
+On macOS or Linux, use a Python 3 interpreter and a Godot 4 editor with GDScript. The installer uses only the Python standard library. Codex is needed for agent-assisted work and model-backed skill evaluations. GUI capture needs a functioning graphics session. A release export needs the export templates for the editor and target you use.
+
+```sh
+bin/setup-game install --dry-run
+bin/setup-game install
+setup-game doctor
+```
+
+The installer links `setup-game` into `$HOME/.local/bin` and both skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and Codex settings alone.
+
+## Start a game
+
+```sh
+mkdir my-game && cd my-game
+setup-game init
+codex
+```
+
+The directory supplies the project name. You can also run `setup-game init --name "Signal Field" --path "./Signal Field"`. Open `project.godot` in the editor and run the main scene to play the example. Run `./game-dev playground hub` to open the development tools directly.
+
+Try asking the agent to add movement, attack and defeat animations to a character. The project instructions require the asset skill. It checks existing resources, defines the character's contract, exercises the actual character scene in the Animation Lab and Gameplay Gym, captures evidence and tests the production integration. The project decides which animations and states belong to each entity.
+
+## Adopt or update
+
+From the root of an existing Godot game, run:
+
+```sh
+setup-game init --existing --dry-run
+setup-game init --existing
+setup-game validate
+```
+
+The setup keeps the game's settings, main scene, existing README and export presets. It appends a delimited section to project instructions and ignore rules. Sample scenes live under `playgrounds/demo/` in an existing game. Register the game's own assets, screens and test cases and set its production roots and export preset in `tools/validation.json`. A populated game can immediately surface missing coverage. The included demo tests exercise the example contract.
+
+To take a newer toolkit revision, update this checkout, then run `setup-game update --dry-run` and `setup-game update` in the game. The installer records hashes, versions and ownership in `.game-dev/manifest.json`. An untouched managed file can be upgraded. A local edit survives when the upstream file is unchanged. If both sides changed, setup lists the conflicting paths before writing. Compare the project file with its source in this checkout, keep a copy of your edits, reconcile the conflict and retry. A retired template file stays in the game and is released from management. Commit the manifest, project-local skills and the game's own edits together.
+
+## Project commands
+
+| Task | Command inside the game |
+| --- | --- |
+| Inspect installed tools | `setup-game doctor` or `./game-dev doctor` |
+| Browse assets, animation, UI, screens and mechanics | `./game-dev playground hub` |
+| Open an individual lab | `./game-dev playground animations` |
+| Check technical asset properties or UI coverage | `./game-dev validate-assets` or `./game-dev validate-ui` |
+| Test components and integration | `./game-dev test` |
+| Capture candidates and compare pixels | `./game-dev screenshots` and `./game-dev test-visual` |
+| Run all eight gates | `./game-dev quality-gate` or `setup-game validate` |
+| Inspect available arguments | `setup-game --help` and `./game-dev --help` |
+
+Games discover the editor through `GODOT_BIN`, PATH or the conventional macOS application bundle. To use a different installation, set `GODOT_BIN` to its executable. Each project includes an English `AGENTS.md`, the skills in `.agents/skills/`, the catalog in `playgrounds/catalog.json` and a production export preset for the starter. For CI, configure the editor, rendering environment and export templates, then invoke the same project commands used locally. Keep report and image files as artifacts even when a command exits nonzero.
+
+## Maintain the toolkit
+
+Run the deterministic tests from the checkout with `python3 -m unittest discover -s tests -v`. Run the rendered and release checks on an initialized game. Run the separate skill eval suite when changing agent behavior. Model-backed evals execute in disposable workspaces and are separate from the game's runtime.
+
+- [Runnable example and project commands](template/README.md)
+- [Register assets, components and labs](template/playgrounds/README.md)
+- [Validation, visual review and export](docs/validation.md)
+- [Skill evals](docs/evals.md)
+- [Architecture and framework decisions](docs/architecture.md)
+- [Observed local tools](docs/discovery.md)
