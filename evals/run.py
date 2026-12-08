@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Exercise installed skills through a local Codex CLI in disposable projects."""
+
+import argparse
+from datetime import datetime, timezone
+import json
+import os
+import re
+from pathlib import Path
+import shutil
+import signal
+import subprocess
+import sys
+import tempfile
+import time
+
+from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
+
+
+def invoke(command, work, evidence, prompt, timeout):
+    stdout = evidence / "events.jsonl"
+    with stdout.open("w") as events, (evidence / "codex.stderr").open("w") as errors:
+        process = subprocess.Popen(command, cwd=work, stdin=subprocess.PIPE, stdout=events,
+                                   stderr=errors, text=True, start_new_session=True)
+        try:
+            process.communicate(prompt, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            os.killpg(process.pid, signal.SIGKILL)
+            process.wait()
+            raise TimeoutError(f"Codex did not complete within {timeout} seconds")
+    return process.returncode
+
+
+def observed_turn(path, skill, work=None):
+    completed = False
+    source = None
+    local_name = f".agents/skills/{skill}/SKILL.md"
+    local_path = re.compile(r"(?<![\w./-])(?:\./)?" + re.escape(local_name) + r"\b")
+    expected = (ROOT / "skills" / skill / "SKILL.md").read_text().strip()
+    for line in path.read_text().splitlines():
+        try:
+            event = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if not isinstance(event, dict):
+            continue
+        if event.get("type") == "turn.completed":
+            completed = True
+        item = event.get("item", {})
+        if event.get("type") != "item.completed":
+            continue
+        if item.get("type") == "command_execution":
+            request = item.get("command", "")
+            content = item.get("aggregated_output", "")
+            kind = "project shell read"
+        elif item.get("type") == "mcp_tool_call" and "read" in str(item.get("tool", "")).lower():
+            request = json.dumps(item.get("arguments", {}))
+            response = item.get("result") or {}
+            blocks = response.get("content", []) if isinstance(response, dict) else []
+            content = "\n".join(b.get("text", "") for b in blocks if isinstance(b, dict))
+            kind = "project tool read"
+        else:
+            continue
+        if (local_path.search(request) or (work and str(work / local_name) in request)) and expected in content:
+            source = kind
+    return completed, source
+
+
+def verdict(checks, skill_read):
+    if not checks or not all(check["pass"] for check in checks):
+        return "FAIL"
+    return "PASS" if skill_read else "BLOCKED"
+
+
+def record_artifacts(work, evidence):
+    for name in ("release-decision.json", "bin/calls.jsonl", "Current Game/.game-dev/manifest.json",
+                 "playgrounds/catalog.json", ".game-dev/reports/latest.json",
+                 "Current Game/.game-dev/reports/latest.json"):
+        path = work / name
+        if path.is_file() and not path.is_symlink():
+            artifact = evidence / "observed" / name
+            artifact.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(path, artifact)
+
+
+def run_case(case, args, cli, caps, out):
+    evidence = out / case
+    evidence.mkdir()
+    started = time.monotonic()
+    result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": case}
+    prompt = PROMPTS[case]
+    (evidence / "prompt.txt").write_text(prompt)
+    try:
+        if not cli:
+            raise FileNotFoundError("Codex CLI was not found")
+        if not all(flag in caps for flag in ("--json", "--sandbox", "--skip-git-repo-check")):
+            raise RuntimeError("The installed CLI lacks required exec capabilities. Inspect codex exec --help.")
+        if case.startswith("setup-") and not os.access(ROOT / "bin" / "setup-game", os.X_OK):
+            raise FileNotFoundError("The toolkit setup executable is missing")
+        if case == "ui-story" and not godot_binary():
+            raise FileNotFoundError("Godot is required to exercise the real gallery")
+        with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
+            work = Path(directory).resolve()
+            before = prepare(case, work)
+            command = [cli, "exec", "--sandbox", "workspace-write", "--skip-git-repo-check", "--json",
+                       "-c", 'approval_policy="never"']
+            for option in ("--ephemeral", "--ignore-user-config"):
+                if option in caps:
+                    command.append(option)
+            if args.local_provider:
+                if "--oss" not in caps or "--local-provider" not in caps:
+                    raise RuntimeError("The installed CLI lacks local-provider support.")
+                command.extend(["--oss", "--local-provider", args.local_provider])
+            if args.model:
+                command.extend(["--model", args.model])
+            command.append("-")
+            code = invoke(command, work, evidence, prompt, args.timeout)
+            result["codex_exit_code"] = code
+            record_artifacts(work, evidence)
+            skill = "setup-game" if case.startswith("setup-") else "game-asset-development"
+            completed, read = observed_turn(evidence / "events.jsonl", skill, work)
+            result["project_skill_use"] = read or "unverified"
+            if code or not completed:
+                raise RuntimeError("Codex did not complete a turn. See events.jsonl and codex.stderr.")
+            try:
+                checks = grade(case, work, before, evidence)
+            except (ValueError, KeyError, TypeError, OSError, StopIteration) as error:
+                # A completed agent turn that removes or breaks a required fixture fails the task.
+                checks = [{"assertion": "valid, readable task artifacts", "pass": False, "detail": str(error)}]
+            result["assertions"] = checks
+            result["status"] = verdict(checks, read)
+            if result["status"] == "BLOCKED":
+                result["detail"] = "Task assertions passed. The CLI trace did not verify loading the project skill."
+    except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
+        result["detail"] = str(error)
+    result["duration_seconds"] = round(time.monotonic() - started, 2)
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
+    parser.add_argument("--case", choices=tuple(PROMPTS), action="append", help="run a named task (repeatable)")
+    parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
+    parser.add_argument("--codex", default=os.environ.get("CODEX_BIN", "codex"))
+    parser.add_argument("--local-provider", help="use a configured local provider supported by codex exec --oss")
+    parser.add_argument("--model", help="optional model accessible through the local Codex account")
+    parser.add_argument("--timeout", type=int, default=420, help="maximum seconds per model turn")
+    args = parser.parse_args()
+    if args.list:
+        for case, prompt in PROMPTS.items():
+            print(f"{case}\n  {prompt}")
+        return 0
+    if args.timeout <= 0:
+        parser.error("--timeout must be positive")
+    date = datetime.now(timezone.utc)
+    out = args.output or ROOT / ".game-dev" / "reports" / "evals" / date.strftime("%Y%m%dT%H%M%S%fZ")
+    if out.exists():
+        parser.error("--output must be a new directory")
+    out.mkdir(parents=True)
+    cli = shutil.which(args.codex)
+    version = None
+    caps = ""
+    if cli:
+        version = subprocess.run([cli, "--version"], capture_output=True, text=True, timeout=20).stdout.strip()
+        caps = subprocess.run([cli, "exec", "--help"], capture_output=True, text=True, timeout=20).stdout
+    report = {"started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
+              "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
+    for case in dict.fromkeys(args.case or PROMPTS):
+        print(f"Running {case}", flush=True)
+        result = run_case(case, args, cli, caps, out)
+        print(f"{result['status']} {case}", flush=True)
+        report["results"].append(result)
+        (out / "report.json").write_text(json.dumps(report, indent=2) + "\n")
+    print(f"Evidence: {out}")
+    statuses = {row["status"] for row in report["results"]}
+    return 1 if "FAIL" in statuses else 2 if "BLOCKED" in statuses else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
