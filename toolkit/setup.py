@@ -68,6 +68,12 @@ def existing_layout(relative, data):
             prefix = f"res://{folder}/".encode()
             data = data.replace(prefix, f"res://playgrounds/demo/{folder}/".encode())
     if relative.split("/")[0] in EXAMPLE_ROOTS:
+        if relative.endswith(".import"):
+            # Godot keys imported cache names by the MD5 of the resource URI.
+            original = relative[:-len(".import")]
+            old_key = hashlib.md5(("res://" + original).encode()).hexdigest().encode()
+            new_key = hashlib.md5(("res://playgrounds/demo/" + original).encode()).hexdigest().encode()
+            data = data.replace(old_key, new_key)
         relative = "playgrounds/demo/" + relative
     return relative, data
 
