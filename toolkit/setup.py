@@ -264,8 +264,9 @@ def project_plan(source, root, name, existing, update, accept_merged):
 
 def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=()):
     root = Path(project).expanduser().resolve()
-    if root == source.resolve() or (source / "template").resolve() in (root, *root.parents):
-        raise Conflict("Choose a game directory outside the toolkit template and checkout root")
+    distribution_roots = {(source / name).resolve() for name in ("template", "skills")}
+    if root == source.resolve() or distribution_roots.intersection((root, *root.parents)):
+        raise Conflict("Choose a game directory outside the toolkit's template, skills and checkout root")
     if root.exists() and not root.is_dir():
         raise Conflict("Project path must be a directory")
     actions, changes = project_plan(source, root, name, existing, update, set(accept_merged))

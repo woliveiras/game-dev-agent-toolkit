@@ -145,6 +145,12 @@ class ProjectSetupTest(unittest.TestCase):
             self.setup()
         self.assertFalse(list(outside.iterdir()))
 
+    def test_target_inside_a_distributed_skill_cannot_recursively_copy_itself(self):
+        target = self.source / "skills/setup-game/generated"
+        with self.assertRaises(Conflict):
+            configure(self.source, target)
+        self.assertFalse(target.exists())
+
     def test_installer_is_repeatable_and_refuses_unrelated_links(self):
         bindir, skillsdir = self.root / "bin", self.root / "user skills"
         install_links(self.source, bindir, skillsdir, dry_run=True)
