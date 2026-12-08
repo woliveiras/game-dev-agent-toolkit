@@ -47,3 +47,5 @@ Four model-backed tasks exercised preview, brownfield setup, asset release judgm
 The observed export target was Web with an external pack. Physical device testing, signed packages and human gameplay testing were outside the automated run.
 
 The [gameplay and animation pilots](gameplay-and-animation.md) record the subsequent input regression, pose checks and paired Codex evaluations.
+
+The [keyboard pause pilot](keyboard-pause.md) records the focused control, the beacon award before and after each Enter, and the results of two agent repairs.
