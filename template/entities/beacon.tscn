@@ -1,0 +1,19 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://entities/beacon.gd" id="Script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/beacon.png" id="Texture"]
+[ext_resource type="AudioStream" path="res://assets/audio/chime.wav" id="Sound"]
+
+[sub_resource type="CircleShape2D" id="Shape"]
+radius = 7.0
+
+[node name="Beacon" type="Area2D"]
+script = ExtResource("Script")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("Texture")
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+shape = SubResource("Shape")
+
+[node name="Chime" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("Sound")

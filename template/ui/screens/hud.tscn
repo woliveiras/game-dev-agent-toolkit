@@ -1,0 +1,15 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://ui/screens/hud.gd" id="Script"]
+[ext_resource type="PackedScene" path="res://ui/components/health_bar.tscn" id="Health"]
+[ext_resource type="PackedScene" path="res://ui/components/action_button.tscn" id="Button"]
+
+[node name="Hud" type="HBoxContainer"]
+script = ExtResource("Script")
+
+[node name="Message" type="Label" parent="."]
+size_flags_horizontal = 3
+
+[node name="Health" parent="." instance=ExtResource("Health")]
+size_flags_vertical = 4
+
+[node name="Action" parent="." instance=ExtResource("Button")]

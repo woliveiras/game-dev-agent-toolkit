@@ -1,0 +1,22 @@
+; Godot project configuration.
+config_version=5
+
+[application]
+config/name="Toolkit Demo"
+run/main_scene="res://scenes/game.tscn"
+config/version="0.1.0"
+config/features=PackedStringArray("4.0", "GL Compatibility")
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/stretch/mode="canvas_items"
+
+[gui]
+theme/custom="res://ui/themes/field.tres"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.048, 0.083, 0.086, 1)

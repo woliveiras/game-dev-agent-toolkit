@@ -1,0 +1,40 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scenes/game.gd" id="Script"]
+[ext_resource type="PackedScene" path="res://entities/courier.tscn" id="Courier"]
+[ext_resource type="PackedScene" path="res://entities/beacon.tscn" id="Beacon"]
+[ext_resource type="PackedScene" path="res://ui/screens/hud.tscn" id="Hud"]
+
+[node name="FieldSurvey" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("Script")
+
+[node name="Courier" parent="." instance=ExtResource("Courier")]
+scale = Vector2(3, 3)
+
+[node name="Beacon" parent="." instance=ExtResource("Beacon")]
+scale = Vector2(3, 3)
+
+[node name="Effects" type="Node2D" parent="."]
+
+[node name="Title" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 12.0
+text = "Field survey"
+theme_override_font_sizes/font_size = 28
+
+[node name="Instructions" type="Label" parent="."]
+offset_left = 22.0
+offset_top = 50.0
+text = "Arrow keys to move  ·  Enter to scan"
+
+[node name="Hud" parent="." instance=ExtResource("Hud")]
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -54.0
+offset_right = -16.0
+offset_bottom = -12.0

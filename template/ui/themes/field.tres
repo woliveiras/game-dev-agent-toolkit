@@ -1,0 +1,52 @@
+[gd_resource type="Theme" format=3]
+
+[sub_resource type="StyleBoxFlat" id="Surface"]
+bg_color = Color(0.11, 0.20, 0.21, 1)
+border_width_bottom = 2
+border_color = Color(0.22, 0.34, 0.34, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+content_margin_left = 12.0
+content_margin_right = 12.0
+content_margin_top = 7.0
+content_margin_bottom = 7.0
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.18, 0.34, 0.33, 1)
+content_margin_left = 12.0
+content_margin_right = 12.0
+content_margin_top = 7.0
+content_margin_bottom = 7.0
+
+[sub_resource type="StyleBoxFlat" id="Focus"]
+draw_center = false
+border_width_left = 2
+border_width_right = 2
+border_width_top = 2
+border_width_bottom = 2
+border_color = Color(0.99, 0.76, 0.4, 1)
+
+[sub_resource type="StyleBoxFlat" id="Fill"]
+bg_color = Color(0.55, 0.85, 0.68, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
+[resource]
+default_font_size = 16
+Button/styles/normal = SubResource("Surface")
+Button/styles/hover = SubResource("Hover")
+Button/styles/pressed = SubResource("Hover")
+Button/styles/focus = SubResource("Focus")
+Button/colors/font_disabled_color = Color(0.55, 0.62, 0.6, 0.7)
+FieldAction/base_type = &"Button"
+FieldAction/font_sizes/font_size = 17
+PanelContainer/styles/panel = SubResource("Surface")
+ProgressBar/styles/background = SubResource("Surface")
+ProgressBar/styles/fill = SubResource("Fill")
+Label/colors/font_color = Color(0.88, 0.93, 0.88, 1)
+HBoxContainer/constants/separation = 10
+VBoxContainer/constants/separation = 8
