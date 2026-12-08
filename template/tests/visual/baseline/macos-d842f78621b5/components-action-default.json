@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "components-action-default",
+    "scene": "res://playgrounds/components.tscn",
+    "fixture": "action:default"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "522a288830540c6483daeec4bddb5c86c032ca8c32f771945c1b5d35005d1f86",
+  "profile": "macos-d842f78621b5",
+  "reviewer": "William (@woliveiras)"
+}

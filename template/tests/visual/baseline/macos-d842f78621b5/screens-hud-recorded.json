@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "screens-hud-recorded",
+    "scene": "res://playgrounds/screens.tscn",
+    "fixture": "hud:recorded"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "a7deef280e1bdb031c47318d7af72280ae23ba59762bd9cccbb26fdaef204519",
+  "profile": "macos-d842f78621b5",
+  "reviewer": "William (@woliveiras)"
+}

@@ -40,7 +40,7 @@ Configure the asset, UI component, production and development directories in `to
 
 Asset validation also executes Godot's `assets` suite against real imported resources. Extend the suites in `tests/run.gd` when adding a mechanic or state transition. Add an integration scenario for interactions across instances or scenes. The normal player entry point and the labs use the same production scenes.
 
-For a reviewed asset set `human_review` to an object containing `status: "approved"`, `reviewer` and the SHA-256 digest of its source in `sha256`. Replacement bytes reopen review. Store unresolved decisions as `"pending"`. For subjective changes beyond registered assets, add an item to the catalog's optional `reviews` list, for example `{"path":"res://ui/themes/field.tres","reason":"Palette change"}`. Add the reviewer's name and the exact reviewed digest after an explicit decision. Listen to the audio and inspect animation motion when the change involves those qualities.
+For a reviewed asset set `human_review` to an object containing `status: "approved"`, `reviewer` and the SHA-256 digest of its source in `sha256`. Replacement bytes reopen review. Store unresolved decisions as `"pending"`. For subjective changes beyond registered assets, add an item to the catalog's optional `reviews` list, for example `{"path":"res://ui/themes/field.tres","reason":"Palette change"}`. After an explicit decision, record the reviewer and the exact reviewed digest. Identify GitHub reviewers in reports and approval receipts by given name and handle, for example `Alex (@example)`. Listen to the audio and inspect animation motion when the change involves those qualities.
 
 ## Visual evidence and baseline approval
 
@@ -50,7 +50,7 @@ Capturing requires a working graphical session or a virtual display with the con
 
 1. Run `./game-dev screenshots --case health-critical`. Open the PNG under `.game-dev/visual/<profile>/actual/` and inspect the component and its state. The adjacent JSON contains the fixture, environment and candidate SHA-256.
 2. Run `./game-dev test-visual --case health-critical`. An unreviewed candidate is PENDING_REVIEW. With an approved reference the report links the baseline, candidate and diff. Magenta pixels mark differences. A dimension change always fails.
-3. After the reviewer approves the exact candidate, run `./game-dev approve-baseline --case health-critical --reviewer "Reviewer name" --sha256 REVIEWED_DIGEST`. Commit the PNG and JSON receipt under `tests/visual/baseline/<profile>/`.
+3. After the reviewer approves the exact candidate, run `./game-dev approve-baseline --case health-critical --reviewer "Alex (@example)" --sha256 REVIEWED_DIGEST`. Commit the PNG and JSON receipt under `tests/visual/baseline/<profile>/`.
 4. Run `./game-dev test-visual --case health-critical` again. The gate checks the receipt and compares decoded RGBA pixels. Every comparison writes a diff under `.game-dev/visual/<profile>/diff/`.
 
 The default tolerance is exact pixels inside a matching profile. Valid tolerances are integer `channel_tolerance` from 0 to 255 and `max_changed_ratio` from 0 to 1. Record a rationale in the visual policy and review tolerance changes independently of a failing candidate. Changing the fixture associated with a baseline requires a fresh approval.

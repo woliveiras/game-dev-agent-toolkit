@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "courier-move",
+    "scene": "res://playgrounds/animations.tscn",
+    "fixture": "courier:move:1"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "7ab910f63f51a8486bd6ba52b2aa5f55b5f238aeade29a44bd4f01e4ed73c309",
+  "profile": "macos-d842f78621b5",
+  "reviewer": "William (@woliveiras)"
+}

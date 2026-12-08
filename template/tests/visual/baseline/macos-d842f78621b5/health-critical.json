@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "health-critical",
+    "scene": "res://playgrounds/components.tscn",
+    "fixture": "health:critical"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "578626b1e240940258c520de026571fd0eb055d995dac97a1ab71b1ba5311fc5",
+  "profile": "macos-d842f78621b5",
+  "reviewer": "William (@woliveiras)"
+}

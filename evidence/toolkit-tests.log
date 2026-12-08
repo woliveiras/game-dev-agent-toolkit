@@ -21,7 +21,10 @@ test_review_bound_to_reviewed_bytes (test_gates.QualityGatesTests) ... ok
 test_ui_validation_applies_new_stories_to_the_live_component (test_gates.QualityGatesTests) ... ok
 test_user_data_permissions_block_but_parse_errors_still_fail (test_gates.QualityGatesTests) ... ok
 test_zero_discovered_tests_fail (test_gates.QualityGatesTests) ... ok
+test_demo_requires_opt_in_and_upgrades_preserve_the_installed_profile (test_project_cli.ProjectCommandsTest) ... ok
+test_empty_game_skips_absent_content_and_detects_first_unregistered_files (test_project_cli.ProjectCommandsTest) ... ok
 test_existing_game_plays_its_original_scene_and_runs_the_isolated_suite (test_project_cli.ProjectCommandsTest) ... ok
+test_first_component_scenario_and_project_tests_run_in_the_starter (test_project_cli.ProjectCommandsTest) ... ok
 test_from_empty_directory_to_installed_game (test_project_cli.ProjectCommandsTest) ... ok
 test_existing_and_conflicting_paths (test_setup.ProjectSetupTest) ... ok
 test_existing_game_keeps_examples_and_their_dependencies_inside_playgrounds (test_setup.ProjectSetupTest) ... ok
@@ -35,6 +38,6 @@ test_target_inside_a_distributed_skill_cannot_recursively_copy_itself (test_setu
 test_update_preserves_edit_and_is_retryable (test_setup.ProjectSetupTest) ... ok
 
 ----------------------------------------------------------------------
-Ran 35 tests in 28.311s
+Ran 38 tests in 33.123s
 
 OK

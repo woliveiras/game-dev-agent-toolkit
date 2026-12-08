@@ -1,6 +1,6 @@
 # Extending the playgrounds
 
-Open `res://playgrounds/hub.tscn` in the editor or run `./game-dev playground hub`. The hub reads `playgrounds/catalog.json` at startup. With `setup-game init --demo`, the catalog includes original, AI-assisted demonstration resources. Their authorship, origin and pending license review are recorded in the catalog. Set release policy and obtain the necessary rights before distributing final art or audio.
+Open `res://playgrounds/hub.tscn` in the editor or run `./game-dev playground hub`. The hub reads `playgrounds/catalog.json` at startup. With `setup-game init --demo`, the catalog includes original, AI-assisted demonstration resources. The catalog records their authorship, origin and human approval. The four demo assets use the MIT license; the notice ships in `assets/DEMO-LICENSE.txt`. Set release policy and obtain the necessary rights before distributing final art or audio.
 
 ## Assets and animations
 

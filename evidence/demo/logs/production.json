@@ -9,7 +9,7 @@
     "index.png",
     "index.wasm"
   ],
-  "pck_sha256": "668dea4b0a18fca715bcb29c2b48fe27cbac422ed8ac8289c09a254bebf2ceae",
+  "pck_sha256": "dad6eae0eabd011b6009de0a4fbbcd67d056c7e4523a84fe3adacc889c26bbc9",
   "files": [
     "res://project.binary",
     "res://.godot/global_script_class_cache.cfg",
@@ -25,6 +25,7 @@
     "res://.godot/imported/beacon.png-90b37e6055ba8adfa99def8e4f81012f.ctex",
     "res://.godot/imported/chime.wav-cbf50c3ed007f7bda834f64e66ec1ffa.sample",
     "res://.godot/imported/courier.png-f201826b28595bbcd6045f7168e85386.ctex",
+    "res://assets/DEMO-LICENSE.txt",
     "res://assets/audio/chime.wav.import",
     "res://assets/sprites/beacon.png.import",
     "res://assets/sprites/courier.png.import",

@@ -63,6 +63,8 @@ def project_files(source, demo, existing):
         # settings remain under its control, including in an adopted project.
         common = {}
         for name, path in files.items():
+            if name.startswith("tests/visual/baseline/"):
+                continue
             if name.startswith("ui/themes/"):
                 common["playgrounds/themes/" + name[len("ui/themes/"):]] = path
             elif name.split("/")[0] not in EXAMPLE_ROOTS and name not in (

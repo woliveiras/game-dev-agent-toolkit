@@ -1,0 +1,19 @@
+{
+  "case": {
+    "id": "components-health-half",
+    "scene": "res://playgrounds/components.tscn",
+    "fixture": "health:half"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "a305db54ffa289e1fa30619e789614a53507adad2bbc3a1787f66b26487d6309",
+  "profile": "macos-d842f78621b5",
+  "reviewer": "William (@woliveiras)"
+}

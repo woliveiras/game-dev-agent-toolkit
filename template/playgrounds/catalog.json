@@ -10,10 +10,14 @@
       "tool": "Procedural pixel drawing",
       "source": "Original toolkit demonstration",
       "author": "Game Development Agent Toolkit (AI-assisted example)",
-      "license": "unknown",
+      "license": "MIT",
       "provenance": "Generated locally from original drawing instructions with a coding agent. No external source files.",
-      "validation": "unverified",
-      "human_review": "pending",
+      "validation": "passed",
+      "human_review": {
+        "status": "approved",
+        "reviewer": "William (@woliveiras)",
+        "sha256": "45ca83dacc5e95f8e64447c95c1da7b38731345990d317019757df8962d55e91"
+      },
       "game_scale": 3,
       "contract": {
         "dimensions": [
@@ -56,7 +60,8 @@
             "loop": true
           }
         }
-      }
+      },
+      "license_file": "res://assets/DEMO-LICENSE.txt"
     },
     {
       "id": "beacon",
@@ -68,21 +73,28 @@
       "tool": "Procedural pixel drawing",
       "source": "Original toolkit demonstration",
       "author": "Game Development Agent Toolkit (AI-assisted example)",
-      "license": "unknown",
+      "license": "MIT",
       "provenance": "Generated locally from original drawing instructions with a coding agent. No external source files.",
-      "validation": "unverified",
-      "human_review": "pending",
+      "validation": "passed",
+      "human_review": {
+        "status": "approved",
+        "reviewer": "William (@woliveiras)",
+        "sha256": "116e4d49c79710ff56bd029876ec298325a2fdd090059ba0eadec099db590781"
+      },
       "game_scale": 3,
       "contract": {
         "dimensions": [
           16,
           16
         ]
-      }
+      },
+      "license_file": "res://assets/DEMO-LICENSE.txt"
     },
     {
       "id": "pulse",
-      "preview_properties": {"progress": 0.35},
+      "preview_properties": {
+        "progress": 0.35
+      },
       "name": "Scan pulse",
       "category": "Effects",
       "path": "res://entities/pulse.gd",
@@ -91,11 +103,16 @@
       "tool": "Native 2D drawing",
       "source": "Original toolkit demonstration",
       "author": "Game Development Agent Toolkit (AI-assisted example)",
-      "license": "unknown",
+      "license": "MIT",
       "provenance": "Original GDScript drawing procedure written with a coding agent.",
-      "validation": "unverified",
-      "human_review": "pending",
-      "game_scale": 3
+      "validation": "passed",
+      "human_review": {
+        "status": "approved",
+        "reviewer": "William (@woliveiras)",
+        "sha256": "2017117cfbe1793c95303e78e07fdec65474b04cffc3aec023e266e2ca4eace2"
+      },
+      "game_scale": 3,
+      "license_file": "res://assets/DEMO-LICENSE.txt"
     },
     {
       "id": "chime",
@@ -107,10 +124,15 @@
       "tool": "Synthesized sine tones",
       "source": "Original toolkit demonstration",
       "author": "Game Development Agent Toolkit (AI-assisted example)",
-      "license": "unknown",
+      "license": "MIT",
       "provenance": "Generated locally with Python synthesis from an original two-note envelope, assisted by a coding agent.",
-      "validation": "unverified",
-      "human_review": "pending"
+      "validation": "passed",
+      "human_review": {
+        "status": "approved",
+        "reviewer": "William (@woliveiras)",
+        "sha256": "880ca071d27ccec9f230291b45c6de3d41c04745e511d189d17f5f4426a75248"
+      },
+      "license_file": "res://assets/DEMO-LICENSE.txt"
     }
   ],
   "components": [
@@ -259,11 +281,15 @@
   "reviews": [
     {
       "path": "res://ui/themes/field.tres",
-      "reason": "Shared interface colors, control states and typography"
+      "reason": "Shared interface colors, control states and typography",
+      "reviewer": "William (@woliveiras)",
+      "sha256": "3a1a54d91c8b1d4160bd3d88e4478d97b61f0b5fa506e4de3e370f01fc7668e2"
     },
     {
       "path": "res://entities/courier.tscn",
-      "reason": "Courier animation timing, poses and state transitions"
+      "reason": "Courier animation timing, poses and state transitions",
+      "reviewer": "William (@woliveiras)",
+      "sha256": "9b9865442ba1dc5bc3496f0da7147d9ce4d5de18d49e2e5c87e0088d24dd31ec"
     }
   ]
 }

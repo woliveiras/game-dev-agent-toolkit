@@ -1,6 +1,6 @@
 # Implementation verification · December 8, 2026
 
-A fresh installation named Signal Field ran the eight quality gates through the user-installed `setup-game validate`. The overall result was **PENDING_REVIEW** (exit 3). The installation has 16 rendered candidates awaiting baseline approval. Four demonstration assets have open license and human review records. The shared UI theme and the courier animation also await review.
+William ([@woliveiras](https://github.com/woliveiras)) approved the 16 archived screenshots, four original demonstration assets, shared UI theme and courier animation on December 8, 2026. A Signal Field installation created with `setup-game init --demo` then ran `./game-dev quality-gate`. **All eight gates passed (exit 0).** The four assets carry the [MIT license](../template/assets/DEMO-LICENSE.txt).
 
 | Check | Observed outcome |
 | --- | --- |
@@ -8,16 +8,16 @@ A fresh installation named Signal Field ran the eight quality gates through the 
 | Playground coverage | PASS · registered assets, component fixtures, screens and seven labs |
 | Component testing | PASS · 5 isolated assertions |
 | Integration testing | PASS · 16 assertions across the playable scene, UI and gym |
-| Visual validation | PENDING_REVIEW · 16 candidate images captured from the graphical renderer |
+| Visual validation | PASS · 16 fresh renders matched the 16 approved screenshots exactly |
 | Project health | PASS · 62 assertions, including live fixture properties, native hover and keyboard focus |
-| Production isolation | PASS · Web release exported, 37 PCK entries inspected, production scene loaded |
-| Human review | PENDING_REVIEW · four assets and two project decisions |
+| Production isolation | PASS · Web release exported, 38 PCK entries inspected, MIT notice included, production scene loaded |
+| Human review | PASS · source digests matched for the four assets, the theme and the courier animation |
 
 The [gate report](demo/report.json) records durations and checked items. Its evidence paths were rebased into this archive. Engine logs retain the observed checks with terminal styling and trailing whitespace removed. A second game initialized from an archive of the committed checkout passed its project health gate and reported an unchanged upgrade preview. The [release inventory](demo/logs/production.json) includes the artifact names, pack digest, packed paths and required-resource result. The [discovery record](../docs/discovery.md) describes the observed host.
 
 ## Rendered evidence
 
-The [Developer Hub](demo/developer-hub.png) was captured after the run. Open the [movement frame](demo/screenshots/courier-move.png), [critical health bar](demo/screenshots/health-critical.png), [composed HUD](demo/screenshots/hud-field.png), or [seeded gameplay scenario](demo/screenshots/movement-seed.png) to inspect individual fixtures. The [screenshot directory](demo/screenshots/) contains all candidates and their environment and content digests.
+The [Developer Hub](demo/developer-hub.png) was captured after the run. Open the [movement frame](demo/screenshots/courier-move.png), [critical health bar](demo/screenshots/health-critical.png), [composed HUD](demo/screenshots/hud-field.png), or [seeded gameplay scenario](demo/screenshots/movement-seed.png) to inspect individual fixtures. The [screenshot directory](demo/screenshots/) contains the captured images and their environment and content digests. The [approved baselines](../template/tests/visual/baseline/) retain the reviewed images and signed-off digests for this renderer profile.
 
 A separate disposable game exercised the approval and regression mechanism with a synthetic reference. Re-rendering the original state matched. Tinting the scene then changed 614,400 of 614,400 pixels and the gate returned FAIL while the reference digest stayed intact. The test did not promote a baseline for the demonstration. [Reference](controlled-regression/baseline.png) · [Changed capture](controlled-regression/actual.png) · [Difference](controlled-regression/diff.png) · [Recorded outcome](controlled-regression/result.json)
 
@@ -28,7 +28,7 @@ GAME_DEV_TEST_EXPORT=1 GAME_DEV_TEST_GRAPHICS=1 python3 -m unittest discover -s 
 python3 evals/run.py
 ```
 
-All 35 toolkit tests ran and passed, including the opt-in display and export cases. [Test output](toolkit-tests.log)
+All 38 toolkit tests ran and passed, including the opt-in display and export cases. [Test output](toolkit-tests.log)
 
 | Scenario | Verification |
 | --- | --- |
@@ -44,4 +44,4 @@ All 35 toolkit tests ran and passed, including the opt-in display and export cas
 
 Four model-backed tasks exercised preview, brownfield setup, asset release judgment and a new UI fixture. The external probe verified the new fixture's live production control at 25/100. The model was asked to report blocked checks inside its workspace sandbox. The host game verification above ran with the real graphics and export environment. [Eval results](../evals/evidence/2026-12-08.json) · [Eval protocol](../docs/evals.md)
 
-The observed export target was Web with an external pack. Physical devices, signed packages, human playtesting and subjective sound or art approval were outside this run.
+The observed export target was Web with an external pack. Physical device testing, signed packages and human gameplay testing were outside the automated run.

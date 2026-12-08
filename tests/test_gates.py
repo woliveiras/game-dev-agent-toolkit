@@ -160,7 +160,12 @@ class QualityGatesTests(unittest.TestCase):
     @unittest.skipUnless(os.environ.get("GAME_DEV_TEST_GRAPHICS") == "1", "Requires a graphical display")
     def test_pixels_approval_reproduction_and_deliberate_regression(self):
         self.require_engine()
-        key = "courier-asset"
+        key = "regression-test-courier"
+        policy_file = self.game / "tools/validation.json"
+        policy = json.loads(policy_file.read_text())
+        case = next(row for row in policy["visual"]["cases"] if row["id"] == "courier-asset")
+        case["id"] = key
+        policy_file.write_text(json.dumps(policy))
         report = self.gate("test-visual", "--case", key, expected=3)
         info = json.loads((self.game / ".game-dev/visual/latest" / (key + ".json")).read_text())
         args = ["approve-baseline", "--case", key, "--reviewer", "Synthetic fixture reviewer", "--sha256"]
