@@ -1,6 +1,6 @@
 # Extending the playgrounds
 
-Open `res://playgrounds/hub.tscn` in the editor or run `./game-dev hub`. The hub reads `playgrounds/catalog.json` at startup. The example uses original, AI-assisted demonstration resources. Their authorship, origin and pending license review are recorded in the catalog. Set release policy and obtain the necessary rights before distributing final art or audio.
+Open `res://playgrounds/hub.tscn` in the editor or run `./game-dev playground hub`. The hub reads `playgrounds/catalog.json` at startup. The example uses original, AI-assisted demonstration resources. Their authorship, origin and pending license review are recorded in the catalog. Set release policy and obtain the necessary rights before distributing final art or audio.
 
 ## Assets and animations
 
