@@ -66,6 +66,25 @@ class ProjectSetupTest(unittest.TestCase):
         self.assertIn("Updated toolkit rules.", instructions.read_text())
         self.assertNotIn("Project rules.", instructions.read_text())
 
+    def test_existing_game_keeps_examples_and_their_dependencies_inside_playgrounds(self):
+        self.project.mkdir()
+        (self.project / "project.godot").write_text("config_version=5")
+        (self.project / "scenes").mkdir()
+        (self.project / "scenes/game.tscn").write_text("Existing player scene")
+        self.write("template/scenes/game.tscn", 'path="res://entities/actor.tscn"')
+        self.write("template/entities/actor.tscn", "Actor")
+        self.write("template/playgrounds/catalog.json", '{"scene":"res://scenes/game.tscn"}')
+        self.setup()
+        self.assertEqual((self.project / "scenes/game.tscn").read_text(), "Existing player scene")
+        example = self.project / "playgrounds/demo/scenes/game.tscn"
+        self.assertIn("res://playgrounds/demo/entities/actor.tscn", example.read_text())
+        self.assertTrue((self.project / "playgrounds/demo/entities/actor.tscn").is_file())
+        self.assertIn("res://playgrounds/demo/scenes/game.tscn",
+                      (self.project / "playgrounds/catalog.json").read_text())
+        self.assertFalse((self.project / "entities").exists())
+        self.setup(update=True)
+        self.assertTrue(example.is_file())
+
     def test_update_preserves_edit_and_is_retryable(self):
         self.setup()
         hub = self.project / "playgrounds/hub.tscn"

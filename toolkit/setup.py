@@ -55,6 +55,20 @@ def source_files(source):
                 yield (target / relative).as_posix(), path
 
 
+EXAMPLE_ROOTS = ("assets", "entities", "scenes", "ui", "systems")
+
+
+def existing_layout(relative, data):
+    """Keep bundled examples out of the existing game's shipping directories."""
+    if Path(relative).suffix in {".tscn", ".gd", ".tres", ".json", ".import"}:
+        for folder in EXAMPLE_ROOTS:
+            prefix = f"res://{folder}/".encode()
+            data = data.replace(prefix, f"res://playgrounds/demo/{folder}/".encode())
+    if relative.split("/")[0] in EXAMPLE_ROOTS:
+        relative = "playgrounds/demo/" + relative
+    return relative, data
+
+
 def rules_block(name, current, desired, previous):
     start, end = MARKERS[name]
     block = start + b"\n" + desired.rstrip(b"\r\n") + b"\n" + end
@@ -168,6 +182,8 @@ def project_plan(source, root, name, existing, update):
     conflicts = []
     for relative, source_path in source_files(source):
         desired = source_path.read_bytes()
+        if mode == "existing":
+            relative, desired = existing_layout(relative, desired)
         local = read_file(root, relative)
         previous = owned.get(relative)
         if relative in preserved or (mode == "existing" and relative == "project.godot"):
