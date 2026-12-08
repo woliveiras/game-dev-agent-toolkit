@@ -37,6 +37,9 @@ class ProjectCommandsTest(unittest.TestCase):
         self.command(self.game / "game-dev", "--help")
         self.assertTrue((self.game / ".agents/skills/setup-game/SKILL.md").is_file())
         self.assertTrue((self.game / "docs/development/validation.md").is_file())
+        self.assertEqual((self.game / "licenses/game-dev-agent-toolkit.txt").read_bytes(),
+                         (ROOT / "LICENSE").read_bytes())
+        self.assertFalse((self.game / "LICENSE").exists())
 
     def test_demo_requires_opt_in_and_upgrades_preserve_the_installed_profile(self):
         self.command("setup-game", "init", "--demo", "--dry-run", "--path", self.game)
@@ -121,7 +124,11 @@ class ProjectCommandsTest(unittest.TestCase):
         (self.game / "project.godot").write_text(original)
         (self.game / "world.tscn").write_text('[gd_scene format=3]\n[node name="World" type="Node2D"]\n')
         (self.game / "AGENTS.md").write_text("Custom project instructions.\n")
+        (self.game / "LICENSE").write_text("Existing game license")
         self.command("setup-game", "init", "--existing", cwd=self.game)
+        self.assertEqual((self.game / "LICENSE").read_text(), "Existing game license")
+        self.assertEqual((self.game / "licenses/game-dev-agent-toolkit.txt").read_bytes(),
+                         (ROOT / "LICENSE").read_bytes())
         self.assertEqual((self.game / "project.godot").read_text(), original)
         self.assertTrue((self.game / "AGENTS.md").read_text().startswith("Custom project instructions.\n"))
         # The gate itself classifies absent editors. Only skip the behavioral portion

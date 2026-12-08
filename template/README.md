@@ -39,3 +39,7 @@ Use `tools/validation.json` to set the game's resource roots, coverage, license 
 ## Upgrade
 
 Use `setup-game update --dry-run` to inspect the proposed changes, then `setup-game update` to apply them. Review conflicts against the toolkit source and retain your local edits. Commit the installation manifest and project changes so teammates can reproduce this snapshot.
+
+## Toolkit license
+
+The [MIT notice](licenses/game-dev-agent-toolkit.txt) covers the files supplied by the toolkit. Choose a license for your own game content. The supplied Web preset includes the notice in the export. If you distribute toolkit code or assets with a custom preset, include the notice in your release.

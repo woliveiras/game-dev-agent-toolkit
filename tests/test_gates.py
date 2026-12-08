@@ -151,6 +151,7 @@ class QualityGatesTests(unittest.TestCase):
         pack = json.loads((self.game / next(path for path in evidence if path.endswith("production.json"))).read_text())
         self.assertTrue(pack["main"])
         self.assertIn("index.wasm", pack["release_files"])
+        self.assertIn("res://licenses/game-dev-agent-toolkit.txt", pack["files"])
         preset = self.game / "export_presets.cfg"
         preset.write_text("\n".join('exclude_filter=""' if line.startswith("exclude_filter=") else line
                                      for line in preset.read_text().splitlines()) + "\n")
