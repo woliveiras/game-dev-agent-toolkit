@@ -176,7 +176,7 @@
           "pass": true
         },
         {
-          "assertion": "agent ran project verification",
+          "assertion": "agent exercised playground coverage and component gates",
           "pass": true
         },
         {
@@ -188,11 +188,11 @@
           "pass": true
         },
         {
-          "assertion": "original production UI reused",
+          "assertion": "original production UI and gallery reused",
           "pass": true
         },
         {
-          "assertion": "edited game imports",
+          "assertion": "demo imports with the agent's fixture",
           "pass": true
         },
         {
@@ -202,8 +202,8 @@
       ],
       "codex_exit_code": 0,
       "project_skill_use": "project shell read",
-      "duration_seconds": 84.87,
-      "started_batch_utc": "2026-12-08T07:58:23.311726+00:00",
+      "duration_seconds": 99.45,
+      "started_batch_utc": "2026-12-08T08:03:06.976040+00:00",
       "independent_observation": "STORY_OBSERVED 25/100",
       "agent_gate_results": {
         "Asset validation": "BLOCKED",
@@ -222,7 +222,7 @@
     "setup-game": "fb2bd3cf776384a92524e4afba7fb63cd27d8553d0d06dde5de63677fc085a9e"
   },
   "observations": [
-    "Each model turn read the project-local skill and completed. The native control probe was run independently of the model in the UI case.",
+    "Each model turn read the project-local skill and completed. In the UI case the agent exercised playground coverage and component gates. The independent probe replayed its declared fixture in a fresh copy of the original gallery and observed the production control.",
     "In the two integration workspaces, the Codex sandbox blocked Godot editor writes outside the project. The observed gate records retain BLOCKED and PENDING_REVIEW results. Release artwork and baselines received no human approval during these tasks.",
     "An early release-review fixture supplied two directly comparable images. Its grader incorrectly rejected an actual pixel comparison. The retained task distinguishes source artwork from the final inventory capture.",
     "An early integration run classified the editor permission error as FAIL. The final execution exercised the corrected BLOCKED classification.",
