@@ -7,6 +7,7 @@ import json
 import os
 import re
 from pathlib import Path
+import platform
 import shutil
 import signal
 import subprocess
@@ -83,7 +84,7 @@ def record_artifacts(work, evidence):
             shutil.copyfile(path, artifact)
 
 
-def run_case(case, args, cli, caps, out):
+def run_case(case, args, cli, caps, out, discovery_error=None):
     evidence = out / case
     evidence.mkdir()
     started = time.monotonic()
@@ -91,6 +92,8 @@ def run_case(case, args, cli, caps, out):
     prompt = PROMPTS[case]
     (evidence / "prompt.txt").write_text(prompt)
     try:
+        if discovery_error:
+            raise RuntimeError(discovery_error)
         if not cli:
             raise FileNotFoundError("Codex CLI was not found")
         if not all(flag in caps for flag in ("--json", "--sandbox", "--skip-git-repo-check")):
@@ -161,14 +164,21 @@ def main():
     cli = shutil.which(args.codex)
     version = None
     caps = ""
+    discovery_error = None
     if cli:
-        version = subprocess.run([cli, "--version"], capture_output=True, text=True, timeout=20).stdout.strip()
-        caps = subprocess.run([cli, "exec", "--help"], capture_output=True, text=True, timeout=20).stdout
-    report = {"started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
+        try:
+            version = subprocess.run([cli, "--version"], capture_output=True, text=True, timeout=20,
+                                     check=True).stdout.strip()
+            caps = subprocess.run([cli, "exec", "--help"], capture_output=True, text=True, timeout=20,
+                                  check=True).stdout
+        except (OSError, subprocess.SubprocessError) as error:
+            discovery_error = f"Cannot inspect Codex CLI capabilities: {error}"
+    report = {"python_observed": platform.python_version(), "system_observed": platform.system(),
+              "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     for case in dict.fromkeys(args.case or PROMPTS):
         print(f"Running {case}", flush=True)
-        result = run_case(case, args, cli, caps, out)
+        result = run_case(case, args, cli, caps, out, discovery_error)
         print(f"{result['status']} {case}", flush=True)
         report["results"].append(result)
         (out / "report.json").write_text(json.dumps(report, indent=2) + "\n")
