@@ -23,7 +23,7 @@ An example animation contract extends the courier's actual Godot scene as follow
 
 All fields are project-specific. To require method-track events, add e.g. `"events": {"attack": ["damage_window_open"]}` when that clip and event belong to the production animation. For symmetrical directions, use e.g. `"direction_groups": [["walk_north", "walk_south"]]`. Each group checks frame count and timing. Separate clips appear in the animation selector, while Face left visually inspects a mirrored sprite. State transition drives the entity's actual AnimationTree. Compare displays a second independently instantiated production scene. Track clips step by their animation's configured time step, while sprite clips step by their actual frame durations.
 
-A capture fixture for a sprite clip has the form `entity:clip:zero_based_frame`, for example `courier:move:1`. For a representative sequence, register one capture case per required frame in `tools/validation.json`. This yields separate candidates, baselines and differences for every frame.
+A capture fixture for a sprite clip has the form `entity:clip:zero_based_frame`, for example `courier:move:1`. When clip names overlap, use an explicit kind, such as `courier:track:move:1` or `courier:sprite:move:1`. For a representative sequence, register one capture case per required frame in `tools/validation.json`. This yields separate candidates, baselines and differences for every frame.
 
 ## Components and screens
 

@@ -14,7 +14,7 @@ func build() -> void:
 	if FileAccess.file_exists(path):
 		var report = JSON.parse_string(FileAccess.get_file_as_string(path))
 		if report is Dictionary and report.has("status"):
-			label(body, "Last validation: " + str(report.status))
+			label(body, "Last run · %s · %s" % [report.get("command", "validation"), report.status])
 
 func apply_capture(fixture: String) -> bool:
 	return fixture == "default"

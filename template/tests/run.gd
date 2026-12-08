@@ -84,6 +84,7 @@ func _lab_fixtures() -> void:
 	check(lab.apply_capture("courier:move:1"), "Movement frame is directly selectable")
 	var sprite: AnimatedSprite2D = lab.previews[0].specimen.get_node("Sprite")
 	check(sprite.animation == &"move" and sprite.frame == 1 and not sprite.is_playing(), "Capture fixes the second movement frame")
+	check(lab.apply_capture("courier:track:move:1") and lab.clips[lab.clip_picker.selected].kind == "track", "A track with the same name as a sprite clip can be captured directly")
 	check(not lab.apply_capture("courier:move:2"), "A nonexistent movement frame is rejected")
 	check(not lab.apply_capture("courier:missing:0"), "An unknown clip is rejected")
 	lab.free()

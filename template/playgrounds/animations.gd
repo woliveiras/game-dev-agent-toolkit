@@ -222,8 +222,12 @@ func _paint() -> void:
 
 func apply_capture(fixture: String) -> bool:
 	var args := fixture.split(":")
-	if args.size() != 3 or not args[2].is_valid_int():
+	if args.size() not in [3, 4] or not args[-1].is_valid_int():
 		return false
+	var kind := args[1] if args.size() == 4 else ""
+	if kind not in ["", "sprite", "track"]:
+		return false
+	var requested_clip := args[-2]
 	for i in entries.size():
 		if entries[i].id != args[0]:
 			continue
@@ -231,11 +235,11 @@ func apply_capture(fixture: String) -> bool:
 		_entity(i)
 		for j in clips.size():
 			var clip: Dictionary = clips[j]
-			if clip.name != args[1]:
+			if clip.name != requested_clip or (kind != "" and clip.kind != kind):
 				continue
 			clip_picker.select(j)
 			_restart()
-			var frame := int(args[2])
+			var frame := int(args[-1])
 			if frame < 0:
 				return false
 			if clip.kind == "sprite":
