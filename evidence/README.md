@@ -13,7 +13,7 @@ A fresh installation named Signal Field ran the eight quality gates through the 
 | Production isolation | PASS · Web release exported, 37 PCK entries inspected, production scene loaded |
 | Human review | PENDING_REVIEW · four assets and two project decisions |
 
-The [gate report](demo/report.json) records durations and checked items. Its evidence paths were rebased into this archive. Engine logs retain the observed checks with terminal styling removed. The [release inventory](demo/logs/production.json) includes the artifact names, pack digest, packed paths and required-resource result. The [discovery record](../docs/discovery.md) describes the observed host.
+The [gate report](demo/report.json) records durations and checked items. Its evidence paths were rebased into this archive. Engine logs retain the observed checks with terminal styling and trailing whitespace removed. A second game initialized from an archive of the committed checkout passed its project health gate and reported an unchanged upgrade preview. The [release inventory](demo/logs/production.json) includes the artifact names, pack digest, packed paths and required-resource result. The [discovery record](../docs/discovery.md) describes the observed host.
 
 ## Rendered evidence
 
