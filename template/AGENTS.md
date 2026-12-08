@@ -14,7 +14,7 @@ Use `setup-game` for initializing or updating the harness. Agents MUST use `game
 
 Define observable acceptance criteria. Inspect reusable resources, validate the isolated scenario, capture evidence, integrate into production, and run the relevant behavioral and regression checks. Update metadata, tests, documentation and playgrounds as the game evolves. Keep permanent labs available after release.
 
-Use `./game-dev --help` for project commands, `./game-dev playground hub` for interactive inspection, and `./game-dev quality-gate` for the gate report. See the project README for focused tests, screenshots and export checks. Inspect the actual exported artifact for required game resources and excluded development content.
+Use `./game-dev --help` for project commands, `./game-dev playground hub` for interactive inspection, and `./game-dev quality-gate` for the gate report. Use the [validation guide](docs/development/validation.md) for focused tests, screenshots and export checks. The [playground guide](playgrounds/README.md) covers the registered labs and fixtures. Inspect the actual exported artifact for required game resources and excluded development content.
 
 Agents MUST NOT remove checks, relax tolerances or replace approved screenshots to make failures disappear. Compare new captures as candidates. Promote a baseline only after an explicit human decision identifying the candidate. A headless test alone cannot validate pixels, audible quality, or usability.
 
