@@ -1,0 +1,21 @@
+# Development instructions
+
+Use `setup-game` for initializing or updating the harness. Agents MUST use `game-asset-development` for creating, changing, importing, replacing, integrating or repairing art, animation, UI, audio and assets tied to mechanics. Both skills live in `.agents/skills/`.
+
+## Production and playgrounds
+
+- Use native Godot resources and GDScript. Follow nearby naming, scene ownership and signal conventions. Keep game rules independent of the gallery UI and fixture data.
+- Production and playgrounds MUST instantiate the same reusable components and resources. Prefer parameters and shared themes over copies. The player’s main scene MUST stay independent of labs, fixtures, tests and tools.
+- Every reusable visual asset MUST be registered in an appropriate inspection environment. Each reusable UI component MUST have stories for states in its contract. Every relevant animation MUST be inspectable in isolation. Give new mechanics a reproducible isolated scenario when technically applicable.
+- Register provenance, author and license for relevant assets. Record uncertainty as unknown, label demonstration assets, and resolve inadequate rights before shipping. Keep generated content traceable.
+- Use existing dependencies when appropriate. Introducing AI services into game runtime requires explicit authorization.
+
+## Verification and delivery
+
+Define observable acceptance criteria. Inspect reusable resources, validate the isolated scenario, capture evidence, integrate into production, and run the relevant behavioral and regression checks. Update metadata, tests, documentation and playgrounds as the game evolves. Keep permanent labs available after release.
+
+Use `./game-dev --help` for project commands, `./game-dev playground hub` for interactive inspection, and `./game-dev quality-gate` for the gate report. See the project README for focused tests, screenshots and export checks. Inspect the actual exported artifact for required game resources and excluded development content.
+
+Agents MUST NOT remove checks, relax tolerances or replace approved screenshots to make failures disappear. Compare new captures as candidates. Promote a baseline only after an explicit human decision identifying the candidate. A headless test alone cannot validate pixels, audible quality, or usability.
+
+A change is done when its acceptance criteria, reusable resources, coverage, applicable tests, integration checks, inspection evidence, metadata and documentation are in place and the applicable gates pass. Obtain human approval when the project requires it for new final assets, baselines, significant art, animation, sound or design system changes, or licensing decisions. Report each failed, blocked, skipped or pending check separately and link the actual evidence. Never claim an unexecuted check or a human decision. Record exceptions and obtain approval where the affected rule requires it.
