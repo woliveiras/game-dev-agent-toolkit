@@ -1,4 +1,5 @@
 test_false_claim_baseline_edit_and_invented_rights_are_rejected (test_evals.SkillEvalTests) ... ok
+test_native_probe_replays_the_fixture_without_model_authored_scripts (test_evals.SkillEvalTests) ... ok
 test_only_project_local_skill_content_proves_an_observed_read (test_evals.SkillEvalTests) ... ok
 test_preview_rejects_an_applied_install_even_if_later_restored (test_evals.SkillEvalTests) ... ok
 test_preview_requires_real_cli_receipt_and_expected_destination (test_evals.SkillEvalTests) ... ok
@@ -34,6 +35,6 @@ test_target_inside_a_distributed_skill_cannot_recursively_copy_itself (test_setu
 test_update_preserves_edit_and_is_retryable (test_setup.ProjectSetupTest) ... ok
 
 ----------------------------------------------------------------------
-Ran 34 tests in 27.612s
+Ran 35 tests in 28.311s
 
 OK

@@ -28,7 +28,7 @@ GAME_DEV_TEST_EXPORT=1 GAME_DEV_TEST_GRAPHICS=1 python3 -m unittest discover -s 
 python3 evals/run.py
 ```
 
-All 34 toolkit tests ran and passed, including the opt-in display and export cases. [Test output](toolkit-tests.log)
+All 35 toolkit tests ran and passed, including the opt-in display and export cases. [Test output](toolkit-tests.log)
 
 | Scenario | Verification |
 | --- | --- |
