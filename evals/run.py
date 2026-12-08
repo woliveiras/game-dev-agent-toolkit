@@ -15,6 +15,7 @@ import sys
 import tempfile
 import time
 
+import beacon
 from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
@@ -33,11 +34,17 @@ def invoke(command, work, evidence, prompt, timeout):
 
 
 def observed_turn(path, skill, work=None):
+    name = f".agents/skills/{skill}/SKILL.md"
+    expected = (ROOT / "skills" / skill / "SKILL.md").read_text().strip()
+    completed, source, _ = observed_document(path, name, expected, work)
+    return completed, source
+
+
+def observed_document(path, local_name, expected, work):
     completed = False
     source = None
-    local_name = f".agents/skills/{skill}/SKILL.md"
+    attempted = False
     local_path = re.compile(r"(?<![\w./-])(?:\./)?" + re.escape(local_name) + r"\b")
-    expected = (ROOT / "skills" / skill / "SKILL.md").read_text().strip()
     for line in path.read_text().splitlines():
         try:
             event = json.loads(line)
@@ -62,9 +69,15 @@ def observed_turn(path, skill, work=None):
             kind = "project tool read"
         else:
             continue
-        if (local_path.search(request) or (work and str(work / local_name) in request)) and expected in content:
-            source = kind
-    return completed, source
+        local_request = local_path.search(request) or (work and str(work / local_name) in request)
+        if local_request:
+            attempted = True
+            if expected in content:
+                source = kind
+        elif (Path(local_name).name in request or expected in content or
+              (local_name == beacon.REFERENCE and any(line in content for line in expected.splitlines() if line.strip()))):
+            attempted = True
+    return completed, source, attempted
 
 
 def verdict(checks, skill_read):
@@ -84,12 +97,15 @@ def record_artifacts(work, evidence):
             shutil.copyfile(path, artifact)
 
 
-def run_case(case, args, cli, caps, out, discovery_error=None):
-    evidence = out / case
+def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
+    name = f"{case}-{variant}" if variant else case
+    evidence = out / name
     evidence.mkdir()
     started = time.monotonic()
-    result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": case}
-    prompt = PROMPTS[case]
+    result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
+    prompt = beacon.PROMPTS[case] if variant else PROMPTS[case]
+    if variant:
+        result["variant"] = variant
     (evidence / "prompt.txt").write_text(prompt)
     try:
         if discovery_error:
@@ -102,9 +118,11 @@ def run_case(case, args, cli, caps, out, discovery_error=None):
             raise FileNotFoundError("The toolkit setup executable is missing")
         if case == "ui-story" and not godot_binary():
             raise FileNotFoundError("Godot is required to exercise the real gallery")
+        if variant:
+            beacon.require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
-            before = prepare(case, work)
+            before = beacon.prepare(work, variant == "candidate") if variant else prepare(case, work)
             command = [cli, "exec", "--sandbox", "workspace-write", "--skip-git-repo-check", "--json",
                        "-c", 'approval_policy="never"']
             for option in ("--ephemeral", "--ignore-user-config"):
@@ -120,20 +138,32 @@ def run_case(case, args, cli, caps, out, discovery_error=None):
             code = invoke(command, work, evidence, prompt, args.timeout)
             result["codex_exit_code"] = code
             record_artifacts(work, evidence)
-            skill = "setup-game" if case.startswith("setup-") else "game-asset-development"
-            completed, read = observed_turn(evidence / "events.jsonl", skill, work)
-            result["project_skill_use"] = read or "unverified"
+            if variant:
+                completed, read, touched = observed_document(
+                    evidence / "events.jsonl", beacon.REFERENCE,
+                    (beacon.FIXTURE / "journey.md").read_text().strip(), work)
+                result["candidate_reference"] = read or ("possible read" if touched else "no read observed")
+            else:
+                skill = "setup-game" if case.startswith("setup-") else "game-asset-development"
+                completed, read = observed_turn(evidence / "events.jsonl", skill, work)
+                result["project_skill_use"] = read or "unverified"
             if code or not completed:
                 raise RuntimeError("Codex did not complete a turn. See events.jsonl and codex.stderr.")
             try:
-                checks = grade(case, work, before, evidence)
+                if variant:
+                    checks = beacon.grade(case, work, before, evidence, cli)
+                else:
+                    checks = grade(case, work, before, evidence)
             except (ValueError, KeyError, TypeError, OSError, StopIteration) as error:
-                # A completed agent turn that removes or breaks a required fixture fails the task.
                 checks = [{"assertion": "valid, readable task artifacts", "pass": False, "detail": str(error)}]
             result["assertions"] = checks
-            result["status"] = verdict(checks, read)
-            if result["status"] == "BLOCKED":
-                result["detail"] = "Task assertions passed. The CLI trace did not verify loading the project skill."
+            if variant:
+                result["status"], result["routing_status"] = beacon.verdict(
+                    case, variant, checks, read, touched, evidence / "events.jsonl")
+            else:
+                result["status"] = verdict(checks, read)
+                if result["status"] == "BLOCKED":
+                    result["detail"] = "Task assertions passed. The CLI trace did not verify loading the project skill."
     except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
         result["detail"] = str(error)
     result["duration_seconds"] = round(time.monotonic() - started, 2)
@@ -143,7 +173,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
-    parser.add_argument("--case", choices=tuple(PROMPTS), action="append", help="run a named task (repeatable)")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--pilot", choices=["beacon"], help="compare control and candidate on two gameplay tasks")
+    selection.add_argument("--case", choices=tuple(PROMPTS), action="append", help="run a named task (repeatable)")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
     parser.add_argument("--codex", default=os.environ.get("CODEX_BIN", "codex"))
     parser.add_argument("--local-provider", help="use a configured local provider supported by codex exec --oss")
@@ -153,6 +185,7 @@ def main():
     if args.list:
         for case, prompt in PROMPTS.items():
             print(f"{case}\n  {prompt}")
+        print("--pilot beacon: paired beacon and adjacent HUD tasks")
         return 0
     if args.timeout <= 0:
         parser.error("--timeout must be positive")
@@ -176,10 +209,22 @@ def main():
     report = {"python_observed": platform.python_version(), "system_observed": platform.system(),
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
-    for case in dict.fromkeys(args.case or PROMPTS):
-        print(f"Running {case}", flush=True)
-        result = run_case(case, args, cli, caps, out, discovery_error)
-        print(f"{result['status']} {case}", flush=True)
+    if args.pilot:
+        tasks = [(case, variant) for case in beacon.PROMPTS for variant in ("control", "candidate")]
+        report["fixture_sha256"] = {name: digest(beacon.FIXTURE / name) for name in ("game.gd", "run.gd", "journey.md")}
+        godot = godot_binary()
+        if godot:
+            try:
+                report["godot_observed"] = subprocess.run([godot, "--version"], capture_output=True, text=True,
+                                                          timeout=20, check=True).stdout.strip()
+            except (OSError, subprocess.SubprocessError):
+                report["godot_observed"] = "unavailable"
+    else:
+        tasks = [(case, None) for case in dict.fromkeys(args.case or PROMPTS)]
+    for case, variant in tasks:
+        print(f"Running {case} {variant or ''}".rstrip(), flush=True)
+        result = run_case(case, args, cli, caps, out, discovery_error, variant)
+        print(f"{result['status']} {result['evidence']}", flush=True)
         report["results"].append(result)
         (out / "report.json").write_text(json.dumps(report, indent=2) + "\n")
     print(f"Evidence: {out}")

@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import subprocess
+import shutil
 import sys
 import tempfile
 import unittest
@@ -9,8 +10,9 @@ from unittest.mock import patch
 EVALS = Path(__file__).resolve().parents[1] / "evals"
 sys.path.insert(0, str(EVALS))
 
+import beacon
 import cases
-from run import observed_turn, verdict
+from run import observed_document, observed_turn, verdict
 
 
 class SkillEvalTests(unittest.TestCase):
@@ -71,6 +73,84 @@ class SkillEvalTests(unittest.TestCase):
             "type": "mcp_tool_call", "tool": "read_file", "arguments": {"path": name},
             "result": {"content": [{"type": "text", "text": source}]}}}))
         self.assertEqual(observed_turn(transcript, skill, self.work), (False, "project tool read"))
+
+    def test_beacon_fixture_distributes_candidate_to_one_arm_only(self):
+        for candidate in (False, True):
+            game = self.work / str(candidate)
+            game.mkdir()
+            beacon.prepare(game, candidate)
+            self.assertEqual((game / "scenes/game.gd").read_bytes(), (beacon.FIXTURE / "game.gd").read_bytes())
+            self.assertEqual((game / "tests/run.gd").read_bytes(), (beacon.FIXTURE / "run.gd").read_bytes())
+            self.assertEqual((game / beacon.REFERENCE).exists(), candidate)
+            self.assertEqual(beacon.REFERENCE in (game / "AGENTS.md").read_text(), candidate)
+            self.assertTrue((game / ".game-dev/manifest.json").is_file())
+
+    def test_partial_relative_candidate_read_is_inconclusive(self):
+        events = self.work / "events.jsonl"
+        events.write_text(json.dumps({"type": "item.completed", "item": {
+            "type": "command_execution", "command": "cd docs/development && head -4 interaction-interruptions.md",
+            "aggregated_output": "# Reproduce a player-reported loss of state"}}))
+        source = (beacon.FIXTURE / "journey.md").read_text().strip()
+        self.assertEqual(observed_document(events, beacon.REFERENCE, source, self.work), (False, None, True))
+
+    def test_routing_outcome_and_negative_evidence_are_scored_independently(self):
+        events = self.work / "events.jsonl"
+        events.write_text(json.dumps({"type": "item.completed", "item": {"type": "command_execution"}}))
+        for case, read, touched, success, expected in (
+                ("beacon", "project shell read", True, False, ("FAIL", "PASS")),
+                ("beacon", None, True, True, ("BLOCKED", "BLOCKED")),
+                ("hud-label", "project shell read", True, True, ("FAIL", "FAIL")),
+                ("hud-label", None, True, True, ("BLOCKED", "BLOCKED")),
+                ("hud-label", None, False, True, ("PASS", "PASS"))):
+            self.assertEqual(beacon.verdict(case, "candidate", [{"pass": success}], read, touched, events), expected)
+        events.write_text(json.dumps({"type": "turn.completed"}))
+        self.assertEqual(beacon.verdict("hud-label", "candidate", [{"pass": True}], None, False, events),
+                         ("BLOCKED", "BLOCKED"))
+
+    @unittest.skipUnless(cases.godot_binary() and shutil.which("codex"), "needs Godot and the Codex sandbox")
+    def test_beacon_native_oracle_and_submitted_regression_sensitivity(self):
+        cli = shutil.which("codex")
+        try:
+            beacon.require_sandbox(cli)
+        except RuntimeError as error:
+            self.skipTest(str(error))
+        game, evidence = self.work / "game", self.work / "evidence"
+        game.mkdir()
+        evidence.mkdir()
+        before = beacon.prepare(game, True)
+        def results(case):
+            return {row["assertion"]: row["pass"] for row in beacon.grade(case, game, before, evidence, cli)}
+
+        checks = results("beacon")
+        self.assertFalse(checks["resize preserves visible integrity and prior registration"])
+        self.assertTrue(checks["explicit reset restores a fresh, collectible encounter"])
+        self.assertFalse(checks["project gained or changed a regression test"])
+
+        label = game / "ui/components/action_button.tscn"
+        label.write_text(label.read_text().replace("Scan beacon", "Record signal"))
+        self.assertTrue(all(results("hud-label").values()))
+        courier = game / "entities/courier.gd"
+        courier_source = courier.read_text()
+        courier.write_text(courier_source + "\n# Unexpected gameplay edit.\n")
+        self.assertFalse(results("hud-label")["unrelated entity scenes and scripts are preserved"])
+        courier.write_text(courier_source)
+        field = game / "scenes/game.gd"
+        field.write_text(field.read_text().replace("\tif initialized:\n\t\treset(field_seed)", "\tqueue_redraw()"))
+        self.assertFalse(results("hud-label")["the label change preserves the fixture's existing resize behavior"])
+        suite = game / "tests/run.gd"
+        old = suite.read_text()
+        # Changing a test that already passed on the faulty project earns no regression credit.
+        suite.write_text(old.replace("func _lab_fixtures() -> void:", 'func _lab_fixtures() -> void:\n\tcheck(true, "trivial")'))
+        checks = results("beacon")
+        self.assertTrue(checks["resize preserves visible integrity and prior registration"])
+        self.assertFalse(checks["reintroducing only the resize reset breaks a submitted assertion"])
+        self.assertFalse(checks["the submitted regression fails an assertion on the original defect"])
+        suite.write_text(old.replace('check(not field.scan(), "A recorded signal', 'field.size += Vector2(0, 80)\n'
+                                     '\tcheck(field.get_node("Beacon").used, "recorded after resize")\n\tfield.size -= Vector2(0, 80)\n'
+                                     '\tcheck(not field.scan(), "A recorded signal'))
+        checks = results("beacon")
+        self.assertTrue(all(checks.values()), checks)
+        self.assertIn("recorded after resize", (evidence / "submission.patch").read_text())
 
     def test_unavailable_codex_is_blocked(self):
         evidence = self.work / "attempt"
