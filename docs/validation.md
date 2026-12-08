@@ -40,6 +40,8 @@ Configure the asset, UI component, production and development directories in `to
 
 Asset validation also executes Godot's `assets` suite against real imported resources. Extend the suites in `tests/run.gd` when adding a mechanic or state transition. Add an integration scenario for interactions across instances or scenes. The normal player entry point and the labs use the same production scenes.
 
+A sprite clip can declare `min_distinct_poses` in its asset contract under `animations`. For example, the demo courier's `move` clip requires two poses. `validate-assets` reads every frame of the production `SpriteFrames` resource, crops the imported texture to its visible pixels and counts different RGBA images. Transparent padding, empty frames and repeated holds add no poses. A three-frame cycle containing two identical poses followed by a different one meets a minimum of two. Omit the field for clips without a pose-count requirement. Play the clip at normal speed in the Animation Lab to review timing and readability.
+
 For a reviewed asset set `human_review` to an object containing `status: "approved"`, `reviewer` and the SHA-256 digest of its source in `sha256`. Replacement bytes reopen review. Store unresolved decisions as `"pending"`. For subjective changes beyond registered assets, add an item to the catalog's optional `reviews` list, for example `{"path":"res://ui/themes/field.tres","reason":"Palette change"}`. After an explicit decision, record the reviewer and the exact reviewed digest. Identify GitHub reviewers in reports and approval receipts by given name and handle, for example `Alex (@example)`. Listen to the audio and inspect animation motion when the change involves those qualities.
 
 ## Visual evidence and baseline approval

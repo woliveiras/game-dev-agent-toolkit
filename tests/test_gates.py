@@ -89,6 +89,30 @@ class QualityGatesTests(unittest.TestCase):
         except Blocked as exc:
             self.skipTest(str(exc))
 
+    def test_walk_cycle_checks_all_poses_and_allows_held_frames(self):
+        self.require_engine()
+        scene = self.game / "entities/courier.tscn"
+        original = scene.read_text()
+        # Two separate AtlasTexture resources point to the last pose.
+        same_pose = original.replace("Rect2(32, 0, 16, 16)", "Rect2(48, 0, 16, 16)")
+        scene.write_text(same_pose)
+        report = self.gate("validate-assets", expected=1)
+        log = next(path for path in report["gates"][0]["evidence"] if path.endswith("test-assets.log"))
+        self.assertIn("courier/move distinct visible poses: 1 (minimum 2)", (self.game / log).read_text())
+
+        move = self.catalog["assets"][0]["contract"]["animations"]["move"]
+        first = '{"duration": 1.0, "texture": SubResource("Frame2")}'
+        scene.write_text(original.replace(first, first + ", " + first))
+        move["frames"] = 3
+        self.save_catalog()
+        self.gate("validate-assets")  # The first two frames hold, then the third changes.
+
+        scene.write_text(same_pose)
+        del move["min_distinct_poses"]
+        move["frames"] = 2
+        self.save_catalog()
+        self.gate("validate-assets")  # A fully static clip can omit the pose contract.
+
     def test_missing_graphical_display_is_blocked(self):
         self.require_engine()
         report = self.gate("test-visual", expected=2, env=dict(os.environ, GAME_DEV_NO_DISPLAY="1"))

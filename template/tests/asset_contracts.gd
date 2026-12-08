@@ -27,7 +27,7 @@ func verify(asset: Dictionary, assertion: Callable) -> void:
 		var sprite := instance.get_node_or_null(NodePath(spec.sprite_node)) as AnimatedSprite2D
 		check.call(sprite != null and sprite.sprite_frames != null, "%s resolves its sprite frames" % asset.id)
 		if sprite and sprite.sprite_frames:
-			_sprites(sprite.sprite_frames, spec)
+			_sprites(sprite.sprite_frames, spec, asset.id)
 	if spec.has("player_node"):
 		var player := instance.get_node_or_null(NodePath(spec.player_node)) as AnimationPlayer
 		check.call(player != null, "%s resolves its AnimationPlayer" % asset.id)
@@ -40,7 +40,7 @@ func verify(asset: Dictionary, assertion: Callable) -> void:
 			_transitions(tree.tree_root as AnimationNodeStateMachine, spec.transitions)
 	instance.free()
 
-func _sprites(frames: SpriteFrames, spec: Dictionary) -> void:
+func _sprites(frames: SpriteFrames, spec: Dictionary, asset_id: String) -> void:
 	for name in spec.get("animations", {}):
 		var expected: Dictionary = spec.animations[name]
 		check.call(frames.has_animation(name), "Required animation %s exists" % name)
@@ -52,6 +52,8 @@ func _sprites(frames: SpriteFrames, spec: Dictionary) -> void:
 			check.call(frames.get_animation_loop(name) == expected.loop, "%s loop matches contract" % name)
 		if expected.has("fps"):
 			check.call(is_equal_approx(frames.get_animation_speed(name), float(expected.fps)), "%s frame rate matches contract" % name)
+		if expected.has("min_distinct_poses"):
+			_check_poses(frames, name, expected.min_distinct_poses, asset_id)
 	for name in frames.get_animation_names():
 		check.call(frames.get_frame_count(name) > 0 and frames.get_animation_speed(name) > 0, "%s has frames and positive speed" % name)
 		for index in frames.get_frame_count(name):
@@ -70,6 +72,31 @@ func _sprites(frames: SpriteFrames, spec: Dictionary) -> void:
 				for index in frames.get_frame_count(first):
 					matches = matches and is_equal_approx(frames.get_frame_duration(name, index), frames.get_frame_duration(first, index))
 			check.call(matches, "%s direction timing matches %s" % [name, first])
+
+func _check_poses(frames: SpriteFrames, clip: StringName, minimum: Variant, asset_id: String) -> void:
+	var label := "%s/%s" % [asset_id, clip]
+	if typeof(minimum) not in [TYPE_INT, TYPE_FLOAT] or minimum < 1 or minimum != floorf(minimum):
+		check.call(false, "%s min_distinct_poses must be a positive integer" % label)
+		return
+	var poses := {}
+	var digest := HashingContext.new()
+	for index in frames.get_frame_count(clip):
+		var texture := frames.get_frame_texture(clip, index)
+		var image := texture.get_image() if texture else null
+		if image == null or image.is_empty() or (image.is_compressed() and image.decompress() != OK):
+			check.call(false, "%s frame %d has no readable pose pixels" % [label, index])
+			return
+		image.convert(Image.FORMAT_RGBA8)
+		var bounds := image.get_used_rect()
+		if not bounds.has_area():
+			continue
+		# Compare the artwork independently of transparent padding and invisible RGB.
+		var pose := Image.create(bounds.size.x, bounds.size.y, false, Image.FORMAT_RGBA8)
+		pose.blend_rect(image, bounds, Vector2i.ZERO)
+		digest.start(HashingContext.HASH_SHA256)
+		digest.update(pose.get_data())
+		poses[[bounds.size, digest.finish()]] = true
+	check.call(poses.size() >= minimum, "%s distinct visible poses: %d (minimum %d)" % [label, poses.size(), minimum])
 
 func _tracks(player: AnimationPlayer, spec: Dictionary) -> void:
 	var target := player.get_node_or_null(player.root_node)
