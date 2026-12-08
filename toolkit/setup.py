@@ -1,0 +1,264 @@
+"""Install and update editable project snapshots without taking ownership of user files."""
+
+from contextlib import contextmanager
+from dataclasses import dataclass
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+
+
+MANIFEST = ".game-dev/manifest.json"
+SKILLS = ("game-asset-development", "setup-game")
+MARKERS = {
+    "AGENTS.md": (b"<!-- game-dev-toolkit:begin -->", b"<!-- game-dev-toolkit:end -->"),
+    ".gitignore": (b"# game-dev-toolkit:begin", b"# game-dev-toolkit:end"),
+}
+IGNORED = {".godot", ".git", ".game-dev", "__pycache__", ".DS_Store"}
+
+
+class Conflict(ValueError):
+    """The operation requires a decision about existing content."""
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def read_file(root, name):
+    """Reject directory aliases, including dangling links, before reading or writing."""
+    parts = Path(name).parts
+    parent = root
+    for part in parts[:-1]:
+        parent /= part
+        if parent.is_symlink() or (parent.exists() and not parent.is_dir()):
+            raise Conflict(f"{name}: incompatible parent {parent.name}")
+    path = root / name
+    if path.is_symlink() or (path.exists() and not path.is_file()):
+        raise Conflict(f"{name}: expected a regular file")
+    return path.read_bytes() if path.exists() else None
+
+
+def source_files(source):
+    locations = [(source / "template", Path("."))]
+    locations.extend((source / "skills" / skill, Path(".agents/skills") / skill) for skill in SKILLS)
+    for folder, target in locations:
+        if not folder.is_dir():
+            raise Conflict(f"Missing distribution directory: {folder.name}")
+        for path in sorted(folder.rglob("*")):
+            relative = path.relative_to(folder)
+            if set(relative.parts) & IGNORED or path.suffix == ".pyc":
+                continue
+            if path.is_file():
+                yield (target / relative).as_posix(), path
+
+
+def rules_block(name, current, desired, previous):
+    start, end = MARKERS[name]
+    block = start + b"\n" + desired.rstrip(b"\r\n") + b"\n" + end
+    current = current or b""
+    if start not in current and end not in current and previous is None:
+        gap = b"" if not current else (b"\n" if current.endswith(b"\n") else b"\n\n")
+        return current + gap + block + b"\n", digest(block)
+    if current.count(start) != 1 or current.count(end) != 1 or current.index(start) >= current.index(end):
+        raise Conflict(f"{name}: missing or ambiguous managed block")
+    first = current.index(start)
+    last = current.index(end) + len(end)
+    old_block = current[first:last]
+    if previous is None or digest(old_block) not in (previous, digest(block)):
+        raise Conflict(f"{name}: local edits inside the managed block")
+    return current[:first] + block + current[last:], digest(block)
+
+
+@dataclass
+class Change:
+    name: str
+    before: object
+    after: bytes
+    mode: int
+
+
+def atomic_write(path, data, mode, create):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stage:
+        temp = Path(stage.name)
+        try:
+            stage.write(data)
+            stage.flush()
+            os.fchmod(stage.fileno(), mode)
+            if create:
+                os.link(temp, path)
+            else:
+                os.replace(temp, path)
+        finally:
+            temp.unlink(missing_ok=True)
+
+
+@contextmanager
+def directory_lock(directory):
+    descriptor = os.open(directory, os.O_RDONLY)
+    try:
+        fcntl.flock(descriptor, fcntl.LOCK_EX)
+        yield
+    finally:
+        os.close(descriptor)
+
+
+def apply_plan(root, changes):
+    applied = []
+    try:
+        for change in changes:
+            if read_file(root, change.name) != change.before:
+                raise Conflict(f"{change.name}: changed during setup; retry")
+            atomic_write(root / change.name, change.after, change.mode, change.before is None)
+            applied.append(change)
+    except (OSError, ValueError):
+        for change in reversed(applied):
+            path = root / change.name
+            if read_file(root, change.name) == change.after:
+                if change.before is None:
+                    path.unlink()
+                else:
+                    atomic_write(path, change.before, change.mode, False)
+        raise
+
+
+def load_manifest(data):
+    if data is None:
+        return {}
+    try:
+        state = json.loads(data)
+        if (state["schema"] == 1 and state["mode"] in ("new", "existing")
+                and isinstance(state["name"], str) and isinstance(state["files"], dict)
+                and isinstance(state["preserved"], list)):
+            return state
+    except (ValueError, KeyError, TypeError):
+        pass
+    raise Conflict(f"{MANIFEST}: unsupported or invalid installation manifest")
+
+
+def project_plan(source, root, name, existing, update):
+    previous_bytes = read_file(root, MANIFEST)
+    state = load_manifest(previous_bytes)
+    if update and not state:
+        raise Conflict("Update needs an installed project. Use init to inspect this directory.")
+    project_settings = read_file(root, "project.godot")
+    if existing and project_settings is None:
+        raise Conflict("--existing needs a project.godot in the target directory")
+    mode = state.get("mode") or ("existing" if project_settings is not None else "new")
+    if mode == "existing" and project_settings is None:
+        raise Conflict("The existing project's project.godot is missing")
+    if project_settings is not None and not any(
+        line.strip().replace(b" ", b"") == b"config_version=5" for line in project_settings.splitlines()
+    ):
+        raise Conflict("Expected a Godot 4 project (config_version=5). Check the project root.")
+    project_name = state.get("name", name or root.name)
+    if name and (not name.strip() or any(ord(c) < 32 for c in name)):
+        raise Conflict("Choose a non-empty project name without control characters")
+    if name and state and project_name != name:
+        raise Conflict("Project already initialized. Change its name in project.godot.")
+    version = (source / "VERSION").read_text().strip()
+    owned = state.get("files", {})
+    preserved = set(state.get("preserved", []))
+    hashes = {}
+    changes = []
+    actions = []
+    conflicts = []
+    for relative, source_path in source_files(source):
+        desired = source_path.read_bytes()
+        local = read_file(root, relative)
+        previous = owned.get(relative)
+        if relative in preserved or (mode == "existing" and relative == "project.godot"):
+            preserved.add(relative)
+            continue
+        if relative == "project.godot":
+            desired = desired.replace(b'config/name="Toolkit Demo"', b"config/name=" + json.dumps(
+                project_name, ensure_ascii=False
+            ).encode())
+        if relative in MARKERS:
+            try:
+                desired, hashes[relative] = rules_block(relative, local, desired, previous)
+            except Conflict as err:
+                conflicts.append(str(err))
+                continue
+        elif local is not None and not previous:
+            if relative in ("README.md", "export_presets.cfg") or local == desired:
+                preserved.add(relative)
+                actions.append(f"Preserve {relative}")
+                continue
+            conflicts.append(f"{relative}: existing file differs from the template")
+            continue
+        else:
+            hashes[relative] = digest(desired)
+            if previous and local != desired and (local is None or digest(local) != previous):
+                if hashes[relative] == previous:
+                    actions.append(f"Keep local change {relative}")
+                    continue
+                conflicts.append(f"{relative}: both the project and the toolkit changed")
+                continue
+        if local != desired:
+            permissions = (root / relative).stat().st_mode if local is not None else source_path.stat().st_mode
+            changes.append(Change(relative, local, desired, permissions & 0o777))
+            actions.append(f"{'Create' if local is None else 'Update'} {relative}")
+
+    if conflicts:
+        raise Conflict("\n".join(conflicts))
+    for relative in sorted(set(owned) - set(hashes)):
+        actions.append(f"Release ownership of {relative}; keep local content")
+    manifest = {
+        "schema": 1, "toolkit_version": version, "template_version": version,
+        "skill_versions": {skill: version for skill in SKILLS}, "engine": "godot",
+        "name": project_name, "mode": mode,
+        "features": ["skills", "developer-hub", "playgrounds", "quality-gates"],
+        "files": hashes, "preserved": sorted(preserved),
+    }
+    encoded = (json.dumps(manifest, indent=2, sort_keys=True) + "\n").encode()
+    if previous_bytes != encoded:
+        changes.append(Change(MANIFEST, previous_bytes, encoded, 0o644))
+        actions.append(f"Record {MANIFEST}")
+    return actions, changes
+
+
+def configure(source, project, name=None, existing=False, update=False, dry_run=False):
+    root = Path(project).expanduser().resolve()
+    if root == source.resolve() or (source / "template").resolve() in (root, *root.parents):
+        raise Conflict("Choose a game directory outside the toolkit template and checkout root")
+    if root.exists() and not root.is_dir():
+        raise Conflict("Project path must be a directory")
+    actions, changes = project_plan(source, root, name, existing, update)
+    if dry_run or not changes:
+        return actions
+    root.mkdir(exist_ok=True, parents=True)
+    with directory_lock(root):
+        actions, changes = project_plan(source, root, name, existing, update)
+        apply_plan(root, changes)
+    return actions
+
+
+def install_links(source, bin_dir, skill_dir, dry_run=False):
+    links = [(source / "bin/setup-game", bin_dir / "setup-game")]
+    links.extend((source / "skills" / skill, skill_dir / skill) for skill in SKILLS)
+    pending = []
+    for origin, target in links:
+        if not origin.exists():
+            raise Conflict(f"Missing distribution file: {origin.name}")
+        if target.is_symlink() and target.resolve() == origin.resolve():
+            continue
+        if target.exists() or target.is_symlink():
+            raise Conflict(f"{target}: occupied by another installation")
+        pending.append((origin, target))
+    if not dry_run:
+        created = []
+        try:
+            for origin, target in pending:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.symlink_to(origin.resolve(), target_is_directory=origin.is_dir())
+                created.append((origin, target))
+        except OSError:
+            for origin, target in reversed(created):
+                if target.is_symlink() and target.resolve() == origin.resolve():
+                    target.unlink()
+            raise
+    return [f"Link {target}" for _, target in pending]

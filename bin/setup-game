@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Command-line entry point for the Godot game development toolkit."""
+import argparse
+from pathlib import Path
+import os
+import shutil
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from toolkit.setup import Conflict, configure, install_links
+
+
+def describe(binary):
+    if not binary:
+        return "unavailable"
+    try:
+        result = subprocess.run([binary, "--version"], text=True, capture_output=True, timeout=10)
+        if result.returncode == 0:
+            return result.stdout.strip()
+    except (OSError, subprocess.TimeoutExpired):
+        pass
+    return "unable to run"
+
+
+def doctor(root):
+    mac_app = Path("/Applications/Godot.app/Contents/MacOS/Godot")
+    editor = os.getenv("GODOT_BIN") or shutil.which("godot") or shutil.which("godot4")
+    if not editor and mac_app.is_file():
+        editor = str(mac_app)
+    observation = describe(editor)
+    print(f"Godot editor: {observation}")
+    print(f"Python: {sys.version.split()[0]}")
+    print(f"Codex CLI (optional for game checks): {describe(shutil.which('codex'))}")
+    print(f"Project settings: {'found' if (root / 'project.godot').is_file() else 'no project in this directory'}")
+    print(f"Toolkit manifest: {'found' if (root / '.game-dev/manifest.json').is_file() else 'not initialized'}")
+    return 2 if observation in ("unavailable", "unable to run") else 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Initialize and maintain a Godot game development harness.")
+    parser.add_argument("--version", action="version", version=(ROOT / "VERSION").read_text().strip())
+    commands = parser.add_subparsers(dest="command", required=True)
+    for command, detail in [("init", "Initialize a new or existing Godot game."),
+                            ("update", "Update the managed parts of an installed harness."),
+                            ("validate", "Run the project's quality gates."),
+                            ("doctor", "Show available executables and project state.")]:
+        sub = commands.add_parser(command, help=detail)
+        sub.add_argument("--path", type=Path, default=Path.cwd(), help="Game directory (default: current directory).")
+        if command in ("init", "update"):
+            sub.add_argument("--dry-run", action="store_true", help="Preview the complete operation without writing files.")
+        if command == "init":
+            sub.add_argument("--name", help="Display name for a new game (default: directory name).")
+            sub.add_argument("--existing", action="store_true", help="Require existing project settings.")
+    install = commands.add_parser("install", help="Link this checkout's command and skills for your user.")
+    install.add_argument("--bin-dir", type=Path, default=Path.home() / ".local/bin")
+    install.add_argument("--skills-dir", type=Path, default=Path.home() / ".agents/skills")
+    install.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+    if args.command == "install":
+        actions = install_links(ROOT, args.bin_dir.expanduser(), args.skills_dir.expanduser(), args.dry_run)
+    else:
+        project = args.path.expanduser().resolve()
+        if args.command == "doctor":
+            return doctor(project)
+        if args.command == "validate":
+            if not (project / "tools/gates.py").is_file():
+                raise Conflict("Project gate runner missing. Check --path or initialize the toolkit.")
+            return subprocess.call([sys.executable, str(project / "tools/gates.py"), "quality-gate"], cwd=project)
+        actions = configure(ROOT, project, name=getattr(args, "name", None),
+                            existing=getattr(args, "existing", False), update=args.command == "update",
+                            dry_run=args.dry_run)
+    if args.dry_run:
+        print("Dry run")
+    print("\n".join(actions) if actions else "Already up to date.")
+    if args.command in ("init", "update") and not args.dry_run:
+        print("Run ./game-dev quality-gate to validate the game. Open the Developer Hub with ./game-dev playground hub.")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (OSError, Conflict) as error:
+        print(error, file=sys.stderr)
+        sys.exit(1)

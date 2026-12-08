@@ -1,0 +1,6 @@
+.godot/
+.game-dev/reports/
+.game-dev/visual/
+.game-dev/export/
+__pycache__/
+.DS_Store
