@@ -1,0 +1,18 @@
+{
+  "case": {
+    "id": "courier-asset",
+    "scene": "res://playgrounds/assets.tscn",
+    "fixture": "courier"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "b0ef51ea01a523e8f8ef3636e1e014a62b6bd9012bd0933581d11e177f2f5c0a",
+  "profile": "macos-d842f78621b5"
+}

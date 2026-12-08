@@ -1,0 +1,18 @@
+{
+  "case": {
+    "id": "hud-field",
+    "scene": "res://playgrounds/screens.tscn",
+    "fixture": "hud:field"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "fc2ee044922b1218726bbb509e9f342532733e87ca8d8ebebee1897f4880b721",
+  "profile": "macos-d842f78621b5"
+}

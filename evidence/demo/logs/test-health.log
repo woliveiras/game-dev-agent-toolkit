@@ -1,0 +1,65 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  res://scenes/game.tscn loads
+PASS  res://scenes/game.tscn initializes
+PASS  res://playgrounds/hub.tscn loads
+PASS  res://playgrounds/hub.tscn initializes
+PASS  res://playgrounds/assets.tscn loads
+PASS  res://playgrounds/assets.tscn initializes
+PASS  res://playgrounds/animations.tscn loads
+PASS  res://playgrounds/animations.tscn initializes
+PASS  res://playgrounds/components.tscn loads
+PASS  res://playgrounds/components.tscn initializes
+PASS  health:full is selectable
+PASS  health:full uses the production component
+PASS  health:full applies value
+PASS  health:half is selectable
+PASS  health:half uses the production component
+PASS  health:half applies value
+PASS  health:critical is selectable
+PASS  health:critical uses the production component
+PASS  health:critical applies value
+PASS  health:empty is selectable
+PASS  health:empty uses the production component
+PASS  health:empty applies value
+PASS  action:default is selectable
+PASS  action:default uses the production component
+PASS  action:disabled is selectable
+PASS  action:disabled uses the production component
+PASS  action:disabled applies disabled
+PASS  action:focused is selectable
+PASS  action:focused uses the production component
+PASS  action:focused receives keyboard focus
+PASS  action:pressed is selectable
+PASS  action:pressed uses the production component
+PASS  action:pressed applies toggle_mode
+PASS  action:pressed applies button_pressed
+PASS  action:hover is selectable
+PASS  action:hover uses the production component
+PASS  action:hover enters the native hover state
+PASS  action:long-text is selectable
+PASS  action:long-text uses the production component
+PASS  action:long-text applies text
+PASS  Unknown stories are rejected
+PASS  res://playgrounds/screens.tscn loads
+PASS  res://playgrounds/screens.tscn initializes
+PASS  hud:field is selectable
+PASS  hud:field uses the production component
+PASS  hud:field applies integrity
+PASS  hud:field applies message
+PASS  hud:recorded is selectable
+PASS  hud:recorded uses the production component
+PASS  hud:recorded applies integrity
+PASS  hud:recorded applies message
+PASS  hud:critical is selectable
+PASS  hud:critical uses the production component
+PASS  hud:critical applies integrity
+PASS  hud:critical applies message
+PASS  Unknown stories are rejected
+PASS  res://playgrounds/gameplay.tscn loads
+PASS  res://playgrounds/gameplay.tscn initializes
+PASS  res://playgrounds/audio.tscn loads
+PASS  res://playgrounds/audio.tscn initializes
+PASS  res://playgrounds/performance.tscn loads
+PASS  res://playgrounds/performance.tscn initializes
+HARNESS_CHECKS 62

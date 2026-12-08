@@ -1,0 +1,15 @@
+{
+  "scenario": "Intentional tint change in a disposable game",
+  "command": "test-visual",
+  "status": "FAIL",
+  "items": [
+    "courier-asset: macos-d842f78621b5 sha256=0dd18d457cfa920b52263464b41272a1891e41de2e8938197895fef72f734b23",
+    "courier-asset: 614400 of 614400 pixels differ"
+  ],
+  "images": [
+    "baseline.png",
+    "actual.png",
+    "diff.png"
+  ],
+  "baseline_scope": "Synthetic regression test only"
+}

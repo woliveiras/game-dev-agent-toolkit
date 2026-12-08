@@ -1,0 +1,46 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  courier loads as a Godot resource
+PASS  courier matches the declared texture dimensions
+PASS  courier has import settings
+PASS  courier import setting mipmaps/generate
+PASS  courier preview uses a loadable production scene
+PASS  courier resolves its sprite frames
+PASS  Required animation idle exists
+PASS  idle frame count matches contract
+PASS  idle loop matches contract
+PASS  Required animation move exists
+PASS  move frame count matches contract
+PASS  move loop matches contract
+PASS  idle has frames and positive speed
+PASS  idle frame 0 contains a valid timed texture
+PASS  idle frame 1 contains a valid timed texture
+PASS  move has frames and positive speed
+PASS  move frame 0 contains a valid timed texture
+PASS  move frame 1 contains a valid timed texture
+PASS  courier resolves its AnimationPlayer
+PASS  Required track animation idle exists
+PASS  idle track loop matches contract
+PASS  idle track duration matches contract
+PASS  Required track animation move exists
+PASS  move track loop matches contract
+PASS  move track duration matches contract
+PASS  idle has a positive duration and step
+PASS  idle track 0 resolves its target node
+PASS  move has a positive duration and step
+PASS  move track 0 resolves its target node
+PASS  courier resolves its animation tree
+PASS  Transition contract refers to a state machine
+PASS  Transition endpoints Start and idle exist
+PASS  Transition endpoints idle and move exist
+PASS  Transition endpoints move and idle exist
+PASS  Required transition ["idle", "move"]
+PASS  Required transition ["move", "idle"]
+PASS  beacon loads as a Godot resource
+PASS  beacon matches the declared texture dimensions
+PASS  beacon preview uses a loadable production scene
+PASS  pulse loads as a Godot resource
+PASS  pulse preview uses a loadable production scene
+PASS  chime loads as a Godot resource
+PASS  chime preview uses a loadable production scene
+HARNESS_CHECKS 43

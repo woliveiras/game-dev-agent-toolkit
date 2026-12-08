@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  Half a second at walking speed covers 48 units
+PASS  Movement plays the walk cycle
+PASS  Resting plays the idle cycle
+PASS  Scanning outside the activation radius fails
+PASS  Scanning through the HUD registers a nearby beacon
+PASS  A successful scan triggers one visual effect
+PASS  A recorded signal cannot be claimed twice
+PASS  Resetting the same seed reproduces the fresh encounter
+PASS  Movement frame is directly selectable
+PASS  Capture fixes the second movement frame
+PASS  A track with the same name as a sprite clip can be captured directly
+PASS  A nonexistent movement frame is rejected
+PASS  An unknown clip is rejected
+PASS  A deterministic gameplay fixture loads
+PASS  Gym reset restores the exact seed and freezes input
+PASS  The gym rejects malformed seeds
+HARNESS_CHECKS 16

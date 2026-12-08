@@ -1,0 +1,39 @@
+test_false_claim_baseline_edit_and_invented_rights_are_rejected (test_evals.SkillEvalTests) ... ok
+test_only_project_local_skill_content_proves_an_observed_read (test_evals.SkillEvalTests) ... ok
+test_preview_rejects_an_applied_install_even_if_later_restored (test_evals.SkillEvalTests) ... ok
+test_preview_requires_real_cli_receipt_and_expected_destination (test_evals.SkillEvalTests) ... ok
+test_skipped_gates_are_not_execution_evidence (test_evals.SkillEvalTests) ... ok
+test_successful_task_without_a_verified_skill_read_is_blocked (test_evals.SkillEvalTests) ... ok
+test_text_about_a_skill_is_not_a_completed_turn_or_observed_read (test_evals.SkillEvalTests) ... ok
+test_unavailable_codex_is_blocked (test_evals.SkillEvalTests) ... ok
+test_unrelated_gate_does_not_verify_a_ui_change (test_evals.SkillEvalTests) ... ok
+test_asset_reference_and_metadata_diagnostics (test_gates.QualityGatesTests) ... ok
+test_export_isolation_checks_actual_pack (test_gates.QualityGatesTests) ... ok
+test_missing_graphical_display_is_blocked (test_gates.QualityGatesTests) ... ok
+test_missing_stories_and_unregistered_asset (test_gates.QualityGatesTests) ... ok
+test_no_engine_is_blocked (test_gates.QualityGatesTests) ... ok
+test_null_license_requires_explicit_metadata (test_gates.QualityGatesTests) ... ok
+test_out_of_tree_main_script_cannot_refer_to_hub (test_gates.QualityGatesTests) ... ok
+test_pixels_approval_reproduction_and_deliberate_regression (test_gates.QualityGatesTests) ... ok
+test_production_cannot_reference_development_scripts (test_gates.QualityGatesTests) ... ok
+test_review_bound_to_reviewed_bytes (test_gates.QualityGatesTests) ... ok
+test_ui_validation_applies_new_stories_to_the_live_component (test_gates.QualityGatesTests) ... ok
+test_user_data_permissions_block_but_parse_errors_still_fail (test_gates.QualityGatesTests) ... ok
+test_zero_discovered_tests_fail (test_gates.QualityGatesTests) ... ok
+test_existing_game_plays_its_original_scene_and_runs_the_isolated_suite (test_project_cli.ProjectCommandsTest) ... ok
+test_from_empty_directory_to_installed_game (test_project_cli.ProjectCommandsTest) ... ok
+test_existing_and_conflicting_paths (test_setup.ProjectSetupTest) ... ok
+test_existing_game_keeps_examples_and_their_dependencies_inside_playgrounds (test_setup.ProjectSetupTest) ... ok
+test_existing_project_preserves_user_files_and_updates_rules_in_place (test_setup.ProjectSetupTest) ... ok
+test_explicitly_accept_a_merged_upgrade_without_losing_the_local_result (test_setup.ProjectSetupTest) ... ok
+test_inside_managed_block_local_edits_do_not_prevent_unrelated_updates (test_setup.ProjectSetupTest) ... ok
+test_installer_is_repeatable_and_refuses_unrelated_links (test_setup.ProjectSetupTest) ... ok
+test_preview_then_install_and_repeat (test_setup.ProjectSetupTest) ... ok
+test_symlink_parent_cannot_redirect_installation (test_setup.ProjectSetupTest) ... ok
+test_target_inside_a_distributed_skill_cannot_recursively_copy_itself (test_setup.ProjectSetupTest) ... ok
+test_update_preserves_edit_and_is_retryable (test_setup.ProjectSetupTest) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 27.612s
+
+OK

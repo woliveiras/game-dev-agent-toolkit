@@ -67,3 +67,4 @@ Run the deterministic tests from the checkout with `python3 -m unittest discover
 - [Skill evals](docs/evals.md)
 - [Architecture and framework decisions](docs/architecture.md)
 - [Observed local tools](docs/discovery.md)
+- [Verification results, exported pack and screenshots](evidence/README.md)

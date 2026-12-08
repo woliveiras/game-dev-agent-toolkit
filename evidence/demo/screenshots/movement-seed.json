@@ -1,0 +1,18 @@
+{
+  "case": {
+    "id": "movement-seed",
+    "scene": "res://playgrounds/gameplay.tscn",
+    "fixture": "42"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "e9ed17c74b20cd070dd6f6f482589e29bbb1b91e7ebce8fdff657a6b108fe614",
+  "profile": "macos-d842f78621b5"
+}

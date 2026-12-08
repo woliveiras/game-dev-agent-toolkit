@@ -1,0 +1,18 @@
+{
+  "case": {
+    "id": "components-action-long-text",
+    "scene": "res://playgrounds/components.tscn",
+    "fixture": "action:long-text"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "cb2f34d7dd18281e0d377bcea65ad6bc8b27dec88e594134c36d56e2bf514cd4",
+  "profile": "macos-d842f78621b5"
+}

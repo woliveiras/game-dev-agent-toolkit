@@ -1,0 +1,51 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] savepack | Started Packing (102 steps)
+[   1% ] savepack | Storing File: res://.godot/imported/chime.wav-cbf50c3ed007f7bda834f64e66ec1ffa.sample
+[   1% ] savepack | Storing File: res://assets/audio/chime.wav.import
+[   6% ] savepack | Storing File: res://.godot/imported/beacon.png-90b37e6055ba8adfa99def8e4f81012f.ctex
+[   6% ] savepack | Storing File: res://assets/sprites/beacon.png.import
+[  12% ] savepack | Storing File: res://.godot/imported/courier.png-f201826b28595bbcd6045f7168e85386.ctex
+[  12% ] savepack | Storing File: res://assets/sprites/courier.png.import
+[  18% ] savepack | Storing File: res://entities/beacon.gdc
+[  24% ] savepack | Storing File: res://.godot/exported/133200997/export-e7940fbff878f655cd734102ef5892b5-beacon.scn
+[  30% ] savepack | Storing File: res://entities/courier.gdc
+[  35% ] savepack | Storing File: res://.godot/exported/133200997/export-fb9e1c6a4294695a87a5a86eb7bc7852-courier.scn
+[  41% ] savepack | Storing File: res://entities/pulse.gdc
+[  47% ] savepack | Storing File: res://.godot/exported/133200997/export-4596a2fd1fb55b28014a64bcd6e1ea97-pulse.scn
+[  52% ] savepack | Storing File: res://.godot/exported/133200997/export-722cabb010ac20ebf590fa4104be8ae9-hud.scn
+[  58% ] savepack | Storing File: res://.godot/exported/133200997/export-3259b76e6cc0079b6810a1edba6d06ac-health_bar.scn
+[  64% ] savepack | Storing File: res://ui/screens/hud.gdc
+[  69% ] savepack | Storing File: res://scenes/game.gdc
+[  75% ] savepack | Storing File: res://.godot/exported/133200997/export-7581f437a43925050acfed54a450ce62-action_button.scn
+[  81% ] savepack | Storing File: res://ui/themes/tokens.gdc
+[  87% ] savepack | Storing File: res://.godot/exported/133200997/export-c2a7af834e91ff64325daddf58e45dc0-game.scn
+[  93% ] savepack | Storing File: res://.godot/exported/133200997/export-a5ef04c6395d20dc86800ac44b18a7ca-field.res
+[  93% ] savepack | Storing File: res://entities/beacon.gd.remap
+[  93% ] savepack | Storing File: res://entities/beacon.tscn.remap
+[  93% ] savepack | Storing File: res://entities/courier.gd.remap
+[  93% ] savepack | Storing File: res://entities/courier.tscn.remap
+[  93% ] savepack | Storing File: res://entities/pulse.gd.remap
+[  93% ] savepack | Storing File: res://entities/pulse.tscn.remap
+[  93% ] savepack | Storing File: res://ui/screens/hud.tscn.remap
+[  93% ] savepack | Storing File: res://ui/components/health_bar.tscn.remap
+[  93% ] savepack | Storing File: res://ui/screens/hud.gd.remap
+[  93% ] savepack | Storing File: res://scenes/game.gd.remap
+[  93% ] savepack | Storing File: res://ui/components/action_button.tscn.remap
+[  93% ] savepack | Storing File: res://ui/themes/tokens.gd.remap
+[  93% ] savepack | Storing File: res://scenes/game.tscn.remap
+[  93% ] savepack | Storing File: res://ui/themes/field.tres.remap
+[  93% ] savepack | Storing File: res://.godot/global_script_class_cache.cfg
+[  93% ] savepack | Storing File: res://.godot/uid_cache.bin
+[  93% ] savepack | Storing File: res://project.binary
+[ DONE ] savepack
+

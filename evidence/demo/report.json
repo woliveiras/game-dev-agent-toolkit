@@ -1,0 +1,231 @@
+{
+  "command": "quality-gate",
+  "status": "PENDING_REVIEW",
+  "gates": [
+    {
+      "id": 1,
+      "name": "Asset validation",
+      "status": "PASS",
+      "items": [
+        "assets/courier",
+        "assets/beacon",
+        "assets/pulse",
+        "assets/chime",
+        "components/health",
+        "components/action",
+        "screens/hud",
+        "labs/assets",
+        "labs/animations",
+        "labs/components",
+        "labs/screens",
+        "labs/gameplay",
+        "labs/audio",
+        "labs/performance",
+        "assets: 43 native checks"
+      ],
+      "evidence": [
+        "logs/import.log",
+        "logs/test-assets.log"
+      ],
+      "duration_seconds": 1.371
+    },
+    {
+      "id": 2,
+      "name": "Playground coverage",
+      "status": "PASS",
+      "items": [
+        "assets/courier",
+        "assets/beacon",
+        "assets/pulse",
+        "assets/chime",
+        "components/health",
+        "components/action",
+        "screens/hud",
+        "labs/assets",
+        "labs/animations",
+        "labs/components",
+        "labs/screens",
+        "labs/gameplay",
+        "labs/audio",
+        "labs/performance"
+      ],
+      "evidence": [],
+      "duration_seconds": 0.002
+    },
+    {
+      "id": 3,
+      "name": "Component testing",
+      "status": "PASS",
+      "items": [
+        "components: 5 native checks"
+      ],
+      "evidence": [
+        "logs/test-components.log"
+      ],
+      "duration_seconds": 0.243
+    },
+    {
+      "id": 4,
+      "name": "Integration testing",
+      "status": "PASS",
+      "items": [
+        "integration: 16 native checks"
+      ],
+      "evidence": [
+        "logs/test-integration.log"
+      ],
+      "duration_seconds": 0.728
+    },
+    {
+      "id": 5,
+      "name": "Visual validation",
+      "status": "PENDING_REVIEW",
+      "items": [
+        "courier-asset: macos-d842f78621b5 sha256=b0ef51ea01a523e8f8ef3636e1e014a62b6bd9012bd0933581d11e177f2f5c0a",
+        "courier-asset: candidate has no approved baseline.",
+        "courier-move: macos-d842f78621b5 sha256=7ab910f63f51a8486bd6ba52b2aa5f55b5f238aeade29a44bd4f01e4ed73c309",
+        "courier-move: candidate has no approved baseline.",
+        "health-critical: macos-d842f78621b5 sha256=578626b1e240940258c520de026571fd0eb055d995dac97a1ab71b1ba5311fc5",
+        "health-critical: candidate has no approved baseline.",
+        "action-disabled: macos-d842f78621b5 sha256=ea980221c3c52920035819e23870fb8c31b6386ab7d84d48e92a6eda246ff302",
+        "action-disabled: candidate has no approved baseline.",
+        "hud-field: macos-d842f78621b5 sha256=fc2ee044922b1218726bbb509e9f342532733e87ca8d8ebebee1897f4880b721",
+        "hud-field: candidate has no approved baseline.",
+        "movement-seed: macos-d842f78621b5 sha256=e9ed17c74b20cd070dd6f6f482589e29bbb1b91e7ebce8fdff657a6b108fe614",
+        "movement-seed: candidate has no approved baseline.",
+        "components-health-full: macos-d842f78621b5 sha256=094311f84c861cd853f517d9861ceb6fde5b04afe4cb096ebd1b55c28e5241ad",
+        "components-health-full: candidate has no approved baseline.",
+        "components-health-half: macos-d842f78621b5 sha256=a305db54ffa289e1fa30619e789614a53507adad2bbc3a1787f66b26487d6309",
+        "components-health-half: candidate has no approved baseline.",
+        "components-health-empty: macos-d842f78621b5 sha256=79c1901d5143f5b76ad66331a48f3c724a3b918956f7acd3c7e82d25853059c1",
+        "components-health-empty: candidate has no approved baseline.",
+        "components-action-default: macos-d842f78621b5 sha256=522a288830540c6483daeec4bddb5c86c032ca8c32f771945c1b5d35005d1f86",
+        "components-action-default: candidate has no approved baseline.",
+        "components-action-focused: macos-d842f78621b5 sha256=86320e336eb936d5cd67c63794275b30d4c6467a82e5ee011e510569e41881c1",
+        "components-action-focused: candidate has no approved baseline.",
+        "components-action-pressed: macos-d842f78621b5 sha256=3b9da82ecadbb96b5085068af0ec87d637fa5fcd5e2901b7b9b54de7e003c59b",
+        "components-action-pressed: candidate has no approved baseline.",
+        "components-action-hover: macos-d842f78621b5 sha256=5de7c1ef738cf836b6c1a995343e99d43f2516bcd47aa3f23c17e8729ff5aac4",
+        "components-action-hover: candidate has no approved baseline.",
+        "components-action-long-text: macos-d842f78621b5 sha256=cb2f34d7dd18281e0d377bcea65ad6bc8b27dec88e594134c36d56e2bf514cd4",
+        "components-action-long-text: candidate has no approved baseline.",
+        "screens-hud-recorded: macos-d842f78621b5 sha256=a7deef280e1bdb031c47318d7af72280ae23ba59762bd9cccbb26fdaef204519",
+        "screens-hud-recorded: candidate has no approved baseline.",
+        "screens-hud-critical: macos-d842f78621b5 sha256=8c684fb5cca94678a8e8fce964c5a8d468d2051a0ddd02d5010e338ef693a7ff",
+        "screens-hud-critical: candidate has no approved baseline."
+      ],
+      "evidence": [
+        "screenshots/courier-asset.png",
+        "screenshots/courier-asset.json",
+        "screenshots/courier-move.png",
+        "screenshots/courier-move.json",
+        "screenshots/health-critical.png",
+        "screenshots/health-critical.json",
+        "screenshots/action-disabled.png",
+        "screenshots/action-disabled.json",
+        "screenshots/hud-field.png",
+        "screenshots/hud-field.json",
+        "screenshots/movement-seed.png",
+        "screenshots/movement-seed.json",
+        "screenshots/components-health-full.png",
+        "screenshots/components-health-full.json",
+        "screenshots/components-health-half.png",
+        "screenshots/components-health-half.json",
+        "screenshots/components-health-empty.png",
+        "screenshots/components-health-empty.json",
+        "screenshots/components-action-default.png",
+        "screenshots/components-action-default.json",
+        "screenshots/components-action-focused.png",
+        "screenshots/components-action-focused.json",
+        "screenshots/components-action-pressed.png",
+        "screenshots/components-action-pressed.json",
+        "screenshots/components-action-hover.png",
+        "screenshots/components-action-hover.json",
+        "screenshots/components-action-long-text.png",
+        "screenshots/components-action-long-text.json",
+        "screenshots/screens-hud-recorded.png",
+        "screenshots/screens-hud-recorded.json",
+        "screenshots/screens-hud-critical.png",
+        "screenshots/screens-hud-critical.json",
+        "logs/capture-courier-asset.log",
+        "logs/capture-courier-move.log",
+        "logs/capture-health-critical.log",
+        "logs/capture-action-disabled.log",
+        "logs/capture-hud-field.log",
+        "logs/capture-movement-seed.log",
+        "logs/capture-components-health-full.log",
+        "logs/capture-components-health-half.log",
+        "logs/capture-components-health-empty.log",
+        "logs/capture-components-action-default.log",
+        "logs/capture-components-action-focused.log",
+        "logs/capture-components-action-pressed.log",
+        "logs/capture-components-action-hover.log",
+        "logs/capture-components-action-long-text.log",
+        "logs/capture-screens-hud-recorded.log",
+        "logs/capture-screens-hud-critical.log"
+      ],
+      "duration_seconds": 7.896
+    },
+    {
+      "id": 6,
+      "name": "Project health",
+      "status": "PASS",
+      "items": [
+        "health: 62 native checks"
+      ],
+      "evidence": [
+        "logs/test-health.log"
+      ],
+      "duration_seconds": 0.239
+    },
+    {
+      "id": 7,
+      "name": "Production isolation",
+      "status": "PASS",
+      "items": [
+        "res://entities/beacon.gd",
+        "res://entities/beacon.tscn",
+        "res://entities/courier.gd",
+        "res://entities/courier.tscn",
+        "res://entities/pulse.gd",
+        "res://entities/pulse.tscn",
+        "res://scenes/game.gd",
+        "res://scenes/game.tscn",
+        "res://ui/components/action_button.tscn",
+        "res://ui/components/health_bar.tscn",
+        "res://ui/screens/hud.gd",
+        "res://ui/screens/hud.tscn",
+        "res://ui/themes/field.tres",
+        "res://ui/themes/tokens.gd",
+        "Exported 'Toolkit Production'; inspected 37 PCK entries and loaded res://scenes/game.tscn."
+      ],
+      "evidence": [
+        "logs/production.json",
+        "logs/boundaries.log",
+        "logs/export-release.log",
+        "logs/inspect-pack.log"
+      ],
+      "duration_seconds": 1.684
+    },
+    {
+      "id": 8,
+      "name": "Human review",
+      "status": "PENDING_REVIEW",
+      "items": [
+        "Asset courier needs review (45ca83dacc5e95f8e64447c95c1da7b38731345990d317019757df8962d55e91)",
+        "Asset courier has unknown license",
+        "Asset beacon needs review (116e4d49c79710ff56bd029876ec298325a2fdd090059ba0eadec099db590781)",
+        "Asset beacon has unknown license",
+        "Asset pulse needs review (2017117cfbe1793c95303e78e07fdec65474b04cffc3aec023e266e2ca4eace2)",
+        "Asset pulse has unknown license",
+        "Asset chime needs review (880ca071d27ccec9f230291b45c6de3d41c04745e511d189d17f5f4426a75248)",
+        "Asset chime has unknown license",
+        "Review Shared interface colors, control states and typography: res://ui/themes/field.tres (3a1a54d91c8b1d4160bd3d88e4478d97b61f0b5fa506e4de3e370f01fc7668e2)",
+        "Review Courier animation timing, poses and state transitions: res://entities/courier.tscn (9b9865442ba1dc5bc3496f0da7147d9ce4d5de18d49e2e5c87e0088d24dd31ec)",
+        "Checked 4 asset review records and 2 project reviews."
+      ],
+      "evidence": [],
+      "duration_seconds": 0.001
+    }
+  ]
+}

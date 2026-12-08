@@ -1,0 +1,18 @@
+{
+  "case": {
+    "id": "screens-hud-critical",
+    "scene": "res://playgrounds/screens.tscn",
+    "fixture": "hud:critical"
+  },
+  "environment": {
+    "adapter": "Apple M5 Pro",
+    "driver": "macOS",
+    "engine": "4.7.2-stable (official)",
+    "height": 640,
+    "platform": "macOS",
+    "renderer": "gl_compatibility",
+    "width": 960
+  },
+  "sha256": "8c684fb5cca94678a8e8fce964c5a8d468d2051a0ddd02d5010e338ef693a7ff",
+  "profile": "macos-d842f78621b5"
+}
