@@ -78,21 +78,25 @@ def existing_layout(relative, data):
     return relative, data
 
 
-def rules_block(name, current, desired, previous):
+def rules_block(name, current, desired, previous, accept_merge):
     start, end = MARKERS[name]
     block = start + b"\n" + desired.rstrip(b"\r\n") + b"\n" + end
     current = current or b""
     if start not in current and end not in current and previous is None:
         gap = b"" if not current else (b"\n" if current.endswith(b"\n") else b"\n\n")
-        return current + gap + block + b"\n", digest(block)
+        return current + gap + block + b"\n", digest(block), False
     if current.count(start) != 1 or current.count(end) != 1 or current.index(start) >= current.index(end):
         raise Conflict(f"{name}: missing or ambiguous managed block")
     first = current.index(start)
     last = current.index(end) + len(end)
     old_block = current[first:last]
-    if previous is None or digest(old_block) not in (previous, digest(block)):
-        raise Conflict(f"{name}: local edits inside the managed block")
-    return current[:first] + block + current[last:], digest(block)
+    if previous is None:
+        raise Conflict(f"{name}: found a managed block without an installation record")
+    if digest(old_block) not in (previous, digest(block)):
+        if digest(block) == previous or accept_merge:
+            return current, digest(block), True
+        raise Conflict(f"{name}: both the managed block and the toolkit changed")
+    return current[:first] + block + current[last:], digest(block), False
 
 
 @dataclass
@@ -162,7 +166,7 @@ def load_manifest(data):
     raise Conflict(f"{MANIFEST}: unsupported or invalid installation manifest")
 
 
-def project_plan(source, root, name, existing, update):
+def project_plan(source, root, name, existing, update, accept_merged):
     previous_bytes = read_file(root, MANIFEST)
     state = load_manifest(previous_bytes)
     if update and not state:
@@ -189,6 +193,7 @@ def project_plan(source, root, name, existing, update):
     changes = []
     actions = []
     conflicts = []
+    accepted = set()
     for relative, source_path in source_files(source):
         desired = source_path.read_bytes()
         if mode == "existing":
@@ -204,7 +209,12 @@ def project_plan(source, root, name, existing, update):
             ).encode())
         if relative in MARKERS:
             try:
-                desired, hashes[relative] = rules_block(relative, local, desired, previous)
+                desired, hashes[relative], kept = rules_block(relative, local, desired, previous,
+                                                             relative in accept_merged)
+                if kept:
+                    actions.append(f"Keep local change {relative}")
+                    if hashes[relative] != previous:
+                        accepted.add(relative)
             except Conflict as err:
                 conflicts.append(str(err))
                 continue
@@ -221,6 +231,10 @@ def project_plan(source, root, name, existing, update):
                 if hashes[relative] == previous:
                     actions.append(f"Keep local change {relative}")
                     continue
+                if relative in accept_merged and local is not None:
+                    accepted.add(relative)
+                    actions.append(f"Keep merged file {relative}")
+                    continue
                 conflicts.append(f"{relative}: both the project and the toolkit changed")
                 continue
         if local != desired:
@@ -228,6 +242,8 @@ def project_plan(source, root, name, existing, update):
             changes.append(Change(relative, local, desired, permissions & 0o777))
             actions.append(f"{'Create' if local is None else 'Update'} {relative}")
 
+    for relative in sorted(accept_merged - accepted):
+        conflicts.append(f"{relative}: no locally merged upgrade conflict at this path")
     if conflicts:
         raise Conflict("\n".join(conflicts))
     for relative in sorted(set(owned) - set(hashes)):
@@ -246,18 +262,18 @@ def project_plan(source, root, name, existing, update):
     return actions, changes
 
 
-def configure(source, project, name=None, existing=False, update=False, dry_run=False):
+def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=()):
     root = Path(project).expanduser().resolve()
     if root == source.resolve() or (source / "template").resolve() in (root, *root.parents):
         raise Conflict("Choose a game directory outside the toolkit template and checkout root")
     if root.exists() and not root.is_dir():
         raise Conflict("Project path must be a directory")
-    actions, changes = project_plan(source, root, name, existing, update)
+    actions, changes = project_plan(source, root, name, existing, update, set(accept_merged))
     if dry_run or not changes:
         return actions
     root.mkdir(exist_ok=True, parents=True)
     with directory_lock(root):
-        actions, changes = project_plan(source, root, name, existing, update)
+        actions, changes = project_plan(source, root, name, existing, update, set(accept_merged))
         apply_plan(root, changes)
     return actions
 

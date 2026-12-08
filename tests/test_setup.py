@@ -99,6 +99,32 @@ class ProjectSetupTest(unittest.TestCase):
         self.setup(update=True)
         self.assertEqual(hub.read_text(), "upstream")
 
+    def test_explicitly_accept_a_merged_upgrade_without_losing_the_local_result(self):
+        self.setup()
+        hub = self.project / "playgrounds/hub.tscn"
+        hub.write_text("locally merged new hub")
+        self.write("template/playgrounds/hub.tscn", "new hub")
+        with self.assertRaises(Conflict):
+            self.setup(update=True)
+        self.setup(update=True, accept_merged=["playgrounds/hub.tscn"])
+        self.assertEqual(hub.read_text(), "locally merged new hub")
+        self.assertIn("Keep local change playgrounds/hub.tscn", self.setup(update=True))
+        with self.assertRaises(Conflict):
+            self.setup(update=True, accept_merged=["absent"])
+
+    def test_inside_managed_block_local_edits_do_not_prevent_unrelated_updates(self):
+        self.setup()
+        instructions = self.project / "AGENTS.md"
+        instructions.write_text(instructions.read_text().replace("Project rules.", "Combined rules."))
+        self.write("template/tools/gates.py", "next version")
+        self.setup(update=True)
+        self.assertIn("Combined rules.", instructions.read_text())
+        self.write("template/AGENTS.md", "New project rules.")
+        with self.assertRaisesRegex(Conflict, "AGENTS.md"):
+            self.setup(update=True)
+        self.setup(update=True, accept_merged=["AGENTS.md"])
+        self.assertIn("Combined rules.", instructions.read_text())
+
     def test_existing_and_conflicting_paths(self):
         with self.assertRaises(Conflict):
             self.setup(existing=True)

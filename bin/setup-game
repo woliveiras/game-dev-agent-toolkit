@@ -50,6 +50,9 @@ def main():
         sub.add_argument("--path", type=Path, default=Path.cwd(), help="Game directory (default: current directory).")
         if command in ("init", "update"):
             sub.add_argument("--dry-run", action="store_true", help="Preview the complete operation without writing files.")
+        if command == "update":
+            sub.add_argument("--accept-merged", action="append", default=[], metavar="PATH",
+                             help="Keep a file you already merged and acknowledge its new upstream revision. Repeat per file.")
         if command == "init":
             sub.add_argument("--name", help="Display name for a new game (default: directory name).")
             sub.add_argument("--existing", action="store_true", help="Require existing project settings.")
@@ -70,7 +73,7 @@ def main():
             return subprocess.call([sys.executable, str(project / "tools/gates.py"), "quality-gate"], cwd=project)
         actions = configure(ROOT, project, name=getattr(args, "name", None),
                             existing=getattr(args, "existing", False), update=args.command == "update",
-                            dry_run=args.dry_run)
+                            dry_run=args.dry_run, accept_merged=getattr(args, "accept_merged", ()))
     if args.dry_run:
         print("Dry run")
     print("\n".join(actions) if actions else "Already up to date.")
