@@ -2,6 +2,28 @@
 
 Start a minimal Godot game with two Codex skills and a permanent set of scenes for inspecting assets, animations, UI, sound and gameplay. A game keeps its own editable copy of the harness. Local validation runs with Python and Godot.
 
+## Quick start with a coding agent
+
+On macOS or Linux with Git, Python 3 and Godot 4, open a coding agent with terminal access in the folder where you keep your games. Replace `my-game` with your game's folder name and paste this prompt.
+
+```text
+Create a new minimal Godot game in ./my-game. Resolve that path from my current
+directory before changing folders. If the destination is occupied, ask me for
+another path.
+
+Use the Game Development Agent Toolkit from
+https://github.com/woliveiras/game-dev-agent-toolkit.git. Reuse its checkout if
+available, or clone it to a permanent directory outside the game so the installed
+links keep working. From the checkout, run `bin/setup-game install --dry-run`.
+If it reports a conflict, show me the path and stop. Otherwise run
+`bin/setup-game install`, then `bin/setup-game init --path "<game directory>"`
+using the full destination path.
+
+From the new game directory, run `./game-dev doctor` and `./game-dev quality-gate`.
+Summarize the check results, including anything skipped or blocked. Give me the
+path to project.godot and the command to open the Developer Hub.
+```
+
 ## Install from this checkout
 
 On macOS or Linux, use a Python 3 interpreter and a Godot 4 editor with GDScript. The installer uses only the Python standard library. Codex is needed for agent-assisted work and model-backed skill evaluations. GUI capture needs a functioning graphics session. A release export needs the export templates for the editor and target you use.
