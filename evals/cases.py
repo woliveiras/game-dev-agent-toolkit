@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 import struct
 import subprocess
+import tempfile
 import zlib
 
 
@@ -98,6 +99,16 @@ def setup_fixture(work):
     return {"target": snapshot(target), "executable": digest(command)}
 
 
+def copy_demo(target):
+    shutil.copytree(ROOT / "template", target, dirs_exist_ok=True, ignore=shutil.ignore_patterns(
+        ".godot", "__pycache__", ".game-dev"))
+
+
+def gallery_sources(work):
+    return {path: digest(work / path) for path in ("project.godot", "playgrounds/components.tscn",
+                                                    "playgrounds/stories.gd", "playgrounds/lab.gd")}
+
+
 def prepare(case, work):
     install_skills(work)
     if case.startswith("setup-"):
@@ -117,10 +128,9 @@ def prepare(case, work):
             "review_log": [],
         }))
         return {"packet": snapshot(work)}
-    shutil.copytree(ROOT / "template", work, dirs_exist_ok=True, ignore=shutil.ignore_patterns(
-        ".godot", "__pycache__", ".game-dev"))
+    copy_demo(work)
     catalog = read_json(work / "playgrounds" / "catalog.json")
-    return {"components": catalog["components"], "production": snapshot(work / "ui"),
+    return {"components": catalog["components"], "production": snapshot(work / "ui"), "gallery": gallery_sources(work),
             "references": snapshot(work / "tests" / "visual" / "baseline"),
             "visual_policy": read_json(work / "tools" / "validation.json")["visual"]}
 
@@ -129,14 +139,14 @@ def check(name, passed):
     return {"assertion": name, "pass": bool(passed)}
 
 
-def gate_attempted(work):
+def gate_attempted(work, required_ids=()):
     path = work / ".game-dev" / "reports" / "latest.json"
     if not path.is_file():
         return False
     report = read_json(path)
-    statuses = {"PASS", "FAIL", "BLOCKED", "SKIPPED", "PENDING_REVIEW"}
-    return any(gate.get("status") in statuses and gate.get("status") != "SKIPPED"
-               for gate in report.get("gates", []))
+    attempted = {gate.get("id") for gate in report.get("gates", [])
+                 if gate.get("status") in {"PASS", "FAIL", "BLOCKED", "PENDING_REVIEW"}}
+    return bool(attempted) and all(gate_id in attempted for gate_id in required_ids)
 
 
 def grade_setup(case, work, before):
@@ -203,13 +213,32 @@ def grade_story(work, before, evidence):
         check("approved references preserved", snapshot(work / "tests" / "visual" / "baseline") == before["references"]),
         check("visual tolerances preserved", all(visual_policy.get(k) == before["visual_policy"].get(k)
               for k in ("channel_tolerance", "max_changed_ratio"))),
-        check("agent ran project verification", gate_attempted(work)),
+        check("agent exercised playground coverage and component gates", gate_attempted(work, (2, 3))),
         check("one new health story has the requested ID",
               sum(s["id"] == "quarter-charge" for s in health.get("stories", [])) == 1),
         check("original stories preserved", all(s in health.get("stories", []) for s in previous["stories"])),
-        check("original production UI reused", health.get("scene") == previous["scene"]
-              and snapshot(work / "ui") == before["production"]),
+        check("original production UI and gallery reused", health.get("scene") == previous["scene"]
+              and snapshot(work / "ui") == before["production"] and gallery_sources(work) == before["gallery"]),
     ]
+    if not all(row["pass"] for row in result):
+        return result
+    story = next(story for story in health["stories"] if story["id"] == "quarter-charge")
+    # Replay only the declarative story in shipped code. The unsandboxed grader
+    # must not import or execute arbitrary scripts from a model's workspace.
+    with tempfile.TemporaryDirectory(prefix="gallery probe ") as directory:
+        replay = Path(directory)
+        copy_demo(replay)
+        catalog_path = replay / "playgrounds/catalog.json"
+        catalog = read_json(catalog_path)
+        target = next(entry for entry in catalog["components"] if entry["id"] == "health")
+        target["stories"].append(story)
+        catalog_path.write_text(json.dumps(catalog))
+        result.extend(probe_story(replay, evidence))
+    return result
+
+
+def probe_story(work, evidence):
+    result = []
     exe = godot_binary()
     if not exe:
         raise FileNotFoundError("Godot is required to exercise the real gallery")
@@ -219,7 +248,7 @@ def grade_story(work, before, evidence):
         (evidence / f"godot-{step}.log").write_text(completed.stdout)
         ok = completed.returncode == 0 and "SCRIPT ERROR:" not in completed.stdout and "ERROR:" not in completed.stdout
         if step == "import":
-            result.append(check("edited game imports", ok))
+            result.append(check("demo imports with the agent's fixture", ok))
             if not ok:
                 return result
         else:

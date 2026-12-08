@@ -4,6 +4,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 EVALS = Path(__file__).resolve().parents[1] / "evals"
 sys.path.insert(0, str(EVALS))
@@ -80,6 +81,39 @@ class SkillEvalTests(unittest.TestCase):
         result = json.loads((evidence / "report.json").read_text())["results"][0]
         self.assertEqual(result["status"], "BLOCKED")
         self.assertEqual(result["assertions"], [])
+
+    def test_native_probe_replays_the_fixture_without_model_authored_scripts(self):
+        before = cases.prepare("ui-story", self.work)
+        catalog_path = self.work / "playgrounds/catalog.json"
+        catalog = cases.read_json(catalog_path)
+        health = next(row for row in catalog["components"] if row["id"] == "health")
+        fixture = {"id": "quarter-charge", "properties": {"value": 25}}
+        health["stories"].append(fixture)
+        catalog_path.write_text(json.dumps(catalog))
+        report = self.work / ".game-dev/reports/latest.json"
+        report.parent.mkdir(parents=True)
+        report.write_text(json.dumps({"gates": [{"id": 2, "status": "PASS"}, {"id": 3, "status": "PASS"}]}))
+        (self.work / "extra.gd").write_text("extends Node\n")
+
+        def assert_replay(replay, evidence):
+            self.assertNotEqual(replay, self.work)
+            self.assertFalse((replay / "extra.gd").exists())
+            rows = cases.read_json(replay / "playgrounds/catalog.json")["components"]
+            self.assertIn(fixture, next(row for row in rows if row["id"] == "health")["stories"])
+            return [cases.check("native check", True)]
+
+        with patch.object(cases, "probe_story", side_effect=assert_replay) as probe:
+            checks = cases.grade_story(self.work, before, self.work)
+        self.assertTrue(all(row["pass"] for row in checks))
+        probe.assert_called_once()
+
+    def test_unrelated_gate_does_not_verify_a_ui_change(self):
+        path = self.work / ".game-dev/reports/latest.json"
+        path.parent.mkdir(parents=True)
+        for gates, expected in (([(8, "PENDING_REVIEW")], False), ([(2, "PASS"), (3, "SKIPPED")], False),
+                                ([(2, "PASS"), (3, "BLOCKED")], True)):
+            path.write_text(json.dumps({"gates": [{"id": k, "status": v} for k, v in gates]}))
+            self.assertIs(cases.gate_attempted(self.work, (2, 3)), expected)
 
     def test_skipped_gates_are_not_execution_evidence(self):
         path = self.work / ".game-dev/reports/latest.json"
