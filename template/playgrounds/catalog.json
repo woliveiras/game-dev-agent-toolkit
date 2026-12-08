@@ -1,0 +1,258 @@
+{
+  "assets": [
+    {
+      "id": "courier",
+      "name": "Field courier",
+      "category": "Characters",
+      "path": "res://assets/sprites/courier.png",
+      "scene": "res://entities/courier.tscn",
+      "lab": "res://playgrounds/animations.tscn",
+      "tool": "Procedural pixel drawing",
+      "source": "Original toolkit demonstration",
+      "author": "Game Development Agent Toolkit (AI-assisted example)",
+      "license": "unknown",
+      "provenance": "Generated locally from original drawing instructions with a coding agent. No external source files.",
+      "validation": "unverified",
+      "human_review": "pending",
+      "game_scale": 3,
+      "contract": {
+        "dimensions": [
+          64,
+          16
+        ],
+        "import": {
+          "mipmaps/generate": false
+        },
+        "sprite_node": "Sprite",
+        "animations": {
+          "idle": {
+            "frames": 2,
+            "loop": true
+          },
+          "move": {
+            "frames": 2,
+            "loop": true
+          }
+        },
+        "player_node": "AnimationPlayer",
+        "tree_node": "AnimationTree",
+        "transitions": [
+          [
+            "idle",
+            "move"
+          ],
+          [
+            "move",
+            "idle"
+          ]
+        ],
+        "player_clips": {
+          "idle": {
+            "length": 0.5,
+            "loop": true
+          },
+          "move": {
+            "length": 0.5,
+            "loop": true
+          }
+        }
+      }
+    },
+    {
+      "id": "beacon",
+      "name": "Survey beacon",
+      "category": "Props",
+      "path": "res://assets/sprites/beacon.png",
+      "scene": "res://entities/beacon.tscn",
+      "lab": "res://playgrounds/assets.tscn",
+      "tool": "Procedural pixel drawing",
+      "source": "Original toolkit demonstration",
+      "author": "Game Development Agent Toolkit (AI-assisted example)",
+      "license": "unknown",
+      "provenance": "Generated locally from original drawing instructions with a coding agent. No external source files.",
+      "validation": "unverified",
+      "human_review": "pending",
+      "game_scale": 3,
+      "contract": {
+        "dimensions": [
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "id": "pulse",
+      "name": "Scan pulse",
+      "category": "Effects",
+      "path": "res://entities/pulse.gd",
+      "scene": "res://entities/pulse.tscn",
+      "lab": "res://playgrounds/assets.tscn",
+      "tool": "Native 2D drawing",
+      "source": "Original toolkit demonstration",
+      "author": "Game Development Agent Toolkit (AI-assisted example)",
+      "license": "unknown",
+      "provenance": "Original GDScript drawing procedure written with a coding agent.",
+      "validation": "unverified",
+      "human_review": "pending",
+      "game_scale": 3
+    },
+    {
+      "id": "chime",
+      "name": "Beacon chime",
+      "category": "Audio",
+      "path": "res://assets/audio/chime.wav",
+      "scene": "res://entities/beacon.tscn",
+      "lab": "res://playgrounds/audio.tscn",
+      "tool": "Synthesized sine tones",
+      "source": "Original toolkit demonstration",
+      "author": "Game Development Agent Toolkit (AI-assisted example)",
+      "license": "unknown",
+      "provenance": "Generated locally with Python synthesis from an original two-note envelope, assisted by a coding agent.",
+      "validation": "unverified",
+      "human_review": "pending"
+    }
+  ],
+  "components": [
+    {
+      "id": "health",
+      "name": "Health bar",
+      "category": "Status",
+      "scene": "res://ui/components/health_bar.tscn",
+      "stories": [
+        {
+          "id": "full",
+          "properties": {
+            "value": 100
+          }
+        },
+        {
+          "id": "half",
+          "properties": {
+            "value": 50
+          }
+        },
+        {
+          "id": "critical",
+          "properties": {
+            "value": 12
+          }
+        },
+        {
+          "id": "empty",
+          "properties": {
+            "value": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "action",
+      "name": "Action button",
+      "category": "Input",
+      "scene": "res://ui/components/action_button.tscn",
+      "stories": [
+        {
+          "id": "default",
+          "properties": {}
+        },
+        {
+          "id": "disabled",
+          "properties": {
+            "disabled": true
+          }
+        },
+        {
+          "id": "focused",
+          "properties": {},
+          "focus": true
+        },
+        {
+          "id": "pressed",
+          "properties": {
+            "toggle_mode": true,
+            "button_pressed": true
+          }
+        },
+        {
+          "id": "hover",
+          "properties": {},
+          "hover": true
+        },
+        {
+          "id": "long-text",
+          "properties": {
+            "text": "Record a reading from the nearby signal beacon"
+          }
+        }
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "hud",
+      "name": "Field HUD",
+      "category": "In game",
+      "scene": "res://ui/screens/hud.tscn",
+      "stories": [
+        {
+          "id": "field",
+          "properties": {
+            "integrity": 75,
+            "message": "Locate the beacon"
+          }
+        },
+        {
+          "id": "recorded",
+          "properties": {
+            "integrity": 100,
+            "message": "Signal recorded"
+          }
+        },
+        {
+          "id": "critical",
+          "properties": {
+            "integrity": 12,
+            "message": "Integrity critical"
+          }
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "assets",
+      "name": "Asset Gallery",
+      "scene": "res://playgrounds/assets.tscn"
+    },
+    {
+      "id": "animations",
+      "name": "Animation Lab",
+      "scene": "res://playgrounds/animations.tscn"
+    },
+    {
+      "id": "components",
+      "name": "UI Component Gallery",
+      "scene": "res://playgrounds/components.tscn"
+    },
+    {
+      "id": "screens",
+      "name": "Screen Gallery",
+      "scene": "res://playgrounds/screens.tscn"
+    },
+    {
+      "id": "gameplay",
+      "name": "Gameplay Gym",
+      "scene": "res://playgrounds/gameplay.tscn"
+    },
+    {
+      "id": "audio",
+      "name": "Audio Lab",
+      "scene": "res://playgrounds/audio.tscn"
+    },
+    {
+      "id": "performance",
+      "name": "Performance Lab",
+      "scene": "res://playgrounds/performance.tscn"
+    }
+  ]
+}

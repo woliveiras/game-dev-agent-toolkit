@@ -28,6 +28,18 @@ border_width_top = 2
 border_width_bottom = 2
 border_color = Color(0.99, 0.76, 0.4, 1)
 
+[sub_resource type="StyleBoxFlat" id="MeterWell"]
+bg_color = Color(0.055, 0.1, 0.11, 1)
+border_color = Color(0.33, 0.46, 0.43, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
 [sub_resource type="StyleBoxFlat" id="Fill"]
 bg_color = Color(0.55, 0.85, 0.68, 1)
 corner_radius_top_left = 3
@@ -45,7 +57,7 @@ Button/colors/font_disabled_color = Color(0.55, 0.62, 0.6, 0.7)
 FieldAction/base_type = &"Button"
 FieldAction/font_sizes/font_size = 17
 PanelContainer/styles/panel = SubResource("Surface")
-ProgressBar/styles/background = SubResource("Surface")
+ProgressBar/styles/background = SubResource("MeterWell")
 ProgressBar/styles/fill = SubResource("Fill")
 Label/colors/font_color = Color(0.88, 0.93, 0.88, 1)
 HBoxContainer/constants/separation = 10
