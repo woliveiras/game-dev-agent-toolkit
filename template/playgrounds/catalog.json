@@ -254,5 +254,15 @@
       "name": "Performance Lab",
       "scene": "res://playgrounds/performance.tscn"
     }
+  ],
+  "reviews": [
+    {
+      "path": "res://ui/themes/field.tres",
+      "reason": "Shared interface colors, control states and typography"
+    },
+    {
+      "path": "res://entities/courier.tscn",
+      "reason": "Courier animation timing, poses and state transitions"
+    }
   ]
 }
