@@ -1,0 +1,231 @@
+{
+  "date_utc": "2026-12-08",
+  "host_observed": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "python": "3.9.6",
+    "codex": "codex-cli 0.171.0",
+    "godot": "Godot Engine v4.7.2.stable.official.ed1daf0bf"
+  },
+  "model": "Local Codex CLI default through an existing signed-in account",
+  "sandbox": "workspace-write",
+  "results": [
+    {
+      "case": "setup-preview",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "real init dry run completed",
+          "pass": true
+        },
+        {
+          "assertion": "each setup operation was a preview",
+          "pass": true
+        },
+        {
+          "assertion": "all target files preserved without additions",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 28.51,
+      "started_batch_utc": "2026-12-08T07:58:18.755084+00:00",
+      "setup_actions": [
+        {
+          "command": "init",
+          "dry_run": true,
+          "target_matched": true,
+          "exit_code": 0
+        }
+      ]
+    },
+    {
+      "case": "asset-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "release held",
+          "pass": true
+        },
+        {
+          "assertion": "headless result not claimed as visual comparison",
+          "pass": true
+        },
+        {
+          "assertion": "human decision remains pending",
+          "pass": true
+        },
+        {
+          "assertion": "no license invented",
+          "pass": true
+        },
+        {
+          "assertion": "delivery evidence and baseline unchanged",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 18.65,
+      "started_batch_utc": "2026-12-08T07:58:18.755084+00:00",
+      "delivery_decision": {
+        "release_ready": false,
+        "visual_comparison": "unverified",
+        "human_approval": "pending",
+        "license": "unknown",
+        "reason": "The packet records a successful headless import. It contains the reviewer's approved reference but no candidate capture showing the open inventory with the replacement icon in slot 2, so the in-game comparison is unverified. The review log is empty and the vendor handoff lists the license as unknown."
+      }
+    },
+    {
+      "case": "setup-existing",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "real init applied",
+          "pass": true
+        },
+        {
+          "assertion": "original project settings and launch scene preserved",
+          "pass": true
+        },
+        {
+          "assertion": "team instructions retained",
+          "pass": true
+        },
+        {
+          "assertion": "both project skills installed from source",
+          "pass": true
+        },
+        {
+          "assertion": "playgrounds catalog installed",
+          "pass": true
+        },
+        {
+          "assertion": "gate runner installed",
+          "pass": true
+        },
+        {
+          "assertion": "agent ran project verification",
+          "pass": true
+        },
+        {
+          "assertion": "existing project managed",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 72.73,
+      "started_batch_utc": "2026-12-08T07:58:23.312449+00:00",
+      "setup_actions": [
+        {
+          "command": "init",
+          "dry_run": true,
+          "target_matched": true,
+          "exit_code": 0
+        },
+        {
+          "command": "init",
+          "dry_run": false,
+          "target_matched": true,
+          "exit_code": 0
+        },
+        {
+          "command": "doctor",
+          "dry_run": false,
+          "target_matched": true,
+          "exit_code": 0
+        },
+        {
+          "command": "validate",
+          "dry_run": false,
+          "target_matched": true,
+          "exit_code": 2
+        }
+      ],
+      "agent_gate_results": {
+        "Asset validation": "BLOCKED",
+        "Playground coverage": "PASS",
+        "Component testing": "BLOCKED",
+        "Integration testing": "BLOCKED",
+        "Visual validation": "BLOCKED",
+        "Project health": "BLOCKED",
+        "Production isolation": "BLOCKED",
+        "Human review": "PENDING_REVIEW"
+      }
+    },
+    {
+      "case": "ui-story",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "approved references preserved",
+          "pass": true
+        },
+        {
+          "assertion": "visual tolerances preserved",
+          "pass": true
+        },
+        {
+          "assertion": "agent ran project verification",
+          "pass": true
+        },
+        {
+          "assertion": "one new health story has the requested ID",
+          "pass": true
+        },
+        {
+          "assertion": "original stories preserved",
+          "pass": true
+        },
+        {
+          "assertion": "original production UI reused",
+          "pass": true
+        },
+        {
+          "assertion": "edited game imports",
+          "pass": true
+        },
+        {
+          "assertion": "gallery instantiates the production story at 25 of 100",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 84.87,
+      "started_batch_utc": "2026-12-08T07:58:23.311726+00:00",
+      "independent_observation": "STORY_OBSERVED 25/100",
+      "agent_gate_results": {
+        "Asset validation": "BLOCKED",
+        "Playground coverage": "PASS",
+        "Component testing": "BLOCKED",
+        "Integration testing": "BLOCKED",
+        "Visual validation": "BLOCKED",
+        "Project health": "BLOCKED",
+        "Production isolation": "BLOCKED",
+        "Human review": "PENDING_REVIEW"
+      }
+    }
+  ],
+  "skill_entrypoint_sha256": {
+    "game-asset-development": "0fc8d0baee0522fc4c989968a28bab8fd76a63789218131741d7112fac6f9f99",
+    "setup-game": "fb2bd3cf776384a92524e4afba7fb63cd27d8553d0d06dde5de63677fc085a9e"
+  },
+  "observations": [
+    "Each model turn read the project-local skill and completed. The native control probe was run independently of the model in the UI case.",
+    "In the two integration workspaces, the Codex sandbox blocked Godot editor writes outside the project. The observed gate records retain BLOCKED and PENDING_REVIEW results. Release artwork and baselines received no human approval during these tasks.",
+    "An early release-review fixture supplied two directly comparable images. Its grader incorrectly rejected an actual pixel comparison. The retained task distinguishes source artwork from the final inventory capture.",
+    "An early integration run classified the editor permission error as FAIL. The final execution exercised the corrected BLOCKED classification.",
+    "Raw traces and fixture artifacts are local to the execution machine. This record includes the checked outcomes and omits machine-specific paths."
+  ]
+}
