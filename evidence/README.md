@@ -45,3 +45,5 @@ All 38 toolkit tests ran and passed, including the opt-in display and export cas
 Four model-backed tasks exercised preview, brownfield setup, asset release judgment and a new UI fixture. The external probe verified the new fixture's live production control at 25/100. The model was asked to report blocked checks inside its workspace sandbox. The host game verification above ran with the real graphics and export environment. [Eval results](../evals/evidence/2026-12-08.json) · [Eval protocol](../docs/evals.md)
 
 The observed export target was Web with an external pack. Physical device testing, signed packages and human gameplay testing were outside the automated run.
+
+The [gameplay and animation pilots](gameplay-and-animation.md) record the subsequent input regression, pose checks and paired Codex evaluations.
