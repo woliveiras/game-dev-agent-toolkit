@@ -75,3 +75,11 @@ PYTHONPATH=evals python3 -c 'from pathlib import Path; import routes,sys; routes
 ```
 
 Run `GAME_DEV_TEST_EXPORT=1 python3 -m unittest discover -s tests -p test_routes.py -v` for the native checks. Godot, matching export templates and the local Codex sandbox are needed. Check for skipped tests. See [the paired pilot](evals.md#parcel-room-pilot) for live Codex trials.
+
+## Compare commitment and pause
+
+From the checkout use `python3 evals/parcel_session.py A --layout compact` and `python3 evals/parcel_session.py A --layout direct` with the same order. Only the direct layout removes confirmation and cancellation. The first accepted press commits the route immediately. Travel locks the route controls until arrival, so a second rapid tap cannot spend another delivery. P opens the pause overlay. Continue with P or the focused button. R restarts. In the compact layout pause after selecting a route, resume and confirm that the original selection survived.
+
+Record unintended commitments, retries and whether the player felt in control. A shorter sequence alone cannot establish preference. The log retains the internal selection and commit as separate commands even in direct mode. Count delivered increments for game actions. Measure gestures separately when reviewing direct activation. The classic layout intentionally preserves the prior pause behavior.
+
+Run `GAME_DEV_TEST_GRAPHICS=1 python3 -m unittest discover -s tests -p test_hierarchy.py -v` for the graphical replay. This injects events into the viewport. It leaves physical touch and actual screen reader testing open.

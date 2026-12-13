@@ -28,13 +28,13 @@ def prepare(work, layout="classic"):
 
 
 def options(order, layout="classic"):
-    return (["--swap"] if order == "B" else []) + (["--planning"] if layout == "planning" else [])
+    return (["--swap"] if order == "B" else []) + (["--" + layout] if layout in ("planning", "direct") else [])
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("order", choices=["A", "B"])
-    parser.add_argument("--layout", choices=["classic", "compact", "planning"], default="compact")
+    parser.add_argument("--layout", choices=["classic", "compact", "planning", "direct"], default="compact")
     args = parser.parse_args()
     godot = godot_binary()
     if not godot:

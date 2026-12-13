@@ -1,6 +1,13 @@
 extends "res://observe.gd"
 ## Compact presentation for the same owner, routes and scoring.
 
+var direct := "--direct" in OS.get_cmdline_user_args()
+var overlay := ColorRect.new()
+var resume := Button.new()
+var retry := Button.new()
+var prior_focus: Control
+var touched: Button
+var finger := -1
 var planning := "--planning" in OS.get_cmdline_user_args()
 var details: Label
 var info: Button
@@ -55,6 +62,37 @@ func build_panel() -> void:
         details.text = "Rota                 1º pacote      2º pacote\nAtalho                     2 min             1 min\nCaminho longo     4 min             6 min"
         details.hide()
         add_child(details)
+    overlay.name = "PauseOverlay"
+    overlay.color = Color("091320eb")
+    add_child(overlay)
+    overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    var panel := PanelContainer.new()
+    overlay.add_child(panel)
+    panel.position = Vector2(225, 175)
+    panel.size = Vector2(450, 290)
+    var surface := StyleBoxFlat.new()
+    surface.bg_color = Color("20394b")
+    surface.set_corner_radius_all(20)
+    surface.content_margin_left = 32
+    surface.content_margin_right = 32
+    panel.add_theme_stylebox_override("panel", surface)
+    var column := VBoxContainer.new()
+    column.alignment = BoxContainer.ALIGNMENT_CENTER
+    column.add_theme_constant_override("separation", 18)
+    panel.add_child(column)
+    var title := Label.new()
+    title.text = "Jogo pausado"
+    title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    title.add_theme_font_size_override("font_size", 32)
+    column.add_child(title)
+    for button in [resume, retry]:
+        button.custom_minimum_size.y = 58
+        button.text = "Continuar  [P]" if button == resume else "Reiniciar  [R]"
+        for mode in ["normal", "hover", "pressed", "focus"]:
+            button.add_theme_stylebox_override(mode, actions[KEY_P].get_theme_stylebox(mode))
+        button.pressed.connect(act.bind(KEY_P if button == resume else KEY_R, "button"))
+        column.add_child(button)
+    overlay.hide()
 
 func toggle_details() -> void:
     if planning and info.visible and not owner_state.paused:
@@ -63,6 +101,19 @@ func toggle_details() -> void:
 
 func refresh() -> void:
     super()
+    overlay.visible = owner_state.paused
+    for button in actions.values():
+        button.focus_mode = Control.FOCUS_NONE if overlay.visible else Control.FOCUS_ALL
+    if direct:
+        actions[KEY_ENTER].hide()
+        actions[KEY_ESCAPE].hide()
+        if not map.finished:
+            actions[KEY_P].position = Vector2(26,516)
+            actions[KEY_R].position = Vector2(602,516)
+        var travelling: bool = map.route != "" and map.progress < 1
+        if travelling:
+            actions[KEY_S].disabled = true
+            actions[KEY_L].disabled = true
     var empty: bool = owner_state.charge == 0
     var short: Button = actions[KEY_S]
     var long: Button = actions[KEY_L]
@@ -80,19 +131,69 @@ func refresh() -> void:
             details.hide()
             info.text = "Tempos  [T]"
 
+func touch_target(point: Vector2) -> Button:
+    var buttons := actions.values()
+    if planning:
+        buttons.append(info)
+    if overlay.visible:
+        buttons = [resume, retry]
+    for button in buttons:
+        if button.is_visible_in_tree() and not button.disabled and button.get_global_rect().has_point(point):
+            return button
+    return null
+
 func _input(event: InputEvent) -> void:
-    if event is InputEventKey and event.pressed and not event.echo:
-        if event.keycode == KEY_T:
-            toggle_details()
-            return
-        if event.keycode == KEY_ENTER and get_viewport().gui_get_focus_owner() != null:
-            return
-        if KEYS.has(event.keycode):
-            get_viewport().gui_release_focus()
-            get_viewport().set_input_as_handled()
-    super(event)
+    if event is InputEventScreenTouch:
+        get_viewport().set_input_as_handled()
+        if event.pressed and finger == -1:
+            touched = touch_target(event.position)
+            finger = event.index
+        elif not event.pressed and finger == event.index:
+            if not event.canceled and touched != null and touched == touch_target(event.position):
+                touched.pressed.emit()
+            touched = null
+            finger = -1
+        return
+    if event is InputEventMouseButton and event.device == InputEvent.DEVICE_ID_EMULATION:
+        get_viewport().set_input_as_handled()
+        return
+    if not event is InputEventKey or not event.pressed:
+        return
+    if event.echo:
+        get_viewport().set_input_as_handled()
+        return
+    if event.keycode == KEY_T:
+        toggle_details()
+        return
+    if event.keycode == KEY_ENTER and get_viewport().gui_get_focus_owner() != null:
+        return
+    if KEYS.has(event.keycode):
+        get_viewport().set_input_as_handled()
+        act(event.keycode, "keyboard")
 
 func act(key: int, source: String) -> void:
+    if owner_state.paused and key not in [KEY_P, KEY_R]:
+        return
+    if key == KEY_P and not owner_state.paused:
+        if map.finished:
+            return
+        prior_focus = get_viewport().gui_get_focus_owner()
+    if direct and key in [KEY_ESCAPE, KEY_ENTER]:
+        return
+    if key in [KEY_S, KEY_L] and actions[key].disabled:
+        return
+    var was_paused: bool = owner_state.paused
     super(key, source)
-    if key in [KEY_S, KEY_L] and not actions[KEY_ENTER].disabled:
-        actions[KEY_ENTER].grab_focus()
+    if owner_state.paused:
+        resume.grab_focus()
+    elif was_paused:
+        if key == KEY_P and prior_focus and prior_focus.visible and not prior_focus.disabled:
+            prior_focus.grab_focus()
+        else:
+            get_viewport().gui_release_focus()
+        prior_focus = null
+    elif key in [KEY_S, KEY_L] and not actions[KEY_ENTER].disabled:
+        if direct:
+            super(KEY_ENTER, source)
+        else:
+            actions[KEY_ENTER].grab_focus()

@@ -28,3 +28,8 @@ class HierarchyTests(unittest.TestCase):
             for order in ("A", "B"):
                 with self.subTest(layout=layout, order=order):
                     self.replay("probe_hierarchy.gd", layout, order)
+
+    def test_direct_and_modal(self):
+        for layout in ("direct", "compact"):
+            with self.subTest(layout=layout):
+                self.replay("probe_commit.gd", layout, "A")
