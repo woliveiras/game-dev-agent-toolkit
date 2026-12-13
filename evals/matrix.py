@@ -8,7 +8,16 @@ AXES = {
     "discipline": ("design", "engineering", "art", "audio", "testing", "distribution"),
     "intent": ("explore", "plan", "implement", "review", "fix"),
 }
+SYSTEM_ROWS = {
+    "receipt": "unknown maintenance engineering plan",
+    "balance": "unknown production design plan",
+    "perception": "unknown production engineering plan",
+    "solvable": "unknown prototype testing plan",
+}
 ROWS = {
+    **SYSTEM_ROWS,
+    **{case + "-explicit": row for case, row in SYSTEM_ROWS.items()},
+    "scope-boundary": "unknown prototype engineering plan",
     "discovery-plan": "unknown prototype design plan",
     "costly-plan": "unknown prototype design plan",
     "planning-detail": "unknown prototype design plan",
