@@ -1,0 +1,22 @@
+import os
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "evals"))
+
+
+class ResponseTests(unittest.TestCase):
+    def test_motion_contract(self):
+        import response_trial as trial
+        # 96 px/s with 60 steps/s, accelerating by 24 per step.
+        # Release travels (72 + 48 + 24) / 60 = 2.4 px.
+        sample = dict(first=0, full=3, coast=2.4, camera=2, cue=0, reversed=27, rendered=1)
+        self.assertTrue(trial.accept("smooth", 30, sample))
+        for key, wrong in dict(first=1, full=4, coast=2.5, camera=4, cue=3, reversed=29, rendered=2).items():
+            self.assertFalse(trial.accept("smooth", 30, dict(sample, **{key: wrong})))
+
+    @unittest.skipUnless(os.getenv("GAME_DEV_TEST_GRAPHICS"), "needs graphical Godot")
+    def test_rendered_observer(self):
+        import response_trial as trial
+        self.assertEqual(len(trial.measure()), 9)
