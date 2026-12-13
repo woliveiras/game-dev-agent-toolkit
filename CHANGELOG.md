@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0
+
+- Plan features, prioritize milestones from playtests or explore an idea with [game-planner](skills/game-planner/SKILL.md). The [development workflow](docs/creator-workflow.md) starts from the task. A [guided first game](docs/first-game.md) is available separately.
+- Resume work and review decisions with [game-docs](skills/game-docs/SKILL.md). Keep the record in the game and distinguish approved constraints, experiments and outdated evidence. The active agent handles the review during the session.
+- Track [visual families](skills/game-asset-development/references/visual-memory.md) with references, generation prompts, manual briefs and review history. Link a selected version through the optional `art_record` field for source and parent checks in `./game-dev review`.
+- Upgrade with `setup-game update --dry-run`, then `setup-game update` and `setup-game agents doctor`. All profiles share five project skills. Existing games keep their own design files and can continue using catalogs without family records.
+- Exercise 19 default [Codex cases](docs/evals.md) and two gameplay pilots. See the [release checks](evidence/0.5.0.md) for results and limitations.
+
 ## 0.4.0
 
 - Start in [universal mode](docs/agents/generic.md) or combine project instruction profiles with repeated `--agent` flags. All profiles share the same three project skills.

@@ -1,6 +1,6 @@
 # Continuity from first idea to playable Godot game
 
-Planning record · 13 December 2026 · Current toolkit 0.4.0. Read this first when continuing the design. The [workspace review](workspace-review.md) records the source projects, revisions and reasons for each recommendation. This record preserves the original proposals. The first milestone is implemented in the development checkout. See the [development workflow](../creator-workflow.md) for current behavior and [evaluation protocol](../evals.md) for the actual cases. Existing games receive the new guidance through setup-game update.
+Planning record · 13 December 2026 · Planning baseline 0.4.0. Read this first when continuing the design. The [workspace review](workspace-review.md) records the source projects, revisions and reasons for each recommendation. This record preserves the original proposals. The first milestone is included in 0.5.0. See the [development workflow](../creator-workflow.md) for current behavior and [evaluation protocol](../evals.md) for the actual cases. Existing games receive the new guidance through setup-game update.
 
 ## Direction established with the maintainer
 
@@ -12,7 +12,7 @@ Planning record · 13 December 2026 · Current toolkit 0.4.0. Read this first wh
 - Incorporate useful 2D guidance directly into the toolkit. Keep the source games independent.
 - Preserve the goal of an end-to-end creation evaluation. A creator should eventually go from an idea through a playable prototype, iteration, testing, export and distribution guidance. Human judgments remain explicit.
 
-## First milestone proposed for 0.5.0
+## First milestone in 0.5.0
 
 A creator describes an idea in ordinary language, plays one small interaction, makes a decision and leaves. A fresh agent with only the repository can explain what was decided, show what actually works and make one requested change without reviving discarded ideas or silently changing approved art.
 
