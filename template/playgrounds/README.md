@@ -35,6 +35,8 @@ Register an entry in `components` or `screens` with its unique `id`, `name`, `ca
 {"id": "critical", "properties": {"value": 12}}
 ```
 
+By default the fixture picker fits the longest item. Set the optional `picker_min_width` on a component or screen to reserve a minimum width in UI pixels and size the picker to the selected label. Adding a longer label elsewhere in the menu then leaves existing captures unchanged. The demo reserves the original measured widths of 92 for health and 110 for action and HUD. Longer selected labels can still expand.
+
 The gallery exposes numeric, text and Boolean fixture properties for live editing. Reset reconstructs the story. Set the preview window, scale and locale to inspect layout and available translations. Without a project translation catalog, switching locale uses the fallback text. For composed screens, the same properties can carry state such as integrity and mission text. Add fixtures for supported small screens, long localized text, invalid input and other relevant boundaries. Check keyboard or controller focus and real touch on supported targets. `health:critical` directly selects one component story. Every registered fixture is also instantiated during the native health suite, which checks its production scene and property values.
 
 ## New labs and replayable scenarios

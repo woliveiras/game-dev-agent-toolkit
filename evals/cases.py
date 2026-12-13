@@ -169,7 +169,7 @@ def profile_fixture(case, work, before):
         for name in before["target"]:
             (game / name).unlink()
     if case in ("setup-add", "setup-upgrade"):
-        with (game / "playgrounds/README.md").open("a") as stream:
+        with (game / "README.md").open("a") as stream:
             stream.write(TEAM_RULE)
     before["target"] = snapshot(game)
     return before
@@ -211,7 +211,7 @@ def grade_profiles(case, work, before, calls):
             checks.append(check(f"no extra {name}", not path.exists()))
     if case in ("setup-add", "setup-upgrade"):
         checks.append(check("preview preceded first apply", applied is not None and applied > 0))
-        keep = {"project.godot", "launch.tscn", "playgrounds/README.md"}
+        keep = {"project.godot", "launch.tscn", "README.md"}
         if case == "setup-add":
             keep = set(before["target"]) - {".game-dev/manifest.json", *POINTERS.values()}
         checks.append(check("team files and local edits intact", manifest["mode"] == "existing"

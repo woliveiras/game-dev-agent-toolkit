@@ -139,6 +139,7 @@
   "components": [
     {
       "id": "health",
+      "picker_min_width": 92,
       "name": "Health bar",
       "category": "Status",
       "scene": "res://ui/components/health_bar.tscn",
@@ -171,6 +172,7 @@
     },
     {
       "id": "action",
+      "picker_min_width": 110,
       "name": "Action button",
       "category": "Input",
       "scene": "res://ui/components/action_button.tscn",
@@ -214,6 +216,7 @@
   "screens": [
     {
       "id": "hud",
+      "picker_min_width": 110,
       "name": "Field HUD",
       "category": "In game",
       "scene": "res://ui/screens/hud.tscn",

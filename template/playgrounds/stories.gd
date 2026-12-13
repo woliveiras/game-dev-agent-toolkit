@@ -90,6 +90,9 @@ func _filter() -> void:
 		status.text = "No matching entries"
 
 func _entry(index: int) -> void:
+	# Keep legacy layouts unless the entry reserves its own picker width.
+	story_picker.fit_to_longest_item = not filtered[index].has("picker_min_width")
+	story_picker.custom_minimum_size.x = filtered[index].get("picker_min_width", 0)
 	story_picker.clear()
 	for story in filtered[index].stories:
 		story_picker.add_item(story.id)

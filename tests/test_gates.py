@@ -195,6 +195,19 @@ class QualityGatesTests(unittest.TestCase):
         self.assertIn("Development content shipped", " ".join(report["gates"][6]["items"]))
 
     @unittest.skipUnless(os.environ.get("GAME_DEV_TEST_GRAPHICS") == "1", "Requires a graphical display")
+    def test_longer_story_does_not_move_existing_gallery_controls(self):
+        self.require_engine()
+        def render():
+            self.gate("screenshots", "--case", "components-health-full")
+            return json.loads((self.game / ".game-dev/visual/latest/components-health-full.json").read_text())["sha256"]
+
+        original = render()
+        health = next(c for c in self.catalog["components"] if c["id"] == "health")
+        health["stories"].append({"id": "quarter-charge", "properties": {"value": 25}})
+        self.save_catalog()
+        self.assertEqual(render(), original)
+
+    @unittest.skipUnless(os.environ.get("GAME_DEV_TEST_GRAPHICS") == "1", "Requires a graphical display")
     def test_pixels_approval_reproduction_and_deliberate_regression(self):
         self.require_engine()
         key = "regression-test-courier"
