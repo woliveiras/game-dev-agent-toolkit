@@ -1,0 +1,23 @@
+# A small record that survives a change of agent
+
+Keep the existing language and structure. Use the following headings only where useful. A small project can fit on one screen.
+
+- **Now** — playable milestone, current implementation, exclusions, unresolved question and the next action a returning creator can take.
+- **Player experience** — what the player does, what changes, why they repeat it and what should survive iteration.
+- **Decisions** — stable ID, choice, status, owner or delegated scope, reason and evidence. Keep rejected alternatives briefly when they could be mistaken for the plan. Link a replacement in both directions.
+- **Checks** — scenario, revision or affected file digest, command, target, result and remaining human review. Keep failure and recovery conditions distinct. Mark evidence stale after relevant changes.
+- **References** — local links to detailed specs, glossary, art family records and playtest notes as they become necessary.
+
+A confirmed decision may be unbuilt. A working experiment may still be rejected. Use a separate status for each axis. A provisional value needs an observation that could change it.
+
+## Example
+
+**Now.** One room. The lever opens the door in the prototype. Next verify that restarting closes it. No inventory this milestone.
+
+**D-01 · Confirmed by the creator.** Keep the door open until restart so the player can explore without time pressure. Supersedes the timed prototype.
+
+**D-02 · Trial.** A soft click accompanies opening. Watch the first attempt without explaining the sound. Check that the open doorway is also visible with audio off.
+
+**Checks.** Door logic passed locally before the restart change. Rerun the affected check. A player has yet to confirm that the click is noticeable.
+
+When records grow, retain one short entry point and link the authoritative details. Keep memory under project version control according to team policy. Keep it outside the toolkit manifest, user-level agent storage and production exports.

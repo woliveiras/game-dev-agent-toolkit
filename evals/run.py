@@ -17,9 +17,16 @@ import tempfile
 import time
 
 import beacon
+import continuity
 import pause_keyboard
 from native_eval import require_sandbox
 from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
+
+
+CREATOR = {
+    "resume": (continuity.RESUME, "game-docs"),
+    "session-review": (continuity.REVIEW, "game-docs"),
+}
 
 
 def invoke(command, work, evidence, prompt, timeout):
@@ -108,7 +115,10 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    if variant:
+    if case in CREATOR:
+        prompt, skill = CREATOR[case]
+        make_game = continuity.prepare
+    elif variant:
         prompt = beacon.PROMPTS[case]
         make_game = partial(beacon.prepare, candidate=variant == "candidate")
         evaluate = partial(beacon.grade, case, cli=cli)
@@ -150,6 +160,33 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             if args.model:
                 command.extend(["--model", args.model])
             command.append("-")
+            if case in CREATOR:
+                reads = result["reads"] = {}
+
+                def turn(label, request, required):
+                    folder = evidence / label
+                    folder.mkdir()
+                    (folder / "prompt.txt").write_text(request)
+                    code = invoke(command, work, folder, request, args.timeout)
+                    events = folder / "events.jsonl"
+                    completed, source = observed_turn(events, required, work)
+                    if code or not completed:
+                        raise RuntimeError(f"Codex could not complete {label}. See its event stream.")
+                    reads[label] = source
+                    return events
+
+                original = (work / "DESIGN.md").read_text()
+                events = turn("start", prompt, skill)
+                try:
+                    if case == "resume":
+                        checks = continuity.grade_resume(work, before, events)
+                    else:
+                        checks = continuity.review_sequence(work, before, original, turn)
+                except (ValueError, KeyError, TypeError, OSError, AttributeError) as error:
+                    checks = [{"assertion": "valid handoff", "pass": False, "detail": str(error)}]
+                result["assertions"] = checks
+                result["status"] = verdict(checks, all(reads.values()))
+                return result
             code = invoke(command, work, evidence, prompt, args.timeout)
             result["codex_exit_code"] = code
             record_artifacts(work, evidence)
@@ -183,7 +220,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     result["detail"] = "Task assertions passed. The CLI trace did not verify loading the project skill."
     except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
         result["detail"] = str(error)
-    result["duration_seconds"] = round(time.monotonic() - started, 2)
+    finally:
+        result["duration_seconds"] = round(time.monotonic() - started, 2)
     return result
 
 
@@ -192,7 +230,7 @@ def main():
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument("--pilot", choices=["beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
-    selection.add_argument("--case", choices=tuple(PROMPTS), action="append", help="run a named task (repeatable)")
+    selection.add_argument("--case", choices=(*PROMPTS, *CREATOR), action="append", help="run a named task (repeatable)")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
     parser.add_argument("--codex", default=os.environ.get("CODEX_BIN", "codex"))
     parser.add_argument("--local-provider", help="use a configured local provider supported by codex exec --oss")
@@ -202,6 +240,8 @@ def main():
     if args.list:
         for case, prompt in PROMPTS.items():
             print(f"{case}\n  {prompt}")
+        for name, (request, _) in CREATOR.items():
+            print(f"{name}\n  {request}")
         print("--pilot beacon: paired beacon and adjacent HUD tasks")
         print("--pilot pause-keyboard: resume play and record a signal with the keyboard")
         return 0
@@ -243,7 +283,7 @@ def main():
             except (OSError, subprocess.SubprocessError):
                 report["godot_observed"] = "unavailable"
     else:
-        tasks = [(case, None) for case in dict.fromkeys(args.case or PROMPTS)]
+        tasks = [(case, None) for case in dict.fromkeys(args.case or [*PROMPTS, *CREATOR])]
     for case, variant in tasks:
         print(f"Running {case} {variant or ''}".rstrip(), flush=True)
         result = run_case(case, args, cli, caps, out, discovery_error, variant)

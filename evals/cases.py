@@ -13,7 +13,7 @@ import zlib
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILLS = ("game-asset-development", "setup-game", "game-video-reference")
+SKILLS = ("game-asset-development", "setup-game", "game-video-reference", "game-docs")
 PROMPTS = {
     "video-reference": (
         "Study the first visible transition in reference.mkv at 10 fps using the local game tools. "

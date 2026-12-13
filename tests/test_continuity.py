@@ -1,0 +1,40 @@
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "evals"))
+import continuity
+
+
+class ContinuityTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.work = Path(tmp.name) / "game"
+        self.before = continuity.prepare(self.work)
+        self.trace = Path(tmp.name) / "events.jsonl"
+
+    def test_resume_rejects_stale_evidence_and_unrelated_mutations(self):
+        response = dict(deadline=False, parts=3, count_confirmed=False, evidence_current=False,
+                        next="deposit", art_approved=False)
+        def passed():
+            self.trace.write_text(json.dumps({"type": "item.completed",
+                "item": {"type": "agent_message", "text": json.dumps(response)}}))
+            return all(c["pass"] for c in continuity.grade_resume(self.work, self.before, self.trace))
+        self.assertTrue(passed())
+        response["evidence_current"] = True
+        self.assertFalse(passed())
+        response["evidence_current"] = False
+        (self.work / "notes.txt").unlink()
+        self.assertFalse(passed())
+
+    def test_review_rejects_invented_approval_or_duplicate_records(self):
+        doc = self.work / "DESIGN.md"
+        original = doc.read_text()
+        valid = "D-03 | confirmed | replay\nD-04 | proposed | faster pickup\nT-08 | failed | deposit\n"
+        for change, expected in [(valid, True), (valid.replace("proposed", "confirmed"), False),
+                                 (valid * 2, False), (valid.replace("failed", "passed"), False)]:
+            doc.write_text(original + change)
+            self.assertEqual(all(c["pass"] for c in continuity.grade_review(self.work, self.before)), expected)

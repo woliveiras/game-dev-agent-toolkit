@@ -12,7 +12,7 @@ import tempfile
 
 
 MANIFEST = ".game-dev/manifest.json"
-SKILLS = ("game-asset-development", "setup-game", "game-video-reference")
+SKILLS = ("game-asset-development", "setup-game", "game-video-reference", "game-docs")
 AGENTS = {
     "codex": "AGENTS.md",
     "claude": "CLAUDE.md",

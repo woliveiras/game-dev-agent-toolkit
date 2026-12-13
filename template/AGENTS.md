@@ -4,6 +4,10 @@ Use [setup-game](.agents/skills/setup-game/SKILL.md) for initializing or updatin
 
 Check capabilities for the task. Use local commands for deterministic measurements. For footage, inspect sampled frames when direct playback is unavailable. If you cannot inspect images or audio, report the measurements separately and leave visual or listening review pending. If you cannot run a required command, report it as blocked with the missing capability. Never infer sensory access or approval from an installed tool.
 
+## Continuing work
+
+Read [game-docs](.agents/skills/game-docs/SKILL.md) when returning to the game, recording a decision, reconciling changes or preparing a handoff. Follow the existing design entry point or look for `docs/game-design.md`. Record material decisions as they happen and review the session at a meaningful task boundary. Leave read-only requests and previews unchanged. Respect local work and distinguish confirmed intent from experiments and verified behavior.
+
 ## Production and playgrounds
 
 - Use native Godot resources and GDScript. Follow nearby naming, scene ownership and signal conventions. Keep game rules independent of the gallery UI and fixture data.

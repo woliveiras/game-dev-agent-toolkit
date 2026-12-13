@@ -35,7 +35,7 @@ class AgentProfilesTest(unittest.TestCase):
         before = self.snapshot()
         self.cli("update")
         self.assertEqual(before, self.snapshot())
-        self.assertEqual(len(list(self.game.rglob("SKILL.md"))), 3)
+        self.assertEqual(len(list(self.game.rglob("SKILL.md"))), 4)
         manifest = json.loads((self.game / ".game-dev/manifest.json").read_text())
         self.assertEqual(manifest["agents"], ["claude", "codex"])
 
@@ -78,3 +78,22 @@ class AgentProfilesTest(unittest.TestCase):
         self.cli("agents", "add", "unknown", code=2)
         self.cli("agents", "add", "codex", code=1)
         self.assertFalse(self.game.exists())
+
+    def test_creative_memory_survives_adoption_and_update(self):
+        self.game.mkdir()
+        (self.game / "project.godot").write_text("config_version=5\n")
+        notes = self.game / "docs/game-design.md"
+        notes.parent.mkdir()
+        notes.write_text("Owner: No countdown.\n")
+        rules = self.game / "AGENTS.md"
+        rules.write_text("Use docs/game-design.md.\n")
+        self.cli("init", "--existing")
+        self.assertIn(".agents/skills/game-docs/SKILL.md", rules.read_text())
+        self.assertTrue(rules.read_text().startswith("Use docs/game-design.md."))
+        notes.write_text("Owner: Still untimed.\n")
+        self.cli("update")
+        self.assertEqual(notes.read_text(), "Owner: Still untimed.\n")
+        manifest = json.loads((self.game / ".game-dev/manifest.json").read_text())
+        self.assertNotIn("docs/game-design.md", manifest["files"])
+        self.assertIn("game-docs", manifest["skill_versions"])
+        self.cli("agents", "doctor")

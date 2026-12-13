@@ -21,7 +21,7 @@ class ProjectSetupTest(unittest.TestCase):
         self.write("template/README.md", "Game guide\n")
         self.write("template/playgrounds/hub.tscn", "sample")
         self.write("template/tools/gates.py", "print('gates')\n")
-        for skill in ("setup-game", "game-asset-development", "game-video-reference"):
+        for skill in ("setup-game", "game-asset-development", "game-video-reference", "game-docs"):
             self.write(f"skills/{skill}/SKILL.md", skill)
         self.write("bin/setup-game", "#!/bin/sh\n")
 
@@ -38,7 +38,7 @@ class ProjectSetupTest(unittest.TestCase):
         self.assertFalse(self.project.exists())
         self.setup(name='An "Example"')
         self.assertIn(r'An \"Example\"', (self.project / "project.godot").read_text())
-        for name in ("setup-game", "game-asset-development", "game-video-reference"):
+        for name in ("setup-game", "game-asset-development", "game-video-reference", "game-docs"):
             self.assertTrue((self.project / ".agents/skills" / name / "SKILL.md").is_file())
         before = {p: p.stat().st_mtime_ns for p in self.project.rglob("*") if p.is_file()}
         self.setup()
