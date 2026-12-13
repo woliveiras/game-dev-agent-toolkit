@@ -26,7 +26,7 @@ path to project.godot and the command to open the Developer Hub.
 
 ## Install from this checkout
 
-On macOS or Linux, use a Python 3 interpreter and a Godot 4 editor with GDScript. The installer uses only the Python standard library. Codex is needed for agent-assisted work and model-backed skill evaluations. GUI capture needs a functioning graphics session. A release export needs the export templates for the editor and target you use.
+On macOS or Linux, use a Python 3 interpreter and a Godot 4 editor with GDScript. The installer uses only the Python standard library. The live skill evaluations use Codex. Other agents can read the project instructions directly. GUI capture needs a functioning graphics session. A release export needs the export templates for the editor and target you use.
 
 ```sh
 bin/setup-game install --dry-run
@@ -64,7 +64,7 @@ To take a newer toolkit revision, update this checkout, then run `setup-game upd
 
 ## Work from a gameplay video
 
-The `game-video-reference` skill can analyze an excerpt, implement an original behavior from selected observations, or compare timing with a running Godot scene. Ask Codex in your game directory:
+The `game-video-reference` skill can analyze an excerpt, implement an original behavior from selected observations, or compare timing with a running Godot scene. In the game directory, ask your agent to read `.agents/skills/game-video-reference/SKILL.md` if it does not discover skills automatically. For example:
 
 > Study seconds 12–14 of ../reference.mp4. Measure the pause before the camera follows the character. Separate visible events from guesses about the controller. Leave gameplay unchanged.
 

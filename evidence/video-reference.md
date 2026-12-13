@@ -25,3 +25,7 @@ All eight gates passed in the temporary demo with recordings present. The export
 - The unprompted skill selection case `python3 evals/run.py --case video-reference` passed. The trace showed a project-local skill read. The agent identified the 400 ms change, reported no audio, left input latency unknown and preserved the original files.
 
 The synthetic clips exercise measurement and reporting. Natural footage, arbitrary subjects, subjective motion quality and physical device latency require separate review.
+
+## Developer guidance
+
+After the guidance revision, the local Codex 0.171.0 video-reference evaluation passed again with a verified project skill read. A separate agent started from AGENTS.md in a fresh minimal game and answered a beginner asking in Portuguese how to record sliding after releasing a direction. It suggested a fixed ground reference, a visible release and a short recovery period. It distinguished visible response time from internal input timing and left the game unchanged. This exercised the Markdown entry point with the same model family. Other agent products were not tested.

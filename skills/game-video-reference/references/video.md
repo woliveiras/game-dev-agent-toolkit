@@ -2,6 +2,39 @@
 
 Run commands from the generated game root. Keep original media outside the project. Use local footage you have permission to study. Install FFmpeg and FFprobe on PATH or set FFMPEG_BIN and FFPROBE_BIN to their executables. These optional tools run during development only.
 
+## Start with a gameplay question
+
+Describe the action, the moment that feels wrong and the outcome you want. You can start without knowing a case ID, frame rate or Godot node name.
+
+> “When I turn around, my character seems to slide. Can you tell whether the sprite turns after the character changes direction? Explain what to check before changing anything.”
+
+Share an accessible local clip or an attachment your agent can inspect. For a comparison, include the same action in your game or point to a playable scenario. A useful recording includes a short lead-in, one uninterrupted action and the recovery at normal speed. Keep framing and zoom comparable. Include sound for audio questions. For input timing, record a synchronized input indicator or provide timestamped input and game events. A picture of movement alone cannot locate a button press.
+
+### Give any file-reading agent the instructions
+
+Agents that discover project skills can use the prompts below directly. Otherwise paste this in the game workspace and append your question:
+
+> Read AGENTS.md, then .agents/skills/game-video-reference/SKILL.md and its references/video.md guide. Follow those instructions for my Godot project. Explain your findings in my language. Use the local tools you can access and state what remains unverified.
+
+If the agent cannot read the workspace, share the two Markdown files and relevant project constraints. Give it only the evidence needed for your question. An agent without image access can interpret supplied measurements but cannot independently verify poses.
+
+### Choose the next step
+
+| Situation | What to do |
+| --- | --- |
+| You only have a reference | Inspect and sample it. Describe the sequence of visible events before suggesting a change. |
+| You have two clips | Analyze each separately at the same fps over matching intervals. Compare the two output directories. No running editor is needed. |
+| You have a game but no recording | Inspect `visual.cases` in `tools/validation.json`. A minimal game starts empty. Use a relevant moving case or record the action manually. The demo courier is unrelated to your own actor. |
+| The agent has no shell | Run the sampling example below locally. Share `source.json`, the contact sheet and adjacent frames for the event. For comparison, include `comparison.json` and corresponding frames from both runs. |
+| Media tools are unavailable | Check the executable paths below or supply timestamped frames. Godot can still capture PNGs with a display. For a missing display, use a previously rendered recording. |
+| The local launcher lacks video commands | Check `./game-dev --help` and `./game-dev video --help`. Review the managed update instructions below. Keep analysis separate from installing or upgrading a project. |
+
+### Example of feedback to a developer
+
+For a hypothetical 30 fps recording, movement reverses at frame 0010 and the sprite first faces the new direction at frame 0013. A useful reply would be:
+
+> “The character moves backward for about 100 ms before the sprite turns. That is three sample intervals at 30 fps. It could explain the sliding impression. The clip does not show when the player pressed the button. Check when the animation changes facing relative to the velocity reversal. Replay the same turn after the adjustment and check that the movement path stays unchanged.”
+
 ## Get started
 
 For an existing managed game, run `setup-game update --dry-run` and review the plan before `setup-game update`. For a disposable demo use `setup-game init --demo --path video-demo` from an empty parent directory, then `cd video-demo`. Check `ffmpeg -version`, `ffprobe -version` and `./game-dev doctor`. The game and standard gates work without media tools.
@@ -22,9 +55,9 @@ The demo region surrounds the courier. Without it, the Play button changes befor
 
 Look for twelve frames per run, a visible pose change and eleven transition values per curve. Resampling and layout can affect the measurements. Inspect frames and choose a reproducible region before setting thresholds.
 
-## Ask Codex
+## Ask your agent
 
-Open Codex at the game root. Use one of these requests with your file and case ID. Name `$game-video-reference` to select the workflow explicitly.
+Use one of these requests with your own file and event. In Codex, name `$game-video-reference` to select the skill explicitly. The example case ID only works if registered in your game.
 
 - **Analyze** — “Study seconds 12–14 of ../jump.mp4. Report anticipation, takeoff, apex and landing with frame evidence. Leave the game unchanged.”
 - **Implement** — “Use the measured anticipation interval to tune our original jump animation. Preserve collision timing. Add a test and show the result in our Animation Lab.”
