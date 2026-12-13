@@ -123,7 +123,7 @@ func track(key: int, selection: String, before: Array) -> void:
         map.count = before[0]
         receipt = "+%d min   •   " % (owner_state.minutes - departure)
         receipt += "Bateria esgotada" if owner_state.charge < initial_charge else "Sem gasto de bateria"
-        if owner_state.delivered == 2:
+        if owner_state.delivered == 2 and not map.expanded:
             if last_result >= 0:
                 var difference: int = owner_state.minutes - last_result
                 var change := "Empate"

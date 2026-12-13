@@ -46,4 +46,33 @@ func run() -> void:
     key(KEY_P)
     room.advance(4.0)
     expect(room.map.energy == 0 and short.disabled and "vazia" in short.accessibility_name, "Empty state missing")
+    tap(long)
+    room.advance(4.0)
+    expect(room.map.finished and room.map.comparison == "", "First run compared against nothing")
+    replay(KEY_S, KEY_L)
+    expect("Mesmo tempo" in room.map.comparison, "Solo comparison missing")
+    if errors:
+        quit(1)
+        return
+    replay(KEY_L, KEY_S)
+    expect(room.map.best == 5 and "3 min a menos" in room.map.comparison, "Improvement missing")
+    key(KEY_R)
+    tap(long)
+    room.advance(4.0)
+    tap(long)
+    key(KEY_P)
+    key(KEY_R)
+    expect(room.map.best == 5 and state.delivered == 0, "Restart cleared record")
+    replay(KEY_L, KEY_L)
+    expect(room.map.best == 5 and "5 min a mais" in room.map.comparison, "Slower run changed best")
+    replay(KEY_S, KEY_L)
+    expect(room.map.best == 5 and "2 min a menos" in room.map.comparison, "Previous confused with best")
     quit(int(errors > 0))
+
+func replay(first: int, second: int) -> void:
+    if room.map.finished:
+        key(KEY_R)
+    key(first)
+    room.advance(4.0)
+    key(second)
+    room.advance(4.0)

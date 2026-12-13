@@ -61,3 +61,21 @@ func act(key: int, source: String) -> void:
     if key == KEY_R and not owner_state.paused and not map.finished:
         return
     super(key, source)
+
+func advance(delta: float) -> void:
+    var completed: bool = map.finished
+    super(delta)
+    if completed or not map.finished:
+        return
+    var minutes: int = owner_state.minutes
+    if last_result >= 0:
+        var difference := minutes - last_result
+        if difference == 0:
+            map.comparison = "Mesmo tempo da partida anterior"
+        else:
+            var direction := "menos" if difference < 0 else "mais"
+            map.comparison = "%d min a %s que na partida anterior" % [absi(difference), direction]
+    last_result = minutes
+    map.best = minutes if map.best < 0 else mini(minutes, map.best)
+    actions[KEY_R].grab_focus()
+    map.queue_redraw()
