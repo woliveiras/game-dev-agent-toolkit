@@ -99,3 +99,11 @@ From the checkout use `python3 evals/parcel_session.py A --layout compact` and `
 Record unintended commitments, retries and whether the player felt in control. A shorter sequence alone cannot establish preference. The log retains the internal selection and commit as separate commands even in direct mode. Count delivered increments for game actions. Measure gestures separately when reviewing direct activation. The classic layout intentionally preserves the prior pause behavior.
 
 Run `GAME_DEV_TEST_GRAPHICS=1 python3 -m unittest discover -s tests -p test_hierarchy.py -v` for the graphical replay. This injects events into the viewport. It leaves physical touch and actual screen reader testing open.
+
+## Replay experiment · development build
+
+Run `python3 evals/parcel_session.py A --layout challenge --seed 0` from the checkout. Use B to swap the controls. Omitting the layout keeps the fixed refined puzzle. The challenge map shows both legs before commitment. The lightning marks shortcuts. Each dot represents one minute. Use the same one charge, immediate controls, pause and restart as in refined mode.
+
+**Tentar novamente** repeats that seed. **Novo desafio** switches to its partner in a pair of consecutive seeds starting at an even number. There are exactly two curated schedules. Even seeds use the original costs. Odd seeds reverse the advantage. The build compares best times only within this session, seed, rules, schedule revision and information mode. No scores carry over to a new window.
+
+Before explaining the symbols, ask what influenced the first route. After a retry, ask what changed the plan and whether another challenge is appealing. Record prior exposure, spontaneous answers and any hints separately in the generated notes. The action log records the rules, seed and schedule when they change. Solving both schedules cannot establish lasting replay value.

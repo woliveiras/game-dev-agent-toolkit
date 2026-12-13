@@ -5,6 +5,7 @@ var charge := 1
 var minutes := 0
 var selected := ""
 var paused := false
+var schedule := []
 var free_pass := false
 
 func command(key: int) -> void:
@@ -24,7 +25,10 @@ func command(key: int) -> void:
         var short := selected == "short"
         if short and not free_pass:
             charge -= 1
-        minutes += (2 if delivered == 0 else 1) if short else (4 if delivered == 0 else 6)
+        if schedule:
+            minutes += schedule[delivered][int(short)]
+        else:
+            minutes += (2 if delivered == 0 else 1) if short else (4 if delivered == 0 else 6)
         delivered += 1
         selected = ""
 

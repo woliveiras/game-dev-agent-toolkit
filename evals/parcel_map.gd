@@ -14,6 +14,7 @@ const PATHS := {
         Vector2(419, 251), Vector2(481, 251), Vector2(523, 293), Vector2(635, 293), Vector2(710, 218), END]
 }
 
+var schedule := []
 var expanded := false
 
 func on_map(point: Vector2) -> Vector2:
@@ -22,6 +23,8 @@ func on_map(point: Vector2) -> Vector2:
     return point
 
 func route_points(id: String) -> PackedVector2Array:
+    if schedule:
+        return leg_points(mini(count, 1), id == "short")
     var points := PackedVector2Array(PATHS[id])
     if expanded:
         for i in points.size():
@@ -119,12 +122,18 @@ func _draw() -> void:
     for x in range(48,860,24):
         for y in range(120,490 if expanded else 340,24):
             draw_circle(Vector2(x,y),1,Color("345462"))
-    for x in [68, 96, 130, 295, 319, 590, 764, 806, 829]:
+    var trees := [68, 96, 130, 295, 319, 590, 764, 806, 829]
+    if schedule:
+        trees = [68, 96, 130, 407, 435, 470, 764, 806, 829]
+    for x in trees:
         for y in [135, 308]:
             var p := on_map(Vector2(x, y + x % 17 - 8))
             draw_line(p,p+Vector2.DOWN*8,INK,4)
             poly([p+Vector2(-9,2),p+Vector2(0,-16),p+Vector2(9,2)],Color("39786e"))
             poly([p+Vector2(-6,-6),p+Vector2(0,-21),p+Vector2(6,-6)],Color("529783"))
+    if schedule:
+        draw_challenge()
+        return
     var active := chosen if chosen != "" else route
     for name in ["long","short"]:
         var color := GOLD if name == "short" else MINT
@@ -151,3 +160,36 @@ func _draw() -> void:
         label_at(232,228,"%d min" % int(clock),46)
         var result_color := MINT if "menos" in comparison else GOLD
         label_at(233,279,comparison if comparison != "" else "Jogue de novo para comparar seu tempo.",19,result_color)
+
+func leg_points(leg: int, short: bool) -> PackedVector2Array:
+    var x := 92 + leg * 358
+    var cost: int = schedule[leg][int(short)]
+    var y := 296 + (-1 if short else 1) * (22 + cost * 19)
+    return PackedVector2Array([Vector2(x,296), Vector2(x+64,y), Vector2(x+294,y), Vector2(x+358,296)])
+
+func draw_challenge() -> void:
+    for leg in 2:
+        var x := 92 + leg * 358
+        var tint := PAPER if count == leg else MUTED
+        label_at(x+128, 138, "Entrega %d" % (leg+1), 18, tint)
+        for short in [false, true]:
+            var path := leg_points(leg, short)
+            var color := GOLD if short else MINT
+            if count > leg:
+                color = color.lerp(INK, 0.6)
+            draw_polyline(path, INK, 16, true)
+            draw_polyline(path, color, 8 if count == leg else 5, true)
+            var cost: int = schedule[leg][int(short)]
+            for i in cost:
+                var spot := path[1].lerp(path[2], (i + 1.0)/(cost + 1))
+                draw_circle(spot, 8, INK)
+                draw_circle(spot, 5, color)
+            if short:
+                bolt(Vector2(x+179,path[1].y-26), GOLD)
+        draw_circle(Vector2(x,296), 26, INK)
+        draw_circle(Vector2(x,296), 24, tint, false, 3, true)
+    draw_circle(Vector2(808,296), 26, INK)
+    draw_line(Vector2(803,310),Vector2(803,282),PAPER,3)
+    poly([Vector2(803,282), Vector2(824,288), Vector2(803,295)],MINT)
+    if count < 2:
+        parcel(parcel_position() if route != "" and progress < 1 else Vector2(92+count*358,296))
