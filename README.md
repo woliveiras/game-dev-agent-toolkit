@@ -6,7 +6,7 @@ An open-source toolkit for AI-assisted game development with Godot. Give coding 
 
 The [development harness](docs/vision.md) brings project memory, experiments and validation together from the first design decision through maintenance. See [current coverage and limits](docs/coverage.md), the [roadmap](docs/planning/roadmap.md) and the [evaluation matrix](docs/eval-matrix.md).
 
-For a complete short run, try [Dispatch](docs/dispatch.md). To observe player choices without the deadline, use the [Parcel Room playtest](docs/parcel-room.md#run-the-observation-sessions). Both examples run from this checkout and stay outside installed games.
+For a complete short run, try [Dispatch](docs/dispatch.md). To observe player choices without the deadline, use the [Parcel Room playtest](docs/parcel-room.md#run-the-observation-sessions). Compare two movement profiles, then try the same interaction with sound on and off in the [Field Survey playtest](docs/response.md#run-a-movement-and-audio-playtest). These experiments run from the checkout and stay outside installed games.
 
 ## Work on a Godot game
 

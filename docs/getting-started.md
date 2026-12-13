@@ -53,6 +53,8 @@ cd survey
 ./game-dev playground animations
 ```
 
+Run the demo in Godot. Use the arrows or WASD to move near the beacon and Enter to scan. For an interactive comparison of motion and sound, run the [Field Survey session](response.md#run-a-movement-and-audio-playtest) from the toolkit checkout.
+
 After closing the lab, try this request in the demo.
 
 > Read AGENTS.md and .agents/skills/game-asset-development/SKILL.md. Add a gallery state named quarter-charge for the existing health bar at 25 out of 100. Reuse the production component. Preserve existing states and approved baselines. Run the relevant checks and point me to the evidence.

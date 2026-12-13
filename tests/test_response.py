@@ -32,6 +32,21 @@ class ResponseTests(unittest.TestCase):
             trial.run(game, "--headless", "--import")
             trial.run(game, "--headless", "--script", Path(__file__).with_name("probe_wasd.gd").resolve())
 
+    def test_interactive_field_profiles(self):
+        import tempfile
+        import shutil
+        import response_trial as trial
+        import field_session
+        if not trial.godot_binary():
+            self.skipTest("needs Godot")
+        with tempfile.TemporaryDirectory() as tmp:
+            game = Path(tmp) / "survey"
+            field_session.prepare(game)
+            shutil.copyfile(Path(__file__).with_name("probe_field.gd"), game / "probe.gd")
+            flags = [] if os.getenv("GAME_DEV_TEST_GRAPHICS") else ["--headless"]
+            output = trial.run(game, *flags, "--script", "res://probe.gd")
+            self.assertIn("FIELD PASS", output)
+
     def test_idle_courier_remains_visible_before_and_after_movement(self):
         import tempfile
         import response_trial as trial
