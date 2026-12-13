@@ -6,6 +6,14 @@ Identify the player's goal, available choices and cost of a mistake before chang
 
 When learning through cheap retries is the challenge, try leaving exact outcomes to discovery while retaining immediate costs and a legible receipt. When a decision permanently spends a scarce resource, make the amount and consequence available before commitment. A compact planning view can expose exact costs on demand. Essential warnings cannot depend on opening a tooltip. Compare recall, predicted outcome, mistakes and recovery, not just clicks. Keep display order, input semantics and rules constant when testing density.
 
+## Review one playable screen
+
+Trace the first objective, first action, interruption and result. For each visible element ask what decision it supports. Give the playable area priority. Move infrequent actions into pause if they remain reachable. Present a short goal before the first move or through the world when that suits the game. Keep objectives available for recall when needed. Remove running commentary that duplicates the HUD, preserving unique warnings and accessible equivalents.
+
+Follow one resource from its HUD symbol to the action cost and back to the changed balance. Reuse its shape, show the signed amount beside the action and animate the actual debit where the balance lives. Leave a readable final state after motion stops. Check a free action, an empty balance, interruption and replay. Ask for a prediction before the first spend. Recognition by a returning player cannot establish first-use comprehension.
+
+For solo scores, name the comparison and its lifetime. Test first completion, equal, better, worse and an abandoned run. A faster time than the last attempt can still miss a personal best. Check whether fixed challenges invite replay separately from whether the comparison is understood.
+
 ## Commitment and interruption
 
 For reversible actions, compare a direct press against selection plus confirmation while holding content constant. Protect costly choices through explicit review or a genuine undo. Give each gesture one owner. Replay press, hold, echo, touch with emulated mouse and a second deliberate press. Freeze presentation and simulation under a modal. Restore focus, selection and time. Verify opening and closing gestures never execute the underlying action.
