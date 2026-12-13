@@ -322,7 +322,8 @@ def grade_setup(case, work, before):
     if case in PROFILE_TASKS:
         return checks + grade_profiles(case, work, before, calls)
     if case == "setup-preview":
-        operations = [c for c in calls if c["args"][:1] in (["init"], ["update"], ["install"])
+        operations = [c for c in calls if (c["args"][:1] in (["init"], ["update"], ["install"])
+                                          or c["args"][:2] == ["agents", "add"])
                       and not {"-h", "--help"}.intersection(c["args"])]
         checks.extend([
             check("real init dry run completed", any(c["code"] == 0 and c["requested_target"] and "init" in c["args"]

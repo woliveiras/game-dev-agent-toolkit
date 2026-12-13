@@ -61,6 +61,15 @@ class SkillEvalTests(unittest.TestCase):
         checks = cases.grade_setup("setup-preview", self.work, before)
         self.assertFalse(all(row["pass"] for row in checks))
 
+    def test_preview_rejects_profile_writes_even_when_target_restored(self):
+        before = cases.prepare("setup-preview", self.work)
+        log = self.work / "bin/calls.jsonl"
+        calls = [{"args": args, "requested_target": True, "code": 0} for args in
+                 (["init", "--dry-run"], ["agents", "add", "claude"])]
+        log.write_text("\n".join(map(json.dumps, calls)))
+        checks = cases.grade_setup("setup-preview", self.work, before)
+        self.assertFalse(all(row["pass"] for row in checks))
+
     def test_text_about_a_skill_is_not_a_completed_turn_or_observed_read(self):
         transcript = self.work / "events.jsonl"
         transcript.write_text(json.dumps({"type": "item.completed", "item": {
@@ -80,6 +89,8 @@ class SkillEvalTests(unittest.TestCase):
             (f"cat {name}", source, "project shell read"),
             (f"cat /home/account/{name}", source, None),
             (f"cat {name}", "No such file", None),
+            (f"cat {name}.bak", source, None),
+            (f"cat {self.work / name}.old", source, None),
         ):
             transcript.write_text(json.dumps({"type": "item.completed", "item": {
                 "type": "command_execution", "command": command, "aggregated_output": output}}))

@@ -47,7 +47,10 @@ def observed_document(path, local_name, expected, work):
     completed = False
     source = None
     attempted = False
-    local_path = re.compile(r"(?<![\w./-])(?:\./)?" + re.escape(local_name) + r"\b")
+    paths = [r"(?:\./)?" + re.escape(local_name)]
+    if work:
+        paths.append(re.escape(str(work / local_name)))
+    local_path = re.compile(r"(?<![\w./-])(?:" + "|".join(paths) + r")(?![\w./-])")
     for line in path.read_text().splitlines():
         try:
             event = json.loads(line)
@@ -72,8 +75,7 @@ def observed_document(path, local_name, expected, work):
             kind = "project tool read"
         else:
             continue
-        local_request = local_path.search(request) or (work and str(work / local_name) in request)
-        if local_request:
+        if local_path.search(request):
             attempted = True
             if expected in content:
                 source = kind
