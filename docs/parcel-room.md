@@ -21,6 +21,28 @@ Run the room again with the same mechanics and reversed presentation order. To t
 "${GODOT_BIN:-godot}" --path "$room" -- --free
 ```
 
+## Run the observation sessions
+
+Use two different people unfamiliar with the room, one per order for an initial qualitative comparison. Recruit additional pairs if the observations conflict. Before starting, obtain agreement to record game actions and anonymous notes locally. Explain that the interface and task are being evaluated. Choose participants who can read the English interface. Keep this page and the terminal out of view during play.
+
+From the toolkit checkout run one command per person. A lists the shortcut first. B lists the long route first. Only the order changes.
+
+```sh
+python3 evals/parcel_session.py A
+python3 evals/parcel_session.py B
+```
+
+1. Say “Deliver two parcels in as few minutes as you can.” Allow exploration. Note any help, interruption or previous exposure. Avoid demonstrating the keys or indicating which option to use.
+2. Before a retry, ask “What choices did you have? What did you expect to happen? Why did you choose that route?” Record the spontaneous explanation. Then ask about the battery and what they would do differently. Distinguish prompted answers.
+3. Offer one retry with R. Close the game window normally. Open the printed notes file and finish the account while the attempt is fresh.
+4. Compare the first attempts across orders. A route picked first may be more visible. Compare the participant's explanation with the actual cost and alternatives. If recognition is unclear, record that and propose one cue to retest. Never infer comprehension from the winning time alone.
+
+Each launch creates a separate ignored folder under `.game-dev/reports/parcel/`. The notes include the build fingerprint and display order. The first line of `actions.jsonl` records the first option. Later lines record only recognized game keys within the window, elapsed milliseconds, selections, simulated minutes, charge, deliveries and pause state. A delivery is a count increase. Interrupted inputs, repeated attempts and incomplete sessions remain distinguishable. No screen, voice or personal identifiers are required. Keep raw records private.
+
+### Director's decision
+
+Share only an anonymized summary. For each order include build, prior exposure, assistance, committed routes, minutes, unprompted explanation, battery expectation and retry. Record the director's decision (retain, revise or gather more evidence), rationale, next test and any uncertainty. If revising, name the precise variable. Keep DESIGN open until player observations and a reasoned retain or revise decision are recorded. Two observations cannot establish population preferences.
+
 ## Observe a player
 
 Give the goal without explaining the solution. Record the revision, display order, prior exposure, first choice, second choice, time, interruptions and retry. Ask what the player expected to happen to the battery and what they would change on a second run. Compare first attempts across presentation orders with different participants. Keep the free variant separate. Avoid treating a second attempt as an independent discovery.
