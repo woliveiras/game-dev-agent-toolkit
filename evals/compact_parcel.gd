@@ -13,7 +13,7 @@ var details: Label
 var info: Button
 
 func battery_icon(spend: bool) -> Texture2D:
-    # Filled battery with a check, or an outline with a minus.
+    # The check and minus remain distinct without color.
     var mark := '<path d="M7 12H17"/>' if spend else '<path d="M6 12L10 16L18 8"/>'
     var svg := '<svg xmlns="http://www.w3.org/2000/svg" width="36" height="28" viewBox="0 0 32 24"><g fill="none" stroke="#101c2a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="23" height="18" rx="3"/><path d="M29 9V15"/>' + mark + '</g></svg>'
     var image := Image.new()
@@ -182,6 +182,9 @@ func act(key: int, source: String) -> void:
         return
     if key in [KEY_S, KEY_L] and actions[key].disabled:
         return
+    if key in [KEY_P, KEY_R]:
+        touched = null
+        finger = -1
     var was_paused: bool = owner_state.paused
     super(key, source)
     if owner_state.paused:

@@ -80,4 +80,30 @@ func run() -> void:
     key(KEY_P)
     key(KEY_R)
     expect(state.snapshot() == [0,1,0,"",false], "Restart leaked")
+    var held := InputEventScreenTouch.new()
+    held.position = room.actions[KEY_L].get_global_rect().get_center()
+    held.pressed = true
+    root.push_input(held, true)
+    key(KEY_P)
+    key(KEY_P)
+    held.pressed = false
+    root.push_input(held, true)
+    expect(state.snapshot() == [0,1,0,"",false], "Touch crossed pause boundary")
+    key(KEY_P)
+    key(KEY_ENTER)
+    expect(state.snapshot() == [0,1,0,"",false], "Continue triggered a route")
+    var point: Vector2 = room.actions[KEY_L].get_global_rect().get_center()
+    var motion := InputEventMouseMotion.new()
+    motion.position = point
+    root.push_input(motion, true)
+    for down in [true, false]:
+        var event := InputEventMouseButton.new()
+        event.position = point
+        event.button_index = MOUSE_BUTTON_LEFT
+        event.pressed = down
+        root.push_input(event, true)
+        await process_frame
+    if not direct:
+        key(KEY_ENTER)
+    expect(state.delivered == 1 and state.minutes == 4, "Mouse delivery failed")
     quit(int(errors > 0))
