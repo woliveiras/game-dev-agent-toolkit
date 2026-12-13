@@ -84,6 +84,8 @@ The scorer and independent probe live outside the agent's disposable workspace. 
 
 Setup and UI fixtures start without gate reports. The grader checks `.game-dev/reports/latest.json` and the individual `run-*/report.json` files from the same disposable workspace. A later screenshot can replace the latest report. The grader still needs evidence for every required gate. Skipped gates do not count. A blocked gate establishes an attempt only. The gallery replay independently checks the live component.
 
+See the [0.6.0 development comparisons](../evidence/0.6.0-comparisons.md) for focused runs, costs and limitations.
+
 ## Engineering handoff pilot
 
 Run a matched pair, then repeat in reverse order. Each invocation needs a new output directory. Both use Codex, Godot and the native sandbox. Four fresh model processes run per invocation.

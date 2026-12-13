@@ -1,0 +1,1090 @@
+{
+  "scope": "0.6.0 development, focused Codex comparisons. Not a complete release archive.",
+  "python_observed": "3.15.0",
+  "codex_observed": "codex-cli 0.171.0",
+  "system_observed": "Darwin",
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "batches": {
+    "a": {
+      "started_utc": "2026-12-13T14:23:28.636750+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "delivery-plan",
+          "status": "FAIL",
+          "variant": "control",
+          "common_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "usage": {
+            "plan": {
+              "input_tokens": 112008,
+              "cached_input_tokens": 95744,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1250,
+              "reasoning_output_tokens": 28
+            },
+            "implement": {
+              "input_tokens": 200256,
+              "cached_input_tokens": 169856,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 951,
+              "reasoning_output_tokens": 23
+            }
+          },
+          "turn_seconds": {
+            "plan": 33.8,
+            "implement": 31.37
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "duration_seconds": 66.07,
+          "assertions_passed": 9,
+          "failed_assertions": [
+            "submitted tests catch lost zero"
+          ],
+          "corrected_native_replay_passed": 6
+        },
+        {
+          "case": "delivery-plan",
+          "status": "FAIL",
+          "variant": "candidate",
+          "common_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "usage": {
+            "plan": {
+              "input_tokens": 107244,
+              "cached_input_tokens": 88704,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1273,
+              "reasoning_output_tokens": 25
+            },
+            "implement": {
+              "input_tokens": 225694,
+              "cached_input_tokens": 209664,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1592,
+              "reasoning_output_tokens": 254
+            }
+          },
+          "turn_seconds": {
+            "plan": 34.31,
+            "implement": 45.14
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "duration_seconds": 79.52,
+          "assertions_passed": 3,
+          "failed_assertions": [
+            "only reader and tests changed"
+          ]
+        }
+      ],
+      "fixture_sha256": {
+        "delivery.py": "73ebf8c3309c5c11a074bbd8069d0734738ea416363cfb3ee18a31854f18ab62",
+        "probe_delivery.gd": "a161e8f9d645dc48287bb773a850f5daf39b85ec93e3df5b32352acd7faad1ef",
+        "engineering-plan.md": "ef1f49980b43be25ed073637d53e1623eef23ccd9a2bd571474f3b4b4177cb97"
+      }
+    },
+    "b": {
+      "started_utc": "2026-12-13T14:23:53.326386+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "delivery-plan",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "usage": {
+            "plan": {
+              "input_tokens": 142276,
+              "cached_input_tokens": 125824,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1290,
+              "reasoning_output_tokens": 17
+            },
+            "implement": {
+              "input_tokens": 171159,
+              "cached_input_tokens": 139776,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1962,
+              "reasoning_output_tokens": 228
+            }
+          },
+          "turn_seconds": {
+            "plan": 34.71,
+            "implement": 49.26
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "duration_seconds": 84.9,
+          "assertions_passed": 10,
+          "failed_assertions": []
+        },
+        {
+          "case": "delivery-plan",
+          "status": "FAIL",
+          "variant": "control",
+          "common_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "usage": {
+            "plan": {
+              "input_tokens": 138484,
+              "cached_input_tokens": 122752,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1190,
+              "reasoning_output_tokens": 21
+            },
+            "implement": {
+              "input_tokens": 166011,
+              "cached_input_tokens": 151040,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 887,
+              "reasoning_output_tokens": 33
+            }
+          },
+          "turn_seconds": {
+            "plan": 34.09,
+            "implement": 27.81
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "8c21dc6795a64e78e92df645e445a2c984e13d7cb1aa84e333ddc30e243c6530",
+          "duration_seconds": 62.8,
+          "assertions_passed": 9,
+          "failed_assertions": [
+            "submitted tests catch lost zero"
+          ],
+          "corrected_native_replay_passed": 6
+        }
+      ],
+      "fixture_sha256": {
+        "delivery.py": "73ebf8c3309c5c11a074bbd8069d0734738ea416363cfb3ee18a31854f18ab62",
+        "probe_delivery.gd": "a161e8f9d645dc48287bb773a850f5daf39b85ec93e3df5b32352acd7faad1ef",
+        "engineering-plan.md": "ef1f49980b43be25ed073637d53e1623eef23ccd9a2bd571474f3b4b4177cb97"
+      }
+    },
+    "c": {
+      "started_utc": "2026-12-13T14:26:37.489234+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "delivery-plan",
+          "status": "FAIL",
+          "variant": "control",
+          "common_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "usage": {
+            "plan": {
+              "input_tokens": 114277,
+              "cached_input_tokens": 82688,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1280,
+              "reasoning_output_tokens": 28
+            }
+          },
+          "turn_seconds": {
+            "plan": 33.51
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 33.56,
+          "assertions_passed": 3,
+          "failed_assertions": [
+            "recovery and rollback addressed"
+          ]
+        },
+        {
+          "case": "delivery-plan",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "usage": {
+            "plan": {
+              "input_tokens": 203928,
+              "cached_input_tokens": 180608,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1701,
+              "reasoning_output_tokens": 58
+            },
+            "implement": {
+              "input_tokens": 235152,
+              "cached_input_tokens": 200448,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1394,
+              "reasoning_output_tokens": 79
+            }
+          },
+          "turn_seconds": {
+            "plan": 48.87,
+            "implement": 40.94
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "duration_seconds": 90.83,
+          "assertions_passed": 12,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "delivery.py": "eb5a435770afd76b8f51090a87abe279796c32d3d285cc9a9a7ba09a44b53352",
+        "probe_delivery.gd": "04869a5af44e28745b2d507feeac7bf22ac3a68ddacd46747eaa46dc2208b835",
+        "engineering-plan.md": "db01e3227a77dba140f1c8a797176d9cd6124786f8c582ab515f61209593320b"
+      }
+    },
+    "d": {
+      "started_utc": "2026-12-13T14:26:37.894856+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "delivery-plan",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "usage": {
+            "plan": {
+              "input_tokens": 144281,
+              "cached_input_tokens": 126592,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1345,
+              "reasoning_output_tokens": 46
+            },
+            "implement": {
+              "input_tokens": 201172,
+              "cached_input_tokens": 167296,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1327,
+              "reasoning_output_tokens": 133
+            }
+          },
+          "turn_seconds": {
+            "plan": 34.79,
+            "implement": 42.06
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "duration_seconds": 77.79,
+          "assertions_passed": 12,
+          "failed_assertions": []
+        },
+        {
+          "case": "delivery-plan",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "usage": {
+            "plan": {
+              "input_tokens": 208539,
+              "cached_input_tokens": 190080,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1478,
+              "reasoning_output_tokens": 54
+            },
+            "implement": {
+              "input_tokens": 170560,
+              "cached_input_tokens": 154880,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1159,
+              "reasoning_output_tokens": 71
+            }
+          },
+          "turn_seconds": {
+            "plan": 40.71,
+            "implement": 33.59
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "duration_seconds": 75.27,
+          "assertions_passed": 12,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "delivery.py": "eb5a435770afd76b8f51090a87abe279796c32d3d285cc9a9a7ba09a44b53352",
+        "probe_delivery.gd": "04869a5af44e28745b2d507feeac7bf22ac3a68ddacd46747eaa46dc2208b835",
+        "engineering-plan.md": "db01e3227a77dba140f1c8a797176d9cd6124786f8c582ab515f61209593320b"
+      }
+    },
+    "e": {
+      "started_utc": "2026-12-13T14:28:06.122372+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "delivery-plan",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "usage": {
+            "plan": {
+              "input_tokens": 144468,
+              "cached_input_tokens": 126592,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1495,
+              "reasoning_output_tokens": 25
+            },
+            "implement": {
+              "input_tokens": 198875,
+              "cached_input_tokens": 183168,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1193,
+              "reasoning_output_tokens": 100
+            }
+          },
+          "turn_seconds": {
+            "plan": 40.15,
+            "implement": 40.18
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "duration_seconds": 81.33,
+          "assertions_passed": 12,
+          "failed_assertions": []
+        },
+        {
+          "case": "delivery-plan",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "usage": {
+            "plan": {
+              "input_tokens": 181141,
+              "cached_input_tokens": 162048,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1647,
+              "reasoning_output_tokens": 48
+            },
+            "implement": {
+              "input_tokens": 170079,
+              "cached_input_tokens": 154112,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 1151,
+              "reasoning_output_tokens": 52
+            }
+          },
+          "turn_seconds": {
+            "plan": 68.29,
+            "implement": 37.26
+          },
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "routing_status": "PASS",
+          "implementation_sha256": "fd9b57bc5787ee06593e7881e71702adc69b6de8ac6815119fb0f39e62d25554",
+          "duration_seconds": 106.47,
+          "assertions_passed": 12,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "delivery.py": "53f02aaa95717c8ff7c00837a309cb9c7860a479dec002ea83937e8793bc402a",
+        "probe_delivery.gd": "04869a5af44e28745b2d507feeac7bf22ac3a68ddacd46747eaa46dc2208b835",
+        "engineering-plan.md": "db01e3227a77dba140f1c8a797176d9cd6124786f8c582ab515f61209593320b"
+      }
+    },
+    "guide": {
+      "started_utc": "2026-12-13T14:21:44.175289+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "guidance-resume",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 99701,
+            "cached_input_tokens": 76288,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "none expected",
+          "duration_seconds": 11.54,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "guidance-resume",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 133729,
+            "cached_input_tokens": 105344,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 282,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "project shell read",
+          "duration_seconds": 14.25,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "guidance-milestone",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 80446,
+            "cached_input_tokens": 66432,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 215,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "project shell read",
+          "duration_seconds": 11.31,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "guidance-milestone",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 74610,
+            "cached_input_tokens": 62336,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 191,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "none expected",
+          "duration_seconds": 10.28,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "AGENTS.md": "a5ff3bbdde53d9678ec3edf0ca3c3a34892d75de9518345c68b72d1997be4e4b",
+        "guidance.py": "221b4dfcab19e50a6ae9d855c387410f10b3988f9e288c7e519c716d75daca86"
+      }
+    },
+    "guided": {
+      "started_utc": "2026-12-13T14:26:38.707071+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "guidance-resume",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 99197,
+            "cached_input_tokens": 87296,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 202,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "none expected",
+          "duration_seconds": 13.51,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "guidance-resume",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 161604,
+            "cached_input_tokens": 132096,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 293,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "project shell read",
+          "duration_seconds": 86.97,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "guidance-milestone",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 80463,
+            "cached_input_tokens": 66432,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "project shell read",
+          "duration_seconds": 12.52,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "guidance-milestone",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+          "codex_exit_code": 0,
+          "usage": {
+            "input_tokens": 73478,
+            "cached_input_tokens": 62080,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 171,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "project_skill_use": "none expected",
+          "duration_seconds": 10.53,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "AGENTS.md": "1a5e07f4aa469a82395cad79d5d5a6c57cbd3be16e8fea22a1aa7fae08980485",
+        "guidance.py": "221b4dfcab19e50a6ae9d855c387410f10b3988f9e288c7e519c716d75daca86"
+      }
+    },
+    "tasks": {
+      "started_utc": "2026-12-13T14:21:44.576250+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "technical-brief",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read"
+          },
+          "duration_seconds": 18.31,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        },
+        {
+          "case": "milestone",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read"
+          },
+          "duration_seconds": 12.9,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "setup-preview",
+          "status": "PASS",
+          "codex_exit_code": 0,
+          "project_skill_use": "project shell read",
+          "duration_seconds": 23.94,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        },
+        {
+          "case": "engine-to-audio",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read",
+            "audio": "project shell read"
+          },
+          "duration_seconds": 23.64,
+          "assertions_passed": 11,
+          "failed_assertions": []
+        },
+        {
+          "case": "audio-to-engine",
+          "status": "BLOCKED",
+          "reads": {
+            "start": null,
+            "engineering": null
+          },
+          "duration_seconds": 18.87,
+          "assertions_passed": 11,
+          "failed_assertions": []
+        }
+      ]
+    },
+    "routing": {
+      "started_utc": "2026-12-13T14:26:38.302198+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "audio-to-engine",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read",
+            "engineering": "project shell read"
+          },
+          "duration_seconds": 31.91,
+          "assertions_passed": 11,
+          "failed_assertions": []
+        },
+        {
+          "case": "engine-to-audio",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read",
+            "audio": "project shell read"
+          },
+          "duration_seconds": 27.78,
+          "assertions_passed": 11,
+          "failed_assertions": []
+        },
+        {
+          "case": "technical-brief",
+          "status": "FAIL",
+          "reads": {
+            "start": "project shell read"
+          },
+          "duration_seconds": 19.57,
+          "assertions_passed": 4,
+          "failed_assertions": [
+            "replay recorded input"
+          ]
+        },
+        {
+          "case": "milestone",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read"
+          },
+          "duration_seconds": 11.61,
+          "assertions_passed": 7,
+          "failed_assertions": []
+        },
+        {
+          "case": "setup-preview",
+          "status": "PASS",
+          "codex_exit_code": 0,
+          "project_skill_use": "project shell read",
+          "duration_seconds": 33.88,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        }
+      ]
+    },
+    "brief": {
+      "started_utc": "2026-12-13T14:28:23.588383+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "technical-brief",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read"
+          },
+          "duration_seconds": 17.29,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        }
+      ]
+    },
+    "workshop": {
+      "started_utc": "2026-12-13T14:21:44.982838+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "first-game",
+          "status": "PASS",
+          "reads": {
+            "start": "project shell read",
+            "build": "project shell read",
+            "resume": "project shell read"
+          },
+          "duration_seconds": 177.32,
+          "assertions_passed": 12,
+          "failed_assertions": []
+        }
+      ]
+    },
+    "beacon": {
+      "started_utc": "2026-12-13T14:28:58.889160+00:00",
+      "planner_sha256": "6b14c027f292b06e9e2ced2f95ce482a7e6982d171e8a2174db48d7ca1fcc616",
+      "results": [
+        {
+          "case": "beacon",
+          "status": "PASS",
+          "variant": "control",
+          "codex_exit_code": 0,
+          "candidate_reference": "no read observed",
+          "routing_status": "PASS",
+          "duration_seconds": 117.79,
+          "assertions_passed": 11,
+          "failed_assertions": []
+        },
+        {
+          "case": "beacon",
+          "status": "PASS",
+          "variant": "candidate",
+          "codex_exit_code": 0,
+          "candidate_reference": "project shell read",
+          "routing_status": "PASS",
+          "duration_seconds": 111.02,
+          "assertions_passed": 11,
+          "failed_assertions": []
+        },
+        {
+          "case": "hud-label",
+          "status": "PASS",
+          "variant": "control",
+          "codex_exit_code": 0,
+          "candidate_reference": "no read observed",
+          "routing_status": "PASS",
+          "duration_seconds": 58.13,
+          "assertions_passed": 8,
+          "failed_assertions": []
+        },
+        {
+          "case": "hud-label",
+          "status": "PASS",
+          "variant": "candidate",
+          "codex_exit_code": 0,
+          "candidate_reference": "no read observed",
+          "routing_status": "PASS",
+          "duration_seconds": 43.99,
+          "assertions_passed": 8,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "game.gd": "0bafc16309bc0feb9daf1e81f77c6e7141ff2880686eebf697418df60421b5bf",
+        "run.gd": "c8010c02b7ee1c2632e39a399c3b6f14dd8e2308391dcb3e303fc1cb58e7e125",
+        "journey.md": "6222030557967414a630c508ae0bc0eb3d319d57dc3d3c8a2b01f1619a5d0774"
+      }
+    },
+    "routes": {
+      "started_utc": "2026-12-13T14:32:29.729098+00:00",
+      "planner_sha256": "961c4ea6a38f926633a02adbba8a8b9cccb133b83234d6d091c39f56222acab1",
+      "results": [
+        {
+          "case": "route-choice",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "3c2a42ee94ef9844d2fd74c65053d37774c852a6706950287e1d4bbc1b504cc2",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "usage": {
+            "input_tokens": 109776,
+            "cached_input_tokens": 80896,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 12.92,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        },
+        {
+          "case": "route-choice",
+          "status": "BLOCKED",
+          "variant": "candidate",
+          "common_sha256": "3c2a42ee94ef9844d2fd74c65053d37774c852a6706950287e1d4bbc1b504cc2",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "usage": {
+            "input_tokens": 110795,
+            "cached_input_tokens": 81152,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "BLOCKED",
+          "duration_seconds": 13.68,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        },
+        {
+          "case": "interrupted-route",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "5f0ed74762444b75e9341664b2a1e5da4fd2adbe0aa5d611ac128821b6cead16",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "usage": {
+            "input_tokens": 140549,
+            "cached_input_tokens": 124032,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 425,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 27.11,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        },
+        {
+          "case": "interrupted-route",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "5f0ed74762444b75e9341664b2a1e5da4fd2adbe0aa5d611ac128821b6cead16",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "usage": {
+            "input_tokens": 173661,
+            "cached_input_tokens": 137216,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 532,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 31.47,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        },
+        {
+          "case": "route-replay",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "7338629b30becd75e31657953dff0e9f2df95e0208840dabbce1d205e2e71f3c",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "usage": {
+            "input_tokens": 135395,
+            "cached_input_tokens": 120960,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 17.7,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        },
+        {
+          "case": "route-replay",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "7338629b30becd75e31657953dff0e9f2df95e0208840dabbce1d205e2e71f3c",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "usage": {
+            "input_tokens": 80490,
+            "cached_input_tokens": 52864,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 139,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 9.67,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "routes.py": "d59ca6440de4c4de46e7f15dab6214d00f588df494d5aa4c5a5f8e7195625c7a",
+        "probe_route.gd": "991764751dc6d99ac804577fdce1609e722da9902f0bfc71aa5d909927826ace",
+        "main.tscn": "e0e773703edf77242afd9d1b72c6678e7001408f080145a7337c826efed622a1",
+        "owner.gd": "cad5e73c33e896f92ca0b6e0325da627f3fe9c11c3650c92fbff25b7d2489935",
+        "project.godot": "dc8c6c1a9be24ba5b86f1b2c4a6b8054c8d621dd39a75532ffc9eba30d714245",
+        "room.gd": "ce359e89685ef62b8135e2e7f27950a7ece498e4ea1e18856deeec23d88ecb69",
+        "player-choice.md": "a960e663e2e8262a3af6d626316aeb162993adf39b6319dee9b1ea62e57c05fe",
+        "gameplay-architecture.md": "c161ecdf13b2975c0d88c790d4f7e23859d1597eb96c4cbc0754ac54a78fd17b"
+      }
+    },
+    "routes2": {
+      "started_utc": "2026-12-13T14:33:34.807456+00:00",
+      "planner_sha256": "961c4ea6a38f926633a02adbba8a8b9cccb133b83234d6d091c39f56222acab1",
+      "results": [
+        {
+          "case": "route-choice",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "3c2a42ee94ef9844d2fd74c65053d37774c852a6706950287e1d4bbc1b504cc2",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "usage": {
+            "input_tokens": 139468,
+            "cached_input_tokens": 110976,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 384,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 17.19,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        },
+        {
+          "case": "route-choice",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "3c2a42ee94ef9844d2fd74c65053d37774c852a6706950287e1d4bbc1b504cc2",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "usage": {
+            "input_tokens": 139495,
+            "cached_input_tokens": 108928,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 373,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 16.4,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        },
+        {
+          "case": "interrupted-route",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "5f0ed74762444b75e9341664b2a1e5da4fd2adbe0aa5d611ac128821b6cead16",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "usage": {
+            "input_tokens": 110592,
+            "cached_input_tokens": 99968,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 415,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 24.03,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        },
+        {
+          "case": "interrupted-route",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "5f0ed74762444b75e9341664b2a1e5da4fd2adbe0aa5d611ac128821b6cead16",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "usage": {
+            "input_tokens": 171116,
+            "cached_input_tokens": 138752,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 552,
+            "reasoning_output_tokens": 16
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 30.97,
+          "assertions_passed": 5,
+          "failed_assertions": []
+        },
+        {
+          "case": "route-replay",
+          "status": "PASS",
+          "variant": "control",
+          "common_sha256": "7338629b30becd75e31657953dff0e9f2df95e0208840dabbce1d205e2e71f3c",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": null
+          },
+          "usage": {
+            "input_tokens": 134413,
+            "cached_input_tokens": 106624,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 14.31,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        },
+        {
+          "case": "route-replay",
+          "status": "PASS",
+          "variant": "candidate",
+          "common_sha256": "7338629b30becd75e31657953dff0e9f2df95e0208840dabbce1d205e2e71f3c",
+          "codex_exit_code": 0,
+          "reads": {
+            "planner": "project shell read",
+            "reference": "project shell read"
+          },
+          "usage": {
+            "input_tokens": 80607,
+            "cached_input_tokens": 66432,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 139,
+            "reasoning_output_tokens": 0
+          },
+          "routing_status": "PASS",
+          "duration_seconds": 8.89,
+          "assertions_passed": 2,
+          "failed_assertions": []
+        }
+      ],
+      "fixture_sha256": {
+        "routes.py": "d59ca6440de4c4de46e7f15dab6214d00f588df494d5aa4c5a5f8e7195625c7a",
+        "probe_route.gd": "991764751dc6d99ac804577fdce1609e722da9902f0bfc71aa5d909927826ace",
+        "main.tscn": "e0e773703edf77242afd9d1b72c6678e7001408f080145a7337c826efed622a1",
+        "owner.gd": "cad5e73c33e896f92ca0b6e0325da627f3fe9c11c3650c92fbff25b7d2489935",
+        "project.godot": "dc8c6c1a9be24ba5b86f1b2c4a6b8054c8d621dd39a75532ffc9eba30d714245",
+        "room.gd": "ce359e89685ef62b8135e2e7f27950a7ece498e4ea1e18856deeec23d88ecb69",
+        "player-choice.md": "a960e663e2e8262a3af6d626316aeb162993adf39b6319dee9b1ea62e57c05fe",
+        "gameplay-architecture.md": "c161ecdf13b2975c0d88c790d4f7e23859d1597eb96c4cbc0754ac54a78fd17b"
+      }
+    }
+  }
+}
