@@ -71,3 +71,14 @@ class Systems(unittest.TestCase):
         newer.unlink()
         old.write_text('{"version":1,"coins":true,"victories":0}')
         self.assertEqual(self.run_game("load")["error"], "no valid generation")
+
+    def test_economy(self):
+        normal = self.run_game("economy", "base")
+        self.assertEqual(normal["witness"], ["earn"] * 3 + ["buy"])
+        self.assertEqual(normal["dominant"], [])
+        self.assertEqual(normal["issues"], [])
+        self.assertEqual(self.run_game("economy", "loop")["issues"], ["repeatable refund"])
+        self.assertEqual(self.run_game("economy", "price")["issues"], ["unreachable"])
+        self.assertEqual(self.run_game("economy", "better")["dominant"], ["B"])
+        self.assertEqual(self.run_game("play", "earn,earn,buy")["coins"], 4)
+        self.assertTrue(self.run_game("play", "earn,earn,earn,buy")["owned"])

@@ -18,3 +18,9 @@ godot --headless --path "$study" -s study.gd -- claim 1
 ```
 
 The first command reports a lost acknowledgment. Both subsequent commands report 10 coins, generation 1 and one claimed reward. The fixture scans generations directly and needs no index. It models one writer, one grant and a local filesystem. It retains all generations. It cannot certify power loss, concurrent writers, cloud conflict handling or device storage. Keep the fixture isolated from actual save data.
+
+## Economy
+
+Ask “can a player afford the upgrade, and is there a reason to buy either option?” Share the reward schedule, purchase costs and competing goals. See [economy guidance](../skills/game-planner/references/economy.md).
+
+From the repository root run `godot --headless --path evals/fixtures/systems -s study.gd -- economy base`. Replace `base` with `loop`, `price` or `better` to inject a repeatable refund, a price above the maximum income, or a dominant option across two contexts. Use `play earn,earn,earn,buy,refund` in place of `economy base` to try an action sequence from zero. The same rules handle all actions. The finite study proves affordability and compares two payoff vectors. It cannot establish human pacing.

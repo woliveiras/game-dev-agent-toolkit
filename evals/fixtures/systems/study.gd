@@ -1,5 +1,6 @@
 extends SceneTree
 
+const Economy = preload("economy.gd")
 const Slot = preload("save.gd")
 
 func _init() -> void:
@@ -7,5 +8,9 @@ func _init() -> void:
     var result := {"error": "unknown study"}
     if args.size() and args[0] in ["load", "publish", "claim", "stage1"]:
         result = Slot.run(args)
+    elif args.size() == 2 and args[0] == "economy":
+        result = Economy.new().sweep(args[1])
+    elif args.size() == 2 and args[0] == "play":
+        result = Economy.new().play(args[1].split(","))
     print(JSON.stringify(result))
     quit()
