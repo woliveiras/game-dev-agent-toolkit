@@ -36,3 +36,24 @@ Run `python3 evals/run.py --pilot guidance --timeout 1000`. Use a fixed `--model
 - The candidate additionally receives the toolkit AGENTS.md guidance and the five project skills. An observed complete local read of the target skill is required.
 - These are planning excerpts, without the executable harness. The contrast measures local guidance. The CLI may still expose user-level metadata. Run on a clean test account to reduce that risk. Ephemeral execution and ignored user configuration do not prove global isolation.
 - Compare incorrect decisions and unauthorized edits first. Inspect duration and reported usage separately. Cached input is a subset of input. Missing usage is unknown. A time limit is not a token budget. One pair does not establish a causal or statistically reliable advantage. Repeat against the same model with comparable machine load, retain failed attempts and review mismatched results before claiming improvement.
+
+## Release regression checks
+
+Use complete release records or combine disjoint raw outputs. For example, from a clean checkout with all prerequisites, give each invocation a fresh destination.
+
+```sh
+out="$(mktemp -d)"
+python3 evals/run.py --timeout 1000 --output "$out/default"
+python3 evals/run.py --pilot guidance --timeout 1000 --output "$out/guidance"
+python3 evals/run.py --pilot beacon --timeout 1000 --output "$out/beacon"
+python3 evals/run.py --pilot pause-keyboard --timeout 1000 --output "$out/pause"
+python3 evals/compare.py evals/evidence/0.5.0.json "$out"/*/report.json
+```
+
+For the recorded comparison run `python3 evals/compare.py evals/evidence/0.5.0.json evals/evidence/0.5.1.json`. This offline command emits JSON. It matches by case and variant. Raw batches may lack a release label. Preserve the exact revision used separately. Keep every attempt and explain why a corrected run supersedes it. The comparator refuses overlapping outcomes. Supply one final observation per case and variant.
+
+- Exit 0 means no lost baseline outcomes or named assertions, no lost passing routing check, no unmatched guidance arms and no reported candidate failure or blocker.
+- Exit 1 indicates a failure, lost coverage or mismatched comparison. Repeated assertion names count separately. A renamed assertion needs manual review.
+- Exit 2 indicates a blocked run or invalid input. Check stderr for an invalid report. Restore missing prerequisites before drawing conclusions. A lost assertion can accompany a blocker and takes precedence as a coverage failure.
+
+Inspect changed metadata and duration deltas separately. Compare the same task and grader revision before attributing a change to the agent. Names cannot detect a weaker assertion under the same name. Review the diff, negative fixtures, newly added cases, matrix gaps and earlier failed attempts. A baseline comparison cannot detect a new case omitted from both inputs. Confirm full inventory against `python3 evals/run.py --list`. Durations include harness overhead. Concurrent jobs and provider load affect them. Use repeated matched trials before setting a performance threshold.
