@@ -19,3 +19,23 @@ These are candidate milestones. Use them to prioritize contributions. A row is n
 | LIFE | 1.0 | Repeat the lifecycle across varied games, including a real guided first game and experienced teams returning after a break. | Evidence from the relevant capabilities above |
 
 Treat tests, accessibility, save compatibility, performance and memory as constraints whenever a task touches them. A later milestone deepens support. It does not postpone the first relevant check. Reuse an existing skill or lab when it already owns the workflow. Introduce a new one only when a distinct decision or observation justifies it.
+
+## Completion criteria
+
+Use a positive example and a deliberately broken alternative for each technical claim. Verify the observer rejects the broken version. Record the fixture, relevant game and engine versions, commands, actual result and outstanding decisions. A written plan, a successful agent turn or a skipped check alone cannot close a capability.
+
+| ID | Evidence needed before claiming support |
+| --- | --- |
+| PLAN | Starting with an existing spec and an older save, produce ordered changes with dependencies, rollback and observable checks. A reviewer can implement the first increment independently. A planning-only run leaves sources untouched. |
+| DESIGN | On a level with an apparently dominant action, compare at least two viable choices, measure outcomes, observe whether players recognize the choice and document the decision to retain or revise it. Include a counterexample where popularity alone misleads. |
+| ARCH | In a simulation and a scene-driven game, replay input including pause, restart and interrupted transitions. Verify stable state ownership and detect double consumption. Removing a lab must leave production functional. |
+| FEEL | Replay identical input under two parameter sets and render rates, measure time to speed, stopping distance and feedback onset. Detect an injected delay. Collect player preference separately from timing. |
+| ART | Reuse the approved parent, verify identity and animation states at runtime scale, exercise keyboard and touch, check an alternate cue with audio muted and retain named human approvals for rendered and audible results. Reject changed parents. |
+| SAVE | Load an old save, migrate once, reload and compare progression. Simulate interruption, corruption and a newer unknown schema. Recover a valid prior save without overwriting the original. |
+| ECON | Sweep a fixed scenario set against documented resource limits. Detect an injected reward loop and an unreachable upgrade. Confirm the intended pacing with players. |
+| AI | Replay a decision sequence with a missing target and a blocked route. Check permitted observations, bounded recovery and a designer-reviewed trace. |
+| PROC | Replay listed seeds with the same generator revision, check connectivity and required objectives, and reject an impossible layout within a bounded attempt count. |
+| PERF | Record target hardware, build, warm-up, sample size, frame-time percentiles and memory for a fixed load. Catch a known slowdown against project budgets and repeat the comparison after repair. |
+| SHIP | Inspect the actual package, launch on the intended target and rehearse a failed delivery and rollback in staging. Keep distribution authorization separate from a successful build. |
+| MAINT | Reproduce a defect on a released build, apply the patch, replay the regression on both versions, upgrade a populated profile and restore a backup. Retain the compatibility record and remaining risks. |
+| LIFE | Repeat from concept to maintenance on different games. Include an actual interruption, a fresh collaborator, owner review, a toolkit upgrade and a post-release repair. Publish limitations by game and platform. |
