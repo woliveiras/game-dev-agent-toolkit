@@ -68,7 +68,9 @@ python3 evals/run.py --pilot presentation --timeout 1000 --output "$out/presenta
 python3 evals/compare.py evals/evidence/0.6-series.json "$out"/*/report.json
 ```
 
-For the recorded development comparison run `python3 evals/compare.py evals/evidence/0.6-series.json evals/evidence/0.7-development.json`. This offline command emits JSON. It matches by case and variant. Raw batches may lack a release label. Preserve the exact revision used separately. Keep every attempt and explain why a corrected run supersedes it. The comparator refuses overlapping outcomes. Supply one final observation per case and variant.
+Compare the two 0.7 development runs with `python3 evals/compare.py evals/evidence/0.7-development.json evals/evidence/0.7-refined.json`. The two additional presentation scenarios use existing combinations of axes.
+
+For the original development comparison run `python3 evals/compare.py evals/evidence/0.6-series.json evals/evidence/0.7-development.json`. This offline command emits JSON. It matches by case and variant. Raw batches may lack a release label. Preserve the exact revision used separately. Keep every attempt and explain why a corrected run supersedes it. The comparator refuses overlapping outcomes. Supply one final observation per case and variant.
 
 - Exit 0 means no lost baseline outcomes or named assertions, no lost passing routing check, no unmatched guidance arms and no reported candidate failure or blocker.
 - Exit 1 indicates a failure, lost coverage or mismatched comparison. Repeated assertion names count separately. A renamed assertion needs manual review.
