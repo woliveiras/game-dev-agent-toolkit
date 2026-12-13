@@ -226,7 +226,11 @@ class Run:
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__)
+    argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["video"]:
+        from video import main as video_main
+        return video_main(argv[1:])
+    parser = argparse.ArgumentParser(description=__doc__, epilog="For reference footage see ./game-dev video --help.")
     parser.add_argument("command", nargs="?", default="quality-gate",
                         choices=[*COMMANDS, "doctor", "playground", "approve-baseline"])
     parser.add_argument("lab", nargs="?", help="Registered lab ID, or hub.")

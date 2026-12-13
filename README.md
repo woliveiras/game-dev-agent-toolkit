@@ -96,3 +96,5 @@ Run the deterministic tests from the checkout with `python3 -m unittest discover
 ## License
 
 The toolkit is released under the [MIT License](LICENSE). You can use it in commercial or open-source games and choose a license for your own work. When redistributing copies or substantial portions of the toolkit, include its copyright and permission notice.
+
+See [Video references for Godot](docs/video.md) for local clip inspection and frame sampling.
