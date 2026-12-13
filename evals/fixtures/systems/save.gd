@@ -50,6 +50,7 @@ static func run(args: PackedStringArray) -> Dictionary:
     if current.is_empty():
         return {"error": "no valid generation"}
     if args[0] == "load":
+        current.recovered = current.generation < highest
         return current
     if args.size() < 2 or not args[1].is_valid_int() or args[1].to_int() != current.generation:
         return {"error": "stale"}
@@ -61,6 +62,7 @@ static func run(args: PackedStringArray) -> Dictionary:
     if args[0] == "stage1":
         next.victories = maxi(1, next.victories)
     if next == current:
+        current.recovered = current.generation < highest
         return current
     next.generation = highest + 1
     var fault := args[2] if args.size() > 2 else ""
@@ -80,4 +82,5 @@ static func run(args: PackedStringArray) -> Dictionary:
         return {"error": fault}
     if directory.rename(TEMP, "res://slot.%d" % next.generation) != OK:
         return {"error": "promotion"}
+    next.recovered = false
     return {"error": "after"} if fault == "after" else next

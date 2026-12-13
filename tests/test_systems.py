@@ -131,3 +131,35 @@ class Systems(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertNotIn("ERROR", p.stderr)
         self.assertIn("MARKET_OK", p.stdout)
+
+    def test_bad_index_and_broken_generation(self):
+        self.legacy()
+        (self.root / "slot.index").write_text("999")
+        broken = self.root / "slot.1"
+        broken.write_text("{")
+        recovered = self.run_game("load")
+        self.assertEqual((recovered["generation"], recovered["recovered"]), (0, True))
+        self.assertEqual(self.run_game("claim", 0)["generation"], 2)
+        self.assertEqual(broken.read_text(), "{")
+        self.assertFalse(self.run_game("load")["recovered"])
+
+    def test_reject_redirected_slot(self):
+        self.legacy()
+        outside = self.root.parent / "private"
+        outside.write_text("unchanged")
+        (self.root / "slot.pending").symlink_to(outside)
+        self.assertEqual(self.run_game("claim", 0)["error"], "write")
+        self.assertEqual(outside.read_text(), "unchanged")
+        (self.root / "slot.1").symlink_to(outside)
+        self.assertEqual(self.run_game("load")["error"], "unsafe path")
+
+    def test_broken_save_implementations_change_the_oracle(self):
+        self.legacy()
+        source = self.root / "save.gd"
+        original = source.read_text()
+        self.assertEqual(self.run_game("claim", 0)["coins"], 10)
+        source.write_text(original.replace("and not next.claimed", ""))
+        self.assertNotEqual(self.run_game("claim", 1)["coins"], 10)
+        (self.root / "slot.3").write_text('{"version":99}')
+        source.write_text(original.replace('return {"error": "future"}', 'return {}'))
+        self.assertNotEqual(self.run_game("load").get("error"), "future")
