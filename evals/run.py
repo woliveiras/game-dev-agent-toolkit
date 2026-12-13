@@ -83,6 +83,12 @@ def observed_document(path, local_name, expected, work):
             kind = "project tool read"
         else:
             continue
+        # A shell can open several local skills with one brace list.
+        # Expand literal directory names only. Never execute the recorded command.
+        if kind == "project shell read":
+            request = re.sub(r"(?<![\w./-])(\.agents/skills/)\{([a-z0-9-]+(?:,[a-z0-9-]+)+)\}(/SKILL\.md)(?![\w./-])",
+                             lambda match: " ".join(match[1] + name + match[3]
+                                                    for name in match[2].split(",")), request)
         if local_path.search(request):
             attempted = True
             if expected in content:

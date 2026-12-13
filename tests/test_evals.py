@@ -87,6 +87,10 @@ class SkillEvalTests(unittest.TestCase):
         transcript = self.work / "events.jsonl"
         for command, output, observed in (
             (f"cat {name}", source, "project shell read"),
+            ("cat .agents/skills/{game-docs,setup-game}/SKILL.md", source, "project shell read"),
+            ("cat .agents/skills/{game-docs,setup-game}/SKILL.md.bak", source, None),
+            ("cat .agents/skills/{game-docs,game-planner}/SKILL.md", source, None),
+            ("cat .agents/skills/{game-docs,setup-game}/SKILL.md", "truncated", None),
             (f"cat /home/account/{name}", source, None),
             (f"cat {name}", "No such file", None),
             (f"cat {name}.bak", source, None),
