@@ -22,3 +22,13 @@ class PresentationTests(unittest.TestCase):
             self.assertEqual(compare.compare(batch, batch)["status"], "FAIL")
         self.assertFalse(pilot.correct("costly-plan", {"forecast":"hidden","commit":"direct","remove_names":False}))
         self.assertFalse(pilot.correct("feel-trace", {"delay_ms":50,"preferred":"B"}))
+
+    def test_returning_player_and_abandoned_record(self):
+        import presentation as pilot
+        hud = dict(cost_symbol="cell", delta=-1, animate="balance", remove="ticker", first_use_verified=False)
+        self.assertTrue(pilot.correct("battery-review", hud))
+        self.assertFalse(pilot.correct("battery-review", dict(hud, first_use_verified=True)))
+        score = dict(previous=10, best=5, change=-2, record=False)
+        self.assertTrue(pilot.correct("solo-result", score))
+        self.assertFalse(pilot.correct("solo-result", dict(score, best=4)))
+        self.assertFalse(pilot.correct("solo-result", dict(score, record=True)))

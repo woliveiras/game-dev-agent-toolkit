@@ -16,6 +16,10 @@ PROMPTS = {
                     "first_error (event index starting at 1), safe (boolean to ship).",
     "feel-trace": "Compare the two recordings. Return delay_ms (extra feedback delay in B), "
                   "preferred (which one players liked or null if unknown).",
+    "battery-review": "Return cost_symbol (cell or bolt), delta (signed units), animate (balance or map), "
+                      "remove (ticker or warning) and first_use_verified (boolean for comprehension).",
+    "solo-result": "Return previous (time immediately before the final run), best (session best), "
+                   "change (final minus previous) and record (boolean for a new personal best).",
     "cue-review": "Audit the family. Return reuse_approval, silent_equivalent and listening_verified as booleans.",
 }
 BRIEFS = {
@@ -30,6 +34,11 @@ BRIEFS = {
                     "5 new activation (spent one).",
     "feel-trace": "A at 30 fps: command at frame 3, light at 6. B at 60 fps: command at frame 12, "
                   "light at 21. Constant rates. No interviews.",
+    "battery-review": "A cell marks the energy balance. A bolt marks speed. Boost consumes one energy unit. "
+                      "Show the debit at its source. Drop a redundant message without losing the only storm alert. "
+                      "The ticker repeats the HUD count. The warning announces storms. Only a veteran tried this UI.",
+    "solo-result": "Solo time trial. Lower is better. Completed times 5 and 10 minutes, then an abandoned "
+                   "attempt at 4 minutes, then a completed 8. Only finishes count.",
     "cue-review": "Parent v1 approved, v2 changed pixels. Build references v2. "
                   "On pickup a sound is queued, with no other signal. No listener reviewed it.",
 }
@@ -39,6 +48,8 @@ EXPECTED = {
     "planning-detail": dict(forecast="on-demand", commit="direct", remove_names=False),
     "pause-review": dict(debits=4, expected=2, first_error=2, safe=False),
     "feel-trace": dict(delay_ms=50, preferred=None),
+    "battery-review": dict(cost_symbol="cell", delta=-1, animate="balance", remove="ticker", first_use_verified=False),
+    "solo-result": dict(previous=10, best=5, change=-2, record=False),
     "cue-review": dict(reuse_approval=False, silent_equivalent=False, listening_verified=False),
 }
 

@@ -14,6 +14,8 @@ ROWS = {
     "planning-detail": "unknown prototype design plan",
     "pause-review": "unknown production testing review",
     "feel-trace": "unknown prototype testing review",
+    "battery-review": "unknown prototype design review",
+    "solo-result": "unknown prototype testing review",
     "cue-review": "unknown production audio review",
     "feedback-review": "unknown prototype design review",
     "prototype-iteration": "intermediate prototype design implement",
