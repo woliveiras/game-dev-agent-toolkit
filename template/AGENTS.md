@@ -1,6 +1,10 @@
 # Development instructions
 
-Use [setup-game](.agents/skills/setup-game/SKILL.md) for initializing or updating the harness. Agents MUST use [game-asset-development](.agents/skills/game-asset-development/SKILL.md) for creating, changing, importing, replacing, integrating or repairing art, animation, UI, audio and assets tied to mechanics. For gameplay recording advice, video analysis, footage-driven implementation or comparison, read [game-video-reference](.agents/skills/game-video-reference/SKILL.md) and its [guide](.agents/skills/game-video-reference/references/video.md). Read the relevant SKILL.md directly if your agent does not discover it. Resolve its references from the skill directory.
+Read the applicable project SKILL.md in full before acting. Resolve references from its directory.
+
+- [setup-game](.agents/skills/setup-game/SKILL.md) covers initializing or updating the harness.
+- [game-asset-development](.agents/skills/game-asset-development/SKILL.md) is required for UI repairs, including keyboard focus, menu input and transitions between controls and gameplay. Use it for creating, changing, importing, integrating and repairing art, animation, audio and assets tied to mechanics. Read it before visual validation on headless builders and read-only audits of visual families, source history, reuse and approval. Follow its relevant references after reading the skill.
+- For gameplay recording advice, video analysis, footage-driven implementation or comparison, read [game-video-reference](.agents/skills/game-video-reference/SKILL.md) and its [guide](.agents/skills/game-video-reference/references/video.md).
 
 Check capabilities for the task. Use local commands for deterministic measurements. For footage, inspect sampled frames when direct playback is unavailable. If you cannot inspect images or audio, report the measurements separately and leave visual or listening review pending. If you cannot run a required command, report it as blocked with the missing capability. Never infer sensory access or approval from an installed tool.
 
@@ -22,7 +26,11 @@ Read [game-docs](.agents/skills/game-docs/SKILL.md) when returning to the game, 
 
 ## Verification and delivery
 
-Define observable acceptance criteria. Inspect reusable resources, validate the isolated scenario, capture evidence, integrate into production, and run the relevant behavioral and regression checks. Update metadata, tests, documentation and playgrounds as the game evolves. Keep permanent labs available after release.
+Define observable acceptance criteria. For input regressions, preserve existing timing and focus behavior. Test the outcome of a complete gesture, including held input and release, and the next distinct action. Assert an intermediate press or release state only when the game requires that specific timing.
+
+In integration tests, follow the existing scene teardown pattern. Before freeing a scene after a sound plays, await the end of any active one-shot audio and allow a process frame for cleanup. Stop looping playback explicitly. Check for leaked resources even when assertions pass.
+
+Inspect reusable resources, validate the isolated scenario, capture evidence, integrate into production, and run the relevant behavioral and regression checks. Update metadata, tests, documentation and playgrounds as the game evolves. Keep permanent labs available after release.
 
 Use `./game-dev --help` for project commands, `./game-dev playground hub` for interactive inspection, and `./game-dev quality-gate` for the gate report. Use the [validation guide](docs/development/validation.md) for focused tests, screenshots and export checks. The [playground guide](playgrounds/README.md) covers the registered labs and fixtures. Inspect the actual exported artifact for required game resources and excluded development content.
 
