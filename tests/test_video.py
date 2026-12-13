@@ -109,3 +109,19 @@ class VideoTests(unittest.TestCase):
         self.assertAlmostEqual(data["reference"]["tracks"]["actor"]["mean_speed"], 20 / 160)
         self.assertIsNone(data["reference"]["tracks"]["lost"]["mean_speed"])
         self.assertEqual(data["trajectory_rmse"]["actor"], 0)
+
+    def test_audio_sync(self):
+        if not (shutil.which("ffmpeg") and shutil.which("ffprobe")):
+            self.skipTest("Requires FFmpeg and FFprobe")
+        path = self.game.parent / "sound.mkv"
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=s=160x90:r=10:d=2",
+                        "-f", "lavfi", "-i", "sine=frequency=440:duration=1",
+                        "-af", "adelay=1000:all=1", "-vf", "drawbox=color=white:t=fill:enable='gte(n,8)'",
+                        "-c:a", "pcm_s16le", "-c:v", "ffv1", path], check=True)
+        a = self.game / self.cli("video", "analyze", path, "--start", ".5", "--end", "1.5",
+                                 "--fps", "10", "--audio").strip()
+        info = json.loads((a / "audio.json").read_text())
+        self.assertAlmostEqual(info["audio_onset_ms"], 500, delta=10)
+        self.assertAlmostEqual(info["audio_minus_visual_ms"], 200, delta=10)
+        self.assertTrue((a / "audio.wav").is_file())
+        self.cli("video", "analyze", self.clip(), "--audio", code=1)

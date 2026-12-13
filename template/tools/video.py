@@ -9,10 +9,12 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import wave
+import struct
 
 from engine import Blocked
 from visual import digest, write_json
-from motion import compare
+from motion import compare, measure
 
 REPORTS = Path(".game-dev/reports/video")
 
@@ -60,6 +62,8 @@ def analyze(args, info):
     count = math.ceil((end - args.start) * args.fps - 1e-8)
     if not 1 <= args.fps <= 120 or not 1 <= count <= 720:
         raise ValueError("Select 1–120 fps and 1–720 samples.")
+    if args.audio and (not info["audio"] or count < 2):
+        raise ValueError("Audio analysis requires an audio track and at least two video samples.")
     folder = new_report("analysis-")
     pattern = folder / "frame-%04d.png"
     media("ffmpeg", "-nostdin", "-protocol_whitelist", "file", "-ss", str(args.start),
@@ -77,7 +81,27 @@ def analyze(args, info):
                 frame_hashes=[digest(p) for p in sorted(folder.glob("frame-*.png"))],
                 sheet_seconds=[args.start + i / args.fps for i in range(0, count, step)])
     write_json(folder / "source.json", info)
+    if args.audio:
+        analyze_audio(args, folder, end)
     print(folder)
+
+
+def analyze_audio(args, folder, end):
+    audio = folder / "audio.wav"
+    media("ffmpeg", "-nostdin", "-protocol_whitelist", "file", "-ss", str(args.start),
+          "-i", args.video.resolve(), "-map", "0:a:0", "-t", str(end - args.start),
+          "-af", "aresample=16000:async=1:first_pts=0", "-ac", "1", "-c:a", "pcm_s16le", audio)
+    levels = []
+    with wave.open(str(audio), "rb") as wav:
+        while block := wav.readframes(160):
+            samples = struct.unpack(f"<{len(block)//2}h", block)
+            levels.append(math.sqrt(sum(x*x for x in samples) / len(samples)) / 32768)
+    onset = next((i * 10 for i, level in enumerate(levels) if level >= .01), None)
+    index = measure(folder, media, {}, None)["onset_frame_index"]
+    visual = None if index is None else index * 1000 / args.fps
+    write_json(folder / "audio.json", dict(rms_10ms=levels, audio_onset_ms=onset,
+               visual_onset_ms=visual, audio_sha256=digest(audio),
+               audio_minus_visual_ms=None if None in (onset, visual) else onset - visual))
 
 
 def main(argv):
@@ -89,6 +113,7 @@ def main(argv):
     command.add_argument("--start", type=float, default=0, help="First second, inclusive")
     command.add_argument("--end", type=float, help="Last second, exclusive")
     command.add_argument("--fps", type=int, default=12, help="Uniform sampling rate (default 12)")
+    command.add_argument("--audio", action="store_true", help="Extract mono audio and estimate onset")
     comparison = commands.add_parser("compare", help="Compare analysis or sequence directories")
     comparison.add_argument("--reference", type=Path, required=True)
     comparison.add_argument("--candidate", type=Path, required=True)
