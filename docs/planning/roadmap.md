@@ -20,7 +20,7 @@ These are candidate milestones. Use them to prioritize contributions. A row is n
 
 Treat tests, accessibility, save compatibility, performance and memory as constraints whenever a task touches them. A later milestone deepens support. It does not postpone the first relevant check. Reuse an existing skill or lab when it already owns the workflow. Introduce a new one only when a distinct decision or observation justifies it.
 
-The [0.6 readiness review](0.6-readiness.md) tracks the evidence for each goal and the outstanding DESIGN decision.
+The [0.6 closing review](0.6-readiness.md) records the route decision and its limits. The [0.7 plan](0.7.0.md) connects FEEL and ART to information hierarchy, discovery, commitment, pause and accessible feedback.
 
 See the [0.6.0 investigation](0.6.0.md) and [release report](../../evidence/0.6.0.md) for the engineering handoff, playable example and evaluation sequence across PLAN, DESIGN and ARCH.
 
