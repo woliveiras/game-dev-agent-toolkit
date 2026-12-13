@@ -19,7 +19,7 @@ The default game includes `AGENTS.md` and three [Agent Skills](https://agentskil
 - **Tested** requires a recorded task in the actual client, including its version and outcome.
 - **Evaluated** requires repeatable behavioral cases with independent grading and evidence of project skill use. The maintained [evaluation suite](evals.md) runs only on Codex.
 
-No other clients were run for this release. File checks cannot certify model behavior. See the [release checks](../evidence/agent-profiles.md).
+No other clients were run for this release. File checks cannot certify model behavior. See the [release checks](../evidence/agent-profiles.md) and [expanded Codex results](../evidence/codex-coverage.md).
 
 ## Shared repositories
 

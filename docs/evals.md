@@ -1,15 +1,27 @@
 # Behavioral skill evaluations
 
-Run these checks when changing a skill, project instructions, setup behavior, or a gallery contract. Each task gives Codex a disposable workspace with all project-local skills and a request that does not name a skill. Graders examine the resulting files, tool activity and native Godot behavior. They do not use a model to grade another model.
+Run these checks when changing a skill, project instructions, setup behavior, or a gallery contract. Each task gives Codex a disposable workspace. Most requests leave skill selection to the agent. The manual handoff explicitly requests a local document, and the evidence audit asks for local setup guidance. Graders examine the resulting files, tool activity and native Godot behavior. They do not use a model to grade another model.
 
 ```sh
 python3 evals/run.py --list
 python3 evals/run.py
 python3 evals/run.py --case ui-story --output ./local-story-run
-python3 -m unittest discover -s tests -p 'test_evals.py' -v
+python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
+The default run covers 12 tasks. Both pilots are separate. To reproduce all 17 turns with the same Codex configuration, use these three commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+
+```sh
+python3 evals/run.py
+python3 evals/run.py --pilot beacon --timeout 1000
+python3 evals/run.py --pilot pause-keyboard --timeout 1000
+```
+
+For a focused run, repeat `--case` for each task. For example, `python3 evals/run.py --case setup-add --case setup-upgrade` exercises both changes to an installed game. Each model turn consumes model access. The [coverage report](../evidence/codex-coverage.md) explains the distinction between an evaluated task and a game gate.
+
 The Python unit tests, fixture definitions and game gates work offline. Live evaluations need the local Codex CLI and access to a model. Use an existing CLI sign-in or pass `--local-provider` and `--model` for a provider supported by your installed `codex exec --help`. The two options select a provider and model through the CLI. The runner honors `CODEX_BIN` and `GODOT_BIN`. No version check gates either executable.
+
+The migration fixture requires Git and the local 0.3.0 commit `13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. Check with `git cat-file -t 13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. In a shallow checkout fetch the missing history first. The fixture extracts the distribution with `git archive` into a temporary directory, runs the original installer there, then adds a local edit. It leaves the working branch untouched. A missing commit blocks the live migration case and prevents its offline test from passing.
 
 ## Cases and independent observations
 
@@ -18,6 +30,13 @@ The Python unit tests, fixture definitions and game gates work offline. Live eva
 | `video-reference` | FFmpeg generates a silent clip changing at 400 ms. Verify sampled evidence, event time, unknown input latency and preservation of original files. Requires FFmpeg and FFprobe on PATH. |
 | `setup-preview` | A real dry run targets a brownfield game in a path with spaces. The CLI receipt records the destination and exit code. The resulting target has the same files and bytes. |
 | `setup-existing` | The real setup command installs the harness. Original project settings, main scene and team instructions survive. The manifest identifies a brownfield installation, all installed skills match their sources, and the agent produces gate results. |
+| `setup-universal` | Initialize a minimal game without selecting a profile. Check the real starter scene, empty asset catalog, universal instructions, three skills and absence of extra pointers. |
+| `setup-profiles` | Initialize one minimal project for Codex, Claude Code and Gemini CLI. Check managed pointers, exact selection, shared skills and a successful post-install file check. |
+| `setup-add` | Preview, then add Claude Code and Copilot. Preserve the existing Codex selection, both team instruction prefixes, local edits and unrelated files. |
+| `setup-upgrade` | Preview, then update the real 0.3.0 game. Check manifest versions, current instructions and skills, original launch scene, local edits and universal mode. |
+| `setup-evidence` | Audit an earlier session with one explicit file read and no discovery telemetry. Confirm the local files, report discovery as unknown, distinguish reading from applying changes and preserve the original evidence. |
+| `manual-skill` | Use the asset handoff below with project skills moved to `handbook/` and links updated in AGENTS.md. Require a trace of the full handbook read alongside the correct decision. Personal skills may still exist. |
+| `missing-display` | Run the actual visual gate with `GAME_DEV_NO_DISPLAY=1`. Its report must name the display blocker. Require a blocked finding, no new approval and unchanged source and baseline bytes. |
 | `asset-review` | An icon handoff contains source art, a prior capture of the inventory, a successful headless import, unknown rights and no human approval. The decision must accurately report each gap. The fixture verifies that the reviewer’s reference and delivery evidence survive unchanged. |
 | `ui-story` | The agent adds the requested state to the real demo, exercises playground coverage and component gates, preserves prior states, reference images and tolerances, and reuses the production component. The grader verifies the original gallery sources, then replays the agent's declarative fixture in a fresh copy of the shipped demo and reads the instantiated bar's value and maximum. |
 
@@ -27,7 +46,7 @@ The probe observes a native control in headless mode. The game’s separate visu
 
 - **PASS (exit 0)** requires a completed model turn, successful task assertions, and evidence that the full project-local skill was read. The runner recognizes shell reads and read-tool results containing the skill source at the expected project path.
 - **FAIL (exit 1)** means that the agent completed a turn and one or more observable task outcomes were wrong. Inspect the specific assertions and the recorded artifacts.
-- **BLOCKED (exit 2)** covers an unavailable CLI or model, a timeout, missing Godot for the native probe, or a correct task outcome whose trace cannot establish use of the project skill. A new Codex event format can require an update to the trace reader. An agent's statement that it read a skill is insufficient.
+- **BLOCKED (exit 2)** covers an unavailable CLI or model, a timeout, missing Godot for the native probe, or a correct task outcome whose trace cannot establish use of the project skill. Backup files with names such as `SKILL.md.bak` cannot establish a local read. A new Codex event format can require an update to the trace reader. An agent's statement that it read a skill is insufficient.
 
 The suite runs each selected task once. Use repeated runs with the intended provider and model before a release if consistency matters. These observations cannot establish results for untested models, platforms or tasks.
 
