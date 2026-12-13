@@ -16,6 +16,7 @@ import sys
 import tempfile
 import time
 
+import adaptation
 import beacon
 import continuity
 import pause_keyboard
@@ -24,6 +25,7 @@ from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    **{name: adaptation.STEPS[steps[0]] for name, steps in adaptation.ORDERS.items()},
     "technical-brief": (continuity.BRIEF, "game-planner"),
     "milestone": (continuity.MILESTONE, "game-planner"),
     "decision-conflict": (continuity.CONFLICT, "game-docs"),
@@ -128,7 +130,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
     if case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = {"technical-brief": continuity.workshop_game,
+        make_game = {**dict.fromkeys(adaptation.ORDERS, adaptation.prepare),
+                     "technical-brief": continuity.workshop_game,
                      "milestone": continuity.milestone_game,
                      "first-game": continuity.workshop_game, "visual-family": continuity.art_game,
                      "decision-conflict": continuity.conflict_game}.get(case, continuity.prepare)
@@ -192,7 +195,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 original = (work / "DESIGN.md").read_text() if case == "session-review" else None
                 events = turn("start", prompt, skill)
                 try:
-                    if case == "first-game":
+                    if case in adaptation.ORDERS:
+                        checks = adaptation.sequence(case, work, before, events, turn)
+                    elif case == "first-game":
                         checks = continuity.workshop_sequence(work, before, events, turn, cli, evidence)
                     elif case == "technical-brief":
                         checks = continuity.grade_brief(work, before, events)

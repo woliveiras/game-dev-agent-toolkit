@@ -9,6 +9,10 @@ AXES = {
     "intent": ("explore", "plan", "implement", "review", "fix"),
 }
 ROWS = {
+    "engine-to-audio": "specialist production engineering plan",
+    "engine-to-audio/audio": "guided production audio plan",
+    "audio-to-engine": "guided production audio plan",
+    "audio-to-engine/engineering": "specialist production engineering plan",
     "video-reference": "unknown production art review",
     "setup-preview": "unknown production engineering review",
     "setup-existing": "unknown production engineering implement",
