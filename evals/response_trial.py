@@ -21,7 +21,7 @@ def run(game, *args):
     binary = godot_binary()
     if not binary:
         raise RuntimeError("Set GODOT_BIN to a Godot editor")
-    process = subprocess.run([binary, "--path", game, *args], capture_output=True, text=True, timeout=45)
+    process = subprocess.run([binary, "--path", game, "--log-file", game.parent / "trial.log", *args], capture_output=True, text=True, timeout=45)
     if process.returncode or "ERROR:" in process.stderr:
         raise RuntimeError(process.stderr + process.stdout)
     return process.stdout
