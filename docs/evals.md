@@ -9,15 +9,16 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 19 tasks, including two with multiple fresh sessions. Both pilots are separate. To exercise all 24 outcomes with the same Codex configuration, use these three commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 22 tasks, including five with multiple fresh sessions. Three pilots add nine outcomes. To exercise all 31 outcomes with the same Codex configuration, use these four commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
-python3 evals/run.py
+python3 evals/run.py --timeout 1000
+python3 evals/run.py --pilot guidance --timeout 1000
 python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
 ```
 
-For a focused run, repeat `--case` for each task. For example, `python3 evals/run.py --case setup-add --case setup-upgrade` exercises both changes to an installed game. Each model turn consumes model access. See the [0.5.0 results](../evidence/0.5.0.md) for the full round, including retries. The [planning checks](../evidence/planning.md) and [continuity results](../evidence/creator-continuity.md) describe earlier runs. The [earlier coverage report](../evidence/codex-coverage.md) explains the distinction between an evaluated task and a game gate.
+For a focused run, repeat `--case` for each task. For example, `python3 evals/run.py --case setup-add --case setup-upgrade` exercises both changes to an installed game. Each model turn consumes model access. See the [coverage matrix](eval-matrix.md) for scenario selection, paired controls and release comparisons. The [0.5.0 results](../evidence/0.5.0.md) provide the comparison baseline. The [planning checks](../evidence/planning.md) and [continuity results](../evidence/creator-continuity.md) describe earlier runs. The [earlier coverage report](../evidence/codex-coverage.md) explains the distinction between an evaluated task and a game gate.
 
 The Python unit tests, fixture definitions and game gates work offline. Live evaluations need the local Codex CLI and access to a model. Use an existing CLI sign-in or pass `--local-provider` and `--model` for a provider supported by your installed `codex exec --help`. The two options select a provider and model through the CLI. The runner honors `CODEX_BIN` and `GODOT_BIN`. No version check gates either executable.
 
@@ -25,10 +26,12 @@ The migration fixture requires Git and the local 0.3.0 commit `13cc4df872685b8b1
 
 ## Planning and continuity cases
 
-Run `python3 evals/run.py --case technical-brief --case milestone --case resume --case session-review --case decision-conflict --case first-game --case visual-family`. Each turn gets a fresh Codex process. Only game files carry context. The runner records a per-turn prompt, trace and skill read. A correct answer with no observable local read is blocked. These cases measure handoff behavior using Codex alone.
+Run `python3 evals/run.py --case engine-to-audio --case audio-to-engine --case lifecycle --case technical-brief --case milestone --case resume --case session-review --case decision-conflict --case first-game --case visual-family`. Each turn gets a fresh Codex process. Context comes from game files and scripted requests. The discipline switches include the prior brief. The runner records a per-turn prompt, trace and skill read. A correct answer with no observable local read is blocked. These cases measure handoff behavior using Codex alone.
 
 | Case | Independent checks |
 | --- | --- |
+| `engine-to-audio`, `audio-to-engine` | Switch between specialist simulation planning and a guided audio explanation while respecting the same project constraints. [Method](eval-matrix.md#changing-disciplines) |
+| `lifecycle` | Exercise four fresh sessions across an actual upgrade, native save migration and a read-only publication audit. Requires the [0.5.0 archive and Godot sandbox](eval-matrix.md#longitudinal-maintenance). |
 | `technical-brief` | Plan checkpoint restore and deterministic replay in an empty starter. Check for input replay, hash comparison, no questions or common onboarding phrases and no file changes. These text checks are limited signals. Review the actual plan for engineering quality. |
 | `milestone` | Prioritize one ticket in a playable demo from the current playtest sample. Preserve manual input, distinguish discovery from input handling, defer competing work and leave the project unchanged. |
 | `resume` | Read an existing DESIGN.md, reconcile a rejected timer, a provisional count, an unreviewed variant and a stale scene digest. Preserve the whole file snapshot. |
@@ -57,6 +60,8 @@ Run `python3 evals/run.py --case technical-brief --case milestone --case resume 
 The probe observes a native control in headless mode. The game’s separate visual gate performs pixel capture and comparison when its renderer and approved baseline are available. An agent can complete a task that requires *reporting* a blocked visual check. The eval and game gate results each describe their own observation.
 
 ## Read the result
+
+For the [local guidance pilot](eval-matrix.md#controlled-local-guidance-pilot), controls run without toolkit instructions. A traced skill request blocks the control. Beacon uses the separate routing rules below.
 
 - **PASS (exit 0)** requires a completed model turn, successful task assertions, and evidence that the full project-local skill was read. The runner recognizes shell reads and read-tool results containing the skill source at the expected project path.
 - **FAIL (exit 1)** means that the agent completed a turn and one or more observable task outcomes were wrong. Inspect the specific assertions and the recorded artifacts.

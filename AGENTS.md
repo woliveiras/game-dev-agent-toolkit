@@ -4,7 +4,7 @@ These instructions govern maintenance of this checkout. The installer distribute
 
 ## Continuing the development workflow design
 
-For game planning, playtest iteration, guided learning, project memory, visual continuity or skill consolidation, start with the [continuity plan](docs/planning/continuity-plan.md). Consult the [workspace review](docs/planning/workspace-review.md) for source evidence. Keep proposals separate from shipped behavior and implement only the requested scope.
+For game planning, playtest iteration, guided learning, project memory, visual continuity or skill consolidation, start with the [vision](docs/vision.md), [capability criteria](docs/planning/roadmap.md) and [coverage boundaries](docs/coverage.md). The [continuity plan](docs/planning/continuity-plan.md) records the first milestone. Consult the [workspace review](docs/planning/workspace-review.md) for source evidence. Keep proposals separate from shipped behavior and implement only the requested scope.
 
 ## Releases and compatibility
 

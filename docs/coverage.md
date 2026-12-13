@@ -1,0 +1,18 @@
+# What you can verify today
+
+Choose the claim you need to make. Check the game itself for its current settings and ownership rules. The [roadmap](planning/roadmap.md) describes candidate capabilities and the evidence required before claiming them.
+
+| Goal | Available in 0.5.1 | Remaining responsibility |
+| --- | --- | --- |
+| Make a planning decision | A skill for scope, risk, alternatives, constraints, a first prototype and playtest interpretation. | Validate the chosen architecture on the actual game. Detailed design, balancing and simulation services remain project work. |
+| Resume a project | Game-owned records, review instructions and fresh-session checks. | Keep decisions in source control. Resolve conflicting product choices. Closing the client triggers no automatic session review. |
+| Inspect presentation | Godot labs, recorded motion, reusable controls, reference hashes and family history. | Supply authorized sources, register coverage and inspect actual rendered and audible results. No general art, rights or accessibility certification. |
+| Protect gameplay | Independent scene, input, regression and export checks in specific fixtures. | Extend fixtures to the actual game's mechanics. The save migration eval exercises an adapter in a disposable game. It installs no save subsystem in user projects. |
+| Prepare a release | Inspect configured production roots and package contents. Run project tests and check the target. | Platform deployment, store submission, data recovery and post-release support require game-specific work and authorization. |
+| Work across clients | Universal file access and six installable instruction profiles. | Live behavioral evidence covers Codex only. A CLI version and default model setting cannot identify every underlying model revision. |
+
+## Interpreting a green result
+
+A successful check covers the observed fixture and revision. A gameplay probe can pass while a graphical capture is blocked. A passing demo human-review gate checks recorded approvals against current sources. It grants no fresh approval. Recheck a changed file, scene, device or release candidate when the earlier evidence no longer applies.
+
+The available project evidence is strongest for Godot 2D and a local macOS environment. The [evaluation matrix](eval-matrix.md) names unrepresented combinations. Short scripted sessions simulate context loss. They leave multi-year use, independent human playtests, 3D production coverage and behavior across models open. Record these limits in a handoff rather than inferring readiness from a suite total.
