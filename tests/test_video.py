@@ -44,3 +44,24 @@ class VideoTests(unittest.TestCase):
         self.cli("video", "analyze", clip, "--end", "3", code=1)
         self.cli("video", "analyze", clip, "--start", "nan", code=1)
         self.cli("video", "inspect", clip, FFPROBE_BIN="missing-probe", code=2)
+
+    def test_sequence_limits(self):
+        self.cli("capture-sequence", "--case", "unknown", code=1)
+        self.cli("capture-sequence", "--case", "courier-move", "--duration", "0", code=1)
+        self.assertIn("BLOCKED", self.cli_blocked())
+
+    def cli_blocked(self):
+        result = subprocess.run(["./game-dev", "capture-sequence", "--case", "courier-move"],
+                                cwd=self.game, capture_output=True, text=True,
+                                env={**os.environ, "GAME_DEV_NO_DISPLAY": "1"})
+        self.assertEqual(result.returncode, 2)
+        return result.stderr
+
+    @unittest.skipUnless(os.getenv("GAME_DEV_TEST_GRAPHICS"), "Needs a graphical display")
+    def test_moving_sequence(self):
+        folder = self.game / self.cli("capture-sequence", "--case", "courier-move",
+                                      "--duration", "1", "--fps", "12").strip()
+        frames = list(folder.glob("frame-*.png"))
+        self.assertEqual(len(frames), 12)
+        self.assertGreater(len({p.read_bytes() for p in frames}), 1)
+        self.assertEqual(json.loads((folder / "sequence.json").read_text())["fps"], 12)

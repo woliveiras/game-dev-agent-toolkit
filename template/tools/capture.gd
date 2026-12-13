@@ -28,11 +28,23 @@ func _capture() -> void:
     paused = true
     for i in range(3):
         await RenderingServer.frame_post_draw
-    var image := root.get_texture().get_image()
-    if image == null or image.is_empty() or image.is_invisible() or image.save_png(options.output) != OK:
-        printerr("The viewport did not produce a readable image.")
-        quit(1)
-        return
+    var count := int(options.get("frames", "1"))
+    var image: Image
+    for index in count:
+        if index > 0:
+            await RenderingServer.frame_post_draw
+        image = root.get_texture().get_image()
+        var path: String = options.output
+        if options.has("frames"):
+            path = path.path_join("frame-%04d.png" % (index + 1))
+        if image == null or image.is_empty() or image.is_invisible() or image.save_png(path) != OK:
+            printerr("The viewport did not produce a readable image.")
+            quit(1)
+            return
+        if index == 0 and count > 1:
+            if current_scene.has_method("start_sequence"):
+                current_scene.start_sequence()
+            paused = false
     var info := {
         "width": image.get_width(), "height": image.get_height(),
         "renderer": RenderingServer.get_current_rendering_method(),

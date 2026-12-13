@@ -255,3 +255,6 @@ func apply_capture(fixture: String) -> bool:
 				_paint()
 			return true
 	return false
+
+func start_sequence() -> void:
+	_set_playing(true)

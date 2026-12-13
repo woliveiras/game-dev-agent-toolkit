@@ -35,11 +35,42 @@ def verify_policy(policy):
         raise ValueError("Visual cases require unique IDs.")
 
 
-def capture(run, visual, case):
+def require_display():
     from engine import Blocked
     if (os.environ.get("GAME_DEV_NO_DISPLAY") == "1"
             or (platform.system() == "Linux" and not any(os.environ.get(k) for k in ("DISPLAY", "WAYLAND_DISPLAY")))):
         raise Blocked("Capture requires a graphical display. A virtual display is supported.")
+
+
+def capture_sequence(run):
+    args = run.args
+    visual = run.policy["visual"]
+    verify_policy(visual)
+    case = next((row for row in visual["cases"] if row["id"] == args.case), None)
+    if not case:
+        raise ValueError("Select an explicit visual case with --case.")
+    frames = args.duration * args.fps
+    if not 1 <= args.fps <= 120 or not 1 <= frames <= 720 or abs(frames - round(frames)) > 1e-8:
+        raise ValueError("Choose 1–120 fps and a duration yielding 1–720 whole frames.")
+    require_display()
+    run.do_import()
+    folder = Path(tempfile.mkdtemp(prefix="sequence-", dir=run.reports))
+    out = run.engine("sequence", [
+        "--rendering-method", visual["renderer"], "--audio-driver", "Dummy",
+        "--resolution", f"{visual['width']}x{visual['height']}", "--fixed-fps", str(args.fps),
+        "--script", "res://tools/capture.gd", "--", "--capture-mode",
+        "--capture-fixture=" + case["fixture"], "--scene=" + case["scene"],
+        "--output=" + str(folder), "--frames=" + str(round(frames)),
+    ])
+    info = run.marker(out, "CAPTURE")
+    hashes = [digest(folder / f"frame-{i:04d}.png") for i in range(1, round(frames) + 1)]
+    write_json(folder / "sequence.json", dict(case=case, environment=info, fps=args.fps,
+                                              duration=args.duration, sha256=hashes))
+    return folder.relative_to(run.root)
+
+
+def capture(run, visual, case):
+    require_display()
     visual_root = run.root / ".game-dev" / "visual"
     visual_root.mkdir(parents=True, exist_ok=True)
     key = case["id"]

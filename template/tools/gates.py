@@ -13,7 +13,7 @@ from pathlib import Path
 
 from checks import catalog_checks, inventory, local_path, review_items, script_boundaries
 from engine import Blocked, EngineError, call, executable, result_marker
-from visual import approve, visual_gate, write_json
+from visual import approve, capture_sequence, visual_gate, write_json
 
 GATES = ("Asset validation", "Playground coverage", "Component testing", "Integration testing",
          "Visual validation", "Project health", "Production isolation", "Human review")
@@ -232,7 +232,7 @@ def main(argv=None):
         return video_main(argv[1:])
     parser = argparse.ArgumentParser(description=__doc__, epilog="For reference footage see ./game-dev video --help.")
     parser.add_argument("command", nargs="?", default="quality-gate",
-                        choices=[*COMMANDS, "doctor", "playground", "approve-baseline"])
+                        choices=[*COMMANDS, "capture-sequence", "doctor", "playground", "approve-baseline"])
     parser.add_argument("lab", nargs="?", help="Registered lab ID, or hub.")
     parser.add_argument("--project", default=Path(__file__).resolve().parents[1], help="Godot project root.")
     parser.add_argument("--case", help="Single visual fixture ID for screenshots, test-visual or approval.")
@@ -242,11 +242,16 @@ def main(argv=None):
     parser.add_argument("--preset", help="Existing production export preset.")
     parser.add_argument("--export-filename", help="Filename expected by the target, such as index.html.")
     parser.add_argument("--timeout", type=int, default=120, help="Maximum seconds per non-interactive Godot process.")
+    parser.add_argument("--duration", type=float, default=1, help="Sequence duration in seconds")
+    parser.add_argument("--fps", type=int, default=30, help="Sequence frames per second")
     args = parser.parse_args(argv)
-    if args.timeout <= 0 or (args.case and args.command not in ("approve-baseline", "screenshots", "test-visual")):
+    if args.timeout <= 0 or (args.case and args.command not in ("approve-baseline", "screenshots", "test-visual", "capture-sequence")):
         parser.error("Use a positive timeout and select cases only for visual subcommands.")
     try:
         run = Run(args)
+        if args.command == "capture-sequence":
+            print(capture_sequence(run))
+            return 0
         if args.command == "doctor":
             text = run.engine("version", ["--version"]).strip()
             print(f"Godot editor: {text}\nPython: {sys.version.split()[0]}\nProject: {run.root.name}")

@@ -13,3 +13,15 @@ cat "$analysis/source.json"
 Inspect reads the first video stream excluding cover art, reports encoded dimensions, average frame rate as a fraction, duration in seconds when available, audio presence and the source SHA-256. Analysis prints a fresh directory under `.game-dev/reports/video/`. Open `contact-sheet.png` left to right, then top to bottom. Match tiles to `sheet_seconds`. Unused tiles are blank. Inspect individual PNGs for transitions. Frame 0001 represents the start, frame N the start plus (N − 1) / fps. The end is exclusive.
 
 Use 1–120 samples per second (default 12), up to 720 samples per run. Split longer clips. Sampling fits images inside 640 × 360 and can repeat or drop frames. These are sample times, not original presentation timestamps. Verify important events in the original at normal speed. Record cuts, slow motion, missing scale and uncertainty before inferring gameplay timing. If a clip ends early or its duration is unknown, provide an explicit shorter interval. Only use a completed report from a successful command.
+
+## Capture a running Godot scene
+
+```sh
+sequence=$(./game-dev capture-sequence --case courier-move --duration 2 --fps 30)
+cat "$sequence/sequence.json"
+ffmpeg -framerate 30 -i "$sequence/frame-%04d.png" -pix_fmt yuv420p "$sequence/preview.mp4"
+```
+
+The example requires a game initialized with `--demo`. For your own game add a unique ID, scene and fixture under `visual.cases` in `tools/validation.json`. This also registers a still for visual validation. The scene must implement `apply_capture(fixture: String) -> bool`. Set up the starting state there and reject unknown fixtures. Frame 0001 is captured after layout settles while paused. The runner then calls an optional `start_sequence() -> void` on the scene, resumes the tree and records each rendered frame at a fixed simulation rate. The Animation Lab starts playback through this hook. A fixture that disables its actor or waits for input may stay still. Supply a repeatable action in the hook and keep external input and real-time clocks out of the scenario.
+
+Use a graphical session, 1–120 fps and a duration yielding 1–720 whole frames. Defaults are one second at 30 fps. Increase `--timeout` for slow renders. PNGs and a manifest with frame hashes, case and environment go into a fresh reports directory. Only the optional preview command needs FFmpeg. This measures simulated time, not device performance. Capture is silent and leaves approved stills untouched.
