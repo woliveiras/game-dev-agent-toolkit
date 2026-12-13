@@ -1,13 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.7.0
 
-- Highlight start and replay inside their panels, show −1 and 0 with the same battery, adapt the navigation ring to input and celebrate strict personal bests. Keep route costs fixed.
-
-- Start [Parcel Room](docs/parcel-room.md#play-the-refined-room) with a mission, a larger map, one-press delivery, a visible battery debit and session scores. Use `--layout compact` to restore the previous default.
-- Review HUD priorities and solo comparisons with the planner and two new matched Codex cases. Recognize complete local skill reads in simple shell loops.
-- Compare [compact routes, forecast details and direct delivery](docs/parcel-room.md) with a modal pause in the observation launcher. The classic profile preserves the earlier study.
-- Use the planner’s [presentation guide](skills/game-planner/references/presentation.md), [native motion and cue trials](docs/response.md) and [Codex comparisons](evidence/0.7-development.md).
+- Plan information hierarchy, reversible actions, feedback and movement comparisons with the [presentation guide](skills/game-planner/references/presentation.md). Use visible resource costs and keep accessible navigation available across input methods.
+- Try [Parcel Room](docs/parcel-room.md#play-the-refined-room) with a mission, expanded map, immediate routes, explicit battery costs, modal pause and personal records. Earlier layouts remain available for comparison.
+- Run the [Field Survey session](docs/response.md) to compare movement and camera profiles against fixed landmarks, then check the beacon with and without sound. The demo supports WASD and arrows and keeps the idle courier visible before movement. The minimal starter stays unchanged.
+- Use the [presentation pilot](docs/evals.md#presentation-pilot) for ten paired decisions. The evaluator recognizes complete project skill reads in literal shell loops.
+- See the [release checks](evidence/0.7.0.md) for the Codex comparison, Godot tests, playtest decisions and upgrade from 0.6.1.
 
 ## 0.6.1
 
