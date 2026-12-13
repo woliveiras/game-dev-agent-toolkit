@@ -14,6 +14,20 @@ const PATHS := {
         Vector2(419, 251), Vector2(481, 251), Vector2(523, 293), Vector2(635, 293), Vector2(710, 218), END]
 }
 
+var expanded := false
+
+func on_map(point: Vector2) -> Vector2:
+    if expanded:
+        return Vector2(point.x, 294 + (point.y - 218) * 1.65)
+    return point
+
+func route_points(id: String) -> PackedVector2Array:
+    var points := PackedVector2Array(PATHS[id])
+    if expanded:
+        for i in points.size():
+            points[i] = on_map(points[i])
+    return points
+
 var route := ""
 var chosen := ""
 var progress := 0.0
@@ -25,8 +39,8 @@ var finished := false
 
 func parcel_position() -> Vector2:
     if route.is_empty():
-        return HOME
-    var path: Array = PATHS[route]
+        return on_map(HOME)
+    var path := route_points(route)
     var length := 0.0
     for i in range(1, path.size()):
         length += path[i - 1].distance_to(path[i])
@@ -36,7 +50,7 @@ func parcel_position() -> Vector2:
         if left <= segment:
             return path[i - 1].lerp(path[i], left / segment)
         left -= segment
-    return END
+    return on_map(END)
 
 func box(rect: Rect2, color: Color, radius := 10) -> void:
     var style := StyleBoxFlat.new()
@@ -85,13 +99,13 @@ func _draw() -> void:
     label_at(690,73,("%d min" % int(clock)) if progress >= 1 or route == "" else
         ("%d:%02d min" % [int(clock),int(fmod(clock,1.0)*60)]),26)
 
-    box(Rect2(26,99,848,246),Color("1c3442"),20)
+    box(Rect2(26,99,848,398 if expanded else 246),Color("1c3442"),20)
     for x in range(48,860,24):
-        for y in range(120,340,24):
+        for y in range(120,490 if expanded else 340,24):
             draw_circle(Vector2(x,y),1,Color("345462"))
     for x in [68, 96, 130, 295, 319, 590, 764, 806, 829]:
         for y in [135, 308]:
-            var p := Vector2(x, y + x % 17 - 8)
+            var p := on_map(Vector2(x, y + x % 17 - 8))
             draw_line(p,p+Vector2.DOWN*8,INK,4)
             poly([p+Vector2(-9,2),p+Vector2(0,-16),p+Vector2(9,2)],Color("39786e"))
             poly([p+Vector2(-6,-6),p+Vector2(0,-21),p+Vector2(6,-6)],Color("529783"))
@@ -100,20 +114,20 @@ func _draw() -> void:
         var color := GOLD if name == "short" else MINT
         if active != "" and active != name:
             color = color.lerp(INK, 0.52)
-        var path := PackedVector2Array(PATHS[name])
+        var path := route_points(name)
         draw_polyline(path,INK,18,true)
         draw_polyline(path,color,10 if active == name else 6,true)
     if not finished:
-        bolt(Vector2(403,132),GOLD)
-        label_at(423,138,"Atalho",17,GOLD)
-        label_at(386,326,"Caminho longo",17,MINT)
-    for p in [HOME,END]:
+        bolt(on_map(Vector2(403,132)),GOLD)
+        label_at(423,168 if expanded else 138,"Atalho",17,GOLD)
+        label_at(386,474 if expanded else 326,"Caminho longo",17,MINT)
+    for p in [on_map(HOME),on_map(END)]:
         draw_circle(p,29,INK)
         draw_circle(p,28,PAPER,false,3,true)
-    draw_line(END+Vector2(-7,13), END+Vector2(-7,-13), PAPER,3)
-    poly([END+Vector2(-6,-13),END+Vector2(14,-6),END+Vector2(-6,1)],MINT)
-    label_at(88,270,"Origem",15,MUTED)
-    label_at(755,270,"Destino",15,MUTED)
+    draw_line(on_map(END)+Vector2(-7,13), on_map(END)+Vector2(-7,-13), PAPER,3)
+    poly([on_map(END)+Vector2(-6,-13),on_map(END)+Vector2(14,-6),on_map(END)+Vector2(-6,1)],MINT)
+    label_at(88,346 if expanded else 270,"Origem",15,MUTED)
+    label_at(755,346 if expanded else 270,"Destino",15,MUTED)
     parcel(parcel_position())
     if finished:
         box(Rect2(194,126,512,190), INK,18)

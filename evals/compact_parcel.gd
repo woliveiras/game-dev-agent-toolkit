@@ -3,6 +3,7 @@ extends "res://observe.gd"
 
 var direct := "--direct" in OS.get_cmdline_user_args()
 var overlay := ColorRect.new()
+var modal_title := Label.new()
 var resume := Button.new()
 var retry := Button.new()
 var prior_focus: Control
@@ -80,11 +81,10 @@ func build_panel() -> void:
     column.alignment = BoxContainer.ALIGNMENT_CENTER
     column.add_theme_constant_override("separation", 18)
     panel.add_child(column)
-    var title := Label.new()
-    title.text = "Jogo pausado"
-    title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-    title.add_theme_font_size_override("font_size", 32)
-    column.add_child(title)
+    modal_title.text = "Jogo pausado"
+    modal_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    modal_title.add_theme_font_size_override("font_size", 32)
+    column.add_child(modal_title)
     for button in [resume, retry]:
         button.custom_minimum_size.y = 58
         button.text = "Continuar  [P]" if button == resume else "Reiniciar  [R]"

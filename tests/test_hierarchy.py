@@ -33,3 +33,8 @@ class HierarchyTests(unittest.TestCase):
         for layout in ("direct", "compact"):
             with self.subTest(layout=layout):
                 self.replay("probe_commit.gd", layout, "A")
+
+    def test_refined_session(self):
+        for order in ("A", "B"):
+            with self.subTest(order=order):
+                self.replay("probe_refined.gd", "refined", order)

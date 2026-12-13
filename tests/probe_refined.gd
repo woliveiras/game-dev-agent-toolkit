@@ -1,0 +1,36 @@
+extends "probe_commit.gd"
+
+func run() -> void:
+    DisplayServer.window_set_input_event_callback(Callable())
+    root.size = Vector2i(720,512)
+    change_scene_to_file("res://main.tscn")
+    await scene_changed
+    await process_frame
+    room = current_scene
+    var state = room.owner_state
+    var short: Button = room.actions[KEY_S]
+    var long: Button = room.actions[KEY_L]
+    key(KEY_L)
+    key(KEY_P)
+    key(KEY_R)
+    tap(short)
+    expect(room.overlay.visible and not room.retry.visible and state.snapshot() == [0,1,0,"",false], "Mission leaked input")
+    if errors:
+        quit(1)
+        return
+    if room.swapped:
+        tap(room.resume)
+    else:
+        key(KEY_ENTER)
+    expect(not room.overlay.visible and state.delivered == 0, "Start committed a route")
+    expect(not room.hint.visible and not room.actions[KEY_R].visible, "Unexpected HUD clutter")
+    expect(room.actions[KEY_P].position.y < 90 and short.position.y > 500, "Play area did not grow")
+    expect((short.position.x > long.position.x) == room.swapped, "Order changed")
+    tap(long)
+    key(KEY_R)
+    expect(state.delivered == 1 and state.minutes == 4, "Unexpected restart")
+    key(KEY_P)
+    expect(room.retry.is_visible_in_tree() and room.resume.has_focus(), "Pause actions unavailable")
+    tap(room.retry)
+    expect(state.delivered == 0 and not room.overlay.visible, "Restart failed")
+    quit(int(errors > 0))

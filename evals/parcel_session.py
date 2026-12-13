@@ -24,17 +24,20 @@ def prepare(work, layout="classic"):
     if layout != "classic":
         script = "compact_parcel.gd"
         shutil.copyfile(ROOT / "evals" / script, work / script)
+    if layout == "refined":
+        script = "refined_parcel.gd"
+        shutil.copyfile(ROOT / "evals" / script, work / script)
     scene.write_text(scene.read_text().replace("res://room.gd", "res://" + script))
 
 
 def options(order, layout="classic"):
-    return (["--swap"] if order == "B" else []) + (["--" + layout] if layout in ("planning", "direct") else [])
+    return (["--swap"] if order == "B" else []) + (["--" + layout] if layout in ("planning", "direct", "refined") else [])
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("order", choices=["A", "B"])
-    parser.add_argument("--layout", choices=["classic", "compact", "planning", "direct"], default="compact")
+    parser.add_argument("--layout", choices=["classic", "compact", "planning", "direct", "refined"], default="refined")
     args = parser.parse_args()
     godot = godot_binary()
     if not godot:
