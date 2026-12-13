@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.1
+
+- Define the [Godot development harness](docs/vision.md), its six responsibilities and [current limits](docs/coverage.md). The [roadmap](docs/planning/roadmap.md) gives acceptance criteria through post-release maintenance.
+- Inspect experience, stage, discipline and intent with `python3 evals/matrix.py`. Exercise changes of discipline, intermediate timing guidance and a four-session upgrade and save migration in disposable games.
+- Run the new matched controls with `python3 evals/run.py --pilot guidance`. Use the [comparison guide](docs/eval-matrix.md) to identify missing cases, lost assertions and blocked checks across versions.
+- See [release evidence](evidence/0.5.1.md) for all 23 default cases and three Codex pilots, including failures corrected during development. Existing games can preview `setup-game update --dry-run` before applying `setup-game update`. The new evaluation tooling stays in the toolkit checkout.
+
 ## 0.5.0
 
 - Plan features, prioritize milestones from playtests or explore an idea with [game-planner](skills/game-planner/SKILL.md). The [development workflow](docs/creator-workflow.md) starts from the task. A [guided first game](docs/first-game.md) is available separately.
