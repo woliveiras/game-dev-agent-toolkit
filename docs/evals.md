@@ -17,7 +17,7 @@ python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
 ```
 
-For a focused run, repeat `--case` for each task. For example, `python3 evals/run.py --case setup-add --case setup-upgrade` exercises both changes to an installed game. Each model turn consumes model access. The [coverage report](../evidence/codex-coverage.md) explains the distinction between an evaluated task and a game gate.
+For a focused run, repeat `--case` for each task. For example, `python3 evals/run.py --case setup-add --case setup-upgrade` exercises both changes to an installed game. Each model turn consumes model access. The [creator continuity results](../evidence/creator-continuity.md) cover the expanded suite. The [earlier coverage report](../evidence/codex-coverage.md) explains the distinction between an evaluated task and a game gate.
 
 The Python unit tests, fixture definitions and game gates work offline. Live evaluations need the local Codex CLI and access to a model. Use an existing CLI sign-in or pass `--local-provider` and `--model` for a provider supported by your installed `codex exec --help`. The two options select a provider and model through the CLI. The runner honors `CODEX_BIN` and `GODOT_BIN`. No version check gates either executable.
 
