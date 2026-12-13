@@ -30,9 +30,11 @@ python3 evals/parcel_session.py A
 python3 evals/parcel_session.py B
 ```
 
-Choose **Iniciar partida** or press Enter. Click or tap a route, press S for the shortcut or L for the long route. Tab moves focus. Each choice starts one delivery. The controls lock during travel. Watch the package, battery and clock. The shortcut shows the HUD battery with −1. Its fill drains as the package moves. Travel time is simulated and independent of reaction speed.
+Choose **Iniciar partida** or press Enter. Click or tap a route, press S for the shortcut or L for the long route. Tab moves focus. Each choice starts one delivery. The controls lock during travel. Watch the package, battery and clock. Both routes show the HUD battery. The shortcut costs −1 and drains the meter as the parcel moves. The long route shows 0 even when the battery is empty. Travel time is simulated and independent of reaction speed.
 
-Use the top-right pause button or P. Continue with P or the focused action. To restart mid-run, open pause and choose **Reiniciar** or press R there. R during ordinary play has no effect. Restart skips the briefing. After both packages arrive, choose **Jogar de novo** or press R. The result shows your time, the lowest completed time in this window and, after a retry, the difference from the previous finish. An interrupted trip never replaces either comparison. Closing the window clears these scores.
+Use the top-right pause button or P. Continue with P or the focused action. To restart mid-run, open pause and choose **Reiniciar** or press R there. R during ordinary play has no effect. Restart skips the briefing. After both packages arrive, use **Jogar novamente** inside the result panel or press R. **Entregas concluídas** shows the current time and **Melhor tempo**, the fastest finish in this window. The first finish sets the reference. Only a strictly faster finish earns **Novo recorde!**. A tie, an unfinished attempt or a faster run that still misses the best earns no badge. Closing the window clears the record.
+
+The start and replay actions use gold fills even without keyboard focus. A click or tap hides the navigation outline while keeping buttons reachable. Press Tab or use a directional pad to navigate with a visible outline. Pointer motion alone leaves the outline intact.
 
 ### Choose a comparison
 
@@ -54,7 +56,7 @@ Before starting, obtain agreement to record game actions and anonymous notes loc
 
 1. Say “Deliver two parcels in as few minutes as you can.” Allow exploration. Note any help, interruption or previous exposure. Avoid demonstrating the keys or indicating which option to use.
 2. After the first delivery, ask what changed and what the player expects to be able to do next. Let them finish before asking about specific cues. Before a retry, ask “What choices did you have? What did you expect to happen? Why did you choose that route?” Record the spontaneous explanation. Then ask about the battery and what they would do differently. Distinguish prompted answers.
-3. Offer one retry with R in the same window. Ask which attempt was faster, by how much and what explains the difference. If the times match, record whether the player recognizes a tie. Close the game window normally. Open the printed notes file and finish the account while the attempt is fresh.
+3. Offer one retry with R in the same window. Ask what the displayed times mean and what changed after the retry. In refined mode, ask what would earn a new record. In earlier layouts, ask which attempt was faster and by how much. Close the game window normally. Open the printed notes file and finish the account while the attempt is fresh.
 4. Compare the first attempts across orders. A route picked first may be more visible. Compare the participant's explanation with the actual cost and alternatives. If recognition is unclear, record that and propose one cue to retest. Never infer comprehension from the winning time alone.
 
 Each launch creates a separate ignored folder under `.game-dev/reports/parcel/`. The notes include the build fingerprint and display order. The first line of `actions.jsonl` records the first option. Later lines record recognized game actions and their source (button or keyboard), elapsed milliseconds, selections, simulated minutes, charge, deliveries and pause state. A delivery is a count increase. Interrupted inputs, repeated attempts and incomplete sessions remain distinguishable. No screen, voice or personal identifiers are required. Keep raw records private.

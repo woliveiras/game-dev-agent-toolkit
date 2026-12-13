@@ -46,3 +46,11 @@ A returning player tried direct then compact, both in order A on build `88a79033
 The player preferred immediate delivery and reported no accidental choices or need to cancel in either layout. Pause and resume behaved as expected. Package movement and the clock felt natural. The participant recognized the battery icons through prior knowledge and found the repeated progress text distracting. The solo result made the goal and retry clear, but competitive tie wording felt misplaced. Solving the fixed challenge reduced interest in further runs.
 
 Keep the rules, motion and immediate action. Try a larger map, a pre-game objective, pause at the top, restart inside pause, a signed cost using the HUD symbol and comparisons against personal times. The [refined layout](../docs/parcel-room.md#play-the-refined-room) implements this candidate. The interview predates it. Check prediction before naming the battery and ask what the two time comparisons mean. Variable routes would change the comparison and remain outside this test.
+
+## Refined layout · 13 December 2026
+
+A returning player tried order A on build `1d3a1cb967a2b1d73c854614ae38b3cbfe3460627795aaa535c570f3b7c1b514`. The available trace starts with long then shortcut (5 simulated minutes) and includes pause and restart commands. The player knew the strategy and the interviewer requested a shortcut during the interview. The trace contains repeated attempts, so individual comments cannot be assigned to specific runs with confidence.
+
+The player preferred this version, could follow the map and HUD without the ticker and found pause and restart where expected. They saw the battery drain and understood −1. The check mark on the long route was ambiguous. They asked for a matching battery with zero, a stronger primary action at start and inside the result, and a navigation ring that stays out of pointer play. They wanted just current and best times with a celebration for a new record.
+
+Keep the map, pause structure and charge feedback. Test these refinements separately from the replay question. Familiarity with the fixed solution removed the motivation to retry. Defer route and time variation to 0.8. The player has not evaluated the changes made after this interview.

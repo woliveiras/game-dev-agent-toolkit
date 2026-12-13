@@ -52,12 +52,14 @@ def main():
             if path.suffix in {".godot", ".tscn", ".gd"}:
                 build.update(path.read_bytes())
         notes = out / "notes.md"
+        result_question = ("Meaning of current and best times, record prediction and replay discovery"
+                           if args.layout == "refined" else "Which completed attempt was faster and by how much (or tied)")
         notes.write_text(f"# Parcel Room · {args.layout} · order {args.order}\n\nBuild SHA256 `{build.hexdigest()}`\n\n"
             "Prior exposure and device category (no identifiers)\n\n"
             "First attempt, assistance and interruptions\n\n"
             "What changed after the first delivery (spontaneous, then prompted)\n\n"
             "Predicted next options and cost, with reasoning before the second choice\n\n"
-            "Which completed attempt was faster and by how much (or tied)\n\n"
+            f"{result_question}\n\n"
             "Reason for the first choice and proposed change on retry\n\n"
             "Observer interpretation and uncertainty\n")
         print(f"Session notes: {notes}", flush=True)
