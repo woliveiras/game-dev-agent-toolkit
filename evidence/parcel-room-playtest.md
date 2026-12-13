@@ -62,3 +62,13 @@ A returning player reviewed order A on build `3bf676008e25a84b4eec0a6883ed92a994
 The player recalled seeing a new-record indicator. The saved second-delivery times were 5, 10, 8, 10, 8 and 5. The log does not capture the indicator. Replaying those routes produced no strict improvement and no badge. Keep that recollection unconfirmed for this trace. The final equal 5-minute run showed no badge as expected. The separate native replay verified the badge for an improvement from 8 to 5.
 
 Retain the refined controls. The interview supports a returning player's preference and understanding. It cannot establish first-use recognition. Keep the fixed puzzle for comparisons. Route variation belongs to the 0.8 exploration.
+
+## 0.8 replay experiment · 13 December 2026
+
+Order A, challenge mode, starting seed 1, build `ca2e39412a5ca588a02f40132b606f154f9a2c6f751da69a32430f01ddac3383`. Interview evidence from a returning player. No completed action log was available at write-up.
+
+The player noticed both legs and inferred that dots represented time. Familiarity led them to take the long route first. On retry they reversed the order based on the outcome. They reported no use of dots in either decision. After selecting a new challenge they noticed the changed counts and chose to save the charge for leg two. Asked for a prediction before playing, they counted four dots plus one, predicted five minutes and reported finishing in five.
+
+They wanted another planning problem and saw little reason to repeat a solved one. When the original layout returned they recognized the solution and the repeating cycle. They understood which challenge the best time belonged to and requested no further control or interface changes.
+
+Keep both legs visible, the time cues and separate records for this experiment. Prioritize testing changes to delivery count, travel times and available charges that require different choices. Neighborhood changes were suggested for a sense of progression. These are candidate changes. The interview supports short-term interest in replanning. Prior exposure, prompting and two schedules limit conclusions about first use and sustained engagement.
