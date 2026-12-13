@@ -100,6 +100,8 @@ For a GitHub-hosted game repository, an [example manual CI workflow](examples/ci
 
 ## Maintain the toolkit
 
+For proposed work on helping new creators and resuming a game across sessions, see the [workspace review](docs/planning/workspace-review.md) and [continuity plan](docs/planning/continuity-plan.md). These are planning documents for future work.
+
 For bug reports, changes and pull requests, see the [contribution guide](CONTRIBUTING.md). The [Code of Conduct](CODE_OF_CONDUCT.md) covers participation and private reporting.
 
 Run the deterministic tests from the checkout with `python3 -m unittest discover -s tests -v`. Run the rendered and release checks on an initialized game. Run the separate skill eval suite when changing agent behavior. Model-backed evals execute in disposable workspaces and are separate from the game's runtime.
