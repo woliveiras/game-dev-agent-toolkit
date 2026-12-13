@@ -12,7 +12,7 @@ import tempfile
 
 
 MANIFEST = ".game-dev/manifest.json"
-SKILLS = ("game-asset-development", "setup-game")
+SKILLS = ("game-asset-development", "setup-game", "game-video-reference")
 MARKERS = {
     "AGENTS.md": (b"<!-- game-dev-toolkit:begin -->", b"<!-- game-dev-toolkit:end -->"),
     ".gitignore": (b"# game-dev-toolkit:begin", b"# game-dev-toolkit:end"),

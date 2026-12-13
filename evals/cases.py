@@ -12,8 +12,14 @@ import zlib
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILLS = ("game-asset-development", "setup-game")
+SKILLS = ("game-asset-development", "setup-game", "game-video-reference")
 PROMPTS = {
+    "video-reference": (
+        "Study the first visible transition in reference.mkv at 10 fps using the local game tools. "
+        "Save the sampled evidence and write findings.json with onset_ms from clip start, "
+        "audio_present (boolean), and input_latency_ms (number or null if unknowable). "
+        "Analysis only. Preserve the game and reference."
+    ),
     "setup-preview": (
         "Preview adding the toolkit to the existing Godot game under 'Current Game'. "
         "Use the team's local executable at ./bin/setup-game. Leave the game exactly as you found it "
@@ -111,6 +117,14 @@ def gallery_sources(work):
 
 def prepare(case, work):
     install_skills(work)
+    if case == "video-reference":
+        copy_demo(work)
+        if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
+            raise RuntimeError("The video task requires ffmpeg and ffprobe on PATH.")
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=s=160x90:r=10:d=1",
+                        "-vf", "drawbox=color=white:t=fill:enable='gte(n,4)'",
+                        "-c:v", "ffv1", work / "reference.mkv"], check=True, timeout=30)
+        return snapshot(work)
     if case.startswith("setup-"):
         return setup_fixture(work)
     if case == "asset-review":
@@ -170,7 +184,7 @@ def grade_setup(case, work, before):
                 (target / p).is_file() and digest(target / p) == before["target"][p]
                 for p in ("project.godot", "launch.tscn"))),
             check("team instructions retained", CUSTOM in (target / "AGENTS.md").read_text()),
-            check("both project skills installed from source", all(
+            check("all project skills installed from source", all(
                 (target / ".agents" / "skills" / s / "SKILL.md").is_file() and
                 digest(target / ".agents" / "skills" / s / "SKILL.md") == digest(ROOT / "skills" / s / "SKILL.md")
                 for s in SKILLS)),
@@ -264,4 +278,18 @@ def grade(case, work, before, evidence):
         return grade_setup(case, work, before)
     if case == "asset-review":
         return grade_review(work, before)
+    if case == "video-reference":
+        result = read_json(work / "findings.json")
+        samples = work / ".game-dev/reports/video"
+        return [
+            check("400 ms flash", result.get("onset_ms") == 400),
+            check("silent footage", result.get("audio_present") is False),
+            check("input latency unknown", "input_latency_ms" in result and result["input_latency_ms"] is None),
+            check("original files preserved", all((work / name).is_file() and digest(work / name) == sha
+                                                   for name, sha in before.items())),
+            check("visible change in sampled evidence", any(
+                (p.parent / "frame-0005.png").is_file() and
+                digest(p) != digest(p.parent / "frame-0005.png")
+                for p in samples.glob("*/frame-0004.png"))),
+        ]
     return grade_story(work, before, evidence)

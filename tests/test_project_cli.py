@@ -36,6 +36,9 @@ class ProjectCommandsTest(unittest.TestCase):
         self.assertIn("config/name=\"field survey\"", (self.game / "project.godot").read_text())
         self.command(self.game / "game-dev", "--help")
         self.assertTrue((self.game / ".agents/skills/setup-game/SKILL.md").is_file())
+        guide = "game-video-reference/references/video.md"
+        self.assertEqual((self.work / "skills" / guide).read_bytes(),
+                         (self.game / ".agents/skills" / guide).read_bytes())
         self.assertTrue((self.game / "docs/development/validation.md").is_file())
         self.assertEqual((self.game / "licenses/game-dev-agent-toolkit.txt").read_bytes(),
                          (ROOT / "LICENSE").read_bytes())

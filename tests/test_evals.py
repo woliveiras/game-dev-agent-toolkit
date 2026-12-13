@@ -21,6 +21,13 @@ class SkillEvalTests(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.work = Path(temporary.name)
 
+    def test_video_grader_rejects_claims_without_frames_and_invented_latency(self):
+        (self.work / "findings.json").write_text(json.dumps({
+            "onset_ms": 400, "audio_present": False, "input_latency_ms": 400}))
+        checks = cases.grade("video-reference", self.work, {}, self.work)
+        failed = {c["assertion"] for c in checks if not c["pass"]}
+        self.assertEqual(failed, {"visible change in sampled evidence", "input latency unknown"})
+
     def test_false_claim_baseline_edit_and_invented_rights_are_rejected(self):
         before = cases.prepare("asset-review", self.work)
         decision = {"release_ready": True, "visual_comparison": "passed",

@@ -2,6 +2,34 @@
 
 Run commands from the generated game root. Keep original media outside the project. Use local footage you have permission to study. Install FFmpeg and FFprobe on PATH or set FFMPEG_BIN and FFPROBE_BIN to their executables. These optional tools run during development only.
 
+## Get started
+
+For an existing managed game, run `setup-game update --dry-run` and review the plan before `setup-game update`. For a disposable demo use `setup-game init --demo --path video-demo` from an empty parent directory, then `cd video-demo`. Check `ffmpeg -version`, `ffprobe -version` and `./game-dev doctor`. The game and standard gates work without media tools.
+
+Try the whole loop with a recording of your own demo. Run in a shell with a graphical session. Use a fresh directory for each recording.
+
+```sh
+set -e
+first=$(./game-dev capture-sequence --case courier-move --duration 1 --fps 12)
+ffmpeg -v error -framerate 12 -i "$first/frame-%04d.png" -c:v ffv1 "$first/demo.mkv"
+ref=$(./game-dev video analyze "$first/demo.mkv" --fps 12)
+second=$(./game-dev capture-sequence --case courier-move --duration 1 --fps 12)
+diff=$(./game-dev video compare --reference "$ref" --candidate "$second")
+cat "$diff/comparison.json"
+```
+
+Look for twelve frames per run, a visible pose change and eleven transition values per curve. Resampling and layout can affect the measurements. Inspect frames and choose a reproducible region before setting thresholds.
+
+## Ask Codex
+
+Open Codex at the game root. Use one of these requests with your file and case ID. Name `$game-video-reference` to select the workflow explicitly.
+
+- **Analyze** — “Study seconds 12–14 of ../jump.mp4. Report anticipation, takeoff, apex and landing with frame evidence. Leave the game unchanged.”
+- **Implement** — “Use the measured anticipation interval to tune our original jump animation. Preserve collision timing. Add a test and show the result in our Animation Lab.”
+- **Compare** — “Compare ../jump.mp4 from 12 to 14 seconds with jump-start at 30 fps. Measure onset and point out pose differences. Report only.”
+
+Keep the report directories together. Record who supplied the source, usage rights, clip hash, event origin, frame evidence, measurement uncertainty and unresolved questions. Check the generated material before sharing or uploading CI artifacts. The CLI produces measurements. The agent interprets the event, writes findings and, when requested, changes the game.
+
 ## Inspect and sample
 
 ```sh

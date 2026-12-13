@@ -43,3 +43,5 @@ Use `setup-game update --dry-run` to inspect the proposed changes, then `setup-g
 ## Toolkit license
 
 The [MIT notice](licenses/game-dev-agent-toolkit.txt) covers the files supplied by the toolkit. Choose a license for your own game content. The supplied Web preset includes the notice in the export. If you distribute toolkit code or assets with a custom preset, include the notice in your release.
+
+For gameplay footage, see [analyze, implement and compare video references](.agents/skills/game-video-reference/references/video.md).

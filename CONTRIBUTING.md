@@ -29,7 +29,7 @@ Use the minimal game to check the default experience. The demo supplies populate
 
 - **Code and installer behavior.** Run the relevant tests during development. Run the full toolkit suite from the checkout with `python3 -m unittest discover -s tests -v`. When changing how setup writes or updates files, test a retry and an existing project with local edits.
 - **Rendering or export.** On a machine with a graphical session and matching export templates, run `GAME_DEV_TEST_GRAPHICS=1 GAME_DEV_TEST_EXPORT=1 python3 -m unittest discover -s tests -v`. To inspect the eight gates together, run `./game-dev quality-gate` inside the generated game and read `.game-dev/reports/latest.json`. [Validation and baseline review](docs/validation.md)
-- **Skill behavior.** Use `python3 evals/run.py --list` to find the affected cases, then run one with `python3 evals/run.py --case CASE_NAME`. Run the full set when a change affects both skills. Live evals use the local Codex CLI and its configured model access.
+- **Skill behavior.** Use `python3 evals/run.py --list` to find the affected cases, then run one with `python3 evals/run.py --case CASE_NAME`. Run the full set when a change affects all skills. Live evals use the local Codex CLI and its configured model access.
 - **Documentation.** Read the result from the intended reader's starting directory. Check links and any commands you changed.
 
 ## Submit for review

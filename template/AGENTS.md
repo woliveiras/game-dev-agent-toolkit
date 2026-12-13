@@ -1,6 +1,6 @@
 # Development instructions
 
-Use `setup-game` for initializing or updating the harness. Agents MUST use `game-asset-development` for creating, changing, importing, replacing, integrating or repairing art, animation, UI, audio and assets tied to mechanics. Both skills live in `.agents/skills/`.
+Use `setup-game` for initializing or updating the harness. Agents MUST use `game-asset-development` for creating, changing, importing, replacing, integrating or repairing art, animation, UI, audio and assets tied to mechanics. Use `game-video-reference` for video analysis, footage-driven implementation or comparison. Project skills live in `.agents/skills/`.
 
 ## Production and playgrounds
 

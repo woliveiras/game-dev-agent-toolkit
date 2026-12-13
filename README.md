@@ -1,6 +1,6 @@
 # Game Development Agent Toolkit
 
-Start a minimal Godot game with two Codex skills and a permanent set of scenes for inspecting assets, animations, UI, sound and gameplay. A game keeps its own editable copy of the harness. Local validation runs with Python and Godot.
+Start a minimal Godot game with three Codex skills and a permanent set of scenes for inspecting assets, animations, UI, sound and gameplay. A game keeps its own editable copy of the harness. Local validation runs with Python and Godot.
 
 ## Quick start with a coding agent
 
@@ -34,7 +34,7 @@ bin/setup-game install
 setup-game doctor
 ```
 
-The installer links `setup-game` into `$HOME/.local/bin` and both skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and Codex settings alone.
+The installer links `setup-game` into `$HOME/.local/bin` and all skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and Codex settings alone.
 
 ## Start a game
 
@@ -62,6 +62,14 @@ The setup keeps the game's settings, main scene, existing README and export pres
 
 To take a newer toolkit revision, update this checkout, then run `setup-game update --dry-run` and `setup-game update` in the game. The installer records hashes, versions and ownership in `.game-dev/manifest.json`. An untouched managed file can be upgraded. A local edit survives when the upstream file is unchanged. If both sides changed, setup lists the conflicting paths before writing. Compare the project file with its source in this checkout and merge the desired upstream changes locally. Run `setup-game update --accept-merged PATH --dry-run` to preview, then repeat without `--dry-run` to keep that exact merged file and acknowledge the new upstream revision. Repeat the flag for each resolved path. A retired template file stays in the game and is released from management. Commit the manifest, project-local skills and the game's own edits together.
 
+## Work from a gameplay video
+
+The `game-video-reference` skill can analyze an excerpt, implement an original behavior from selected observations, or compare timing with a running Godot scene. Ask Codex in your game directory:
+
+> Study seconds 12–14 of ../reference.mp4. Measure the pause before the camera follows the character. Separate visible events from guesses about the controller. Leave gameplay unchanged.
+
+Install FFmpeg and FFprobe for video files. PNG sequence capture needs a graphical Godot session. See the [video guide](skills/game-video-reference/references/video.md) for a reproducible demo, agent prompts, measurement limits, audio, tracking and CI checks.
+
 ## Project commands
 
 | Task | Command inside the game |
@@ -72,6 +80,9 @@ To take a newer toolkit revision, update this checkout, then run `setup-game upd
 | Check technical asset properties or UI coverage | `./game-dev validate-assets` or `./game-dev validate-ui` |
 | Test components and integration | `./game-dev test` |
 | Capture candidates and compare pixels | `./game-dev screenshots` and `./game-dev test-visual` |
+| Sample reference footage | `./game-dev video analyze ../clip.mp4 --start 0 --end 2` |
+| Record a running scenario | `./game-dev capture-sequence --case courier-move --duration 2 --fps 30` (demo) |
+| Measure temporal differences | `./game-dev video compare --reference DIR --candidate DIR` |
 | Run all eight gates | `./game-dev quality-gate` or `setup-game validate` |
 | Inspect available arguments | `setup-game --help` and `./game-dev --help` |
 
@@ -96,5 +107,3 @@ Run the deterministic tests from the checkout with `python3 -m unittest discover
 ## License
 
 The toolkit is released under the [MIT License](LICENSE). You can use it in commercial or open-source games and choose a license for your own work. When redistributing copies or substantial portions of the toolkit, include its copyright and permission notice.
-
-See [Video references for Godot](docs/video.md) for local clip inspection and frame sampling.

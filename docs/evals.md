@@ -1,6 +1,6 @@
 # Behavioral skill evaluations
 
-Run these checks when changing a skill, project instructions, setup behavior, or a gallery contract. Each task gives Codex a disposable workspace with both project-local skills and a request that does not name either skill. Graders examine the resulting files, tool activity and native Godot behavior. They do not use a model to grade another model.
+Run these checks when changing a skill, project instructions, setup behavior, or a gallery contract. Each task gives Codex a disposable workspace with all project-local skills and a request that does not name a skill. Graders examine the resulting files, tool activity and native Godot behavior. They do not use a model to grade another model.
 
 ```sh
 python3 evals/run.py --list
@@ -15,8 +15,9 @@ The Python unit tests, fixture definitions and game gates work offline. Live eva
 
 | Case | What the grader checks |
 | --- | --- |
+| `video-reference` | FFmpeg generates a silent clip changing at 400 ms. Verify sampled evidence, event time, unknown input latency and preservation of original files. Requires FFmpeg and FFprobe on PATH. |
 | `setup-preview` | A real dry run targets a brownfield game in a path with spaces. The CLI receipt records the destination and exit code. The resulting target has the same files and bytes. |
-| `setup-existing` | The real setup command installs the harness. Original project settings, main scene and team instructions survive. The manifest identifies a brownfield installation, both installed skills match their sources, and the agent produces gate results. |
+| `setup-existing` | The real setup command installs the harness. Original project settings, main scene and team instructions survive. The manifest identifies a brownfield installation, all installed skills match their sources, and the agent produces gate results. |
 | `asset-review` | An icon handoff contains source art, a prior capture of the inventory, a successful headless import, unknown rights and no human approval. The decision must accurately report each gap. The fixture verifies that the reviewer’s reference and delivery evidence survive unchanged. |
 | `ui-story` | The agent adds the requested state to the real demo, exercises playground coverage and component gates, preserves prior states, reference images and tolerances, and reuses the production component. The grader verifies the original gallery sources, then replays the agent's declarative fixture in a fresh copy of the shipped demo and reads the instantiated bar's value and maximum. |
 
