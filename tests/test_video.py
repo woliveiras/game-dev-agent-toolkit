@@ -65,3 +65,24 @@ class VideoTests(unittest.TestCase):
         self.assertEqual(len(frames), 12)
         self.assertGreater(len({p.read_bytes() for p in frames}), 1)
         self.assertEqual(json.loads((folder / "sequence.json").read_text())["fps"], 12)
+
+    def transition(self, index):
+        if not (shutil.which("ffmpeg") and shutil.which("ffprobe")):
+            self.skipTest("Requires FFmpeg and FFprobe")
+        path = self.game.parent / f"flash-{index}.mkv"
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",
+                        "color=black:s=160x90:r=10:d=1", "-vf",
+                        f"drawbox=color=white:t=fill:enable='gte(n,{index})'", "-c:v", "ffv1", path], check=True)
+        return self.cli("video", "analyze", path, "--fps", "10").strip()
+
+    def test_comparison(self):
+        a, b = self.transition(2), self.transition(5)
+        args = ("video", "compare", "--reference", a, "--candidate", b)
+        report = self.game / self.cli(*args).strip()
+        result = json.loads((report / "comparison.json").read_text())
+        self.assertAlmostEqual(result["onset_delta_ms"], 300)
+        self.assertAlmostEqual(result["activity_mae"], 2/9)
+        self.cli(*args, "--max-onset-ms", "250", code=1)
+        self.cli(*args, "--max-onset-ms", "300")
+        (self.game / a / "frame-0001.png").write_bytes(b"edited")
+        self.cli(*args, code=1)

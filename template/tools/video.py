@@ -11,7 +11,8 @@ import sys
 import tempfile
 
 from engine import Blocked
-from visual import write_json
+from visual import digest, write_json
+from motion import compare
 
 REPORTS = Path(".game-dev/reports/video")
 
@@ -73,6 +74,7 @@ def analyze(args, info):
           f"select='not(mod(n,{step}))',scale=240:-1,tile=4x3", "-frames:v", "1",
           folder / "contact-sheet.png")
     info.update(start=args.start, end=end, fps=args.fps, samples=count,
+                frame_hashes=[digest(p) for p in sorted(folder.glob("frame-*.png"))],
                 sheet_seconds=[args.start + i / args.fps for i in range(0, count, step)])
     write_json(folder / "source.json", info)
     print(folder)
@@ -87,8 +89,23 @@ def main(argv):
     command.add_argument("--start", type=float, default=0, help="First second, inclusive")
     command.add_argument("--end", type=float, help="Last second, exclusive")
     command.add_argument("--fps", type=int, default=12, help="Uniform sampling rate (default 12)")
+    comparison = commands.add_parser("compare", help="Compare analysis or sequence directories")
+    comparison.add_argument("--reference", type=Path, required=True)
+    comparison.add_argument("--candidate", type=Path, required=True)
+    comparison.add_argument("--max-onset-ms", type=float)
+    comparison.add_argument("--max-activity-mae", type=float)
     args = parser.parse_args(argv)
     try:
+        if args.action == "compare":
+            if args.max_onset_ms is not None and not 0 <= args.max_onset_ms < math.inf:
+                raise ValueError("Use a finite nonnegative onset tolerance.")
+            if args.max_activity_mae is not None and not 0 <= args.max_activity_mae <= 1:
+                raise ValueError("Use an activity tolerance between 0 and 1.")
+            report = compare(args, media)
+            folder = new_report("comparison-")
+            write_json(folder / "comparison.json", report)
+            print(folder)
+            return 0 if all(report["checks"].values()) else 1
         info = inspect(args.video)
         if args.action == "inspect":
             print(json.dumps(info, indent=2))

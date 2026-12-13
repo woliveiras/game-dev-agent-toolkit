@@ -25,3 +25,24 @@ ffmpeg -framerate 30 -i "$sequence/frame-%04d.png" -pix_fmt yuv420p "$sequence/p
 The example requires a game initialized with `--demo`. For your own game add a unique ID, scene and fixture under `visual.cases` in `tools/validation.json`. This also registers a still for visual validation. The scene must implement `apply_capture(fixture: String) -> bool`. Set up the starting state there and reject unknown fixtures. Frame 0001 is captured after layout settles while paused. The runner then calls an optional `start_sequence() -> void` on the scene, resumes the tree and records each rendered frame at a fixed simulation rate. The Animation Lab starts playback through this hook. A fixture that disables its actor or waits for input may stay still. Supply a repeatable action in the hook and keep external input and real-time clocks out of the scenario.
 
 Use a graphical session, 1–120 fps and a duration yielding 1–720 whole frames. Defaults are one second at 30 fps. Increase `--timeout` for slow renders. PNGs and a manifest with frame hashes, case and environment go into a fresh reports directory. Only the optional preview command needs FFmpeg. This measures simulated time, not device performance. Capture is silent and leaves approved stills untouched.
+
+## Compare timing and use it in CI
+
+Choose the same framing, event origin, frame count (at least two) and fps. Use directories from either command above. For example, to match the two-second demo capture:
+
+```sh
+reference=$(./game-dev video analyze "../reference clip.mp4" --start 12 --end 14 --fps 30)
+result=$(./game-dev video compare --reference "$reference" --candidate "$sequence")
+cat "$result/comparison.json"
+```
+
+The command verifies PNG hashes against each manifest. It resizes both sets to 160 × 90 with nearest sampling. Each activity value is the fraction of pixels changing by at least 24 in any RGB channel since the previous frame. Index zero of the array covers the transition from frame 0001 to 0002. Onset is the first frame with at least 0.1% changed pixels (zero-based frame index). Positive onset delta means the candidate starts later. Missing onset yields null. Activity MAE is the mean absolute difference of the two curves, from 0 to 1. Identical scores can hide different poses or opposite directions. Cuts, HUD changes and camera motion also count.
+
+For a separate optional CI step, pass project-specific limits, for example:
+
+```sh
+./game-dev video compare --reference "$reference" --candidate "$sequence" \
+  --max-onset-ms 50 --max-activity-mae 0.02
+```
+
+Use tolerances justified by a repeatable scenario. A requested onset check fails when either onset is missing. Exit 1 signals a failed check or processing error, 2 a missing dependency or invalid command syntax. Exit 0 without thresholds means the report was generated. Review `checks` and the images. These commands do not change the default eight gates or approve a baseline.
