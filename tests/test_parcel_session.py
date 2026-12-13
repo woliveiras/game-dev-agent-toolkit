@@ -49,3 +49,16 @@ class ObservationTests(unittest.TestCase):
                 self.assertEqual([r["key"] for r in rows], ["S","Escape","L","P","P","Enter","S","Enter","R"])
                 self.assertEqual([r["minutes"] for r in rows if r["key"] == "Enter"], [4, 5])
                 self.assertEqual(rows[-1]["delivered"], 0)
+
+    @unittest.skipUnless(godot_binary(), "needs Godot")
+    def test_motion_and_previous_completed_result(self):
+        import parcel_session
+        import subprocess
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp) / "room"
+            parcel_session.prepare(work)
+            result = subprocess.run([godot_binary(), "--headless", "--path", work,
+                "--script", str(Path(__file__).with_name("probe_feedback.gd").resolve())],
+                text=True, capture_output=True, timeout=15)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertNotIn("ERROR:", result.stderr)

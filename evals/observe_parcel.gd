@@ -4,72 +4,139 @@ const KEYS := {KEY_S:"S", KEY_L:"L", KEY_ENTER:"Enter", KEY_ESCAPE:"Escape", KEY
 var log_file: FileAccess
 var started: int
 var actions := {}
-var score := Label.new()
+var map := preload("res://parcel_map.gd").new()
 var hint := Label.new()
 var swapped := "--swap" in OS.get_cmdline_user_args()
+var departure := 0
+var initial_charge := 1
+var last_result := -1
+var receipt := ""
 
-func add_action(parent: Control, key: int, title: String) -> void:
+func add_action(key: int, title: String, bounds: Rect2, accent: Color) -> void:
     var button := Button.new()
     button.text = title
-    button.custom_minimum_size.y = 48
-    button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+    button.position = bounds.position
+    button.size = bounds.size
     button.focus_mode = Control.FOCUS_NONE
+    button.add_theme_font_size_override("font_size", 18 if key in [KEY_S, KEY_L, KEY_ENTER] else 16)
+    for mode in ["normal","hover","pressed","disabled"]:
+        var style := StyleBoxFlat.new()
+        style.set_corner_radius_all(12)
+        style.bg_color = {"normal":accent, "hover":accent.lightened(0.18),
+            "pressed":accent.darkened(0.15), "disabled":Color("1b2b3c")}[mode]
+        button.add_theme_stylebox_override(mode, style)
+        var font_color := map.INK if accent.get_luminance() > 0.4 else map.PAPER
+        button.add_theme_color_override("font_" + ("" if mode == "normal" else mode + "_") + "color",
+            Color("92a6ba") if mode == "disabled" else font_color)
     button.pressed.connect(act.bind(key, "button"))
-    parent.add_child(button)
+    add_child(button)
     actions[key] = button
 
 func build_panel() -> void:
     $Board.hide()
-    var panel := VBoxContainer.new()
-    add_child(panel)
-    panel.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT, Control.PRESET_MODE_MINSIZE, 24)
-    panel.alignment = BoxContainer.ALIGNMENT_CENTER
-    panel.add_theme_constant_override("separation", 12)
-    var title := Label.new()
-    title.text = "Entregue os dois pacotes no menor tempo possível"
-    title.add_theme_font_size_override("font_size", 23)
-    for label in [title, score, hint]:
-        label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-        panel.add_child(label)
-    hint.modulate = Color("ffe69e")
-    for route in ([KEY_L, KEY_S] if swapped else [KEY_S, KEY_L]):
-        add_action(panel, route, "")
-    add_action(panel, KEY_ENTER, "Entregar  [Enter]")
-    var row := HBoxContainer.new()
-    panel.add_child(row)
-    add_action(row, KEY_ESCAPE, "Cancelar  [Esc]")
-    add_action(row, KEY_P, "Pausar  [P]")
-    add_action(row, KEY_R, "Reiniciar  [R]")
+    map.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    map.mouse_filter = Control.MOUSE_FILTER_IGNORE
+    add_child(map)
+    hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    hint.position = Vector2(26,360)
+    hint.size = Vector2(848,34)
+    hint.add_theme_font_size_override("font_size",20)
+    add_child(hint)
+    var x := 26
+    for key in ([KEY_L, KEY_S] if swapped else [KEY_S, KEY_L]):
+        add_action(key, "", Rect2(x,407,416,79), map.GOLD if key == KEY_S else map.MINT)
+        x += 432
+    add_action(KEY_ENTER,"Entregar  [Enter]", Rect2(26,500,848,54), map.PAPER)
+    add_action(KEY_ESCAPE,"Cancelar  [Esc]", Rect2(26,568,272,48), Color("30465c"))
+    add_action(KEY_P,"Pausar  [P]", Rect2(314,568,272,48), Color("30465c"))
+    add_action(KEY_R,"Reiniciar  [R]", Rect2(602,568,272,48), Color("30465c"))
 
 func refresh() -> void:
-    if actions.is_empty():
-        return
     var state = owner_state
     var done: bool = state.delivered == 2
     var locked: bool = state.paused or done
     var selected: bool = state.selected != ""
-    score.text = "Entregues: %d de 2       •       Bateria: %d de 1       •       Tempo: %d min" % [
-        state.delivered, state.charge, state.minutes]
-    actions[KEY_S].text = "Atalho  [S]     •     1º pacote: 2 min     •     2º: 1 min     •     usa 1 carga"
+    map.chosen = state.selected
+    var first: bool = state.delivered == 0
+    actions[KEY_S].text = "Atalho  [S]   •   usa 1 carga\n" + ("1º pacote: 2 min   /   2º: 1 min" if first else "1 min")
     if state.charge == 0:
-        actions[KEY_S].text = "Atalho  [S]     •     bateria vazia"
-    actions[KEY_L].text = "Caminho longo  [L]     •     1º pacote: 4 min     •     2º: 6 min     •     sem custo"
+        actions[KEY_S].text = "Atalho  [S]\nBateria vazia"
+    actions[KEY_L].text = "Caminho longo  [L]   •   poupa bateria\n" + ("1º pacote: 4 min   /   2º: 6 min" if first else "6 min")
     actions[KEY_S].disabled = locked or state.charge == 0
     actions[KEY_L].disabled = locked
     actions[KEY_ENTER].disabled = locked or not selected
     actions[KEY_ESCAPE].disabled = locked or not selected
-    actions[KEY_P].disabled = done and not state.paused
+    actions[KEY_P].disabled = map.finished and not state.paused
     actions[KEY_P].text = "Continuar  [P]" if state.paused else "Pausar  [P]"
+    actions[KEY_R].text = "Jogar de novo  [R]" if done else "Reiniciar  [R]"
+    for key in [KEY_S, KEY_L, KEY_ENTER, KEY_ESCAPE, KEY_P]:
+        actions[key].visible = not map.finished
+    actions[KEY_R].position = Vector2(314,436) if map.finished else Vector2(602,568)
+    if map.finished and state.paused:
+        actions[KEY_P].show()
     if state.paused:
-        hint.text = "Jogo pausado. Clique em Continuar."
-    elif done:
-        hint.text = "Entregas concluídas em %d min! Clique em Reiniciar para tentar de novo." % state.minutes
+        hint.text = "Pausado   •   Clique em Continuar"
     elif selected:
-        var route := "Atalho" if state.selected == "short" else "Caminho longo"
-        hint.text = "%s selecionado. Clique em Entregar ou mude a rota." % route
+        hint.text = ("Atalho" if state.selected == "short" else "Caminho longo") + " selecionado   •   Clique em Entregar"
+    elif map.finished:
+        hint.text = "Tempo final: %d min   •   Quanto menor, melhor" % state.minutes
+    elif map.route != "" and map.progress < 1:
+        hint.text = "Em trânsito   •   " + receipt.replace("Bateria esgotada", "Usando 1 carga da bateria")
+    elif not first:
+        hint.text = "1º pacote entregue   •   " + receipt + "   •   Escolha a próxima rota"
     else:
-        hint.text = "Pacote %d de 2. Clique em uma rota abaixo." % (state.delivered + 1)
+        hint.text = "Entregue 2 pacotes no menor tempo. Escolha uma rota."
+    map.queue_redraw()
 
+func advance(delta: float) -> void:
+    if owner_state.paused or map.route == "" or map.progress >= 1:
+        return
+    var duration: float = 0.95 + 0.18 * (owner_state.minutes - departure)
+    map.progress = minf(1, map.progress + delta / duration)
+    map.clock = lerpf(departure, owner_state.minutes, map.progress)
+    map.energy = lerpf(initial_charge, owner_state.charge, minf(map.progress * 1.6, 1))
+    if map.progress >= 1:
+        map.count = owner_state.delivered
+        map.finished = map.count == 2
+        refresh()
+    map.queue_redraw()
+
+func _process(delta: float) -> void:
+    advance(delta)
+
+func track(key: int, selection: String, before: Array) -> void:
+    if key == KEY_R:
+        map.route = ""
+        map.progress = 0
+        map.count = 0
+        map.energy = 1
+        map.clock = 0
+        map.finished = false
+        map.comparison = ""
+    elif owner_state.delivered > before[0]:
+        departure = before[2]
+        initial_charge = before[1]
+        map.route = selection
+        map.progress = 0
+        map.clock = departure
+        map.energy = initial_charge
+        map.count = before[0]
+        receipt = "+%d min   •   " % (owner_state.minutes - departure)
+        receipt += "Bateria esgotada" if owner_state.charge < initial_charge else "Sem gasto de bateria"
+        if owner_state.delivered == 2:
+            if last_result >= 0:
+                var difference: int = owner_state.minutes - last_result
+                var change := "Empate"
+                if difference < 0:
+                    change = "Melhor! %d min a menos" % absi(difference)
+                elif difference > 0:
+                    change = "Pior: %d min a mais" % difference
+                map.comparison = "Anterior: %d min    •    %s" % [last_result, change]
+            last_result = owner_state.minutes
+    elif owner_state.selected != "" and selection == "":
+        # A quick next selection can skip the presentation, never the committed delivery.
+        advance(4.0)
+        map.route = ""
 
 func _ready() -> void:
     build_panel()
@@ -89,7 +156,9 @@ func _input(event: InputEvent) -> void:
 
 func act(key: int, source: String) -> void:
     var selection: String = owner_state.selected
+    var before: Array = owner_state.snapshot()
     owner_state.command(key)
+    track(key, selection, before)
     refresh()
     log_file.store_line(JSON.stringify({"ms": Time.get_ticks_msec() - started,
         "key": KEYS[key], "source": source, "selection_before": selection, "selection": owner_state.selected,

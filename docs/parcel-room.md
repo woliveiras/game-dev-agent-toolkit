@@ -32,11 +32,13 @@ python3 evals/parcel_session.py A
 python3 evals/parcel_session.py B
 ```
 
+The current observation build adds a map, a moving package, an animated battery and clock, an arrival message and a comparison with the previous completed run in this window. Travel animates the committed result. Pausing freezes the animation and selecting another route skips ahead. The simulated cost does not depend on reaction speed. Restarting an incomplete run preserves the last completed time. Closing the window clears the comparison.
+
 In the game window, click a route and then **Entregar** for each parcel. The delivery button becomes available after selection. Keyboard shortcuts still work. Both orders share the same controls. Use the same build for both participants and keep earlier keyboard-only attempts separate.
 
 1. Say “Deliver two parcels in as few minutes as you can.” Allow exploration. Note any help, interruption or previous exposure. Avoid demonstrating the keys or indicating which option to use.
-2. Before a retry, ask “What choices did you have? What did you expect to happen? Why did you choose that route?” Record the spontaneous explanation. Then ask about the battery and what they would do differently. Distinguish prompted answers.
-3. Offer one retry with R. Close the game window normally. Open the printed notes file and finish the account while the attempt is fresh.
+2. After the first delivery, ask what changed and what the player expects to be able to do next. Let them finish before asking about specific cues. Before a retry, ask “What choices did you have? What did you expect to happen? Why did you choose that route?” Record the spontaneous explanation. Then ask about the battery and what they would do differently. Distinguish prompted answers.
+3. Offer one retry with R in the same window. Ask which attempt was faster, by how much and what explains the difference. If the times match, record whether the player recognizes a tie. Close the game window normally. Open the printed notes file and finish the account while the attempt is fresh.
 4. Compare the first attempts across orders. A route picked first may be more visible. Compare the participant's explanation with the actual cost and alternatives. If recognition is unclear, record that and propose one cue to retest. Never infer comprehension from the winning time alone.
 
 Each launch creates a separate ignored folder under `.game-dev/reports/parcel/`. The notes include the build fingerprint and display order. The first line of `actions.jsonl` records the first option. Later lines record recognized game actions and their source (button or keyboard), elapsed milliseconds, selections, simulated minutes, charge, deliveries and pause state. A delivery is a count increase. Interrupted inputs, repeated attempts and incomplete sessions remain distinguishable. No screen, voice or personal identifiers are required. Keep raw records private.

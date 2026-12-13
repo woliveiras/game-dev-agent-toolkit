@@ -14,6 +14,11 @@ from routes import BASE
 def prepare(work):
     shutil.copytree(BASE, work)
     shutil.copyfile(ROOT / "evals/observe_parcel.gd", work / "observe.gd")
+    shutil.copyfile(ROOT / "evals/parcel_map.gd", work / "parcel_map.gd")
+    project = work / "project.godot"
+    project.write_text(project.read_text().replace("[display]\n", "[display]\nwindow/stretch/mode=\"canvas_items\"\n")
+                       .replace("viewport_width=760", "viewport_width=900")
+                       .replace("viewport_height=420", "viewport_height=640"))
     scene = work / "main.tscn"
     scene.write_text(scene.read_text().replace("res://room.gd", "res://observe.gd"))
 
@@ -42,7 +47,9 @@ def main():
         notes.write_text(f"# Parcel Room · order {args.order}\n\nBuild SHA256 `{build.hexdigest()}`\n\n"
             "Prior exposure and device category (no identifiers)\n\n"
             "First attempt, assistance and interruptions\n\n"
-            "Options recalled without prompting and expected cost in the player's words\n\n"
+            "What changed after the first delivery (spontaneous, then prompted)\n\n"
+            "Predicted next options and cost, with reasoning before the second choice\n\n"
+            "Which completed attempt was faster and by how much (or tied)\n\n"
             "Reason for the first choice and proposed change on retry\n\n"
             "Observer interpretation and uncertainty\n")
         print(f"Session notes: {notes}", flush=True)
