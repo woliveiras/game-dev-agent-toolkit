@@ -278,3 +278,26 @@ class QualityGatesTests(unittest.TestCase):
         self.assertTrue((self.game / diff).is_file())
         baseline = self.game / "tests/visual/baseline" / info["profile"] / (key + ".png")
         self.assertEqual(hashlib.sha256(baseline.read_bytes()).hexdigest(), info["sha256"])
+
+    @unittest.skipUnless(os.environ.get("GAME_DEV_TEST_GRAPHICS") == "1", "Requires a graphical display")
+    def test_hover_capture_ignores_late_window_motion(self):
+        self.require_engine()
+
+        def render():
+            self.gate("screenshots", "--case", "components-action-hover")
+            path = self.game / ".game-dev/visual/latest/components-action-hover.json"
+            return json.loads(path.read_text())["sha256"]
+
+        original = render()
+        script = self.game / "playgrounds/stories.gd"
+        script.write_text(script.read_text().replace("func apply_capture(fixture: String) -> bool:",
+            """func _late_motion() -> void:
+\tvar event := InputEventMouseMotion.new()
+\tevent.position = Vector2(400, 500)
+\tevent.global_position = event.position
+\tInput.parse_input_event(event)
+\tInput.flush_buffered_events()
+
+func apply_capture(fixture: String) -> bool:
+\t_late_motion.call_deferred()"""))
+        self.assertEqual(render(), original)

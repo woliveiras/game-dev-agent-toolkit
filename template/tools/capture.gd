@@ -24,6 +24,8 @@ func _capture() -> void:
         printerr("Unknown or unsupported capture fixture: ", options["capture-fixture"])
         quit(1)
         return
+    # Ignore window events after the fixture sets focus and hover in this capture process.
+    DisplayServer.window_set_input_event_callback(Callable())
     # Freeze input, simulation and presentation clocks at the chosen state.
     paused = true
     for i in range(3):
