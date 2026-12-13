@@ -99,6 +99,7 @@ Run the deterministic tests from the checkout with `python3 -m unittest discover
 - [Runnable example and project commands](template/README.md)
 - [Register assets, components and labs](template/playgrounds/README.md)
 - [Validation, visual review and export](docs/validation.md)
+- [Video measurements and verification](evidence/video-reference.md)
 - [Skill evals](docs/evals.md)
 - [Architecture and framework decisions](docs/architecture.md)
 - [Observed local tools](docs/discovery.md)
