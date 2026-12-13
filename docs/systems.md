@@ -24,3 +24,9 @@ The first command reports a lost acknowledgment. Both subsequent commands report
 Ask “can a player afford the upgrade, and is there a reason to buy either option?” Share the reward schedule, purchase costs and competing goals. See [economy guidance](../skills/game-planner/references/economy.md).
 
 From the repository root run `godot --headless --path evals/fixtures/systems -s study.gd -- economy base`. Replace `base` with `loop`, `price` or `better` to inject a repeatable refund, a price above the maximum income, or a dominant option across two contexts. Use `play earn,earn,earn,buy,refund` in place of `economy base` to try an action sequence from zero. The same rules handle all actions. The finite study proves affordability and compares two payoff vectors. It cannot establish human pacing.
+
+## Entity decisions
+
+Ask “why did this courier stall after a route changed?” Provide visible targets, topology changes and the retry budget. See [entity guidance](../skills/game-planner/references/entities.md).
+
+Run `godot --headless --path evals/fixtures/systems -s study.gd -- courier base`. Each tick is one decision. A disappears at tick 1. B becomes the destination. At ticks 4 and 5 the courier spends two attempts, waits with the parcel at 6 and 7 and delivers when the route reopens at 8. Compare `clear`, `hidden`, `resume` (serialized state round trip) and `leak` (illegal hidden target). Review whether waiting with the parcel is appropriate. The example uses a binary route signal, with no navigation mesh or real-time scheduling.

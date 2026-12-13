@@ -82,3 +82,16 @@ class Systems(unittest.TestCase):
         self.assertEqual(self.run_game("economy", "better")["dominant"], ["B"])
         self.assertEqual(self.run_game("play", "earn,earn,buy")["coins"], 4)
         self.assertTrue(self.run_game("play", "earn,earn,earn,buy")["owned"])
+
+    def test_courier(self):
+        normal = self.run_game("courier", "base")
+        self.assertEqual(normal, self.run_game("courier", "hidden"))
+        self.assertEqual([e["reason"] for e in normal], ["reserve", "missing", "reserve", "pickup",
+                         "blocked", "blocked", "wait", "wait", "deliver"])
+        self.assertIsNone(normal[1]["target"])
+        self.assertEqual([e["remaining"] for e in normal[4:8]], [1, 0, 0, 0])
+        self.assertTrue(all(e["cargo"] == 1 for e in normal[3:8]))
+        self.assertEqual(normal[-1]["delivered"], 1)
+        self.assertEqual(normal, self.run_game("courier", "resume"))
+        self.assertNotEqual(normal[0], self.run_game("courier", "leak")[0])
+        self.assertEqual(self.run_game("courier", "clear")[-1]["delivered"], 1)
