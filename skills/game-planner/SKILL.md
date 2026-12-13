@@ -1,6 +1,6 @@
 ---
 name: game-planner
-description: Plan Godot game development at any stage. Use for game concepts, gameplay architecture, technical sequencing, compatibility planning, feature scope, iteration from playtests, milestone tradeoffs and release priorities. Skip routine installation, status-only requests and isolated technical fixes.
+description: Plan Godot game development at any stage. Use for game concepts, gameplay architecture, technical sequencing, compatibility planning, scope cuts, vertical slices, prototype iteration from playtests, milestone tradeoffs and release priorities. Skip routine installation, status-only requests and isolated technical fixes.
 ---
 
 # Plan the next game development decision
@@ -14,6 +14,7 @@ Match the user's language, vocabulary and requested depth. Project maturity and 
 - For engineering plans involving dependencies, migrations or cross-system changes, read the [engineering handoff](references/engineering-plan.md) when available. Skip it for isolated fixes and design-only choices.
 - For feature or milestone planning, compare viable options against the same goal, cost, dependencies and regression risks. Recommend a specific change, state what waits and define an observable acceptance criterion. Follow the project's own planning format. A planning request ends with the requested analysis or plan.
 - For tradeoffs between player strategies or level design, use [player choice](references/player-choice.md) when available. For state ownership, simulation boundaries or interrupted gameplay transitions, use [gameplay architecture](references/gameplay-architecture.md) when available.
+- For scope cuts, prototype experiments, vertical slices or readiness to scale production, use the [slice and iteration guide](references/slice.md) when available.
 - For iteration, read [playtesting](references/playtest.md). Separate observations from hypotheses. Check which build, platform and player group produced each result. Identify what would change the recommendation. For release decisions, distinguish verified builds from pending platform checks and human review. Publishing requires explicit authorization.
 
 ## Explore an idea when needed
