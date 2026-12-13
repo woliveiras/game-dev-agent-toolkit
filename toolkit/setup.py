@@ -219,7 +219,39 @@ def load_manifest(data):
     raise Conflict(f"{MANIFEST}: unsupported or invalid installation manifest")
 
 
-def project_plan(source, root, name, existing, update, accept_merged, demo, agents):
+def inspect_agents(root, check=False):
+    state = load_manifest(read_file(root, MANIFEST))
+    if not state:
+        raise Conflict("No toolkit manifest. Initialize the game first.")
+    selected = state.get("agents", [])
+    print("Universal: AGENTS.md + .agents/skills/")
+    for name, path in sorted(AGENTS.items()):
+        print(f"{name}: {path} ({'enabled' if name in selected else 'available'})")
+    if not check:
+        return 0
+    print("Checking project files only. Automatic discovery and model capabilities are unverified.")
+    issues = []
+    paths = {"AGENTS.md", *(AGENTS[a] for a in selected)}
+    paths.update(f".agents/skills/{skill}/SKILL.md" for skill in SKILLS)
+    paths.update(path for path in state["files"] if path.startswith(".agents/skills/")
+                 and ".." not in Path(path).parts)
+    for path in sorted(paths):
+        data = read_file(root, path)
+        if not data or not data.strip():
+            issues.append(f"{path}: missing or empty")
+        elif path in MARKERS:
+            start, end = MARKERS[path]
+            if data.count(start) != 1 or data.count(end) != 1 or data.index(start) >= data.index(end):
+                issues.append(f"{path}: missing or ambiguous managed block")
+            elif path != "AGENTS.md" and b"AGENTS.md" not in data.split(start)[1].split(end)[0]:
+                issues.append(f"{path}: missing AGENTS.md reference")
+        print(f"Checked {path}")
+    if issues:
+        raise Conflict("\n".join(issues))
+    return 0
+
+
+def project_plan(source, root, name, existing, update, accept_merged, demo, agents, profiles_only):
     previous_bytes = read_file(root, MANIFEST)
     state = load_manifest(previous_bytes)
     agents = sorted(set(state.get("agents", [])).union(agents))
@@ -230,7 +262,7 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
         if demo and not state.get("demo", True):
             raise Conflict("This project uses the minimal starter. Choose a new directory for the demo.")
         demo = state.get("demo", True)
-    if update and not state:
+    if (update or profiles_only) and not state:
         raise Conflict("Update needs an installed project. Use init to inspect this directory.")
     project_settings = read_file(root, "project.godot")
     if existing and project_settings is None:
@@ -250,12 +282,14 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
     version = (source / "VERSION").read_text().strip()
     owned = state.get("files", {})
     preserved = set(state.get("preserved", []))
-    hashes = {}
+    hashes = owned.copy() if profiles_only else {}
     changes = []
     actions = []
     conflicts = []
     accepted = set()
     for relative, source_path in project_files(source, demo, mode == "existing", agents):
+        if profiles_only and (relative not in AGENTS.values() or relative == "AGENTS.md"):
+            continue
         desired = source_path.read_bytes()
         if not demo:
             desired = starter_content(relative, desired)
@@ -317,6 +351,8 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
         "features": ["skills", "developer-hub", "playgrounds", "quality-gates"],
         "files": hashes, "preserved": sorted(preserved),
     }
+    if profiles_only:
+        manifest = {**state, "agents": agents, "files": hashes}
     encoded = (json.dumps(manifest, indent=2, sort_keys=True) + "\n").encode()
     if previous_bytes != encoded:
         changes.append(Change(MANIFEST, previous_bytes, encoded, 0o644))
@@ -324,19 +360,20 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
     return actions, changes
 
 
-def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=(), demo=False, agents=()):
+def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=(), demo=False, agents=(),
+              profiles_only=False):
     root = Path(project).expanduser().resolve()
     distribution_roots = {(source / name).resolve() for name in ("template", "starter", "skills")}
     if root == source.resolve() or distribution_roots.intersection((root, *root.parents)):
         raise Conflict("Choose a game directory outside the toolkit's distribution sources and checkout root")
     if root.exists() and not root.is_dir():
         raise Conflict("Project path must be a directory")
-    actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo, agents)
+    actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo, agents, profiles_only)
     if dry_run or not changes:
         return actions
     root.mkdir(exist_ok=True, parents=True)
     with directory_lock(root):
-        actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo, agents)
+        actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo, agents, profiles_only)
         apply_plan(root, changes)
     return actions
 

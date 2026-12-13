@@ -9,7 +9,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from toolkit.setup import AGENTS, Conflict, configure, install_links
+from toolkit.setup import AGENTS, Conflict, configure, inspect_agents, install_links
 
 
 def describe(binary):
@@ -59,6 +59,16 @@ def main():
             sub.add_argument("--name", help="Display name for a new game (default: directory name).")
             sub.add_argument("--demo", action="store_true", help="Include the playable field survey and its example fixtures.")
             sub.add_argument("--existing", action="store_true", help="Require existing project settings.")
+    profiles = commands.add_parser("agents", help="Manage project-local agent instructions.")
+    operations = profiles.add_subparsers(dest="operation", required=True)
+    for operation, detail in [("list", "Show available and enabled profiles."),
+                              ("doctor", "Check local instruction and skill files."),
+                              ("add", "Add profiles without upgrading the rest of the game.")]:
+        sub = operations.add_parser(operation, help=detail)
+        sub.add_argument("--path", type=Path, default=Path.cwd(), help="Game directory.")
+        if operation == "add":
+            sub.add_argument("agent", nargs="+", choices=sorted(AGENTS))
+            sub.add_argument("--dry-run", action="store_true", help="Preview without writing.")
     install = commands.add_parser("install", help="Link this checkout's command and skills for your user.")
     install.add_argument("--bin-dir", type=Path, default=Path.home() / ".local/bin")
     install.add_argument("--skills-dir", type=Path, default=Path.home() / ".agents/skills")
@@ -68,6 +78,8 @@ def main():
         actions = install_links(ROOT, args.bin_dir.expanduser(), args.skills_dir.expanduser(), args.dry_run)
     else:
         project = args.path.expanduser().resolve()
+        if args.command == "agents" and args.operation != "add":
+            return inspect_agents(project, check=args.operation == "doctor")
         if args.command == "doctor":
             return doctor(project)
         if args.command == "validate":
@@ -76,7 +88,7 @@ def main():
             return subprocess.call([sys.executable, str(project / "tools/gates.py"), "quality-gate"], cwd=project)
         actions = configure(ROOT, project, name=getattr(args, "name", None),
                             agents=getattr(args, "agent", ()), existing=getattr(args, "existing", False),
-                            update=args.command == "update",
+                            update=args.command == "update", profiles_only=args.command == "agents",
                             dry_run=args.dry_run, demo=getattr(args, "demo", False), accept_merged=getattr(args, "accept_merged", ()))
     if args.dry_run:
         print("Dry run")

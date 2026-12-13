@@ -47,3 +47,34 @@ class AgentProfilesTest(unittest.TestCase):
         self.assertIn("GEMINI.md", self.cli("init", "--existing", "--agent", "claude",
                                           "--agent", "gemini", code=1))
         self.assertEqual(before, self.snapshot())
+
+    def test_add_and_inspect_legacy_game_without_upgrading_it(self):
+        self.cli("init")
+        manifest = self.game / ".game-dev/manifest.json"
+        state = json.loads(manifest.read_text())
+        state.pop("agents")
+        state["toolkit_version"] = "0.3.0"
+        manifest.write_text(json.dumps(state))
+        self.assertIn("Universal", self.cli("agents", "list"))
+        before = self.snapshot()
+        args = ("agents", "add", "gemini", "copilot", "opencode", "cursor")
+        self.cli(*args, "--dry-run")
+        self.assertEqual(self.snapshot(), before)
+        self.cli(*args)
+        self.assertEqual(json.loads(manifest.read_text())["toolkit_version"], "0.3.0")
+        self.assertIn("gemini", self.cli("agents", "list"))
+        self.assertIn("AGENTS.md", (self.game / ".github/copilot-instructions.md").read_text())
+        self.assertIn("GEMINI.md", self.cli("agents", "doctor"))
+        before = self.snapshot()
+        self.cli(*args)
+        self.assertEqual(self.snapshot(), before)
+        self.cli("update")
+        (self.game / ".agents/skills/setup-game/SKILL.md").unlink()
+        self.assertIn("setup-game/SKILL.md", self.cli("agents", "doctor", code=1))
+        (self.game / "GEMINI.md").write_text("Local replacement")
+        self.assertIn("GEMINI.md", self.cli("agents", "doctor", code=1))
+
+    def test_reject_invalid_profile_and_missing_game(self):
+        self.cli("agents", "add", "unknown", code=2)
+        self.cli("agents", "add", "codex", code=1)
+        self.assertFalse(self.game.exists())
