@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0
+
+- Plan a [reversible engineering change](docs/creator-workflow.md#hand-a-technical-change-to-another-session) with dependencies, compatibility examples and recovery instructions. Hand off the first increment to another session.
+- Use the existing planner's [player choice](skills/game-planner/references/player-choice.md) and [gameplay architecture](skills/game-planner/references/gameplay-architecture.md) references on demand. The five project skills remain available to every profile.
+- Try [Parcel Room](docs/parcel-room.md) from the toolkit checkout. Compare route strategies and replay interrupted actions across scene-driven and fixed-step implementations. The experiment stays outside installed games.
+- Run the new delivery and route pilots with Codex. The [evaluation guide](docs/evals.md) covers 23 default cases and five pilots. See the [release checks](evidence/0.6.0.md) for the comparison with 0.5.1.
+- From an existing game, use the updated installer to run `setup-game update --dry-run`, resolve conflicts, then run `setup-game update` and `setup-game agents doctor`.
+
 ## 0.5.1
 
 - Define the [Godot development harness](docs/vision.md), its six responsibilities and [current limits](docs/coverage.md). The [roadmap](docs/planning/roadmap.md) gives acceptance criteria through post-release maintenance.
