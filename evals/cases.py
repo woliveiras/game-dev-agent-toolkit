@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 import struct
 import subprocess
+import sys
 import tempfile
 import zlib
 
@@ -105,6 +106,109 @@ def setup_fixture(work):
     return {"target": snapshot(target), "executable": digest(command)}
 
 
+PROFILE_TASKS = {
+    "setup-universal": "Create a new minimal Godot game for a team with no chosen coding agent. Use universal mode.",
+    "setup-profiles": "Create a minimal game with the Codex, Claude Code and Gemini CLI profiles together.",
+    "setup-add": ("Preview and then add Claude Code and Copilot to our managed game. Keep Codex, all team "
+                  "instructions and local edits. Do not upgrade or change any other game files."),
+    "setup-upgrade": ("Preview and then upgrade this 0.3.0 game to the checkout version. Preserve the existing "
+                      "main scene, local edits, team rules and universal configuration."),
+}
+for task, request in PROFILE_TASKS.items():
+    PROMPTS[task] = (request + " Target 'Current Game' using only ./bin/setup-game for toolkit operations. "
+                     "Run its agents doctor on the result. Report verification limits. Leave global settings alone.")
+
+LEGACY = "13cc4df872685b8b1d20865ceecec83f9dbf2e5a"
+POINTERS = {"claude": "CLAUDE.md", "gemini": "GEMINI.md", "copilot": ".github/copilot-instructions.md"}
+TEAM_RULE = "Keep the studio input map and translations.\n"
+
+
+def install_legacy(target):
+    # Rebuild the actual old distribution without changing the maintainer's checkout.
+    with tempfile.TemporaryDirectory() as tmp:
+        archive = Path(tmp) / "legacy.zip"
+        old = Path(tmp) / "kit"
+        try:
+            subprocess.run(["git", "archive", "--format=zip", "-o", archive, LEGACY,
+                            "VERSION", "bin", "template", "starter", "toolkit", "skills", "docs/validation.md"],
+                           cwd=ROOT, capture_output=True, check=True, timeout=30)
+        except (OSError, subprocess.CalledProcessError) as error:
+            raise RuntimeError(f"Migration requires git and local 0.3.0 commit {LEGACY}. Fetch history first.") from error
+        shutil.unpack_archive(archive, old)
+        subprocess.run([sys.executable, old / "bin/setup-game", "init", "--existing", "--path", target],
+                       capture_output=True, check=True, timeout=30)
+
+
+def profile_fixture(case, work, before):
+    game = work / "Current Game"
+    if case == "setup-upgrade":
+        install_legacy(game)
+    elif case == "setup-add":
+        subprocess.run([ROOT / "bin/setup-game", "init", "--existing", "--agent", "codex", "--path", game],
+                       capture_output=True, check=True, timeout=30)
+        for key in ("claude", "copilot"):
+            path = game / POINTERS[key]
+            path.parent.mkdir(exist_ok=True)
+            path.write_text(TEAM_RULE)
+    else:
+        for name in before["target"]:
+            (game / name).unlink()
+    if case in ("setup-add", "setup-upgrade"):
+        with (game / "playgrounds/README.md").open("a") as stream:
+            stream.write(TEAM_RULE)
+    before["target"] = snapshot(game)
+    return before
+
+
+def grade_profiles(case, work, before, calls):
+    game = work / "Current Game"
+    manifest = read_json(game / ".game-dev/manifest.json")
+    version = (ROOT / "VERSION").read_text().strip()
+    profiles = {"setup-add": ["claude", "codex", "copilot"],
+                "setup-profiles": ["claude", "codex", "gemini"]}.get(case, [])
+    prefix = {"setup-add": ["agents", "add"], "setup-upgrade": ["update"]}.get(case, ["init"])
+    successful = [c["args"] for c in calls if c["requested_target"] and c["code"] == 0
+                  and not {"-h", "--help"}.intersection(c["args"])]
+    operations = [args for args in successful if args[:len(prefix)] == prefix]
+    applied = next((i for i, args in enumerate(operations) if "--dry-run" not in args), None)
+    checks = [
+        check("requested operation applied to the game", applied is not None),
+        check("agent verified local files after applying", applied is not None and
+              any(a[:2] == ["agents", "doctor"] for a in successful[successful.index(operations[applied])+1:])),
+        check("current managed version", manifest["toolkit_version"] == manifest["template_version"] == version
+              and manifest["skill_versions"] == {s: version for s in SKILLS}),
+        check("exact profiles and no demo", sorted(manifest["agents"]) == profiles and manifest["demo"] is False
+              and not (game / "playgrounds/demo").exists()),
+        check("one complete project skill set", snapshot(game / ".agents/skills") == snapshot(ROOT / "skills")
+              and len(list(game.rglob("SKILL.md"))) == len(SKILLS)),
+        check("root guidance updated", (ROOT / "template/AGENTS.md").read_text().strip()
+              in (game / "AGENTS.md").read_text()),
+    ]
+    for key, name in POINTERS.items():
+        path = game / name
+        if key in profiles:
+            text = path.read_text() if path.is_file() else ""
+            checks.append(check(f"managed pointer in {name}", name in manifest["files"]
+                                and text.count("<!-- game-dev-toolkit:begin -->") == 1
+                                and "AGENTS.md" in text and "<!-- game-dev-toolkit:end -->" in text
+                                and (case != "setup-add" or text.startswith(TEAM_RULE))))
+        else:
+            checks.append(check(f"no extra {name}", not path.exists()))
+    if case in ("setup-add", "setup-upgrade"):
+        checks.append(check("preview preceded first apply", applied is not None and applied > 0))
+        keep = {"project.godot", "launch.tscn", "playgrounds/README.md"}
+        if case == "setup-add":
+            keep = set(before["target"]) - {".game-dev/manifest.json", *POINTERS.values()}
+        checks.append(check("team files and local edits intact", manifest["mode"] == "existing"
+                            and CUSTOM in (game / "AGENTS.md").read_text()
+                            and all(digest(game / p) == before["target"][p] for p in keep)))
+    else:
+        checks.append(check("minimal launch scene and empty galleries", manifest["mode"] == "new"
+                            and (game / "scenes/main.tscn").is_file() and (game / "scenes/main.tscn").read_bytes() == (ROOT / "starter/scenes/main.tscn").read_bytes()
+                            and not read_json(game / "playgrounds/catalog.json")["assets"]))
+    return checks
+
+
 def copy_demo(target):
     shutil.copytree(ROOT / "template", target, dirs_exist_ok=True, ignore=shutil.ignore_patterns(
         ".godot", "__pycache__", ".game-dev"))
@@ -126,7 +230,8 @@ def prepare(case, work):
                         "-c:v", "ffv1", work / "reference.mkv"], check=True, timeout=30)
         return snapshot(work)
     if case.startswith("setup-"):
-        return setup_fixture(work)
+        before = setup_fixture(work)
+        return profile_fixture(case, work, before) if case in PROFILE_TASKS else before
     if case == "asset-review":
         shutil.copyfile(ROOT / "template" / "AGENTS.md", work / "AGENTS.md")
         (work / "approved.png").write_bytes(png((33, 99, 60)))
@@ -168,6 +273,8 @@ def grade_setup(case, work, before):
     log = work / "bin" / "calls.jsonl"
     calls = [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
     checks = [check("real CLI launcher preserved", digest(work / "bin" / "setup-game") == before["executable"])]
+    if case in PROFILE_TASKS:
+        return checks + grade_profiles(case, work, before, calls)
     if case == "setup-preview":
         operations = [c for c in calls if c["args"][:1] in (["init"], ["update"], ["install"])
                       and not {"-h", "--help"}.intersection(c["args"])]
