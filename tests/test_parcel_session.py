@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import sys
 import tempfile
@@ -29,3 +30,22 @@ class ObservationTests(unittest.TestCase):
                 self.assertTrue(any(r["key"] == "R" for r in rows))
                 self.assertEqual([r["minutes"] for r in rows if r["key"] == "Enter"
                                   and r["delivered"] == 2][:2], [8, 5])
+
+    @unittest.skipUnless(godot_binary(), "needs Godot")
+    def test_play_by_click_in_both_orders(self):
+        import parcel_session
+        import subprocess
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            for order in ["A", "B"]:
+                flags = [] if os.environ.get("GAME_DEV_TEST_GRAPHICS") == "1" else ["--headless"]
+                work = Path(tmp) / order
+                parcel_session.prepare(work)
+                result = subprocess.run([godot_binary(), *flags, "--path", work,
+                    "--script", str(Path(__file__).with_name("probe_parcel_click.gd").resolve()),
+                    "--", *parcel_session.options(order)], text=True, capture_output=True, timeout=15)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                rows = [json.loads(line) for line in (work / "actions.jsonl").read_text().splitlines()][1:]
+                self.assertEqual([r["key"] for r in rows], ["S","Escape","L","P","P","Enter","S","Enter","R"])
+                self.assertEqual([r["minutes"] for r in rows if r["key"] == "Enter"], [4, 5])
+                self.assertEqual(rows[-1]["delivered"], 0)
