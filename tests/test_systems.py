@@ -1,0 +1,73 @@
+"""Public Godot fixture commands, real files and independent acceptance examples."""
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+EVALS = Path(__file__).resolve().parents[1] / "evals"
+sys.path.insert(0, str(EVALS))
+from cases import godot_binary
+
+
+class Systems(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name) / "game"
+        shutil.copytree(EVALS / "fixtures/systems", self.root)
+
+    def run_game(self, *args):
+        p = subprocess.run([godot_binary(), "--headless", "--path", self.root,
+                            "-s", "study.gd", "--", *map(str, args)],
+                           capture_output=True, text=True, timeout=15)
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertNotIn("ERROR", p.stderr)
+        return json.loads(p.stdout.strip().splitlines()[-1])
+
+    def legacy(self, coins=7):
+        path = self.root / "slot.0"
+        path.write_text(json.dumps(dict(version=1, coins=coins, victories=3)))
+        return path
+
+    def test_migration(self):
+        for coins in [7, 0, 91]:
+            with self.subTest(coins=coins):
+                for f in self.root.glob("slot.*"):
+                    f.unlink()
+                old = self.legacy(coins)
+                original = old.read_bytes()
+                self.assertEqual(self.run_game("load")["coins"], coins)
+                migrated = self.run_game("publish", 0)
+                self.assertEqual(migrated["version"], 2)
+                self.assertEqual(self.run_game("load"), migrated)
+                self.assertEqual(self.run_game("publish", 1), migrated)
+                self.assertEqual(self.run_game("claim", 1)["coins"], coins + 3)
+                after = self.run_game("claim", 2)
+                self.assertEqual((after["coins"], after["generation"], after["victories"]), (coins+3, 2, 3))
+                self.assertEqual(self.run_game("stage1", 2), after)
+                self.assertEqual(self.run_game("claim", 1)["error"], "stale")
+                self.assertEqual(old.read_bytes(), original)
+
+    def test_recovery(self):
+        self.assertIn("error", self.run_game("load"))
+        old = self.legacy()
+        for failure in ["write", "interrupt", "promotion"]:
+            self.assertEqual(self.run_game("claim", 0, failure)["error"], failure)
+            self.assertEqual(self.run_game("load")["coins"], 7)
+        self.assertEqual(self.run_game("claim", 0, "after")["error"], "after")
+        self.assertEqual(self.run_game("load")["coins"], 10)
+        newer = self.root / "slot.1"
+        for data in ['{', '{"version":2,"coins":-2}', '{"version":2,"coins":10,"claimed":false,"victories":3}']:
+            newer.write_text(data)
+            self.assertEqual(self.run_game("load")["coins"], 7)
+            self.assertEqual(newer.read_text(), data)
+        newer.write_text('{"version":99}')
+        for action in ["load", "publish", "claim"]:
+            self.assertEqual(self.run_game(action, 0)["error"], "future")
+        self.assertEqual(newer.read_text(), '{"version":99}')
+        newer.unlink()
+        old.write_text('{"version":1,"coins":true,"victories":0}')
+        self.assertEqual(self.run_game("load")["error"], "no valid generation")

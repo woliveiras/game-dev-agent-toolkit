@@ -1,0 +1,20 @@
+# Godot system studies
+
+Use these examples from the toolkit checkout. Games receive planning guidance. Fixtures stay in the checkout. Set GODOT_BIN if needed. Run all system checks with `python3 -m unittest discover -s tests -p test_systems.py -v`. Each test copies the fixture to a fresh directory, invokes the engine and checks the report independently.
+
+## Durable progress
+
+Ask the planner to “plan migration of my checkpoint and reproduce a lost reward after closing the results screen.” Provide the oldest supported schema, the allowed loss and an anonymized example. See [save guidance](../skills/game-planner/references/save.md).
+
+Try a simulated interruption on a disposable copy using a Godot editor on PATH.
+
+```sh
+study=$(mktemp -d)
+cp -R evals/fixtures/systems/. "$study/"
+echo '{"version":1,"coins":7,"victories":3}' > "$study/slot.0"
+godot --headless --path "$study" -s study.gd -- claim 0 after
+godot --headless --path "$study" -s study.gd -- load
+godot --headless --path "$study" -s study.gd -- claim 1
+```
+
+The first command reports a lost acknowledgment. Both subsequent commands report 10 coins, generation 1 and one claimed reward. The fixture scans generations directly and needs no index. It models one writer, one grant and a local filesystem. It retains all generations. It cannot certify power loss, concurrent writers, cloud conflict handling or device storage. Keep the fixture isolated from actual save data.

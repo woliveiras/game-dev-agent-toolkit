@@ -21,3 +21,7 @@ A confirmed decision may be unbuilt. A working experiment may still be rejected.
 **Checks.** Door logic passed locally before the restart change. Rerun the affected check. A player has yet to confirm that the click is noticeable.
 
 When records grow, retain one short entry point and link the authoritative details. Keep memory under project version control according to team policy. Keep it outside the toolkit manifest, user-level agent storage and production exports.
+
+## Optional system handoff
+
+D-12 approved. Persist a reward with its receipt before showing success. The earlier proposal to commit on closing the dialog is superseded. Example check at rules v2 with synthetic slot S and grant R, starting at 7. Interrupt after publication, relaunch and retry R. Expect 10 and one receipt. Record the project command, observed generation, actual balance, device and remaining recovery risks when run. Keep raw player data out of this record.
