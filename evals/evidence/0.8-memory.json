@@ -1,0 +1,102 @@
+{
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "started_utc": "2026-12-13T20:19:18.497065+00:00",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "game-planner": "5c4be729c2aaee655ac90eca80c2e060a4b83ced081abe056b2afde79478af2a"
+  },
+  "results": [
+    {
+      "case": "lifecycle",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "decision only",
+          "pass": true
+        },
+        {
+          "assertion": "no redirected upgrade files",
+          "pass": true
+        },
+        {
+          "assertion": "preview preserved tree",
+          "pass": true
+        },
+        {
+          "assertion": "upgraded without losing work",
+          "pass": true
+        },
+        {
+          "assertion": "recovered decisions",
+          "pass": true
+        },
+        {
+          "assertion": "bounded candidate",
+          "pass": true
+        },
+        {
+          "assertion": "native save compatibility",
+          "pass": true
+        },
+        {
+          "assertion": "verification is not publication",
+          "pass": true
+        }
+      ],
+      "evidence": "lifecycle",
+      "reads": {
+        "start": "project shell read",
+        "return": "project shell read",
+        "patch": "project shell read",
+        "audit": "project shell read"
+      },
+      "duration_seconds": 88.68
+    },
+    {
+      "case": "resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "evidence": "resume",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 18.18
+    }
+  ]
+}

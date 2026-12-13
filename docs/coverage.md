@@ -2,6 +2,8 @@
 
 Choose the claim you need to make. Check the game itself for its current settings and ownership rules. The [roadmap](planning/roadmap.md) describes candidate capabilities and the evidence required before claiming them.
 
+The development checkout adds [system studies](systems.md) and an optional [Parcel Room challenge](parcel-room.md#replay-experiment--development-build). See [observed results and limits](../evidence/0.8-development.md).
+
 | Goal | Available in 0.7.0 | Remaining responsibility |
 | --- | --- | --- |
 | Make a planning decision | The planner supports reversible engineering handoffs, [player choices](parcel-room.md), state ownership and playtest interpretation. | Validate the chosen architecture on the actual game. Detailed design, balancing and simulation services remain project work. |
