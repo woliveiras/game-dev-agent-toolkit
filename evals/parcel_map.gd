@@ -77,6 +77,25 @@ func parcel(p: Vector2) -> void:
     poly([p,b,b+Vector2(0,19),p+Vector2(0,19)], Color("d8763d"))
     draw_polyline([p+Vector2(-8,-14),p+Vector2(9,-5),p+Vector2(9,4)], PAPER, 4, true)
 
+func battery(canvas: CanvasItem, origin: Vector2, factor: float, level: float) -> void:
+    canvas.draw_set_transform(origin, 0, Vector2.ONE * factor)
+    var style := StyleBoxFlat.new()
+    style.bg_color = MUTED
+    style.set_corner_radius_all(6)
+    canvas.draw_style_box(style, Rect2(0,0,52,30))
+    style.set_corner_radius_all(2)
+    canvas.draw_style_box(style, Rect2(52,8,5,14))
+    style.bg_color = INK
+    style.set_corner_radius_all(4)
+    canvas.draw_style_box(style, Rect2(3,3,46,24))
+    if level > 0.01:
+        style.bg_color = GOLD
+        style.set_corner_radius_all(2)
+        canvas.draw_style_box(style, Rect2(6,6,40*level,18))
+    else:
+        canvas.draw_line(Vector2(11,27),Vector2(41,3),GOLD,3,true)
+    canvas.draw_set_transform(Vector2.ZERO)
+
 func _draw() -> void:
     draw_rect(Rect2(0,0,900,640), INK)
     parcel(Vector2(50,49))
@@ -84,13 +103,9 @@ func _draw() -> void:
     label_at(88, 73, "%d / 2" % count, 26)
     label_at(374, 42, "BATERIA", 14, MUTED)
     label_at(374, 73, "%d / 1" % roundi(energy), 26)
-    box(Rect2(302,34,52,30), MUTED, 6)
-    box(Rect2(354,42,5,14), MUTED, 2)
-    box(Rect2(305,37,46,24), INK, 4)
-    if energy > 0.01:
-        box(Rect2(308,40,40*energy,18), GOLD, 2)
-    else:
-        draw_line(Vector2(313,61),Vector2(343,37),GOLD,3,true)
+    battery(self, Vector2(302,34), 1.0, energy)
+    if expanded and energy > 0 and energy < 1:
+        label_at(445, 55 + energy * 18, "−1", 22, GOLD)
     var center := Vector2(648,49)
     draw_circle(center,22,MINT,false,3,true)
     draw_line(center,center + Vector2.UP.rotated(clock * TAU / 10.0)*16,MINT,3,true)

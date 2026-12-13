@@ -11,10 +11,27 @@ func build_panel() -> void:
     for key in [KEY_L, KEY_S]:
         actions[key].position.y = 526
         actions[key].add_theme_color_override("font_focus_color", map.INK)
+    var shortcut: Button = actions[KEY_S]
+    shortcut.icon = null
+    shortcut.draw.connect(draw_cost)
+    var cost := Label.new()
+    cost.name = "Cost"
+    cost.text = "−1"
+    cost.position = Vector2(72,0)
+    cost.size = Vector2(44,79)
+    cost.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+    cost.add_theme_font_size_override("font_size", 20)
+    shortcut.add_child(cost)
     resume.grab_focus.call_deferred()
+
+func draw_cost() -> void:
+    map.battery(actions[KEY_S], Vector2(21,27), 0.8, float(owner_state.charge))
 
 func refresh() -> void:
     super()
+    var shortcut: Button = actions[KEY_S]
+    var cost: Label = shortcut.get_node("Cost")
+    cost.add_theme_color_override("font_color", map.MUTED if shortcut.disabled else map.INK)
     var pause_button: Button = actions[KEY_P]
     pause_button.text = "❚❚"
     pause_button.accessibility_name = "Pausar"
