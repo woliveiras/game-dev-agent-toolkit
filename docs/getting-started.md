@@ -2,6 +2,8 @@
 
 Use macOS or Linux, Git, Python 3 and a Godot 4 editor with GDScript. For another editor location, export `GODOT_BIN` with its executable path. Use matching Godot export templates for release checks. Rendering requires a graphics session. FFmpeg and FFprobe are optional until you work with video files.
 
+New to game development? Start with [one playable idea](creator-workflow.md). The game planner can guide you before setup.
+
 ## Try it without changing your agent settings
 
 Run these commands from a directory where you keep projects. Choose an unused destination.

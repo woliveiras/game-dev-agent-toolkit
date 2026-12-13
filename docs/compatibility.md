@@ -1,8 +1,8 @@
 # Agent compatibility
 
-The default game includes `AGENTS.md` and three [Agent Skills](https://agentskills.io/specification) under `.agents/skills/`. Choose a profile for project instructions. The same game, commands, skills and acceptance criteria apply to every profile. You can [get started](getting-started.md) without a global installation.
+The default game includes `AGENTS.md` and five [Agent Skills](https://agentskills.io/specification) under `.agents/skills/`. Choose a profile for project instructions. The same game, commands, skills and acceptance criteria apply to every profile. You can [get started](getting-started.md) without a global installation.
 
-| Workflow | Profile | Project entry point | Evidence for 0.4.0 |
+| Workflow | Profile | Project entry point | Evidence level |
 | --- | --- | --- | --- |
 | [Any coding agent](agents/generic.md) | omit flag | Explicit read of AGENTS.md | Universal |
 | [Codex](agents/codex.md) | codex | AGENTS.md | Evaluated |

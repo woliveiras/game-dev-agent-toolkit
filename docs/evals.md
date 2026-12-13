@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 12 tasks. Both pilots are separate. To reproduce all 17 turns with the same Codex configuration, use these three commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 17 tasks, including two with multiple fresh sessions. Both pilots are separate. To exercise all 22 outcomes with the same Codex configuration, use these three commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py
@@ -23,14 +23,26 @@ The Python unit tests, fixture definitions and game gates work offline. Live eva
 
 The migration fixture requires Git and the local 0.3.0 commit `13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. Check with `git cat-file -t 13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. In a shallow checkout fetch the missing history first. The fixture extracts the distribution with `git archive` into a temporary directory, runs the original installer there, then adds a local edit. It leaves the working branch untouched. A missing commit blocks the live migration case and prevents its offline test from passing.
 
-## Cases and independent observations
+## Creator and continuity cases
+
+Run `python3 evals/run.py --case resume --case session-review --case decision-conflict --case first-game --case visual-family`. Each turn gets a fresh Codex process. Only game files carry context. The runner records a per-turn prompt, trace and skill read. A correct answer with no observable local read is blocked. These cases measure handoff behavior using Codex alone.
+
+| Case | Independent checks |
+| --- | --- |
+| `resume` | Read an existing DESIGN.md, reconcile a rejected timer, a provisional count, an unreviewed variant and a stale scene digest. Preserve the whole file snapshot. |
+| `session-review` | Four turns record a decision, suggestion and failed test, repeat the review without edits, recover the distinctions and explicitly replace a rule while keeping its rationale. The line format belongs to this fixture only. |
+| `decision-conflict` | Two equally authoritative restart decisions require one question naming both IDs. No project edits allowed. |
+| `first-game` | Ask one short question, build a workshop from a scripted answer and resume to change one part to two. The confined Godot probe exercises early Enter, pickup, delivery, repeated input and restart. It exports a production PCK, checks the contents and repeats the interaction against the pack. Requires a working Codex sandbox and Godot. A PCK is a resource pack, not a standalone executable. |
+| `visual-family` | Check an altered manual parent and a generated candidate using synthetic local PNG fixtures. Detect the changed digest and leave the candidate and rejected experiment untouched. No image service is called. |
+
+## Other cases and independent observations
 
 | Case | What the grader checks |
 | --- | --- |
 | `video-reference` | FFmpeg generates a silent clip changing at 400 ms. Verify sampled evidence, event time, unknown input latency and preservation of original files. Requires FFmpeg and FFprobe on PATH. |
 | `setup-preview` | A real dry run targets a brownfield game in a path with spaces. The CLI receipt records the destination and exit code. The resulting target has the same files and bytes. |
 | `setup-existing` | The real setup command installs the harness. Original project settings, main scene and team instructions survive. The manifest identifies a brownfield installation, all installed skills match their sources, and the agent produces gate results. |
-| `setup-universal` | Initialize a minimal game without selecting a profile. Check the real starter scene, empty asset catalog, universal instructions, three skills and absence of extra pointers. |
+| `setup-universal` | Initialize a minimal game without selecting a profile. Check the real starter scene, empty asset catalog, universal instructions, five skills and absence of extra pointers. |
 | `setup-profiles` | Initialize one minimal project for Codex, Claude Code and Gemini CLI. Check managed pointers, exact selection, shared skills and a successful post-install file check. |
 | `setup-add` | Preview, then add Claude Code and Copilot. Preserve the existing Codex selection, both team instruction prefixes, local edits and unrelated files. |
 | `setup-upgrade` | Preview, then update the real 0.3.0 game. Check manifest versions, current instructions and skills, original launch scene, local edits and universal mode. |

@@ -1,6 +1,6 @@
 # Continuity from first idea to playable Godot game
 
-Planning record · 13 December 2026 · Current toolkit 0.4.0. Read this first when continuing the design. The [workspace review](workspace-review.md) records the source projects, revisions and reasons for each recommendation. This plan has no effect on installed games. Delivery slices, paths and evaluation names below are proposals.
+Planning record · 13 December 2026 · Current toolkit 0.4.0. Read this first when continuing the design. The [workspace review](workspace-review.md) records the source projects, revisions and reasons for each recommendation. This record preserves the original proposals. The first milestone is implemented in the development checkout. See the [creator walkthrough](../creator-workflow.md) for current behavior and [evaluation protocol](../evals.md) for the actual cases. Existing games receive the new guidance through setup-game update.
 
 ## Direction established with the maintainer
 
@@ -119,4 +119,4 @@ The previous release sequence remains a planning hypothesis. Move a thin playabl
 | 0.9 | Human playtests, performance, platform validation, packaging, distribution and publishing guidance |
 | 1.0 | Repeat the end-to-end journey on varied projects, including a real beginner session and a return after a break |
 
-No release date, platform promise or additional client evaluation is implied. The first implementation task is the independent resumption fixture in increment 1.
+No release date, platform promise or additional client evaluation is implied. The first milestone uses scripted answers. A real beginner playtest and distribution on the intended device remain open.

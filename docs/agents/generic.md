@@ -8,11 +8,13 @@ Open the directory containing `project.godot`. Use a client with file access and
 
 | Task | Read from the game root |
 | --- | --- |
+| First idea, playable prototype or milestone | `.agents/skills/game-planner/SKILL.md` |
+| Session review, design decisions or resumption | `.agents/skills/game-docs/SKILL.md` |
 | Adoption, setup or upgrade | `.agents/skills/setup-game/SKILL.md` |
 | Assets, animation, UI, sound and integration | `.agents/skills/game-asset-development/SKILL.md` |
 | Gameplay recording and measurement | `.agents/skills/game-video-reference/SKILL.md` |
 
-Before the game exists, read [setup-game](../../skills/setup-game/SKILL.md) in the toolkit checkout. Follow [getting started](../getting-started.md) for the commands.
+Before the game exists, start with [planning](../../skills/game-planner/SKILL.md) or read [setup-game](../../skills/setup-game/SKILL.md) in the toolkit checkout. Follow [getting started](../getting-started.md) for the commands.
 
 ## Match the task to available tools
 

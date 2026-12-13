@@ -2,7 +2,7 @@
 
 ## Distribution and upgrades
 
-A single checkout supplies the command, three Agent Skills and a runnable Godot project. The installer links the command and user skills to that checkout. Each game receives its own editable snapshot and a manifest of managed files. This lets a game run its checks offline and decide when to adopt toolkit changes. Generated games keep their own production resources and contracts.
+A single checkout supplies the command, five Agent Skills and a runnable Godot project. The installer links the command and user skills to that checkout. Each game receives its own editable snapshot and a manifest of managed files. This lets a game run its checks offline and decide when to adopt toolkit changes. Generated games keep their own production resources and contracts.
 
 The scaffold targets the Godot 4 resource format and GDScript. Python's standard library handles project setup. The game has no AI runtime dependency. The Codex CLI is an optional evaluator and authoring client. The setup command discovers capabilities separately from project configuration. A machine's editor and CLI versions belong in run evidence.
 

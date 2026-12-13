@@ -4,6 +4,14 @@ An open-source toolkit for AI-assisted game development with Godot. Give coding 
 
 [Getting started](docs/getting-started.md) · [Universal agent prompt](docs/agents/generic.md) · [Agent compatibility](docs/compatibility.md)
 
+## First time making a game?
+
+Use the [creator walkthrough](docs/creator-workflow.md) to go from a blank page to a playable room, record decisions and return from another session. Before you have a game, open this checkout and try the following request.
+
+> Read skills/game-planner/SKILL.md. I have never made a game. Help me find one small thing I can play today in Godot. Ask one question at a time.
+
+Already working on a game? Ask the agent to read the game’s AGENTS.md and [game-docs](skills/game-docs/SKILL.md) before resuming. For artwork, keep [family records](skills/game-asset-development/references/visual-memory.md) with the game.
+
 ## Quick start with a coding agent
 
 On macOS or Linux with Git, Python 3 and Godot 4, open a coding agent with terminal access in the folder where you keep your games. Replace `my-game` with your game's folder name and paste this prompt.
@@ -52,7 +60,7 @@ Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the re
 
 ### Choose project instructions
 
-The default installs `AGENTS.md` and three project skills. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
+The default installs `AGENTS.md` and five project skills. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
 
 For a managed game, use `setup-game agents list`, preview `setup-game agents add claude gemini --dry-run`, then repeat without `--dry-run`. Run `setup-game agents doctor` to check the files. See the [upgrade walkthrough](docs/getting-started.md#adopt-or-upgrade-a-game) for older games.
 
@@ -100,7 +108,7 @@ For a GitHub-hosted game repository, an [example manual CI workflow](examples/ci
 
 ## Maintain the toolkit
 
-For proposed work on helping new creators and resuming a game across sessions, see the [workspace review](docs/planning/workspace-review.md) and [continuity plan](docs/planning/continuity-plan.md). These are planning documents for future work.
+For the research and design behind the creator workflow, see the [workspace review](docs/planning/workspace-review.md) and [continuity plan](docs/planning/continuity-plan.md). The creator walkthrough describes the current implementation.
 
 For bug reports, changes and pull requests, see the [contribution guide](CONTRIBUTING.md). The [Code of Conduct](CODE_OF_CONDUCT.md) covers participation and private reporting.
 
