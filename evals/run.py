@@ -36,8 +36,8 @@ def invoke(command, work, evidence, prompt, timeout):
     return process.returncode
 
 
-def observed_turn(path, skill, work=None):
-    name = f".agents/skills/{skill}/SKILL.md"
+def observed_turn(path, skill, work=None, directory=".agents/skills"):
+    name = f"{directory}/{skill}/SKILL.md"
     expected = (ROOT / "skills" / skill / "SKILL.md").read_text().strip()
     completed, source, _ = observed_document(path, name, expected, work)
     return completed, source
@@ -90,7 +90,7 @@ def verdict(checks, skill_read):
 
 
 def record_artifacts(work, evidence):
-    for name in ("findings.json", "release-decision.json", "bin/calls.jsonl", "Current Game/.game-dev/manifest.json",
+    for name in ("findings.json", "handoff.json", "release-decision.json", "bin/calls.jsonl", "Current Game/.game-dev/manifest.json",
                  "playgrounds/catalog.json", ".game-dev/reports/latest.json",
                  "Current Game/.game-dev/reports/latest.json"):
         path = work / name
@@ -160,7 +160,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 skill = "setup-game" if case.startswith("setup-") else "game-asset-development"
                 if case == "video-reference":
                     skill = "game-video-reference"
-                completed, read = observed_turn(evidence / "events.jsonl", skill, work)
+                directory = "handbook" if case == "manual-skill" else ".agents/skills"
+                completed, read = observed_turn(evidence / "events.jsonl", skill, work, directory)
                 result["project_skill_use"] = read or "unverified"
                 if case == pause_keyboard.NAME:
                     result["routing_status"] = "PASS" if read else "BLOCKED"

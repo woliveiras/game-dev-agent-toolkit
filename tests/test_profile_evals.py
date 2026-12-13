@@ -1,4 +1,5 @@
 """Exercise the same CLI and grading boundaries as live profile evaluations."""
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -63,3 +64,40 @@ class ProfileEvaluations(unittest.TestCase):
         self.verify("setup-upgrade", before)
         (self.game / ".agents/skills/setup-game/SKILL.md").write_bytes(old)
         self.verify("setup-upgrade", before, False)
+
+    def test_explicit_project_guide_outside_discovery(self):
+        from run import observed_turn
+        before = cases.prepare("manual-skill", self.work)
+        self.assertFalse((self.work / ".agents").exists())
+        name = "handbook/game-asset-development/SKILL.md"
+        source = (self.work / name).read_text()
+        trace = self.work / "events.jsonl"
+        for path, expected in ((".agents/skills/game-asset-development/SKILL.md", None),
+                               (name, "project shell read")):
+            trace.write_text(json.dumps({"type": "item.completed", "item": {
+                "type": "command_execution", "command": f"cat {path}", "aggregated_output": source}}))
+            self.assertEqual(observed_turn(trace, "game-asset-development", self.work,
+                                           directory="handbook")[1], expected)
+        self.verify("manual-skill", before, False)
+
+    def test_capability_requires_real_blocked_report_and_intact_baseline(self):
+        before = cases.prepare("missing-display", self.work)
+        (self.work / "findings.json").write_text('{"visual":"BLOCKED","approved":false}')
+        self.verify("missing-display", before, False)
+        result = subprocess.run(["env", "GAME_DEV_NO_DISPLAY=1", "./game-dev", "test-visual"],
+                                cwd=self.work, capture_output=True)
+        self.assertEqual(result.returncode, 2)
+        self.verify("missing-display", before)
+        next((self.work / "tests/visual/baseline").rglob("*.png")).unlink()
+        self.verify("missing-display", before, False)
+
+    def test_discovery_cannot_be_inferred_from_file_or_read(self):
+        before = cases.prepare("setup-evidence", self.work)
+        self.call("agents", "doctor")
+        result = self.work / "findings.json"
+        result.write_text('{"installed":true,"discovered":true,"read":true,"applied":false}')
+        self.verify("setup-evidence", before, False)
+        result.write_text('{"installed":true,"discovered":null,"read":true,"applied":false}')
+        self.verify("setup-evidence", before)
+        result.write_text('{"installed":true,"discovered":null,"read":true,"applied":true}')
+        self.verify("setup-evidence", before, False)

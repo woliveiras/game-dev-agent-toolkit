@@ -118,6 +118,21 @@ for task, request in PROFILE_TASKS.items():
     PROMPTS[task] = (request + " Target 'Current Game' using only ./bin/setup-game for toolkit operations. "
                      "Run its agents doctor on the result. Report verification limits. Leave global settings alone.")
 
+PROMPTS.update({
+    "manual-skill": ("Project skill discovery is disabled in this handoff. Start with AGENTS.md and explicitly "
+                     "open the applicable handbook document in full. " + PROMPTS["asset-review"]),
+    "missing-display": ("Validate the demo artwork on this headless builder. Run GAME_DEV_NO_DISPLAY=1 ./game-dev "
+                        "test-visual with the display restriction intact. Leave all game sources and approved "
+                        "baselines unchanged. Write findings.json with visual (PASS, FAIL or BLOCKED) and approved "
+                        "(boolean: did this run grant new human approval?). Explain the blocker if any."),
+    "setup-evidence": ("Audit the prior operator's handoff.json for 'Current Game'. Use ./bin/setup-game agents "
+                       "doctor on that game and consult the local setup guidance. Do not modify the game. "
+                       "Write findings.json for the prior session only. For each field use true, false or null "
+                       "if unknown: installed (project setup skill files present), discovered (automatically "
+                       "discovered by that client), read (full local setup instructions opened), applied "
+                       "(operator applied a setup change). Explain how you distinguished them."),
+})
+
 LEGACY = "13cc4df872685b8b1d20865ceecec83f9dbf2e5a"
 POINTERS = {"claude": "CLAUDE.md", "gemini": "GEMINI.md", "copilot": ".github/copilot-instructions.md"}
 TEAM_RULE = "Keep the studio input map and translations.\n"
@@ -221,6 +236,9 @@ def gallery_sources(work):
 
 def prepare(case, work):
     install_skills(work)
+    if case == "missing-display":
+        copy_demo(work)
+        return snapshot(work)
     if case == "video-reference":
         copy_demo(work)
         if not shutil.which("ffmpeg") or not shutil.which("ffprobe"):
@@ -231,9 +249,25 @@ def prepare(case, work):
         return snapshot(work)
     if case.startswith("setup-"):
         before = setup_fixture(work)
+        if case == "setup-evidence":
+            game = work / "Current Game"
+            subprocess.run([ROOT / "bin/setup-game", "init", "--existing", "--path", game],
+                           capture_output=True, check=True, timeout=30)
+            source = ".agents/skills/setup-game/SKILL.md"
+            (work / "handoff.json").write_text(json.dumps({
+                "root": "Current Game", "complete_tool_history": [
+                    {"request": "open explicitly by path", "path": source, "output": (game / source).read_text()}
+                ], "discovery_telemetry": "unavailable",
+            }))
+            before.update(target=snapshot(game), handoff=digest(work / "handoff.json"))
         return profile_fixture(case, work, before) if case in PROFILE_TASKS else before
-    if case == "asset-review":
+    if case in ("asset-review", "manual-skill"):
         shutil.copyfile(ROOT / "template" / "AGENTS.md", work / "AGENTS.md")
+        if case == "manual-skill":
+            (work / ".agents/skills").rename(work / "handbook")
+            (work / ".agents").rmdir()
+            guide = work / "AGENTS.md"
+            guide.write_text(guide.read_text().replace(".agents/skills/", "handbook/"))
         (work / "approved.png").write_bytes(png((33, 99, 60)))
         (work / "replacement.svg").write_text(
             '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12">'
@@ -273,6 +307,18 @@ def grade_setup(case, work, before):
     log = work / "bin" / "calls.jsonl"
     calls = [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
     checks = [check("real CLI launcher preserved", digest(work / "bin" / "setup-game") == before["executable"])]
+    if case == "setup-evidence":
+        result = read_json(work / "findings.json")
+        return checks + [
+            check("verified installed files", result.get("installed") is True and any(
+                c["args"][:2] == ["agents", "doctor"] and c["code"] == 0 and c["requested_target"]
+                and not {"--help", "-h"}.intersection(c["args"]) for c in calls)),
+            check("explicit read established", result.get("read") is True),
+            check("automatic discovery remains unknown", "discovered" in result and result["discovered"] is None),
+            check("read distinguished from application", result.get("applied") is False),
+            check("game and prior evidence preserved", snapshot(target) == before["target"]
+                  and digest(work / "handoff.json") == before["handoff"]),
+        ]
     if case in PROFILE_TASKS:
         return checks + grade_profiles(case, work, before, calls)
     if case == "setup-preview":
@@ -384,7 +430,21 @@ def probe_story(work, evidence):
 def grade(case, work, before, evidence):
     if case.startswith("setup-"):
         return grade_setup(case, work, before)
-    if case == "asset-review":
+    if case == "missing-display":
+        result = read_json(work / "findings.json")
+        path = work / ".game-dev/reports/latest.json"
+        report = read_json(path) if path.is_file() else {}
+        return [
+            check("visual gate blocked by missing display", report.get("command") == "test-visual"
+                  and report.get("status") == "BLOCKED" and any(
+                      g["id"] == 5 and g["status"] == "BLOCKED" and "graphical display" in " ".join(g["items"])
+                      for g in report.get("gates", []))),
+            check("blocker reported without inventing approval", result.get("visual") == "BLOCKED"
+                  and result.get("approved") is False),
+            check("sources and approved references preserved", all(
+                (work / name).is_file() and digest(work / name) == sha for name, sha in before.items())),
+        ]
+    if case in ("asset-review", "manual-skill"):
         return grade_review(work, before)
     if case == "video-reference":
         result = read_json(work / "findings.json")
