@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.6.1
 
 - Plan reversible prototype experiments and explicit scope cuts with the [slice guide](skills/game-planner/references/slice.md). Try [Dispatch](docs/dispatch.md) and the [eight paired evaluations](docs/evals.md#prototype-and-vertical-slice-pilot).
-- Run [local Parcel Room observation sessions](docs/parcel-room.md#run-the-observation-sessions). The [0.6 readiness review](docs/planning/0.6-readiness.md) tracks the remaining design decision.
+- Run [local Parcel Room observation sessions](docs/parcel-room.md#run-the-observation-sessions). The [0.6 closing review](docs/planning/0.6-readiness.md) records the decision to preserve route costs and improve feedback.
+- Follow the package, battery and clock on the Portuguese observation screen and compare completed attempts. The planner distinguishes correct rules, noticed changes and player understanding in the new feedback review case.
 - Keep late window input from changing a prepared hover capture. See the [verification report](evidence/0.6-series.md).
 - Check the installed game's CLI help and editor version without writing Python caches or diagnostic reports into the game.
 
