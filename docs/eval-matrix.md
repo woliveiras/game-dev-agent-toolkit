@@ -27,3 +27,12 @@ Run `python3 evals/run.py --case lifecycle --timeout 1000`. Keep commit `b30168b
 4. Save the independently observed balance. A fourth process must recover the correct facts without turning passing checks into approval or publication.
 
 Inspect the per-turn event files and `save-probe.log` in the output directory. A failed prerequisite stops dependent steps. This reproduces a narrow post-release maintenance journey. It cannot certify recovery from actual data loss, production deployments, a different model or years of use. Keep the original archive available when advancing the release.
+
+## Controlled local guidance pilot
+
+Run `python3 evals/run.py --pilot guidance --timeout 1000`. Use a fixed `--model` available to your Codex CLI for repeated trials. Each pair uses the same planning packet, team pointer, prompt, grading function, CLI settings and time limit. Resume runs control first. Milestone runs candidate first. Compare the two common SHA-256 fingerprints before interpreting results.
+
+- The control receives only the team's brief and relevant game evidence. A traced skill request blocks attribution.
+- The candidate additionally receives the toolkit AGENTS.md guidance and the five project skills. An observed complete local read of the target skill is required.
+- These are planning excerpts, without the executable harness. The contrast measures local guidance. The CLI may still expose user-level metadata. Run on a clean test account to reduce that risk. Ephemeral execution and ignored user configuration do not prove global isolation.
+- Compare incorrect decisions and unauthorized edits first. Inspect duration and reported usage separately. Cached input is a subset of input. Missing usage is unknown. A time limit is not a token budget. One pair does not establish a causal or statistically reliable advantage. Repeat against the same model with comparable machine load, retain failed attempts and review mismatched results before claiming improvement.

@@ -10,7 +10,7 @@ import run
 class MatrixTests(unittest.TestCase):
     def test_inventory_and_uncovered_pairs(self):
         cases = {key.split("/")[0] for key in matrix.coverage()["cases"]}
-        self.assertEqual(cases, set(run.PROMPTS) | set(run.CREATOR) | set(run.beacon.PROMPTS)
+        self.assertEqual(cases, set(run.PROMPTS) | set(run.CREATOR) | set(run.beacon.PROMPTS) | set(run.guidance.PAIRS)
                          | {run.pause_keyboard.NAME})
         report = matrix.coverage({"one": "specialist prototype engineering plan"})
         pairs = report["uncovered_pairs"]["experience/stage"]

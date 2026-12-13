@@ -20,6 +20,7 @@ import adaptation
 import beacon
 import continuity
 import lifecycle
+import guidance
 import pause_keyboard
 from native_eval import require_sandbox
 from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
@@ -130,7 +131,10 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    if case in CREATOR:
+    if case in guidance.PAIRS:
+        prompt, skill, judge = guidance.PAIRS[case]
+        result["variant"] = variant
+    elif case in CREATOR:
         prompt, skill = CREATOR[case]
         make_game = {"lifecycle": lifecycle.prepare, **dict.fromkeys(adaptation.ORDERS, adaptation.prepare),
                      "technical-brief": continuity.workshop_game,
@@ -162,11 +166,16 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             raise FileNotFoundError("The toolkit setup executable is missing")
         if case == "ui-story" and not godot_binary():
             raise FileNotFoundError("Godot is required to exercise the real gallery")
-        if variant or case in (pause_keyboard.NAME, "first-game", "lifecycle"):
+        if (variant and case not in guidance.PAIRS) or case in (pause_keyboard.NAME, "first-game", "lifecycle"):
             require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
-            before = make_game(work)
+            if case in guidance.PAIRS:
+                if not all(flag in caps for flag in ("--ignore-user-config", "--ephemeral")):
+                    raise RuntimeError("The guidance comparison needs ephemeral runs without user config.")
+                before, result["common_sha256"] = guidance.prepare(case, work, variant)
+            else:
+                before = make_game(work)
             command = [cli, "exec", "--sandbox", "workspace-write", "--skip-git-repo-check", "--json",
                        "-c", 'approval_policy="never"']
             for option in ("--ephemeral", "--ignore-user-config"):
@@ -225,6 +234,24 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 return result
             code = invoke(command, work, evidence, prompt, args.timeout)
             result["codex_exit_code"] = code
+            if case in guidance.PAIRS:
+                events = evidence / "events.jsonl"
+                completed, read = observed_turn(events, skill, work)
+                if code or not completed:
+                    raise RuntimeError("Incomplete guidance trial")
+                result["usage"] = guidance.usage(events)
+                try:
+                    checks = judge(work, before, events)
+                except (ValueError, KeyError, TypeError, AttributeError, OSError):
+                    checks = [{"assertion": "valid response", "pass": False}]
+                result["assertions"] = checks
+                clean = not guidance.external_skill_read(events) if variant == "control" else bool(read)
+                result["routing_status"] = "PASS" if clean else "BLOCKED"
+                result["project_skill_use"] = read or ("none expected" if clean else "unverified")
+                result["status"] = verdict(checks, clean)
+                if not clean:
+                    result["detail"] = "Check control isolation or missing candidate skill evidence."
+                return result
             record_artifacts(work, evidence)
             if variant:
                 completed, read, touched = observed_document(
@@ -268,7 +295,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--pilot", choices=["beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
+    selection.add_argument("--pilot", choices=["guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
     selection.add_argument("--case", choices=(*PROMPTS, *CREATOR), action="append", help="run a named task (repeatable)")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
     parser.add_argument("--codex", default=os.environ.get("CODEX_BIN", "codex"))
@@ -281,6 +308,7 @@ def main():
             print(f"{case}\n  {prompt}")
         for name, (request, _) in CREATOR.items():
             print(f"{name}\n  {request}")
+        print("--pilot guidance: compare project-only briefs with installed guidance")
         print("--pilot beacon: paired beacon and adjacent HUD tasks")
         print("--pilot pause-keyboard: resume play and record a signal with the keyboard")
         return 0
@@ -307,7 +335,11 @@ def main():
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     if args.pilot:
-        if args.pilot == pause_keyboard.NAME:
+        if args.pilot == "guidance":
+            tasks = [(case, variant) for i, case in enumerate(guidance.PAIRS)
+                     for variant in (("control", "candidate") if i == 0 else ("candidate", "control"))]
+            fixtures = [ROOT / "template/AGENTS.md", ROOT / "evals/guidance.py"]
+        elif args.pilot == pause_keyboard.NAME:
             tasks = [(pause_keyboard.NAME, None)]
             fixtures = [pause_keyboard.FIXTURE / name for name in pause_keyboard.FILES]
         else:
