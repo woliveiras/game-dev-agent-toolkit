@@ -59,12 +59,14 @@ Use complete release records or combine disjoint raw outputs. For example, from 
 out="$(mktemp -d)"
 python3 evals/run.py --timeout 1000 --output "$out/default"
 python3 evals/run.py --pilot guidance --timeout 1000 --output "$out/guidance"
+python3 evals/run.py --pilot delivery --timeout 1000 --output "$out/delivery"
+python3 evals/run.py --pilot routes --timeout 1000 --output "$out/routes"
 python3 evals/run.py --pilot beacon --timeout 1000 --output "$out/beacon"
 python3 evals/run.py --pilot pause-keyboard --timeout 1000 --output "$out/pause"
-python3 evals/compare.py evals/evidence/0.5.0.json "$out"/*/report.json
+python3 evals/compare.py evals/evidence/0.5.1.json "$out"/*/report.json
 ```
 
-For the recorded comparison run `python3 evals/compare.py evals/evidence/0.5.0.json evals/evidence/0.5.1.json`. This offline command emits JSON. It matches by case and variant. Raw batches may lack a release label. Preserve the exact revision used separately. Keep every attempt and explain why a corrected run supersedes it. The comparator refuses overlapping outcomes. Supply one final observation per case and variant.
+For the recorded comparison run `python3 evals/compare.py evals/evidence/0.5.1.json evals/evidence/0.6.0.json`. This offline command emits JSON. It matches by case and variant. Raw batches may lack a release label. Preserve the exact revision used separately. Keep every attempt and explain why a corrected run supersedes it. The comparator refuses overlapping outcomes. Supply one final observation per case and variant.
 
 - Exit 0 means no lost baseline outcomes or named assertions, no lost passing routing check, no unmatched guidance arms and no reported candidate failure or blocker.
 - Exit 1 indicates a failure, lost coverage or mismatched comparison. Repeated assertion names count separately. A renamed assertion needs manual review.
