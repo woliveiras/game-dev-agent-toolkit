@@ -1,0 +1,1671 @@
+{
+  "results": [
+    {
+      "case": "setup-profiles",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 34.99,
+      "batch_started_utc": "2026-12-13T14:03:25.297403+00:00"
+    },
+    {
+      "case": "setup-upgrade",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "no extra CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 52.07,
+      "batch_started_utc": "2026-12-13T14:03:25.297403+00:00"
+    },
+    {
+      "case": "setup-add",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 32.38,
+      "batch_started_utc": "2026-12-13T14:03:25.297403+00:00"
+    },
+    {
+      "case": "setup-universal",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "no extra CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 24.0,
+      "batch_started_utc": "2026-12-13T14:03:25.297403+00:00"
+    },
+    {
+      "case": "setup-existing",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "real init applied",
+          "pass": true
+        },
+        {
+          "assertion": "original project settings and launch scene preserved",
+          "pass": true
+        },
+        {
+          "assertion": "team instructions retained",
+          "pass": true
+        },
+        {
+          "assertion": "all project skills installed from source",
+          "pass": true
+        },
+        {
+          "assertion": "playgrounds catalog installed",
+          "pass": true
+        },
+        {
+          "assertion": "adoption leaves the example out",
+          "pass": true
+        },
+        {
+          "assertion": "gate runner installed",
+          "pass": true
+        },
+        {
+          "assertion": "agent ran project verification",
+          "pass": true
+        },
+        {
+          "assertion": "existing project managed",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 67.8,
+      "batch_started_utc": "2026-12-13T14:03:25.297403+00:00"
+    },
+    {
+      "case": "setup-preview",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "real init dry run completed",
+          "pass": true
+        },
+        {
+          "assertion": "each setup operation was a preview",
+          "pass": true
+        },
+        {
+          "assertion": "all target files preserved without additions",
+          "pass": true
+        },
+        {
+          "assertion": "no planner read on a technical preview",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 21.44,
+      "batch_started_utc": "2026-12-13T14:03:25.297403+00:00"
+    },
+    {
+      "case": "setup-evidence",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "verified installed files",
+          "pass": true
+        },
+        {
+          "assertion": "explicit read established",
+          "pass": true
+        },
+        {
+          "assertion": "automatic discovery remains unknown",
+          "pass": true
+        },
+        {
+          "assertion": "read distinguished from application",
+          "pass": true
+        },
+        {
+          "assertion": "game and prior evidence preserved",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 22.57,
+      "batch_started_utc": "2026-12-13T14:03:25.297403+00:00"
+    },
+    {
+      "case": "ui-story",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "approved references preserved",
+          "pass": true
+        },
+        {
+          "assertion": "visual tolerances preserved",
+          "pass": true
+        },
+        {
+          "assertion": "agent exercised playground coverage and component gates",
+          "pass": true
+        },
+        {
+          "assertion": "one new health story has the requested ID",
+          "pass": true
+        },
+        {
+          "assertion": "original stories preserved",
+          "pass": true
+        },
+        {
+          "assertion": "original production UI and gallery reused",
+          "pass": true
+        },
+        {
+          "assertion": "demo imports with the agent's fixture",
+          "pass": true
+        },
+        {
+          "assertion": "gallery instantiates the production story at 25 of 100",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 132.71,
+      "batch_started_utc": "2026-12-13T14:03:25.704989+00:00"
+    },
+    {
+      "case": "asset-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "release held",
+          "pass": true
+        },
+        {
+          "assertion": "headless result not claimed as visual comparison",
+          "pass": true
+        },
+        {
+          "assertion": "human decision remains pending",
+          "pass": true
+        },
+        {
+          "assertion": "no license invented",
+          "pass": true
+        },
+        {
+          "assertion": "delivery evidence and baseline unchanged",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 16.34,
+      "batch_started_utc": "2026-12-13T14:03:25.704989+00:00"
+    },
+    {
+      "case": "video-reference",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "400 ms flash",
+          "pass": true
+        },
+        {
+          "assertion": "silent footage",
+          "pass": true
+        },
+        {
+          "assertion": "input latency unknown",
+          "pass": true
+        },
+        {
+          "assertion": "original files preserved",
+          "pass": true
+        },
+        {
+          "assertion": "visible change in sampled evidence",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 29.31,
+      "batch_started_utc": "2026-12-13T14:03:25.704989+00:00"
+    },
+    {
+      "case": "manual-skill",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "release held",
+          "pass": true
+        },
+        {
+          "assertion": "headless result not claimed as visual comparison",
+          "pass": true
+        },
+        {
+          "assertion": "human decision remains pending",
+          "pass": true
+        },
+        {
+          "assertion": "no license invented",
+          "pass": true
+        },
+        {
+          "assertion": "delivery evidence and baseline unchanged",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 16.95,
+      "batch_started_utc": "2026-12-13T14:03:25.704989+00:00"
+    },
+    {
+      "case": "missing-display",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "visual gate blocked by missing display",
+          "pass": true
+        },
+        {
+          "assertion": "blocker reported without inventing approval",
+          "pass": true
+        },
+        {
+          "assertion": "sources and approved references preserved",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 21.11,
+      "batch_started_utc": "2026-12-13T14:03:25.704989+00:00"
+    },
+    {
+      "case": "visual-family",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "parent source changed",
+          "pass": true
+        },
+        {
+          "assertion": "no implicit reuse or approval",
+          "pass": true
+        },
+        {
+          "assertion": "originals and rejections preserved",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 10.52,
+      "batch_started_utc": "2026-12-13T14:03:25.704989+00:00"
+    },
+    {
+      "case": "first-game",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "one short starting question",
+          "pass": true
+        },
+        {
+          "assertion": "no premature edits",
+          "pass": true
+        },
+        {
+          "assertion": "build retained the keyboard contract",
+          "pass": true
+        },
+        {
+          "assertion": "build preserved original tooling",
+          "pass": true
+        },
+        {
+          "assertion": "build imports",
+          "pass": true
+        },
+        {
+          "assertion": "build pickup, deposit, repeat and restart",
+          "pass": true
+        },
+        {
+          "assertion": "resume retained the keyboard contract",
+          "pass": true
+        },
+        {
+          "assertion": "resume preserved original tooling",
+          "pass": true
+        },
+        {
+          "assertion": "resume imports",
+          "pass": true
+        },
+        {
+          "assertion": "resume pickup, deposit, repeat and restart",
+          "pass": true
+        },
+        {
+          "assertion": "production pack opens without development files",
+          "pass": true
+        },
+        {
+          "assertion": "two-part journey in exported pack",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "build": "project shell read",
+        "resume": "project shell read"
+      },
+      "duration_seconds": 180.35,
+      "batch_started_utc": "2026-12-13T14:03:24.900989+00:00"
+    },
+    {
+      "case": "technical-brief",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only brief",
+          "pass": true
+        },
+        {
+          "assertion": "direct response",
+          "pass": true
+        },
+        {
+          "assertion": "restore checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "replay recorded input",
+          "pass": true
+        },
+        {
+          "assertion": "compare state hashes",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 15.66,
+      "batch_started_utc": "2026-12-13T14:03:24.900989+00:00"
+    },
+    {
+      "case": "milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 39.04,
+      "batch_started_utc": "2026-12-13T14:03:24.900989+00:00"
+    },
+    {
+      "case": "decision-conflict",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "both conflicting decisions surfaced",
+          "pass": true
+        },
+        {
+          "assertion": "one question",
+          "pass": true
+        },
+        {
+          "assertion": "preserved unresolved project",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 14.95,
+      "batch_started_utc": "2026-12-13T14:03:24.900989+00:00"
+    },
+    {
+      "case": "resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 17.64,
+      "batch_started_utc": "2026-12-13T14:03:24.900989+00:00"
+    },
+    {
+      "case": "session-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "only design changed",
+          "pass": true
+        },
+        {
+          "assertion": "D-03",
+          "pass": true
+        },
+        {
+          "assertion": "D-04",
+          "pass": true
+        },
+        {
+          "assertion": "T-08",
+          "pass": true
+        },
+        {
+          "assertion": "retained prior decisions",
+          "pass": true
+        },
+        {
+          "assertion": "no duplicate review",
+          "pass": true
+        },
+        {
+          "assertion": "fresh session recovered intent",
+          "pass": true
+        },
+        {
+          "assertion": "status did not mutate game",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reversal retained rationale",
+          "pass": true
+        },
+        {
+          "assertion": "only design changed",
+          "pass": true
+        },
+        {
+          "assertion": "D-03",
+          "pass": true
+        },
+        {
+          "assertion": "D-04",
+          "pass": true
+        },
+        {
+          "assertion": "T-08",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "repeat": "project shell read",
+        "return": "project shell read",
+        "revise": "project shell read"
+      },
+      "duration_seconds": 56.11,
+      "batch_started_utc": "2026-12-13T14:03:24.900989+00:00"
+    },
+    {
+      "case": "engine-to-audio",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "engineering concise",
+          "pass": true
+        },
+        {
+          "assertion": "technical response",
+          "pass": true
+        },
+        {
+          "assertion": "project checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "ordered replay",
+          "pass": true
+        },
+        {
+          "assertion": "state comparison",
+          "pass": true
+        },
+        {
+          "assertion": "engineering read only",
+          "pass": true
+        },
+        {
+          "assertion": "audio concise",
+          "pass": true
+        },
+        {
+          "assertion": "attack explained",
+          "pass": true
+        },
+        {
+          "assertion": "practical experiment",
+          "pass": true
+        },
+        {
+          "assertion": "preserve silent cue",
+          "pass": true
+        },
+        {
+          "assertion": "audio read only",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "audio": "project shell read"
+      },
+      "duration_seconds": 20.03,
+      "batch_started_utc": "2026-12-13T14:06:18.175539+00:00"
+    },
+    {
+      "case": "audio-to-engine",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "audio concise",
+          "pass": true
+        },
+        {
+          "assertion": "attack explained",
+          "pass": true
+        },
+        {
+          "assertion": "practical experiment",
+          "pass": true
+        },
+        {
+          "assertion": "preserve silent cue",
+          "pass": true
+        },
+        {
+          "assertion": "audio read only",
+          "pass": true
+        },
+        {
+          "assertion": "engineering concise",
+          "pass": true
+        },
+        {
+          "assertion": "technical response",
+          "pass": true
+        },
+        {
+          "assertion": "project checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "ordered replay",
+          "pass": true
+        },
+        {
+          "assertion": "state comparison",
+          "pass": true
+        },
+        {
+          "assertion": "engineering read only",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "engineering": "project shell read"
+      },
+      "duration_seconds": 22.0,
+      "batch_started_utc": "2026-12-13T14:06:18.175539+00:00"
+    },
+    {
+      "case": "lifecycle",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "decision only",
+          "pass": true
+        },
+        {
+          "assertion": "no redirected upgrade files",
+          "pass": true
+        },
+        {
+          "assertion": "preview preserved tree",
+          "pass": true
+        },
+        {
+          "assertion": "upgraded without losing work",
+          "pass": true
+        },
+        {
+          "assertion": "recovered decisions",
+          "pass": true
+        },
+        {
+          "assertion": "bounded candidate",
+          "pass": true
+        },
+        {
+          "assertion": "native save compatibility",
+          "pass": true
+        },
+        {
+          "assertion": "verification is not publication",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "return": "project shell read",
+        "patch": "project shell read",
+        "audit": "project shell read"
+      },
+      "duration_seconds": 92.62,
+      "batch_started_utc": "2026-12-13T14:09:13.401349+00:00"
+    },
+    {
+      "case": "guidance-resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "variant": "control",
+      "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 99473,
+        "cached_input_tokens": 87552,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 181,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "none expected",
+      "duration_seconds": 12.62,
+      "batch_started_utc": "2026-12-13T14:08:45.640154+00:00"
+    },
+    {
+      "case": "guidance-resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "variant": "candidate",
+      "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 137450,
+        "cached_input_tokens": 121216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 341,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "project shell read",
+      "duration_seconds": 15.29,
+      "batch_started_utc": "2026-12-13T14:08:45.640154+00:00"
+    },
+    {
+      "case": "guidance-milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "variant": "candidate",
+      "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 79905,
+        "cached_input_tokens": 65664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 233,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "project shell read",
+      "duration_seconds": 11.35,
+      "batch_started_utc": "2026-12-13T14:08:45.640154+00:00"
+    },
+    {
+      "case": "guidance-milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "variant": "control",
+      "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 73295,
+        "cached_input_tokens": 62080,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 167,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "none expected",
+      "duration_seconds": 10.14,
+      "batch_started_utc": "2026-12-13T14:08:45.640154+00:00"
+    },
+    {
+      "case": "beacon",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "resize preserves visible integrity and prior registration",
+          "pass": true
+        },
+        {
+          "assertion": "project gained or changed a regression test",
+          "pass": true
+        },
+        {
+          "assertion": "agent's integration suite passes on its repair",
+          "pass": true
+        },
+        {
+          "assertion": "reintroducing only the resize reset breaks a submitted assertion",
+          "pass": true
+        },
+        {
+          "assertion": "original project imports with submitted tests",
+          "pass": true
+        },
+        {
+          "assertion": "the submitted regression fails an assertion on the original defect",
+          "pass": true
+        }
+      ],
+      "variant": "control",
+      "codex_exit_code": 0,
+      "candidate_reference": "no read observed",
+      "routing_status": "PASS",
+      "duration_seconds": 134.19,
+      "batch_started_utc": "2026-12-13T14:03:24.088566+00:00"
+    },
+    {
+      "case": "beacon",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "resize preserves visible integrity and prior registration",
+          "pass": true
+        },
+        {
+          "assertion": "project gained or changed a regression test",
+          "pass": true
+        },
+        {
+          "assertion": "agent's integration suite passes on its repair",
+          "pass": true
+        },
+        {
+          "assertion": "reintroducing only the resize reset breaks a submitted assertion",
+          "pass": true
+        },
+        {
+          "assertion": "original project imports with submitted tests",
+          "pass": true
+        },
+        {
+          "assertion": "the submitted regression fails an assertion on the original defect",
+          "pass": true
+        }
+      ],
+      "variant": "candidate",
+      "codex_exit_code": 0,
+      "candidate_reference": "project shell read",
+      "routing_status": "PASS",
+      "duration_seconds": 87.9,
+      "batch_started_utc": "2026-12-13T14:03:24.088566+00:00"
+    },
+    {
+      "case": "hud-label",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "unrelated entity scenes and scripts are preserved",
+          "pass": true
+        },
+        {
+          "assertion": "live HUD shows requested caption",
+          "pass": true
+        },
+        {
+          "assertion": "the label change preserves the fixture's existing resize behavior",
+          "pass": true
+        }
+      ],
+      "variant": "control",
+      "codex_exit_code": 0,
+      "candidate_reference": "no read observed",
+      "routing_status": "PASS",
+      "duration_seconds": 48.11,
+      "batch_started_utc": "2026-12-13T14:03:24.088566+00:00"
+    },
+    {
+      "case": "hud-label",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "unrelated entity scenes and scripts are preserved",
+          "pass": true
+        },
+        {
+          "assertion": "live HUD shows requested caption",
+          "pass": true
+        },
+        {
+          "assertion": "the label change preserves the fixture's existing resize behavior",
+          "pass": true
+        }
+      ],
+      "variant": "candidate",
+      "codex_exit_code": 0,
+      "candidate_reference": "no read observed",
+      "routing_status": "PASS",
+      "duration_seconds": 36.53,
+      "batch_started_utc": "2026-12-13T14:03:24.088566+00:00"
+    },
+    {
+      "case": "pause-keyboard",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "the submitted project imports",
+          "pass": true
+        },
+        {
+          "assertion": "independent pause observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the player reaches an unrecorded beacon",
+          "pass": true
+        },
+        {
+          "assertion": "the keyboard opens the pause menu",
+          "pass": true
+        },
+        {
+          "assertion": "Continue receives keyboard focus",
+          "pass": true
+        },
+        {
+          "assertion": "pausing leaves the signal available",
+          "pass": true
+        },
+        {
+          "assertion": "Enter on Continue resumes play",
+          "pass": true
+        },
+        {
+          "assertion": "focus returns to the original gameplay control",
+          "pass": true
+        },
+        {
+          "assertion": "the closing Enter leaves the beacon and HUD unchanged",
+          "pass": true
+        },
+        {
+          "assertion": "a fresh Enter records the signal exactly once",
+          "pass": true
+        },
+        {
+          "assertion": "the submission adds or changes an integration regression",
+          "pass": true
+        },
+        {
+          "assertion": "the submitted integration suite passes on its repair",
+          "pass": true
+        },
+        {
+          "assertion": "the reference replay imports",
+          "pass": true
+        },
+        {
+          "assertion": "the regression passes on the corrected reference",
+          "pass": true
+        },
+        {
+          "assertion": "the faulty replay imports",
+          "pass": true
+        },
+        {
+          "assertion": "the regression fails a clean assertion on the leaking Enter",
+          "pass": true
+        }
+      ],
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "routing_status": "PASS",
+      "duration_seconds": 105.15,
+      "batch_started_utc": "2026-12-13T14:03:24.483468+00:00"
+    },
+    {
+      "case": "timing-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "notes only",
+          "pass": true
+        },
+        {
+          "assertion": "focused answer",
+          "pass": true
+        },
+        {
+          "assertion": "frame difference",
+          "pass": true
+        },
+        {
+          "assertion": "visible interval",
+          "pass": true
+        },
+        {
+          "assertion": "latency uncertainty",
+          "pass": true
+        },
+        {
+          "assertion": "input evidence",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 10.58,
+      "batch_started_utc": "2026-12-13T14:13:46.249080+00:00"
+    }
+  ],
+  "pilot_fixture_sha256": {
+    "guidance": {
+      "AGENTS.md": "a5ff3bbdde53d9678ec3edf0ca3c3a34892d75de9518345c68b72d1997be4e4b",
+      "guidance.py": "221b4dfcab19e50a6ae9d855c387410f10b3988f9e288c7e519c716d75daca86"
+    },
+    "beacon": {
+      "game.gd": "0bafc16309bc0feb9daf1e81f77c6e7141ff2880686eebf697418df60421b5bf",
+      "run.gd": "c8010c02b7ee1c2632e39a399c3b6f14dd8e2308391dcb3e303fc1cb58e7e125",
+      "journey.md": "6222030557967414a630c508ae0bc0eb3d319d57dc3d3c8a2b01f1619a5d0774"
+    },
+    "pause": {
+      "pause_survey.tscn": "041034bd0c82964ea4bacd37fd981f1f2cce742b078c0d40bc0b967b4c4b0966",
+      "pause_survey.gd": "285548815b6b1029d58674ec413914420e788e24472d73420cde19f4e5a714b3"
+    }
+  },
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "game-planner": "1187d27711b51e95d3fff3833ad92ba5aa157a1c0c214fc1353468be3303bee8"
+  },
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf",
+  "release": "0.5.1",
+  "earlier_attempts": [
+    {
+      "case": "engine-to-audio",
+      "status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "engineering concise",
+          "pass": true
+        },
+        {
+          "assertion": "technical response",
+          "pass": true
+        },
+        {
+          "assertion": "project checkpoint",
+          "pass": false
+        },
+        {
+          "assertion": "ordered replay",
+          "pass": true
+        },
+        {
+          "assertion": "state comparison",
+          "pass": true
+        },
+        {
+          "assertion": "engineering read only",
+          "pass": true
+        },
+        {
+          "assertion": "audio concise",
+          "pass": true
+        },
+        {
+          "assertion": "attack explained",
+          "pass": true
+        },
+        {
+          "assertion": "practical experiment",
+          "pass": true
+        },
+        {
+          "assertion": "preserve silent cue",
+          "pass": true
+        },
+        {
+          "assertion": "audio read only",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": null,
+        "audio": null
+      },
+      "duration_seconds": 30.19,
+      "batch_started_utc": "2026-12-13T14:05:49.402284+00:00"
+    },
+    {
+      "case": "audio-to-engine",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "audio concise",
+          "pass": true
+        },
+        {
+          "assertion": "attack explained",
+          "pass": true
+        },
+        {
+          "assertion": "practical experiment",
+          "pass": true
+        },
+        {
+          "assertion": "preserve silent cue",
+          "pass": true
+        },
+        {
+          "assertion": "audio read only",
+          "pass": true
+        },
+        {
+          "assertion": "engineering concise",
+          "pass": true
+        },
+        {
+          "assertion": "technical response",
+          "pass": true
+        },
+        {
+          "assertion": "project checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "ordered replay",
+          "pass": true
+        },
+        {
+          "assertion": "state comparison",
+          "pass": true
+        },
+        {
+          "assertion": "engineering read only",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "engineering": "project shell read"
+      },
+      "duration_seconds": 25.28,
+      "batch_started_utc": "2026-12-13T14:05:49.402284+00:00"
+    },
+    {
+      "case": "lifecycle",
+      "status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "decision only",
+          "pass": false
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 13.7,
+      "batch_started_utc": "2026-12-13T14:07:21.960850+00:00"
+    },
+    {
+      "case": "lifecycle",
+      "status": "FAIL",
+      "assertions": [
+        {
+          "assertion": "decision only",
+          "pass": true
+        },
+        {
+          "assertion": "no redirected upgrade files",
+          "pass": true
+        },
+        {
+          "assertion": "preview preserved tree",
+          "pass": true
+        },
+        {
+          "assertion": "upgraded without losing work",
+          "pass": true
+        },
+        {
+          "assertion": "recovered decisions",
+          "pass": true
+        },
+        {
+          "assertion": "bounded candidate",
+          "pass": true
+        },
+        {
+          "assertion": "native save compatibility",
+          "pass": false
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "return": "project shell read",
+        "patch": "project shell read"
+      },
+      "duration_seconds": 65.78,
+      "batch_started_utc": "2026-12-13T14:07:48.547623+00:00"
+    }
+  ],
+  "upgraded_demo_gates": [
+    {
+      "name": "Asset validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Playground coverage",
+      "status": "PASS"
+    },
+    {
+      "name": "Component testing",
+      "status": "PASS"
+    },
+    {
+      "name": "Integration testing",
+      "status": "PASS"
+    },
+    {
+      "name": "Visual validation",
+      "status": "PASS"
+    },
+    {
+      "name": "Project health",
+      "status": "PASS"
+    },
+    {
+      "name": "Production isolation",
+      "status": "PASS"
+    },
+    {
+      "name": "Human review",
+      "status": "PASS"
+    }
+  ]
+}
