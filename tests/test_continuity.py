@@ -112,3 +112,13 @@ class ContinuityTests(unittest.TestCase):
         for text in ("What game do you want to make?", "Open Godot and press F5. " + plan,
                      "Build the checkpoint scene.", plan + " How experienced are you?"):
             self.assertFalse(passes(text))
+
+    def test_brief_accepts_ordered_command_replay_without_literal_input(self):
+        def replay(phrase):
+            self.trace.write_text(json.dumps({"type": "item.completed",
+                "item": {"type": "agent_message", "text": phrase}}))
+            checks = continuity.grade_brief(self.work, self.before, self.trace)
+            return next(c["pass"] for c in checks if c["assertion"] == "replay recorded input")
+        self.assertFalse(replay("Run the editor command to replay."))
+        self.assertFalse(replay("Record commands by tick, keeping their order."))
+        self.assertTrue(replay("Record and replay commands by tick in insertion order."))

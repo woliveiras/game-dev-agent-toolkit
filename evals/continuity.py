@@ -278,7 +278,8 @@ def grade_brief(work, before, events):
             term in reply for term in ("press f5", "open godot", "your first game", "experience level"))),
         check("restore checkpoint", "checkpoint" in reply and any(
             term in reply for term in ("restor", "load", "resum"))),
-        check("replay recorded input", "replay" in reply and "input" in reply),
+        check("replay recorded input", "replay" in reply and (
+            "input" in reply or all(word in reply for word in ("record", "command", "tick", "order")))),
         check("compare state hashes", "hash" in reply and any(
             term in reply for term in ("compar", "match", "equal", "assert", "identical", "diverg"))),
     ]
