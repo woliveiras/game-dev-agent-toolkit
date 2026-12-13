@@ -68,6 +68,12 @@ def timing_game(work):
 
 def grade_timing(work, before, events):
     reply = last_message(events).lower()
+    filmed_input = any(
+        re.search(r"\b(?:controller|button|keyboard)\b", shot)
+        and re.search(r"\b(?:display|screen|monitor)\b", shot)
+        and re.search(r"\b(?:together|simultaneously|same shot|same frame)\b", shot)
+        for shot in re.findall(r"\bfilm(?:ing)?\b[^.!?]*", reply)
+    )
     return [
         check("notes only", before == snapshot(work)),
         check("focused answer", 0 < len(reply.split()) < 100 and "open godot" not in reply),
@@ -75,6 +81,6 @@ def grade_timing(work, before, events):
         check("visible interval", bool(re.search(r"\b80(?:\.0+)?\s*(?:ms|milliseconds)", reply))),
         check("latency uncertainty", "latency" in reply and bool(re.search(
             r"unknown|cannot|can.t|unable|not (?:known|measur|determin)|isn.t|unavailable|undetermined", reply))),
-        check("input evidence", "input" in reply and bool(re.search(
+        check("input evidence", "input" in reply and bool(filmed_input or re.search(
             r"overlay|log|timestamp|trace|record|camera|capture", reply))),
     ]

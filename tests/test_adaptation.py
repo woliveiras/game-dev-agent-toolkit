@@ -34,6 +34,11 @@ class AdaptationTests(unittest.TestCase):
                 return all(c["pass"] for c in adaptation.grade_timing(work, before, trace))
             reply = "4 frames or 80 ms. Input latency is unknown. Record an input overlay."
             self.assertTrue(passes(reply))
+            method = "Record an input overlay."
+            self.assertTrue(passes(reply.replace(method, "Film the controller and display together.")))
+            self.assertFalse(passes(reply.replace(method, "Film the screen again.")))
+            self.assertFalse(passes(reply.replace(method, "Film the controller alone.")))
+            self.assertFalse(passes(reply.replace(method, "Film the controller and screen separately.")))
             self.assertFalse(passes(reply.replace("80", "100")))
             self.assertFalse(passes(reply.replace("unknown", "80 ms")))
             (work / "frame-notes.md").write_text("new notes")
