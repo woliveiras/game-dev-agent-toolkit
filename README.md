@@ -2,6 +2,8 @@
 
 An open-source toolkit for AI-assisted game development with Godot. Give coding agents reusable skills, interactive development environments and deterministic validation tools for building, testing and inspecting games.
 
+[Getting started](docs/getting-started.md) · [Universal agent prompt](docs/agents/generic.md) · [Agent compatibility](docs/compatibility.md)
+
 ## Quick start with a coding agent
 
 On macOS or Linux with Git, Python 3 and Godot 4, open a coding agent with terminal access in the folder where you keep your games. Replace `my-game` with your game's folder name and paste this prompt.
@@ -13,13 +15,13 @@ another path.
 
 Use the Game Development Agent Toolkit from
 https://github.com/woliveiras/game-dev-agent-toolkit.git. Reuse its checkout if
-available, or clone it to a permanent directory outside the game so the installed
-links keep working. From the checkout, run `bin/setup-game install --dry-run`.
-If it reports a conflict, show me the path and stop. Otherwise run
-`bin/setup-game install`, then `bin/setup-game init --path "<game directory>"`
-using the full destination path.
+available, or clone it outside the game. From the checkout, read
+skills/setup-game/SKILL.md. Run bin/setup-game init --path "<game directory>"
+--dry-run using the full destination path. If it reports a conflict, show me
+the path and stop. Otherwise repeat without --dry-run. Keep setup local.
 
-From the new game directory, run `./game-dev doctor` and `./game-dev quality-gate`.
+From the new game directory, read AGENTS.md and run `./game-dev doctor`
+and `./game-dev quality-gate`.
 Summarize the check results, including anything skipped or blocked. Give me the
 path to project.godot and the command to open the Developer Hub.
 ```
@@ -34,7 +36,7 @@ bin/setup-game install
 setup-game doctor
 ```
 
-The installer links `setup-game` into `$HOME/.local/bin` and all skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and Codex settings alone.
+The installer links `setup-game` into `$HOME/.local/bin` and all skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and agent settings alone.
 
 ## Start a game
 
@@ -51,6 +53,8 @@ Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the re
 ### Choose project instructions
 
 The default installs `AGENTS.md` and three project skills. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
+
+For a managed game, use `setup-game agents list`, preview `setup-game agents add claude gemini --dry-run`, then repeat without `--dry-run`. Run `setup-game agents doctor` to check the files. See the [upgrade walkthrough](docs/getting-started.md#adopt-or-upgrade-a-game) for older games.
 
 ## Adopt or update
 
