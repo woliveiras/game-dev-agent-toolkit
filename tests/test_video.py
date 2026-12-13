@@ -125,3 +125,18 @@ class VideoTests(unittest.TestCase):
         self.assertAlmostEqual(info["audio_minus_visual_ms"], 200, delta=10)
         self.assertTrue((a / "audio.wav").is_file())
         self.cli("video", "analyze", self.clip(), "--audio", code=1)
+
+    def test_region_ignores_earlier_toolbar_change(self):
+        if not (shutil.which("ffmpeg") and shutil.which("ffprobe")):
+            self.skipTest("Requires FFmpeg and FFprobe")
+        path = self.game.parent / "toolbar.mkv"
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=s=160x90:r=10:d=1",
+                        "-vf", "drawbox=h=20:color=white:t=fill:enable='gte(n,1)',"
+                        "drawbox=y=60:h=20:color=white:t=fill:enable='gte(n,6)'",
+                        "-c:v", "ffv1", path], check=True)
+        a = self.cli("video", "analyze", path, "--fps", "10").strip()
+        args = ("video", "compare", "--reference", a, "--candidate", a, "--region")
+        folder = self.game / self.cli(*args, "0", ".5", "1", ".5").strip()
+        report = json.loads((folder / "comparison.json").read_text())
+        self.assertEqual(report["reference"]["onset_frame_index"], 6)
+        self.cli(*args, ".9", "0", ".5", "1", code=1)

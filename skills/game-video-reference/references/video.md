@@ -14,9 +14,11 @@ first=$(./game-dev capture-sequence --case courier-move --duration 1 --fps 12)
 ffmpeg -v error -framerate 12 -i "$first/frame-%04d.png" -c:v ffv1 "$first/demo.mkv"
 ref=$(./game-dev video analyze "$first/demo.mkv" --fps 12)
 second=$(./game-dev capture-sequence --case courier-move --duration 1 --fps 12)
-diff=$(./game-dev video compare --reference "$ref" --candidate "$second")
+diff=$(./game-dev video compare --reference "$ref" --candidate "$second" --region .4 .45 .2 .25)
 cat "$diff/comparison.json"
 ```
+
+The demo region surrounds the courier. Without it, the Play button changes before the first pose. Use `--region X Y WIDTH HEIGHT` to crop both inputs before measurement. Supply fractions of the entire frame from the upper left. For example, `--region 0 .5 1 .5` keeps the bottom half. The same rectangle must contain the event in both inputs. Coordinates and speeds then refer to the crop. Omit the option for full-frame activity.
 
 Look for twelve frames per run, a visible pose change and eleven transition values per curve. Resampling and layout can affect the measurements. Inspect frames and choose a reproducible region before setting thresholds.
 
