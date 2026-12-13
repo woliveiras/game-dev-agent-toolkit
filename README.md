@@ -4,6 +4,8 @@ An open-source toolkit for AI-assisted game development with Godot. Give coding 
 
 [Getting started](docs/getting-started.md) · [Universal agent prompt](docs/agents/generic.md) · [Agent compatibility](docs/compatibility.md)
 
+The [development harness](docs/vision.md) brings project memory, experiments and validation together from the first design decision through maintenance.
+
 ## Work on a Godot game
 
 Start with the task at hand. The [development workflow](docs/creator-workflow.md) includes examples for planning features, investigating regressions, reviewing assets and preparing a build.

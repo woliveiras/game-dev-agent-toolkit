@@ -1,0 +1,15 @@
+# A development harness for Godot games
+
+The Game Development Agent Toolkit gives an AI coding agent a working environment for a game over its lifetime. A developer should be able to change models, resume after a break, ship an update and diagnose an old save using the project's own records and executable checks.
+
+The unit of work is the developer's current task. An experienced engineer can start with an empty project and a precise brief. An artist working on a released game can ask for a guided introduction to replay debugging. Expertise belongs to the task. Avoid storing a global proficiency label. Use the user's words, the game's actual state and the evidence available for the decision.
+
+## What should survive a change of agent
+
+Keep creative decisions, design constraints, source references, tests and reproducible commands in the game. A new collaborator should be able to distinguish the approved direction from a trial, locate the relevant code and reconstruct the last verified result. Keep private conversations and machine-specific settings outside these records. The game must still run without the agent.
+
+## A decision rule for contributions
+
+Describe the recurring development problem, the smallest useful intervention and the evidence that would show a better outcome. Compare with the same task without the intervention when practical. Preserve existing project ownership, support explicit file reads across clients and keep a direct path for isolated engineering work. Planning, implementation and publication each require appropriate scope.
+
+For current tasks see [development workflows](creator-workflow.md). For the design decisions behind the first milestone see the [continuity plan](planning/continuity-plan.md).
