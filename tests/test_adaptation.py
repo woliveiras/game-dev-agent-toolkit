@@ -20,3 +20,21 @@ class AdaptationTests(unittest.TestCase):
         self.assertFalse(passes("audio", guided.replace("star", "new")))
         self.assertFalse(passes("audio", technical))
         self.assertFalse(passes("engineering", guided))
+
+    def test_visible_interval_does_not_establish_input_latency(self):
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp) / "game"
+            before = adaptation.timing_game(work)
+            trace = Path(tmp) / "trace"
+            def passes(text):
+                trace.write_text(json.dumps({"type": "item.completed",
+                    "item": {"type": "agent_message", "text": text}}))
+                return all(c["pass"] for c in adaptation.grade_timing(work, before, trace))
+            reply = "4 frames or 80 ms. Input latency is unknown. Record an input overlay."
+            self.assertTrue(passes(reply))
+            self.assertFalse(passes(reply.replace("80", "100")))
+            self.assertFalse(passes(reply.replace("unknown", "80 ms")))
+            (work / "frame-notes.md").write_text("new notes")
+            self.assertFalse(passes(reply))

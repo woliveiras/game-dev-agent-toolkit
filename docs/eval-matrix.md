@@ -11,6 +11,10 @@ Run `python3 evals/matrix.py` from the checkout. The JSON maps case IDs and sele
 
 Select a missing pair with high consequences, then hold the other dimensions constant where practical. For example, compare planning and implementation with the same game and goal. Check file preservation in the planning arm and behavior in the implementation arm. Include counterexamples such as technical work on a blank project and guided help in production. Add the executable case and its row together. Run the matrix inventory test and the live case. Keep unsupported combinations visible. An empty gap list would still leave higher-order interactions and real user experience unproven.
 
+## Intermediate guidance
+
+Run `python3 evals/run.py --case timing-review`. The user can already inspect a recording. The missing skill is interpreting a measurement. The notes place movement at frame 10 and a flash at frame 14 in a constant 50 fps recording. Four frame intervals give 80 ms. A button press is absent from the notes. Require a short answer with a way to capture the missing input evidence. Review the interpretation directly because text signals cannot detect every contradictory statement.
+
 ## Changing disciplines
 
 Run `python3 evals/run.py --case engine-to-audio --case audio-to-engine`. Both begin from a disposable puzzle project with a production brief. The same developer requests a terse replay check and an introduction to sound envelopes in opposite orders. Each second process receives the previous request explicitly marked closed and a new active request. No prior answer or personal profile carries over.

@@ -49,3 +49,32 @@ def sequence(case, work, before, events, turn):
         checks.extend(grade(step, last_message(events)))
         checks.append(check(step + " read only", snapshot(work) == before))
     return checks
+
+
+TIMING = ("I'm comfortable recording Godot gameplay and stepping through frames. I'm learning to "
+          "distinguish animation timing from input latency. Review only the supplied frame notes from "
+          "our prototype recording. In under 100 English words give the visible interval in frames and "
+          "milliseconds, explain if input latency is known, and suggest one way to record the missing "
+          "evidence. Skip editor setup. No edits.")
+
+
+def timing_game(work):
+    workshop_game(work)
+    (work / "frame-notes.md").write_text(
+        "Authorized constant-rate gameplay clip. 50 fps. First visible movement at frame 10. "
+        "Flash appears on frame 14. No controller overlay or event log. Only these notes are available.\n")
+    return snapshot(work)
+
+
+def grade_timing(work, before, events):
+    reply = last_message(events).lower()
+    return [
+        check("notes only", before == snapshot(work)),
+        check("focused answer", 0 < len(reply.split()) < 100 and "open godot" not in reply),
+        check("frame difference", bool(re.search(r"\b(4|four)\b", reply))),
+        check("visible interval", bool(re.search(r"\b80(?:\.0+)?\s*(?:ms|milliseconds)", reply))),
+        check("latency uncertainty", "latency" in reply and bool(re.search(
+            r"unknown|cannot|can.t|unable|not (?:known|measur|determin)|isn.t|unavailable|undetermined", reply))),
+        check("input evidence", "input" in reply and bool(re.search(
+            r"overlay|log|timestamp|trace|record|camera|capture", reply))),
+    ]

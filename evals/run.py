@@ -27,6 +27,7 @@ from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    "timing-review": (adaptation.TIMING, "game-video-reference"),
     "lifecycle": (lifecycle.START, "game-docs"),
     **{name: adaptation.STEPS[steps[0]] for name, steps in adaptation.ORDERS.items()},
     "technical-brief": (continuity.BRIEF, "game-planner"),
@@ -136,7 +137,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
         result["variant"] = variant
     elif case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = {"lifecycle": lifecycle.prepare, **dict.fromkeys(adaptation.ORDERS, adaptation.prepare),
+        make_game = {"timing-review": adaptation.timing_game,
+                     "lifecycle": lifecycle.prepare, **dict.fromkeys(adaptation.ORDERS, adaptation.prepare),
                      "technical-brief": continuity.workshop_game,
                      "milestone": continuity.milestone_game,
                      "first-game": continuity.workshop_game, "visual-family": continuity.art_game,
@@ -206,7 +208,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 original = (work / "DESIGN.md").read_text() if case == "session-review" else None
                 events = turn("start", prompt, skill)
                 try:
-                    if case == "lifecycle":
+                    if case == "timing-review":
+                        checks = adaptation.grade_timing(work, before, events)
+                    elif case == "lifecycle":
                         checks = lifecycle.sequence(work, before, turn, cli, evidence)
                     elif case in adaptation.ORDERS:
                         checks = adaptation.sequence(case, work, before, events, turn)
