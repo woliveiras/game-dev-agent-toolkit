@@ -109,3 +109,25 @@ class Systems(unittest.TestCase):
             self.assertEqual(len(error["failures"]), 3)
             self.assertEqual(error["seed"], 7)
         self.assertEqual(self.run_game("graph", 42, "base", "old")["error"], "incompatible")
+
+    def test_market(self):
+        rows = self.run_game("market", "continuous")
+        self.assertEqual(rows, self.run_game("market", "resume"))
+        self.assertEqual(len(rows), 8)
+        for row in rows:
+            self.assertEqual(row["spent"] + row["coins"], 6)
+            self.assertEqual(row["offers"], next(r["offers"] for r in rows if r["seed"] == row["seed"]))
+            if row["policy"] == "save":
+                self.assertEqual((row["points"], row["first_unlock"]), (8, 3))
+            else:
+                self.assertEqual(row["points"], sum(row["offers"]))
+                self.assertIsNone(row["first_unlock"])
+            self.assertEqual(row["split"], "tuning" if row["seed"] < 100 else "holdout")
+
+    def test_market_session(self):
+        p = subprocess.run([godot_binary(), "--headless", "--path", self.root, "-s",
+                            str(Path(__file__).with_name("probe_market.gd").resolve())],
+                           capture_output=True, text=True, timeout=12)
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertNotIn("ERROR", p.stderr)
+        self.assertIn("MARKET_OK", p.stdout)

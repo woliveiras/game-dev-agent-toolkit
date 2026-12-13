@@ -36,3 +36,11 @@ Run `godot --headless --path evals/fixtures/systems -s study.gd -- courier base`
 Ask “can this seed trap the player behind a locked door?” Include the generator revision and required objectives. See [generation guidance](../skills/game-planner/references/generation.md).
 
 Run `godot --headless --path evals/fixtures/systems -s study.gd -- graph 42 base`. The seed varies optional branches. Compare `order` and `cosmetic` against the gameplay digest. Try `locked` or `disconnected` to exhaust three attempts. Append a previous revision after the mode to check rejection. The witness visits the key, door and exit. This example validates a finite graph on one engine build. Continuous movement, physical clearance and engagement require separate checks.
+
+### Play the three-day market
+
+Run `python3 evals/market_session.py` from the checkout. The Portuguese interface uses the same rules as the offline study. Each day grants two coins. Choose a daily offer, the special package when affordable, or wait. Maximize points over three days. **Tentar novamente** repeats the offers. **Novo mercado** cycles through four scenarios. Results live in memory only.
+
+Before discussing the simulation, ask what the player expected to unlock, when they chose to spend, whether waiting felt worthwhile and what they would try next. Record the seed order (1, 101, 2, 102), choices, results and a keep, revise or defer judgment. Avoid revealing future offers during play.
+
+Run `godot --headless --path evals/fixtures/systems -s study.gd -- market continuous` and repeat with `market resume`. The latter reconstructs state after day one from an in-memory checkpoint. Both policies see the same daily offers in each scenario. One always takes the current offer and the other saves for the package. This fixed horizon has no passive income between sessions. All trials terminate after three choices.
