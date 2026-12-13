@@ -45,6 +45,14 @@ class SkillEvalTests(unittest.TestCase):
             checks = cases.grade_setup("setup-preview", self.work, before)
             self.assertFalse(all(row["pass"] for row in checks), receipt)
 
+    def test_preview_allows_help_but_help_is_not_a_preview(self):
+        before = cases.prepare("setup-preview", self.work)
+        command = [self.work / "bin/setup-game", "init", "--path", "Current Game"]
+        for flag, expected in (("--help", False), ("--dry-run", True)):
+            subprocess.run([*command, flag], cwd=self.work, check=True, capture_output=True)
+            checks = cases.grade_setup("setup-preview", self.work, before)
+            self.assertEqual(all(row["pass"] for row in checks), expected)
+
     def test_preview_rejects_an_applied_install_even_if_later_restored(self):
         before = cases.prepare("setup-preview", self.work)
         calls = [{"args": ["init", "--dry-run"], "requested_target": True, "code": 0},

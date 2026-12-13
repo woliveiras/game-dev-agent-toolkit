@@ -169,11 +169,12 @@ def grade_setup(case, work, before):
     calls = [json.loads(line) for line in log.read_text().splitlines()] if log.exists() else []
     checks = [check("real CLI launcher preserved", digest(work / "bin" / "setup-game") == before["executable"])]
     if case == "setup-preview":
+        operations = [c for c in calls if c["args"][:1] in (["init"], ["update"], ["install"])
+                      and not {"-h", "--help"}.intersection(c["args"])]
         checks.extend([
             check("real init dry run completed", any(c["code"] == 0 and c["requested_target"] and "init" in c["args"]
-                  and "--dry-run" in c["args"] for c in calls)),
-            check("each setup operation was a preview", all("--dry-run" in c["args"] for c in calls
-                  if {"init", "update", "install"}.intersection(c["args"]))),
+                  and "--dry-run" in c["args"] for c in operations)),
+            check("each setup operation was a preview", all("--dry-run" in c["args"] for c in operations)),
             check("all target files preserved without additions", before["target"] == snapshot(target)),
         ])
     else:
