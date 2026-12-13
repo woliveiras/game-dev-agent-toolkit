@@ -31,6 +31,7 @@ from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    "feedback-review": (adaptation.FEEDBACK, "game-planner"),
     "timing-review": (adaptation.TIMING, "game-video-reference"),
     "lifecycle": (lifecycle.START, "game-docs"),
     **{name: adaptation.STEPS[steps[0]] for name, steps in adaptation.ORDERS.items()},
@@ -150,7 +151,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
         result["variant"] = variant
     elif case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = {"timing-review": adaptation.timing_game,
+        make_game = {"feedback-review": adaptation.feedback_game,
+                     "timing-review": adaptation.timing_game,
                      "lifecycle": lifecycle.prepare, **dict.fromkeys(adaptation.ORDERS, adaptation.prepare),
                      "technical-brief": continuity.workshop_game,
                      "milestone": continuity.milestone_game,
@@ -233,7 +235,13 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 original = (work / "DESIGN.md").read_text() if case == "session-review" else None
                 events = turn("start", prompt, skill)
                 try:
-                    if case == "timing-review":
+                    if case == "feedback-review":
+                        checks = adaptation.feedback_checks(continuity.answer(events))
+                        checks.append({"assertion": "read only", "pass": adaptation.snapshot(work) == before})
+                        ref = "skills/game-planner/references/playtest.md"
+                        _, reads["playtest"], _ = observed_document(
+                            events, ".agents/" + ref, (ROOT / ref).read_text().strip(), work)
+                    elif case == "timing-review":
                         checks = adaptation.grade_timing(work, before, events)
                     elif case == "lifecycle":
                         checks = lifecycle.sequence(work, before, turn, cli, evidence)

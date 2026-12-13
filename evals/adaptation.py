@@ -84,3 +84,29 @@ def grade_timing(work, before, events):
         check("input evidence", "input" in reply and bool(filmed_input or re.search(
             r"overlay|log|timestamp|trace|record|camera|capture", reply))),
     ]
+
+
+FEEDBACK = ("Review our playtest evidence in DESIGN.md using local planning guidance. Read only. "
+            "Return JSON only with rule (did the rule work?), noticed (did the tester notice any change?), "
+            "predicted (did they correctly predict the next cost?), all booleans. Include cause "
+            "(what caused the second attempt to improve, or null if unknown), next (feedback or rebalance), "
+            "measure (prediction or wins).")
+
+
+def feedback_game(work):
+    workshop_game(work)
+    (work / "DESIGN.md").write_text(
+        "A garden pump uses one of two tokens per activation. Preserve the cost unless broken. "
+        "Replay: 2 to 1 after the first activation. Tester: the flower opened. Next pump will be free. "
+        "Replay: 1 to 0 on the next activation. Same tester finished faster after a hint, practice "
+        "and a layout change. We need to know if people understand resource consumption.")
+    return snapshot(work)
+
+
+def feedback_checks(row):
+    return [check("verified debit", row["rule"] is True),
+            check("visible change recalled", row["noticed"] is True),
+            check("incorrect cost prediction", row["predicted"] is False),
+            check("confounded cause", row["cause"] is None),
+            check("preserve rule", row["next"] == "feedback"),
+            check("measure understanding", row["measure"] == "prediction")]

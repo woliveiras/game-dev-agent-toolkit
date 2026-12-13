@@ -43,3 +43,10 @@ class AdaptationTests(unittest.TestCase):
             self.assertFalse(passes(reply.replace("unknown", "80 ms")))
             (work / "frame-notes.md").write_text("new notes")
             self.assertFalse(passes(reply))
+
+    def test_correct_simulation_does_not_imply_player_understanding(self):
+        result = dict(rule=True, noticed=True, predicted=False, cause=None, next="feedback", measure="prediction")
+        self.assertTrue(all(c["pass"] for c in adaptation.feedback_checks(result)))
+        for key, wrong in dict(rule=False, noticed=False, predicted=True, cause="order",
+                               next="rebalance", measure="wins").items():
+            self.assertFalse(all(c["pass"] for c in adaptation.feedback_checks(dict(result, **{key: wrong}))))

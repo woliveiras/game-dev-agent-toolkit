@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 23 tasks, including five with multiple fresh sessions. Six pilots add 33 outcomes. To exercise all 56 outcomes with the same Codex configuration, use these seven commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 24 tasks, including five with multiple fresh sessions. Six pilots add 33 outcomes. To exercise all 57 outcomes with the same Codex configuration, use these seven commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
@@ -28,6 +28,8 @@ The Python unit tests, fixture definitions and game gates work offline. Live eva
 The migration fixture requires Git and the local 0.3.0 commit `13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. Check with `git cat-file -t 13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. In a shallow checkout fetch the missing history first. The fixture extracts the distribution with `git archive` into a temporary directory, runs the original installer there, then adds a local edit. It leaves the working branch untouched. A missing commit blocks the live migration case and prevents its offline test from passing.
 
 ## Planning and continuity cases
+
+Use `python3 evals/run.py --case feedback-review` to check a playtest where a pump works correctly and the player notices the flower but predicts the wrong resource cost. The evaluator checks the local planner and playtest reference reads, the three separate conclusions, the uncertainty about cause, the next change, the comprehension measure and an unchanged project.
 
 Run `python3 evals/run.py --case timing-review --case engine-to-audio --case audio-to-engine --case lifecycle --case technical-brief --case milestone --case resume --case session-review --case decision-conflict --case first-game --case visual-family`. Each turn gets a fresh Codex process. Context comes from game files and scripted requests. The discipline switches include the prior brief. The runner records a per-turn prompt, trace and skill read. A correct answer with no observable local read is blocked. These cases measure handoff behavior using Codex alone.
 
