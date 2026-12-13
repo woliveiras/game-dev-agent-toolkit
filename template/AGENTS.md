@@ -3,14 +3,14 @@
 Read the applicable project SKILL.md in full before acting. Resolve references from its directory.
 
 - [setup-game](.agents/skills/setup-game/SKILL.md) covers initializing or updating the harness.
-- [game-asset-development](.agents/skills/game-asset-development/SKILL.md) is required for UI repairs, including keyboard focus, menu input and transitions between controls and gameplay. Use it for creating, changing, importing, integrating and repairing art, animation, audio and assets tied to mechanics. Read it before visual validation on headless builders and read-only audits of visual families, source history, reuse and approval. Follow its relevant references after reading the skill.
+- [game-asset-development](.agents/skills/game-asset-development/SKILL.md) is required for UI repairs, including keyboard focus, menu input and transitions between controls and gameplay. Read it for sound design guidance even when the request is planning only. Use it for creating, changing, importing, integrating and repairing art, animation, audio and assets tied to mechanics. Read it before visual validation on headless builders and read-only audits of visual families, source history, reuse and approval. Follow its relevant references after reading the skill.
 - For gameplay recording advice, video analysis, footage-driven implementation or comparison, read [game-video-reference](.agents/skills/game-video-reference/SKILL.md) and its [guide](.agents/skills/game-video-reference/references/video.md).
 
 Check capabilities for the task. Use local commands for deterministic measurements. For footage, inspect sampled frames when direct playback is unavailable. If you cannot inspect images or audio, report the measurements separately and leave visual or listening review pending. If you cannot run a required command, report it as blocked with the missing capability. Never infer sensory access or approval from an installed tool.
 
 ## Game development planning
 
-For game concepts, feature planning, playtest analysis, milestone tradeoffs or release priorities, read [game-planner](.agents/skills/game-planner/SKILL.md). Match the requested depth and start from existing decisions. Skip planning for direct technical tasks. Open the applicable local skill before acting.
+For game concepts, feature planning, engineering handoffs, replay test plans, playtest analysis, milestone tradeoffs or release priorities, read [game-planner](.agents/skills/game-planner/SKILL.md). Match the requested depth and start from existing decisions. Skip planning for direct technical tasks. Open the applicable local skill before acting.
 
 ## Continuing work
 
