@@ -1,53 +1,43 @@
-# Make a first game and return to it later
+# Game development with coding agents
 
-The toolkit gives your coding agent instructions and local tools. Your game owns its decisions. Start from any of the steps below. You can resume an existing game without repeating the interview.
+Start with a decision, a change or an observed problem. Give the agent the scope you want and any constraints it cannot discover in the repository. You can ask for technical detail in one area and a walkthrough in another. No experience setting is required.
 
-## 1. Find an idea
+[Adopt an existing project](getting-started.md#adopt-or-upgrade-a-game) · [Set up a new project](getting-started.md) · [Guided first game](first-game.md)
 
-Open the toolkit folder with an agent that can read files. Before installing anything, try this request.
+## Plan a feature
 
-> Read skills/game-planner/SKILL.md. I've never made a game and I have no idea yet. Help me pick a small project for Godot. Ask one question at a time and explain unfamiliar terms. Let's plan only.
+> Read the current spec and the save format. Compare keeping a second inventory in memory with deriving it from the simulation. We need deterministic replay and old saves must still load. Give me the tradeoffs, affected systems and regression cases. Planning only.
 
-If you already have an idea, describe what you want the player to experience. For example, “A peaceful workshop where I help a robot collect parts. I want to play on my laptop. I have one afternoon.” Expect a small experiment, an explanation of what can wait and a way to tell whether it worked. Correct assumptions as you go.
+Use [game-planner](../skills/game-planner/SKILL.md) for decisions about scope and sequencing. In a new repository, a technical brief is enough to start. For example, ask for a vertical slice that exercises two controllers joining, disconnecting and rejoining before investing in level content. Include the intended device and budget when they constrain the choice.
 
-## 2. Try a complete interaction
+For an isolated bug, go straight to reproduction and the relevant test. A planning interview adds little when the expected behavior is already specified.
 
-Follow [getting started](getting-started.md) to create a minimal game, or ask your agent to run setup for you. Open the **game** folder for the next request. The empty starter has no gameplay until you build something.
+## Turn a playtest into a change
 
-> Read AGENTS.md. Make a tiny playable workshop for someone new to Godot. Right Arrow picks up a part and Enter delivers it. Make the result visible. R starts over. Keep it untimed, with no enemies. Use simple text for now. Remember why the game should feel peaceful. Show me how to launch it and what to try.
+> Six players tried the current build. Four needed help finding Scan. All six could use it once they found it. Keep scanning manual. We have time for one change before the next test. What should we try?
 
-In Godot, import the game's `project.godot`, open the project and run it with **F5**. Try Enter before collecting anything, collect the part, deliver it and restart. Ask someone to try it without explaining the controls. What did they think they should do next? See [playtesting](../skills/game-planner/references/playtest.md) for a focused experiment.
+A useful proposal might move the prompt closer to the target while preserving its input binding. Check the prompt at supported viewport sizes, then verify that one press records one scan. To evaluate discoverability, repeat the task with players who have never seen it and record how many find the action without a hint. These checks answer different questions. See the [playtest guide](../skills/game-planner/references/playtest.md).
 
-## 3. Preserve a decision
+## Investigate a regression
 
-> Keep the workshop untimed because the player should have time to explore. Two parts is an experiment. Review this session and update our handoff. Keep the failed restart test visible until it passes.
+> After closing pause with Enter, the focused action fires too. Reproduce this in the production scene. Add a regression test that fails before the fix. Preserve focus and verify the next deliberate press still works.
 
-The [memory skill](../skills/game-docs/SKILL.md) follows the game's existing design entry point. For a new game it starts with `docs/game-design.md` once there is a decision to preserve. Keep the file and relevant sources in your project's version control. The installer never generates a placeholder design or manages that file. Keep private details out of shared records.
+Use the game's own test runner. For projects with registered fixtures, use `./game-dev playground hub` to inspect the affected scene. For timing questions, compare a [gameplay recording](../skills/game-video-reference/references/video.md) with a capture of the same interaction. Keep measured frame timing separate from assumptions about controller input.
 
-The agent reviews changes while it has context. Closing a window does not trigger a background job. Ask for a review before switching tasks if you need a specific handoff. The project can retain only the information that reached its files. Once the files are saved, another client can use the same history through the [universal workflow](agents/generic.md).
+## Maintain visual continuity
 
-## 4. Return after a break
+> Produce a tired idle variant from the approved character. Preserve silhouette, pivot and timing. Check the parent digest first. Keep the existing animation selected until I review the result.
 
-Start a fresh session in the game and try this read-only request.
+Follow the [family record](../skills/game-asset-development/references/visual-memory.md). Inspect the actual scene at game scale. Run `./game-dev review` for source and approval checks. Record any new prompt or manual brief, the result and the decision in the game's own files.
 
-> Read AGENTS.md and the current design. Where were we? Check the actual scene and any relevant reports. Tell me what is confirmed, what is provisional and what I should try next. Leave the game unchanged.
+## Resume work or hand it off
 
-If that matches your intent, give a specific task.
+> Read the active spec, decisions and relevant changes since our last verified build. Identify outdated evidence, unresolved decisions and the next dependency. Leave files unchanged.
 
-> Try two parts instead of one, update the visible count and keep the controls, quiet pace and restart behavior. Verify that delivery requires both parts and record what still needs player feedback.
+For an authorized update, ask [game-docs](../skills/game-docs/SKILL.md) to record the decision, reason, affected checks and remaining work. Follow existing design documents. A new game can start with one `docs/game-design.md`. Commit it with the game. The active agent reviews the session while it has context. Closing a window does not trigger a background review.
 
-To change your mind, identify the prior choice and reason. For example, “Replace the rule against timing for the bonus room only. Keep the main room untimed.” The old rule still governs the main room. Unclear conflicts should produce a focused question.
+## Review a build
 
-## 5. Keep art consistent
+> Run the configured checks for this release candidate. Compare the pack inventory with the intended production resources. Separate verified behavior, regressions, blocked checks and outstanding device tests. Do not publish.
 
-> Audit the robot's approved reference, identity and edit history. Can we reuse the same silhouette and lower only the eyelids? Report missing references before making changes.
-
-Use [visual memory](../skills/game-asset-development/references/visual-memory.md) for a family record and an optional link from the catalog. Check the actual parent image, rights, edit instructions, reviewed bytes and game-scale result. Preserve rejected variants separately. Run `./game-dev review` for the mechanical checks. A human still decides whether the result fits.
-
-## 6. Check a build
-
-Run `./game-dev quality-gate`. Review the individual checks and evidence under `.game-dev/reports/`. A packaged Godot project can pass an input test while still needing a browser or device check. Use the [validation guide](validation.md) for export requirements and visual approvals. Keep the intended distribution target and outstanding checks in the handoff. Publication is a separate action.
-
-## Updating an existing installation
-
-Use a checkout containing the five skills. From the game run `setup-game update --dry-run`, resolve conflicts, then run `setup-game update` and `setup-game agents doctor`. If you also use personal links, repeat `bin/setup-game install --dry-run` and `bin/setup-game install` from the checkout. Project-local skills work without the personal links. A project with custom instructions should keep its design pointer outside managed markers.
+Use `./game-dev doctor` and `./game-dev quality-gate` alongside existing CI. Check the configured production roots, registered resources and export preset before interpreting the [results](validation.md). An empty gallery leaves the corresponding behavior untested. Keep the target, build revision and pending checks in the handoff.

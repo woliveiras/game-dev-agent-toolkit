@@ -1,8 +1,8 @@
-# Start a Godot game with any coding agent
+# Set up a Godot project with any coding agent
 
 Use macOS or Linux, Git, Python 3 and a Godot 4 editor with GDScript. For another editor location, export `GODOT_BIN` with its executable path. Use matching Godot export templates for release checks. Rendering requires a graphics session. FFmpeg and FFprobe are optional until you work with video files.
 
-New to game development? Start with [one playable idea](creator-workflow.md). The game planner can guide you before setup.
+For a game already in development, [adopt or upgrade in place](#adopt-or-upgrade-a-game). For a new game, use the commands below. See [development workflows](creator-workflow.md) for task examples or [a guided first game](first-game.md) for a step-by-step introduction.
 
 ## Try it without changing your agent settings
 

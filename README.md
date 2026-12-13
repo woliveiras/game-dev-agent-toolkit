@@ -4,13 +4,22 @@ An open-source toolkit for AI-assisted game development with Godot. Give coding 
 
 [Getting started](docs/getting-started.md) · [Universal agent prompt](docs/agents/generic.md) · [Agent compatibility](docs/compatibility.md)
 
-## First time making a game?
+## Work on a Godot game
 
-Use the [creator walkthrough](docs/creator-workflow.md) to go from a blank page to a playable room, record decisions and return from another session. Before you have a game, open this checkout and try the following request.
+Start with the task at hand. The [development workflow](docs/creator-workflow.md) includes examples for planning features, investigating regressions, reviewing assets and preparing a build.
 
-> Read skills/game-planner/SKILL.md. I have never made a game. Help me find one small thing I can play today in Godot. Ask one question at a time.
+| What are you working on? | Where to start |
+| --- | --- |
+| An existing project | [Adopt the toolkit](#adopt-or-update) and connect the game's own scenes, tests and export settings. |
+| A feature or milestone | Use [game-planner](skills/game-planner/SKILL.md) to compare scope, dependencies and risk against the current design and playtest results. |
+| A bug or a change in game feel | [Measure a recording](#work-from-a-gameplay-video), reproduce the behavior in a lab and [check the production scene](docs/validation.md). |
+| Art, animation or UI | Check the [approved references](skills/game-asset-development/references/visual-memory.md) and inspect changes in the [Developer Hub](#project-commands). |
+| Returning after a break | Use [game-docs](skills/game-docs/SKILL.md) to reconcile decisions with local edits and test results. |
+| A new project | [Start from a brief](#quick-start-with-a-coding-agent) or try a [guided first game](docs/first-game.md). |
 
-Already working on a game? Ask the agent to read the game’s AGENTS.md and [game-docs](skills/game-docs/SKILL.md) before resuming. For artwork, keep [family records](skills/game-asset-development/references/visual-memory.md) with the game.
+For example, in a game with the toolkit installed, open the repository and ask your agent to investigate.
+
+> Read AGENTS.md and the current milestone. Players miss the scan action even though the input tests pass. Compare the latest playtest with the current HUD. Recommend one change, identify what could regress and tell me how to verify it. Leave the project unchanged.
 
 ## Quick start with a coding agent
 
@@ -108,7 +117,7 @@ For a GitHub-hosted game repository, an [example manual CI workflow](examples/ci
 
 ## Maintain the toolkit
 
-For the research and design behind the creator workflow, see the [workspace review](docs/planning/workspace-review.md) and [continuity plan](docs/planning/continuity-plan.md). The creator walkthrough describes the current implementation.
+For the research and design behind the development workflow, see the [workspace review](docs/planning/workspace-review.md) and [continuity plan](docs/planning/continuity-plan.md). The development guide describes the current implementation.
 
 For bug reports, changes and pull requests, see the [contribution guide](CONTRIBUTING.md). The [Code of Conduct](CODE_OF_CONDUCT.md) covers participation and private reporting.
 

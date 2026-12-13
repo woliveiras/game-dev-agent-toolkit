@@ -2,9 +2,9 @@
 
 These instructions govern maintenance of this checkout. The installer distributes [template/AGENTS.md](template/AGENTS.md) to games. Put a rule there only when someone developing a game also needs to follow it.
 
-## Continuing the creator workflow design
+## Continuing the development workflow design
 
-For beginner guidance, project memory, visual continuity or skill consolidation, start with the [continuity plan](docs/planning/continuity-plan.md). Consult the [workspace review](docs/planning/workspace-review.md) for source evidence. Keep proposals separate from shipped behavior and implement only the requested scope.
+For game planning, playtest iteration, guided learning, project memory, visual continuity or skill consolidation, start with the [continuity plan](docs/planning/continuity-plan.md). Consult the [workspace review](docs/planning/workspace-review.md) for source evidence. Keep proposals separate from shipped behavior and implement only the requested scope.
 
 ## Releases and compatibility
 

@@ -8,7 +8,7 @@ Open the directory containing `project.godot`. Use a client with file access and
 
 | Task | Read from the game root |
 | --- | --- |
-| First idea, playable prototype or milestone | `.agents/skills/game-planner/SKILL.md` |
+| Game concepts, feature scope, playtest analysis or release priorities | `.agents/skills/game-planner/SKILL.md` |
 | Session review, design decisions or resumption | `.agents/skills/game-docs/SKILL.md` |
 | Adoption, setup or upgrade | `.agents/skills/setup-game/SKILL.md` |
 | Assets, animation, UI, sound and integration | `.agents/skills/game-asset-development/SKILL.md` |
