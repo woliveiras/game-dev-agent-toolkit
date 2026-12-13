@@ -32,6 +32,14 @@ For installed games, preview `setup-game update --dry-run` and apply `setup-game
 
 A useful proposal might move the prompt closer to the target while preserving its input binding. Check the prompt at supported viewport sizes, then verify that one press records one scan. To evaluate discoverability, repeat the task with players who have never seen it and record how many find the action without a hint. These checks answer different questions. See the [playtest guide](../skills/game-planner/references/playtest.md).
 
+For a playable example, try [Parcel Room](parcel-room.md). Ask the planner to compare immediate and delayed rewards, then propose a change that tests whether players noticed the tradeoff. Use the [player choice guide](../skills/game-planner/references/player-choice.md) for the observation plan.
+
+## Choose a gameplay boundary
+
+> Trace what happens when I pause during route selection. Compare keeping the selection in the scene with storing it in the simulation. Identify which state must survive a view rebuild and how to prove a single input cannot award two deliveries. Keep this review read-only.
+
+Use [gameplay architecture](../skills/game-planner/references/gameplay-architecture.md) to choose ownership, replay boundaries and recovery checks. Start from the game's actual responsibilities. The same interaction can work in a scene-driven game and in a simulation. An isolated fix can still go directly to the affected code.
+
 ## Investigate a regression
 
 > After closing pause with Enter, the focused action fires too. Reproduce this in the production scene. Add a regression test that fails before the fix. Preserve focus and verify the next deliberate press still works.

@@ -34,9 +34,13 @@ Inspect the per-turn event files and `save-probe.log` in the output directory. A
 
 ## Delivery planning comparison
 
-The [engineering handoff pilot](evals.md#engineering-handoff-pilot) varies one optional reference. It adds two intermediate production engineering rows, planning and implementation. These cover four previously missing pairs relative to 0.5.1. The inventory now covers 76 of 149 pairs. Both arms share those rows.
+The [engineering handoff pilot](evals.md#engineering-handoff-pilot) varies one optional reference. It adds two intermediate production engineering rows, planning and implementation. These cover four previously missing pairs relative to 0.5.1. This brings the inventory to 76 of 149 pairs before the route scenarios. Both arms share those rows.
 
 Check the common project fingerprint across arms and again before each implementation. Inspect the planning and implementation durations and token counts separately. Input tokens include cached content. Record retries and cases where the agent had to recover from a plan. The release comparator rejects missing or mismatched arms. Keep repeated trials as separate reports because a release inventory accepts a single outcome per case and variant.
+
+## Route comparisons
+
+The [Parcel Room pilot](evals.md#parcel-room-pilot) contributes three specialist rows for exploring a prototype choice, repairing two production owners and reviewing replay evidence. Together with the delivery pilot, the inventory covers 86 of 149 pairs, leaving 63 open. A paired experiment counts once for coverage.
 
 ## Controlled local guidance pilot
 

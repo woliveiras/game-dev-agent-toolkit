@@ -20,6 +20,7 @@ import adaptation
 import beacon
 import continuity
 import delivery
+import routes
 import lifecycle
 import guidance
 import pause_keyboard
@@ -133,7 +134,10 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    if case == delivery.NAME:
+    if case in routes.PROMPTS:
+        prompt = routes.PROMPTS[case]
+        result["variant"] = variant
+    elif case == delivery.NAME:
         prompt = delivery.PROMPT
         result["variant"] = variant
     elif case in guidance.PAIRS:
@@ -176,10 +180,12 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
-            if case in guidance.PAIRS or case == delivery.NAME:
+            if case in guidance.PAIRS or case == delivery.NAME or case in routes.PROMPTS:
                 if not all(flag in caps for flag in ("--ignore-user-config", "--ephemeral")):
                     raise RuntimeError("The guidance comparison needs ephemeral runs without user config.")
-                if case in guidance.PAIRS:
+                if case in routes.PROMPTS:
+                    before, result["common_sha256"] = routes.prepare(work, case, variant)
+                elif case in guidance.PAIRS:
                     before, result["common_sha256"] = guidance.prepare(case, work, variant)
             else:
                 before = make_game(work)
@@ -248,6 +254,21 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 return result
             code = invoke(command, work, evidence, prompt, args.timeout)
             result["codex_exit_code"] = code
+            if case in routes.PROMPTS:
+                events = evidence / "events.jsonl"
+                completed, read = observed_turn(events, "game-planner", work)
+                if code or not completed:
+                    raise RuntimeError("Incomplete route evaluation")
+                reference = routes.DESIGN if case == routes.CHOICE else routes.REFERENCE
+                text = (ROOT / reference.removeprefix(".agents/")).read_text().strip()
+                _, source, _ = observed_document(events, reference, text, work)
+                result["reads"] = {"planner": read, "reference": source}
+                result["usage"] = guidance.usage(events)
+                routed = bool(read) and bool(source) == (variant == "candidate")
+                result["routing_status"] = "PASS" if routed else "BLOCKED"
+                result["assertions"] = routes.grade(case, work, before, events, cli, evidence)
+                result["status"] = verdict(result["assertions"], routed)
+                return result
             if case in guidance.PAIRS:
                 events = evidence / "events.jsonl"
                 completed, read = observed_turn(events, skill, work)
@@ -309,7 +330,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--pilot", choices=["delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
+    selection.add_argument("--pilot", choices=["routes", "delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
     selection.add_argument("--case", choices=(*PROMPTS, *CREATOR), action="append", help="run a named task (repeatable)")
     parser.add_argument("--candidate-first", action="store_true", help="reverse delivery pilot order")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
@@ -323,6 +344,7 @@ def main():
             print(f"{case}\n  {prompt}")
         for name, (request, _) in CREATOR.items():
             print(f"{name}\n  {request}")
+        print("--pilot routes: paired choice, interruption and replay tasks")
         print("--pilot delivery: compare engineering handoffs with and without the planning reference")
         print("--pilot guidance: compare project-only briefs with installed guidance")
         print("--pilot beacon: paired beacon and adjacent HUD tasks")
@@ -353,7 +375,12 @@ def main():
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     if args.pilot:
-        if args.pilot == "delivery":
+        if args.pilot == "routes":
+            tasks = [(case, variant) for i, case in enumerate(routes.PROMPTS)
+                     for variant in (("candidate", "control") if i == 1 else ("control", "candidate"))]
+            fixtures = [ROOT / "evals/routes.py", routes.PROBE, *sorted(routes.BASE.iterdir()),
+                        ROOT / routes.DESIGN.removeprefix(".agents/"), ROOT / routes.REFERENCE.removeprefix(".agents/")]
+        elif args.pilot == "delivery":
             order = ("candidate", "control") if args.candidate_first else ("control", "candidate")
             tasks = [(delivery.NAME, variant) for variant in order]
             fixtures = [ROOT / "evals/delivery.py", delivery.PROBE, ROOT / "skills/game-planner/references/engineering-plan.md"]

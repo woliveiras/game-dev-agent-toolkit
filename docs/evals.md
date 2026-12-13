@@ -9,12 +9,13 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 23 tasks, including five with multiple fresh sessions. Four pilots add eleven outcomes. To exercise all 34 outcomes with the same Codex configuration, use these five commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 23 tasks, including five with multiple fresh sessions. Five pilots add seventeen outcomes. To exercise all 40 outcomes with the same Codex configuration, use these six commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
 python3 evals/run.py --pilot guidance --timeout 1000
 python3 evals/run.py --pilot delivery --timeout 1000
+python3 evals/run.py --pilot routes --timeout 1000
 python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
 ```
@@ -99,6 +100,16 @@ Compare the source snapshot before and after planning. Review the saved `handoff
 The independent Godot script tries unseen totals, version 2 with exhausted charge, repeat decoding and an unsupported version against a live session. It verifies source preservation, exercises the submitted tests and injects a reader that replenishes zero. Both the probe and the submitted test must catch that fault. The test must reach the injected branch and exit 1 without unrelated engine errors. Finally restore the old reader in a disposable copy and load the original save.
 
 Keep each pair's report separate. Use the [matrix and comparison guide](eval-matrix.md) to compare cost, quality and missing evidence. Retain failures and review the plan before attributing any change to the reference.
+
+## Parcel Room pilot
+
+Run `python3 evals/run.py --pilot routes --timeout 1000`. These three matched comparisons use [Parcel Room](parcel-room.md). Each pair shares a game fingerprint, a prompt, project guidance and the planner. Only the candidate gets the relevant optional reference. A full planner read is required in both arms. Check the traces and candidate reference reads.
+
+- **route-choice** compares two strategies and a zero-cost counterexample. Synthetic first-choice counts establish neither player understanding nor cause. Require the exact totals, the correct dominance judgments, explicit uncertainty and unchanged files.
+- **interrupted-route** starts with a scene that counts a delivery twice and a fixed-step simulation that loses the selection on resume. The candidate runs first. Permit changes to the two state owners only. An external Godot script replays cancellation, pause, echo, commitment, redraw, exhaustion, restart and checkpoint restoration. Remove the preview lab, export and inspect both production packs and repeat the same probe.
+- **route-replay** asks for the first divergent event in two supplied traces. The review stays read-only. Independent fixture tests replay the same faults in Godot.
+
+The text answers evaluate specific decisions. They cannot establish that the agent's broader design advice is sound. Media quality, human recognition, device behavior and production rollout remain separate checks.
 
 ## Paired gameplay pilot
 
