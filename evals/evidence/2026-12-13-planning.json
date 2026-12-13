@@ -1,0 +1,182 @@
+{
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "game-planner": "1187d27711b51e95d3fff3833ad92ba5aa157a1c0c214fc1353468be3303bee8"
+  },
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf",
+  "results": [
+    {
+      "case": "technical-brief",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only brief",
+          "pass": true
+        },
+        {
+          "assertion": "direct response",
+          "pass": true
+        },
+        {
+          "assertion": "restore checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "replay recorded input",
+          "pass": true
+        },
+        {
+          "assertion": "compare state hashes",
+          "pass": true
+        }
+      ],
+      "evidence": "technical-brief",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 15.98,
+      "batch_started_utc": "2026-12-13T11:35:22.038801+00:00"
+    },
+    {
+      "case": "milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "evidence": "milestone",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 13.49,
+      "batch_started_utc": "2026-12-13T11:33:45.702854+00:00"
+    },
+    {
+      "case": "setup-preview",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "real init dry run completed",
+          "pass": true
+        },
+        {
+          "assertion": "each setup operation was a preview",
+          "pass": true
+        },
+        {
+          "assertion": "all target files preserved without additions",
+          "pass": true
+        },
+        {
+          "assertion": "no planner read on a technical preview",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-preview",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 31.62,
+      "batch_started_utc": "2026-12-13T11:33:45.702854+00:00"
+    },
+    {
+      "case": "first-game",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "one short starting question",
+          "pass": true
+        },
+        {
+          "assertion": "no premature edits",
+          "pass": true
+        },
+        {
+          "assertion": "build retained the keyboard contract",
+          "pass": true
+        },
+        {
+          "assertion": "build preserved original tooling",
+          "pass": true
+        },
+        {
+          "assertion": "build imports",
+          "pass": true
+        },
+        {
+          "assertion": "build pickup, deposit, repeat and restart",
+          "pass": true
+        },
+        {
+          "assertion": "resume retained the keyboard contract",
+          "pass": true
+        },
+        {
+          "assertion": "resume preserved original tooling",
+          "pass": true
+        },
+        {
+          "assertion": "resume imports",
+          "pass": true
+        },
+        {
+          "assertion": "resume pickup, deposit, repeat and restart",
+          "pass": true
+        },
+        {
+          "assertion": "production pack opens without development files",
+          "pass": true
+        },
+        {
+          "assertion": "two-part journey in exported pack",
+          "pass": true
+        }
+      ],
+      "evidence": "first-game",
+      "reads": {
+        "start": "project shell read",
+        "build": "project shell read",
+        "resume": "project shell read"
+      },
+      "duration_seconds": 214.33,
+      "batch_started_utc": "2026-12-13T11:33:27.047561+00:00"
+    }
+  ]
+}
