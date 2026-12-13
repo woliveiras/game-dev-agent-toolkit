@@ -32,3 +32,12 @@ class PresentationTests(unittest.TestCase):
         self.assertTrue(pilot.correct("solo-result", score))
         self.assertFalse(pilot.correct("solo-result", dict(score, best=4)))
         self.assertFalse(pilot.correct("solo-result", dict(score, record=True)))
+
+    def test_device_switch_and_high_score(self):
+        import presentation as pilot
+        focus = dict(rings=[False, True, True, False, True], navigation=True, activations=0)
+        self.assertTrue(pilot.correct("focus-switch", focus))
+        self.assertFalse(pilot.correct("focus-switch", dict(focus, navigation=False)))
+        score = dict(primary="replay", location="result", free_cost=0, celebrations=[3])
+        self.assertTrue(pilot.correct("record-action", score))
+        self.assertFalse(pilot.correct("record-action", dict(score, celebrations=[1, 3, 4])))

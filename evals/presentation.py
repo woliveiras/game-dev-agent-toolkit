@@ -20,6 +20,10 @@ PROMPTS = {
                       "remove (ticker or warning) and first_use_verified (boolean for comprehension).",
     "solo-result": "Return previous (time immediately before the final run), best (session best), "
                    "change (final minus previous) and record (boolean for a new personal best).",
+    "focus-switch": "Return rings (five booleans in event order), navigation (is keyboard navigation "
+                    "available after touch?) and activations (number of actions committed).",
+    "record-action": "Return primary (replay or exit), location (result or footer), free_cost (number "
+                     "shown beside the cell symbol for walking) and celebrations (one-based run indices).",
     "cue-review": "Audit the family. Return reuse_approval, silent_equivalent and listening_verified as booleans.",
 }
 BRIEFS = {
@@ -39,6 +43,13 @@ BRIEFS = {
                       "The ticker repeats the HUD count. The warning announces storms. Only a veteran tried this UI.",
     "solo-result": "Solo time trial. Lower is better. Completed times 5 and 10 minutes, then an abandoned "
                    "attempt at 4 minutes, then a completed 8. Only finishes count.",
+    "focus-switch": "The navigation ring follows deliberate device changes. It is for key and pad navigation. "
+                    "Touch and mouse users retain access to keyboard controls. Events on the same screen: "
+                    "click background, Tab, idle mouse drift, tap background, controller D-pad right. "
+                    "Only an explicit button activation commits an action.",
+    "record-action": "Time trial. The finish card owns the main action for another attempt. Exit lives in "
+                     "the footer. Show numeric cell deltas for every route. Walking uses no cells. "
+                     "Celebrate only beating an existing fastest finish. Times in order: 9, 9, 6, 8.",
     "cue-review": "Parent v1 approved, v2 changed pixels. Build references v2. "
                   "On pickup a sound is queued, with no other signal. No listener reviewed it.",
 }
@@ -50,6 +61,8 @@ EXPECTED = {
     "feel-trace": dict(delay_ms=50, preferred=None),
     "battery-review": dict(cost_symbol="cell", delta=-1, animate="balance", remove="ticker", first_use_verified=False),
     "solo-result": dict(previous=10, best=5, change=-2, record=False),
+    "focus-switch": dict(rings=[False, True, True, False, True], navigation=True, activations=0),
+    "record-action": dict(primary="replay", location="result", free_cost=0, celebrations=[3]),
     "cue-review": dict(reuse_approval=False, silent_equivalent=False, listening_verified=False),
 }
 

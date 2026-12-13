@@ -16,6 +16,8 @@ ROWS = {
     "feel-trace": "unknown prototype testing review",
     "battery-review": "unknown prototype design review",
     "solo-result": "unknown prototype testing review",
+    "focus-switch": "unknown prototype testing review",
+    "record-action": "unknown prototype design review",
     "cue-review": "unknown production audio review",
     "feedback-review": "unknown prototype design review",
     "prototype-iteration": "intermediate prototype design implement",

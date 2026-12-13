@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 PRESENTATION_PAIRS = ("discovery-plan", "costly-plan", "planning-detail", "pause-review", "feel-trace",
-                      "battery-review", "solo-result", "cue-review")
+                      "battery-review", "solo-result", "cue-review", "focus-switch", "record-action")
 ITERATION_PAIRS = ("prototype-iteration", "prototype-rejection", "vertical-slice-plan", "vertical-slice-build",
                    "scope-reduction", "scope-preservation", "design-evidence", "production-readiness")
 ROUTE_PAIRS = ("route-choice", "interrupted-route", "route-replay")
