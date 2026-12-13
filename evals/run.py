@@ -67,6 +67,18 @@ def observed_turn(path, skill, work=None, directory=".agents/skills"):
     return completed, source
 
 
+def literal_skill_loop(request):
+    """Recognize a standalone local cat loop without evaluating shell expressions."""
+    wrapper = re.fullmatch(r"(?:/bin/)?(?:ba|z)?sh -lc '([^']+)'", request)
+    command = wrapper[1] if wrapper else request
+    match = re.fullmatch(
+        r'for ([a-zA-Z_]\w*) in ([a-z0-9-]+(?: +[a-z0-9-]+)*); do '
+        r'cat "\.agents/skills/\$\1/SKILL\.md"; done', command)
+    if not match:
+        return request
+    return " ".join(f".agents/skills/{name}/SKILL.md" for name in match[2].split())
+
+
 def observed_document(path, local_name, expected, work):
     completed = False
     source = None
@@ -101,6 +113,7 @@ def observed_document(path, local_name, expected, work):
             continue
         # Expand literal project skill and reference lists without executing commands.
         if kind == "project shell read":
+            request = literal_skill_loop(request)
             for folder, suffix in ((r"\.agents/skills/", r"/SKILL\.md"),
                                    (r"\.agents/skills/[a-z0-9-]+/references/", r"\.md")):
                 pattern = rf"(?<![\w./-])({folder})" + r"\{([a-z0-9-]+(?:,[a-z0-9-]+)+)\}" + rf"({suffix})(?![\w./-])"

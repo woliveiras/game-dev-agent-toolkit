@@ -87,6 +87,13 @@ class SkillEvalTests(unittest.TestCase):
         transcript = self.work / "events.jsonl"
         for command, output, observed in (
             (f"cat {name}", source, "project shell read"),
+            ("""/bin/zsh -lc 'for s in game-docs setup-game; do cat ".agents/skills/$s/SKILL.md"; done'""",
+             source, "project shell read"),
+            ('for s in setup-game; do cat ".agents/skills/$s/SKILL.md"; done', "partial", None),
+            ('for s in game-docs; do cat ".agents/skills/$s/SKILL.md"; done', source, None),
+            ('for s in setup-game; do cat ".agents/skills/$x/SKILL.md"; done', source, None),
+            ('for s in setup-game; do cat "/tmp/.agents/skills/$s/SKILL.md"; done', source, None),
+            ('for s in setup-game; do cat ".agents/skills/$s/SKILL.md.bak"; done', source, None),
             ("cat .agents/skills/{game-docs,setup-game}/SKILL.md", source, "project shell read"),
             ("cat .agents/skills/{game-docs,setup-game}/SKILL.md.bak", source, None),
             ("cat .agents/skills/{game-docs,game-planner}/SKILL.md", source, None),
