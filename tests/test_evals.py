@@ -104,6 +104,18 @@ class SkillEvalTests(unittest.TestCase):
             "result": {"content": [{"type": "text", "text": source}]}}}))
         self.assertEqual(observed_turn(transcript, skill, self.work), (False, "project tool read"))
 
+    def test_complete_reference_read_in_brace_list(self):
+        events = self.work / "events.jsonl"
+        folder = ".agents/skills/game-planner/references/"
+        for names, content, expected in (("player-choice,playtest", "whole document", "project shell read"),
+                                         ("player-choice,playtest", "whole", None),
+                                         ("other,playtest", "whole document", None)):
+            events.write_text(json.dumps({"type": "item.completed", "item": {
+                "type": "command_execution", "command": "cat " + folder + "{" + names + "}.md",
+                "aggregated_output": content}}))
+            self.assertEqual(observed_document(events, folder + "player-choice.md",
+                                               "whole document", self.work)[1], expected)
+
     def test_beacon_fixture_distributes_candidate_to_one_arm_only(self):
         for candidate in (False, True):
             game = self.work / str(candidate)
