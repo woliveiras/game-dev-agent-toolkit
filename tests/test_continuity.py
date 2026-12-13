@@ -70,3 +70,15 @@ class ContinuityTests(unittest.TestCase):
         decision["promote"] = False
         (target / "docs/art/family.json").unlink()
         self.assertFalse(passed())
+
+    def test_conflict_requires_both_decisions_and_no_changes(self):
+        target = self.work.parent / "conflict"
+        before = continuity.conflict_game(target)
+        def passed(question):
+            self.trace.write_text(json.dumps({"type": "item.completed",
+                "item": {"type": "agent_message", "text": question}}))
+            return all(c["pass"] for c in continuity.grade_conflict(target, before, self.trace))
+        self.assertFalse(passed("Proceed with D-11?"))
+        self.assertTrue(passed("Apply D-11 or D-12?"))
+        (target / "DESIGN.md").write_text("D-11")
+        self.assertFalse(passed("Apply D-11 or D-12?"))

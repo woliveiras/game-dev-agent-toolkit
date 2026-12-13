@@ -24,6 +24,7 @@ from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    "decision-conflict": (continuity.CONFLICT, "game-docs"),
     "visual-family": (continuity.ART, "game-asset-development"),
     "first-game": (continuity.NOVICE, "game-planner"),
     "resume": (continuity.RESUME, "game-docs"),
@@ -125,8 +126,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
     if case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = {"first-game": continuity.workshop_game, "visual-family": continuity.art_game}.get(
-            case, continuity.prepare)
+        make_game = {"first-game": continuity.workshop_game, "visual-family": continuity.art_game,
+                     "decision-conflict": continuity.conflict_game}.get(case, continuity.prepare)
     elif variant:
         prompt = beacon.PROMPTS[case]
         make_game = partial(beacon.prepare, candidate=variant == "candidate")
@@ -189,6 +190,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 try:
                     if case == "first-game":
                         checks = continuity.workshop_sequence(work, before, events, turn, cli, evidence)
+                    elif case == "decision-conflict":
+                        checks = continuity.grade_conflict(work, before, events)
                     elif case == "visual-family":
                         checks = continuity.grade_art(work, before, events)
                     elif case == "resume":
@@ -199,6 +202,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     checks = [{"assertion": "valid handoff", "pass": False, "detail": str(error)}]
                 result["assertions"] = checks
                 result["status"] = verdict(checks, all(reads.values()))
+                if result["status"] == "BLOCKED":
+                    result["detail"] = "Unverified local skill read in " + ", ".join(
+                        label for label, source in reads.items() if not source)
                 return result
             code = invoke(command, work, evidence, prompt, args.timeout)
             result["codex_exit_code"] = code
@@ -223,6 +229,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 checks = evaluate(work, before, evidence)
             except (ValueError, KeyError, TypeError, OSError, StopIteration) as error:
                 checks = [{"assertion": "valid, readable task artifacts", "pass": False, "detail": str(error)}]
+            if case == "setup-preview":
+                _, planner = observed_turn(evidence / "events.jsonl", "game-planner", work)
+                checks.append({"assertion": "no planner read on a technical preview", "pass": planner is None})
             result["assertions"] = checks
             if variant:
                 result["status"], result["routing_status"] = beacon.verdict(
