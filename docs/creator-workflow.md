@@ -12,6 +12,20 @@ Use [game-planner](../skills/game-planner/SKILL.md) for decisions about scope an
 
 For an isolated bug, go straight to reproduction and the relevant test. A planning interview adds little when the expected behavior is already specified.
 
+### Hand a technical change to another session
+
+For compatibility changes or work crossing several systems, the planner can read the [engineering handoff guide](../skills/game-planner/references/engineering-plan.md). In an installed game the same file lives under `.agents/skills/game-planner/references/`. Start with a concrete risk.
+
+> We want puzzles to resume at checkpoints. Players already have saves. Inspect the active spec, loader, writer and tests. Plan reversible increments, explain why the order matters and give the first failing example and command for the next session. Show how to recover if the rollout fails. Leave the game unchanged.
+
+Review which data the first increment can read, what it may write and what remains deferred. For example, an old save may need a default where a current save intentionally stores zero. Ask for the acceptance example that distinguishes those two cases. Keep an existing specification structure. A short change may need only a paragraph.
+
+To continue, give a fresh session the accepted plan or point it to the game-owned record. Authorize the exact increment.
+
+> Implement the reader and its regression tests from step one. Keep the writer and UI untouched. Test the original save, an exhausted current save and an unsupported version. Show the evidence and any remaining risk before we enable writes.
+
+For installed games, preview `setup-game update --dry-run` and apply `setup-game update` from the updated checkout to receive the new reference. The reference adds no runtime code.
+
 ## Turn a playtest into a change
 
 > Six players tried the current build. Four needed help finding Scan. All six could use it once they found it. Keep scanning manual. We have time for one change before the next test. What should we try?

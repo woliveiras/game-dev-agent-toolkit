@@ -1,6 +1,6 @@
 ---
 name: game-planner
-description: Plan Godot game development at any stage. Use for game concepts, feature scope, iteration from playtests, milestone tradeoffs and release priorities. Skip routine installation, status-only requests and isolated technical fixes.
+description: Plan Godot game development at any stage. Use for game concepts, technical sequencing, compatibility planning, feature scope, iteration from playtests, milestone tradeoffs and release priorities. Skip routine installation, status-only requests and isolated technical fixes.
 ---
 
 # Plan the next game development decision
@@ -11,6 +11,7 @@ Match the user's language, vocabulary and requested depth. Project maturity and 
 
 - Identify the decision, intended player experience and constraints. Use available evidence before asking for missing information. When a product choice blocks progress, ask one focused question with a recommendation and its consequence.
 - In an existing game, inspect relevant instructions, current decisions, active work, affected scenes and recent evidence. Use [game-docs](../game-docs/SKILL.md) for recovery, decisions and handoff. Preserve established terminology, architecture, approved art, save compatibility and scope unless the task changes them.
+- For engineering plans involving dependencies, migrations or cross-system changes, read the [engineering handoff](references/engineering-plan.md) when available. Skip it for isolated fixes and design-only choices.
 - For feature or milestone planning, compare viable options against the same goal, cost, dependencies and regression risks. Recommend a specific change, state what waits and define an observable acceptance criterion. Follow the project's own planning format. A planning request ends with the requested analysis or plan.
 - For iteration, read [playtesting](references/playtest.md). Separate observations from hypotheses. Check which build, platform and player group produced each result. Identify what would change the recommendation. For release decisions, distinguish verified builds from pending platform checks and human review. Publishing requires explicit authorization.
 
