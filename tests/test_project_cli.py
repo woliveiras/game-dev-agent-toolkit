@@ -26,6 +26,27 @@ class ProjectCommandsTest(unittest.TestCase):
         self.assertEqual(result.returncode, code, result.stdout + result.stderr)
         return result.stdout
 
+    def test_help_and_doctor_leave_a_bounded_edit_untouched(self):
+        self.command("setup-game", "init", "--path", self.game)
+        editor = self.work / "version-only"
+        editor.write_text("#!/bin/sh\necho 4.7.test\n")
+        editor.chmod(0o755)
+        self.env["GODOT_BIN"] = str(editor)
+        self.env.pop("PYTHONDONTWRITEBYTECODE", None)
+
+        def snapshot():
+            return {p.relative_to(self.game): p.read_bytes() for p in self.game.rglob("*") if p.is_file()}
+
+        before = snapshot()
+        for flag in ("--help", "doctor"):
+            with self.subTest(flag=flag):
+                response = self.command(self.game / "game-dev", flag)
+                if flag == "doctor":
+                    self.assertIn("4.7.test", response)
+                after = snapshot()
+                self.assertEqual(set(after) - set(before), set())
+                self.assertEqual(after, before)
+
     def test_from_empty_directory_to_installed_game(self):
         self.command("setup-game", "init", "--dry-run", "--path", self.game)
         self.assertFalse(self.game.exists())

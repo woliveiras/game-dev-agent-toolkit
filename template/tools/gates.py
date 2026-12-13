@@ -254,7 +254,9 @@ def main(argv=None):
             print(capture_sequence(run))
             return 0
         if args.command == "doctor":
-            text = run.engine("version", ["--version"]).strip()
+            with tempfile.TemporaryDirectory() as logs:
+                text = call(executable(), ["--version"], run.root, Path(logs) / "version.log",
+                            args.timeout).strip()
             print(f"Godot editor: {text}\nPython: {sys.version.split()[0]}\nProject: {run.root.name}")
             return 0
         if args.command == "approve-baseline":
