@@ -54,3 +54,11 @@ A returning player tried order A on build `1d3a1cb967a2b1d73c854614ae38b3cbfe346
 The player preferred this version, could follow the map and HUD without the ticker and found pause and restart where expected. They saw the battery drain and understood −1. The check mark on the long route was ambiguous. They asked for a matching battery with zero, a stronger primary action at start and inside the result, and a navigation ring that stays out of pointer play. They wanted just current and best times with a celebration for a new record.
 
 Keep the map, pause structure and charge feedback. Test these refinements separately from the replay question. Familiarity with the fixed solution removed the motivation to retry. Defer route and time variation to 0.8. The player has not evaluated the changes made after this interview.
+
+## Final 0.7 controls · 13 December 2026
+
+A returning player reviewed order A on build `3bf676008e25a84b4eec0a6883ed92a99424944a63ef54c809d3b6df81f6bf2a`. They spontaneously noticed the start action, lack of an initial focus ring and distinction between −1 and 0. After prompting, they switched between Tab and mouse, correctly identified an 8-minute run and a best of 5 and welcomed replay inside the result. They requested no further interface, control or feedback changes.
+
+The player recalled seeing a new-record indicator. The saved second-delivery times were 5, 10, 8, 10, 8 and 5. The log does not capture the indicator. Replaying those routes produced no strict improvement and no badge. Keep that recollection unconfirmed for this trace. The final equal 5-minute run showed no badge as expected. The separate native replay verified the badge for an improvement from 8 to 5.
+
+Retain the refined controls. The interview supports a returning player's preference and understanding. It cannot establish first-use recognition. Keep the fixed puzzle for comparisons. Route variation belongs to the 0.8 exploration.
