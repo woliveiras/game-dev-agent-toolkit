@@ -22,6 +22,7 @@ import continuity
 import delivery
 import routes
 import iteration
+import presentation
 import slice_trial
 import lifecycle
 import guidance
@@ -137,8 +138,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    if case in iteration.PROMPTS:
-        prompt = iteration.PROMPTS[case]
+    paired = presentation if case in presentation.PROMPTS else iteration
+    if case in paired.PROMPTS:
+        prompt = paired.PROMPTS[case]
         result["variant"] = variant
     elif case in routes.PROMPTS:
         prompt = routes.PROMPTS[case]
@@ -187,11 +189,11 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
-            if case in guidance.PAIRS or case == delivery.NAME or case in routes.PROMPTS or case in iteration.PROMPTS:
+            if case in guidance.PAIRS or case == delivery.NAME or case in routes.PROMPTS or case in paired.PROMPTS:
                 if not all(flag in caps for flag in ("--ignore-user-config", "--ephemeral")):
                     raise RuntimeError("The guidance comparison needs ephemeral runs without user config.")
-                if case in iteration.PROMPTS:
-                    before, result["common_sha256"] = iteration.prepare(work, case, variant)
+                if case in paired.PROMPTS:
+                    before, result["common_sha256"] = paired.prepare(work, case, variant)
                     if case in iteration.EXPERIMENTS and iteration.times(cli, work, evidence, "baseline") != [8, 5, 10]:
                         raise RuntimeError("Unexpected baseline")
                 elif case in routes.PROMPTS:
@@ -271,7 +273,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 return result
             code = invoke(command, work, evidence, prompt, args.timeout)
             result["codex_exit_code"] = code
-            if case in iteration.PROMPTS:
+            if case in paired.PROMPTS:
                 reads = {}
                 result["reads"] = reads
                 result["usage"] = {}
@@ -279,8 +281,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     events = folder / "events.jsonl"
                     complete, planner = observed_turn(events, "game-planner", work)
                     if exit_code or not complete:
-                        raise RuntimeError("Incomplete iteration task")
-                    ref = iteration.REFERENCE
+                        raise RuntimeError("Incomplete paired task")
+                    ref = paired.REFERENCE
                     text = (ROOT / ref.removeprefix(".agents/")).read_text().strip()
                     _, source, _ = observed_document(events, ref, text, work)
                     reads[folder.name] = {"planner": planner, "reference": source}
@@ -293,7 +295,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     observe(folder, invoke(command, work, folder, request, args.timeout))
 
                 observe(evidence, code)
-                result["assertions"] = iteration.grade(case, work, before, evidence / "events.jsonl",
+                result["assertions"] = paired.grade(case, work, before, evidence / "events.jsonl",
                                                        cli, evidence, follow)
                 routed = all(r["planner"] and bool(r["reference"]) == (variant == "candidate")
                              for r in reads.values())
@@ -376,7 +378,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--pilot", choices=["iteration", "routes", "delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
+    selection.add_argument("--pilot", choices=["presentation", "iteration", "routes", "delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
     selection.add_argument("--case", choices=(*PROMPTS, *CREATOR), action="append", help="run a named task (repeatable)")
     parser.add_argument("--candidate-first", action="store_true", help="reverse delivery pilot order")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
@@ -390,6 +392,7 @@ def main():
             print(f"{case}\n  {prompt}")
         for name, (request, _) in CREATOR.items():
             print(f"{name}\n  {request}")
+        print("--pilot presentation: paired hierarchy, interaction, timing and cue decisions")
         print("--pilot iteration: paired scope, prototype and vertical slice tasks")
         print("--pilot routes: paired choice, interruption and replay tasks")
         print("--pilot delivery: compare engineering handoffs with and without the planning reference")
@@ -422,7 +425,11 @@ def main():
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     if args.pilot:
-        if args.pilot == "iteration":
+        if args.pilot == "presentation":
+            tasks = [(case, variant) for i, case in enumerate(presentation.PROMPTS)
+                     for variant in (("candidate", "control") if i % 2 else ("control", "candidate"))]
+            fixtures = [ROOT / "evals/presentation.py", ROOT / presentation.REFERENCE.removeprefix(".agents/")]
+        elif args.pilot == "iteration":
             tasks = [(case, variant) for i, case in enumerate(iteration.PROMPTS)
                      for variant in (("candidate", "control") if i % 2 else ("control", "candidate"))]
             fixtures = [ROOT / "evals/iteration.py", ROOT / "evals/slice_trial.py", iteration.PROBE,
