@@ -14,6 +14,7 @@ Match the user's language, vocabulary and requested depth. Project maturity and 
 - For durable progress, save migration or recovery, read [durable progress](references/save.md) when available.
 - For resource balance, rewards, upgrade pacing or strategy dominance, read [economy](references/economy.md) when available.
 - For NPC perception, entity decisions or path recovery, read [game entities](references/entities.md) when available.
+- For seeded generation, replay variety or solvability, read [generated challenges](references/generation.md) when available.
 - For engineering plans involving dependencies, migrations or cross-system changes, read the [engineering handoff](references/engineering-plan.md) when available. Skip it for isolated fixes and design-only choices.
 - For feature or milestone planning, compare viable options against the same goal, cost, dependencies and regression risks. Recommend a specific change, state what waits and define an observable acceptance criterion. Follow the project's own planning format. A planning request ends with the requested analysis or plan.
 - For tradeoffs between player strategies or level design, use [player choice](references/player-choice.md) when available. For state ownership, simulation boundaries or interrupted gameplay transitions, use [gameplay architecture](references/gameplay-architecture.md) when available.

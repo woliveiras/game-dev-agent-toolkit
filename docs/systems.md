@@ -30,3 +30,9 @@ From the repository root run `godot --headless --path evals/fixtures/systems -s 
 Ask “why did this courier stall after a route changed?” Provide visible targets, topology changes and the retry budget. See [entity guidance](../skills/game-planner/references/entities.md).
 
 Run `godot --headless --path evals/fixtures/systems -s study.gd -- courier base`. Each tick is one decision. A disappears at tick 1. B becomes the destination. At ticks 4 and 5 the courier spends two attempts, waits with the parcel at 6 and 7 and delivers when the route reopens at 8. Compare `clear`, `hidden`, `resume` (serialized state round trip) and `leak` (illegal hidden target). Review whether waiting with the parcel is appropriate. The example uses a binary route signal, with no navigation mesh or real-time scheduling.
+
+## Generated objectives
+
+Ask “can this seed trap the player behind a locked door?” Include the generator revision and required objectives. See [generation guidance](../skills/game-planner/references/generation.md).
+
+Run `godot --headless --path evals/fixtures/systems -s study.gd -- graph 42 base`. The seed varies optional branches. Compare `order` and `cosmetic` against the gameplay digest. Try `locked` or `disconnected` to exhaust three attempts. Append a previous revision after the mode to check rejection. The witness visits the key, door and exit. This example validates a finite graph on one engine build. Continuous movement, physical clearance and engagement require separate checks.

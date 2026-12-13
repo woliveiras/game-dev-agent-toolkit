@@ -95,3 +95,17 @@ class Systems(unittest.TestCase):
         self.assertEqual(normal, self.run_game("courier", "resume"))
         self.assertNotEqual(normal[0], self.run_game("courier", "leak")[0])
         self.assertEqual(self.run_game("courier", "clear")[-1]["delivered"], 1)
+
+    def test_graph(self):
+        for seed in [2, 7, 42]:
+            a = self.run_game("graph", seed, "base")
+            self.assertEqual(a["witness"], ["start", "key", "door", "exit"])
+            for mode in ["base", "cosmetic", "order"]:
+                self.assertEqual(a, self.run_game("graph", seed, mode))
+        self.assertNotEqual(a["digest"], self.run_game("graph", 7, "base")["digest"])
+        for mode in ["locked", "disconnected"]:
+            error = self.run_game("graph", 7, mode)
+            self.assertNotIn("layout", error)
+            self.assertEqual(len(error["failures"]), 3)
+            self.assertEqual(error["seed"], 7)
+        self.assertEqual(self.run_game("graph", 42, "base", "old")["error"], "incompatible")

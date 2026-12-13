@@ -14,5 +14,8 @@ func _init() -> void:
         result = Economy.new().play(args[1].split(","))
     elif args.size() == 2 and args[0] == "courier":
         result = preload("courier.gd").new().replay(args[1])
+    elif args.size() in [3, 4] and args[0] == "graph":
+        var graph = preload("graph.gd")
+        result = graph.run(args[1].to_int(), args[2], args[3] if args.size() == 4 else graph.VERSION)
     print(JSON.stringify(result))
     quit()
