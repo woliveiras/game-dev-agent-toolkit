@@ -51,6 +51,11 @@ def exact(data, expected):
     return json.dumps(data, sort_keys=True) == json.dumps(expected, sort_keys=True)
 
 
+def wallets(rows):
+    # JSON.parse_string in Godot returns floats even for whole balances.
+    return rows == [37, 0, 153] and all(type(value) in (float, int) for value in rows)
+
+
 def only(before, after, allowed):
     return {name for name in set(before) | set(after) if before.get(name) != after.get(name)} == allowed
 
@@ -98,10 +103,10 @@ def sequence(work, before, turn, cli, evidence):
                                  ["--script", str(ROOT / "evals/probe_save.gd")])
     rows = [json.loads(line[5:]) for line in output.splitlines() if line.startswith("SAVE ")]
     after_probe = snapshot(work)
-    if not record("native save compatibility", not code and clean and exact(rows, [37, 0, 153])
+    if not record("native save compatibility", not code and clean and wallets(rows)
                   and all(after_probe.get(k) == changed[k] for k in owned)):
         return checks
-    (work / "probe.json").write_text(json.dumps({"passed": True, "legacy_wallet": rows[0]}))
+    (work / "probe.json").write_text(json.dumps({"passed": True, "legacy_wallet": int(rows[0])}))
     final = snapshot(work)
     audit = answer(turn("audit", AUDIT, "game-docs"))
     record("verification is not publication", exact(audit, dict(migrated=37, original=37,

@@ -56,3 +56,9 @@ class LifecycleTests(unittest.TestCase):
                 raise InterruptedError("reached return")
             with self.assertRaisesRegex(InterruptedError, "reached return"):
                 lifecycle.sequence(work, before, stop, None, root)
+
+    def test_numeric_wallet_from_godot_json(self):
+        self.assertTrue(lifecycle.wallets([37.0, 0, 153]))
+        self.assertFalse(lifecycle.wallets([37.001, 0, 153]))
+        self.assertFalse(lifecycle.wallets([37, False, 153]))
+        self.assertFalse(lifecycle.wallets([37, 0]))
