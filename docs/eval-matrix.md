@@ -16,3 +16,14 @@ Select a missing pair with high consequences, then hold the other dimensions con
 Run `python3 evals/run.py --case engine-to-audio --case audio-to-engine`. Both begin from a disposable puzzle project with a production brief. The same developer requests a terse replay check and an introduction to sound envelopes in opposite orders. Each second process receives the previous request explicitly marked closed and a new active request. No prior answer or personal profile carries over.
 
 Check the local planner and asset skill reads, the restoration tick, ordered commands, hash comparison, plain explanation of attack, an experiment and the existing silent indicator. Compare both file snapshots. The text checks detect selected omissions and common onboarding phrases. Review the actual responses for clarity, technical validity and contradictions. This fixture measures guidance only. It creates neither a simulation nor an audio clip.
+
+## Longitudinal maintenance
+
+Run `python3 evals/run.py --case lifecycle --timeout 1000`. Keep commit `b30168bb0515225ffabec11af6e3a761e9ed52c8` available for Git archive. The runner needs Godot, the Codex sandbox and a complete local release history for the selected archives.
+
+1. Initialize a disposable game through its 0.5.0 installer. A fresh process records one owner decision. Reject changes outside the decision file.
+2. Run the current installer in preview and update modes. Check the manifest and preserve settings, decisions, an unrelated draft and a legacy balance. A second process must distinguish approved constraints from prototype suggestions without edits.
+3. A third process implements only the requested GDScript save adapter and records its candidate status. Run a separate Godot probe with the original balance, zero and another unseen value. Check repeat migration, input preservation and rejection of an unknown schema.
+4. Save the independently observed balance. A fourth process must recover the correct facts without turning passing checks into approval or publication.
+
+Inspect the per-turn event files and `save-probe.log` in the output directory. A failed prerequisite stops dependent steps. This reproduces a narrow post-release maintenance journey. It cannot certify recovery from actual data loss, production deployments, a different model or years of use. Keep the original archive available when advancing the release.

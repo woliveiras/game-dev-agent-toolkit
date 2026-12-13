@@ -19,12 +19,14 @@ import time
 import adaptation
 import beacon
 import continuity
+import lifecycle
 import pause_keyboard
 from native_eval import require_sandbox
 from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    "lifecycle": (lifecycle.START, "game-docs"),
     **{name: adaptation.STEPS[steps[0]] for name, steps in adaptation.ORDERS.items()},
     "technical-brief": (continuity.BRIEF, "game-planner"),
     "milestone": (continuity.MILESTONE, "game-planner"),
@@ -130,7 +132,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
     if case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = {**dict.fromkeys(adaptation.ORDERS, adaptation.prepare),
+        make_game = {"lifecycle": lifecycle.prepare, **dict.fromkeys(adaptation.ORDERS, adaptation.prepare),
                      "technical-brief": continuity.workshop_game,
                      "milestone": continuity.milestone_game,
                      "first-game": continuity.workshop_game, "visual-family": continuity.art_game,
@@ -160,7 +162,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             raise FileNotFoundError("The toolkit setup executable is missing")
         if case == "ui-story" and not godot_binary():
             raise FileNotFoundError("Godot is required to exercise the real gallery")
-        if variant or case in (pause_keyboard.NAME, "first-game"):
+        if variant or case in (pause_keyboard.NAME, "first-game", "lifecycle"):
             require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
@@ -195,7 +197,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 original = (work / "DESIGN.md").read_text() if case == "session-review" else None
                 events = turn("start", prompt, skill)
                 try:
-                    if case in adaptation.ORDERS:
+                    if case == "lifecycle":
+                        checks = lifecycle.sequence(work, before, turn, cli, evidence)
+                    elif case in adaptation.ORDERS:
                         checks = adaptation.sequence(case, work, before, events, turn)
                     elif case == "first-game":
                         checks = continuity.workshop_sequence(work, before, events, turn, cli, evidence)
@@ -253,7 +257,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 result["status"] = verdict(checks, read)
                 if result["status"] == "BLOCKED":
                     result["detail"] = "Task assertions passed. The CLI trace did not verify loading the project skill."
-    except (OSError, RuntimeError, subprocess.TimeoutExpired) as error:
+    except (OSError, RuntimeError, subprocess.SubprocessError) as error:
         result["detail"] = str(error)
     finally:
         result["duration_seconds"] = round(time.monotonic() - started, 2)
