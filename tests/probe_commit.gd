@@ -92,11 +92,18 @@ func run() -> void:
     key(KEY_P)
     key(KEY_ENTER)
     expect(state.snapshot() == [0,1,0,"",false], "Continue triggered a route")
+    await click_at(room.actions[KEY_L].get_global_rect().get_center())
+    if not direct:
+        expect(state.selected == "long" and state.delivered == 0, "Mouse selection failed")
+        key(KEY_ENTER)
+    expect(state.delivered == 1 and state.minutes == 4, "Mouse delivery failed: " + str(state.snapshot()))
+    quit(int(errors > 0))
+
+func click_at(point: Vector2) -> void:
     # Let the window acquire focus and the modal finish layout.
     await create_timer(0.3).timeout
     for i in 2:
         await process_frame
-    var point: Vector2 = room.actions[KEY_L].get_global_rect().get_center()
     var motion := InputEventMouseMotion.new()
     motion.position = point
     for down in [true, false]:
@@ -109,8 +116,3 @@ func run() -> void:
         event.button_mask = MOUSE_BUTTON_MASK_LEFT if down else 0
         root.push_input(event, true)
         await process_frame
-    if not direct:
-        expect(state.selected == "long" and state.delivered == 0, "Mouse selection failed")
-        key(KEY_ENTER)
-    expect(state.delivered == 1 and state.minutes == 4, "Mouse delivery failed: " + str(state.snapshot()))
-    quit(int(errors > 0))

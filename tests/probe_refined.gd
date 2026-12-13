@@ -67,6 +67,10 @@ func run() -> void:
     expect(room.map.best == 5 and "5 min a mais" in room.map.comparison, "Slower run changed best")
     replay(KEY_S, KEY_L)
     expect(room.map.best == 5 and "2 min a menos" in room.map.comparison, "Previous confused with best")
+    await click_at(room.actions[KEY_R].get_global_rect().get_center())
+    expect(state.delivered == 0 and not room.overlay.visible, "Mouse replay failed")
+    await click_at(short.get_node("Cost").get_global_rect().get_center())
+    expect(state.snapshot() == [1,0,2,"",false], "Cost label intercepted or duplicated the click")
     quit(int(errors > 0))
 
 func replay(first: int, second: int) -> void:
