@@ -46,3 +46,16 @@ For a separate optional CI step, pass project-specific limits, for example:
 ```
 
 Use tolerances justified by a repeatable scenario. A requested onset check fails when either onset is missing. Exit 1 signals a failed check or processing error, 2 a missing dependency or invalid command syntax. Exit 0 without thresholds means the report was generated. Review `checks` and the images. These commands do not change the default eight gates or approve a baseline.
+
+## Track actors and camera translation
+
+For a controlled test, use a unique solid color per subject in both recordings. A stationary landmark can serve as the origin.
+
+```sh
+./game-dev video compare --reference "$reference" --candidate "$sequence" \
+  --track player=00ff00 --track companion=ffff00 --anchor ff0000
+```
+
+The tracker averages pixels within ±20 per RGB channel on the 160 × 90 grid. Coordinates are fractions of width and height, positive right and down. Without an anchor the origin is the upper left. With one, `anchor_points` shows landmark movement on screen and actor positions are relative to that landmark. This compensates only for translation. Zoom, rotation, parallax, repeated colors, occlusion and small markers can invalidate the result. Inspect the samples. For ordinary footage without distinct colors, annotate landmarks manually and report uncertainty.
+
+Each track includes points, speeds per second in normalized coordinates and mean speed over adjacent detected pairs. Missing observations are null. Trajectory RMSE is the root mean squared distance over mutually visible samples. Check coverage before interpreting a low error. These are screen measurements, not world units or an inference about pathfinding.

@@ -94,6 +94,8 @@ def main(argv):
     comparison.add_argument("--candidate", type=Path, required=True)
     comparison.add_argument("--max-onset-ms", type=float)
     comparison.add_argument("--max-activity-mae", type=float)
+    comparison.add_argument("--track", action="append", default=[], metavar="NAME=RRGGBB")
+    comparison.add_argument("--anchor", metavar="RRGGBB", help="Stationary world marker")
     args = parser.parse_args(argv)
     try:
         if args.action == "compare":

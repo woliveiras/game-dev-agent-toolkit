@@ -86,3 +86,26 @@ class VideoTests(unittest.TestCase):
         self.cli(*args, "--max-onset-ms", "300")
         (self.game / a / "frame-0001.png").write_bytes(b"edited")
         self.cli(*args, code=1)
+
+    def test_motion_relative_to_anchor(self):
+        if not (shutil.which("ffmpeg") and shutil.which("ffprobe")):
+            self.skipTest("Requires FFmpeg and FFprobe")
+        path = self.game.parent / "motion.mkv"
+        frames = bytearray()
+        for i in range(10):
+            frame = bytearray(160 * 90 * 3)
+            for x, color in [(20 + i, b"\xff\x00\x00"), (60 + 3*i, b"\x00\xff\x00")]:
+                offset = 3 * (160 * 30 + x)
+                frame[offset:offset+12] = color * 4
+            frames.extend(frame)
+        subprocess.run(["ffmpeg", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+                        "-s", "160x90", "-r", "10", "-i", "-", "-c:v", "ffv1", path],
+                       input=frames, check=True)
+        a = self.cli("video", "analyze", path, "--fps", "10").strip()
+        folder = self.game / self.cli("video", "compare", "--reference", a, "--candidate", a,
+                                      "--track", "actor=00ff00", "--track", "lost=0000ff",
+                                      "--anchor", "ff0000").strip()
+        data = json.loads((folder / "comparison.json").read_text())
+        self.assertAlmostEqual(data["reference"]["tracks"]["actor"]["mean_speed"], 20 / 160)
+        self.assertIsNone(data["reference"]["tracks"]["lost"]["mean_speed"])
+        self.assertEqual(data["trajectory_rmse"]["actor"], 0)
