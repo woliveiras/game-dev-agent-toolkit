@@ -1,0 +1,21 @@
+# Capability roadmap
+
+These are candidate milestones. Use them to prioritize contributions. A row is neither an implementation request nor a release commitment. The [vision](../vision.md) defines the product. The earlier [continuity plan](continuity-plan.md) preserves the historical design.
+
+| ID | Candidate | Problem and proposed intervention | Dependencies |
+| --- | --- | --- | --- |
+| PLAN | 0.6 | Break engineering changes into reversible increments, with migration, risk and acceptance examples proportionate to the game. | Project decisions, test inventory |
+| DESIGN | 0.6 | Compare player choices, incentives, difficulty and recovery through a playable vertical slice. | Playtest protocol, scope exclusions |
+| ARCH | 0.6 | Choose scene ownership, state transitions and simulation boundaries for the specific game. | Production scenes and input tests |
+| FEEL | 0.7 | Experiment with response, camera, animation timing and feedback using identical input traces. | ARCH, recordings, frame timing |
+| ART | 0.7 | Extend family records into animation, accessible UI, touch input and sound production workflows. | Approved sources, component and audio labs |
+| SAVE | 0.8 | Evolve save schemas and progression with recovery from interrupted writes. | Versioned samples, simulation state |
+| ECON | 0.8 | Detect runaway rewards, dominant purchases and unreachable progression. | Reproducible simulation, progression rules |
+| AI | 0.8 | Inspect entity decisions and failure recovery under changing world conditions. | State ownership, deterministic scenarios |
+| PROC | 0.8 | Reproduce generated levels and catch invalid layouts before play. | Seed policy and level invariants |
+| PERF | 0.9 | Set platform budgets and isolate regressions in representative gameplay. | Target devices and repeatable stress fixtures |
+| SHIP | 0.9 | Prepare builds, distribution and explicitly authorized publishing with recovery instructions. | Export isolation, target smoke tests |
+| MAINT | 0.9 | Repair a released game while preserving player data, custom work and release history. | SAVE, SHIP, prior builds |
+| LIFE | 1.0 | Repeat the lifecycle across varied games, including a real guided first game and experienced teams returning after a break. | Evidence from the relevant capabilities above |
+
+Treat tests, accessibility, save compatibility, performance and memory as constraints whenever a task touches them. A later milestone deepens support. It does not postpone the first relevant check. Reuse an existing skill or lab when it already owns the workflow. Introduce a new one only when a distinct decision or observation justifies it.

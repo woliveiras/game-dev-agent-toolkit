@@ -26,3 +26,5 @@ For current tasks see [development workflows](creator-workflow.md). For the desi
 | Agent evaluation | Run [behavioral evaluations](evals.md) on disposable projects. | Measured behavior, local skill reads, evidence of regressions and limitations. |
 
 For example, when a pause menu leaks an input, recover its focus contract, replay the gesture, repair the production scene and verify the next distinct action. Retain the regression in the game. If agents repeatedly miss this failure, reproduce it in the toolkit's behavioral suite. A direct fix can follow this path without a new planning exercise.
+
+See the [capability roadmap](planning/roadmap.md) for proposed work and dependencies.

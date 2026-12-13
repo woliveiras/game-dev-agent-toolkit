@@ -120,3 +120,5 @@ The previous release sequence remains a planning hypothesis. Move a thin playabl
 | 1.0 | Repeat the end-to-end journey on varied projects, including a real beginner session and a return after a break |
 
 No release date, platform promise or additional client evaluation is implied. The first milestone uses scripted answers. A real beginner playtest and distribution on the intended device remain open.
+
+The [capability roadmap](roadmap.md) supersedes this tentative sequence for ongoing planning.
