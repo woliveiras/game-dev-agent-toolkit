@@ -113,6 +113,14 @@ class QualityGatesTests(unittest.TestCase):
         self.save_catalog()
         self.gate("validate-assets")  # A fully static clip can omit the pose contract.
 
+    def test_display_preflight_precedes_editor_import(self):
+        env = dict(os.environ, GAME_DEV_NO_DISPLAY="1", GODOT_BIN=str(self.game / "absent-editor"))
+        for command in ("test-visual", "screenshots"):
+            with self.subTest(command=command):
+                report = self.gate(command, expected=2, env=env)
+                self.assertIn("graphical display", " ".join(report["gates"][4]["items"]))
+                self.assertFalse((self.game / ".game-dev/visual").exists())
+
     def test_missing_graphical_display_is_blocked(self):
         self.require_engine()
         report = self.gate("test-visual", expected=2, env=dict(os.environ, GAME_DEV_NO_DISPLAY="1"))

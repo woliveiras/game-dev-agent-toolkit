@@ -70,7 +70,6 @@ def capture_sequence(run):
 
 
 def capture(run, visual, case):
-    require_display()
     visual_root = run.root / ".game-dev" / "visual"
     visual_root.mkdir(parents=True, exist_ok=True)
     key = case["id"]
@@ -135,6 +134,7 @@ def visual_gate(run, result, screenshots_only=False):
         result.status = "SKIPPED"
         result.items.append("No visual cases or UI stories registered.")
         return
+    require_display()
     run.do_import()
     for case in cases:
         try:
