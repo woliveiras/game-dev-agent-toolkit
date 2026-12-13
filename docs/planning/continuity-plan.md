@@ -109,6 +109,8 @@ Implementation notes for future contributors
 
 ## Beyond the first milestone
 
+See the [0.6 readiness review](0.6-readiness.md) for verified scenarios and outstanding player observation.
+
 The previous release sequence remains a planning hypothesis. Move a thin playable example and visual continuity earlier so the memory contract can be tested immediately.
 
 | Candidate release | Further capability |

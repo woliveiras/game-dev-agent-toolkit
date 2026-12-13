@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Plan reversible prototype experiments and explicit scope cuts with the [slice guide](skills/game-planner/references/slice.md). Try [Dispatch](docs/dispatch.md) and the [eight paired evaluations](docs/evals.md#prototype-and-vertical-slice-pilot).
+- Run [local Parcel Room observation sessions](docs/parcel-room.md#run-the-observation-sessions). The [0.6 readiness review](docs/planning/0.6-readiness.md) tracks the remaining design decision.
+- Keep late window input from changing a prepared hover capture. See the [verification report](evidence/0.6-series.md).
+- Check the installed game's CLI help and editor version without writing Python caches or diagnostic reports into the game.
+
 ## 0.6.0
 
 - Plan a [reversible engineering change](docs/creator-workflow.md#hand-a-technical-change-to-another-session) with dependencies, compatibility examples and recovery instructions. Hand off the first increment to another session.
