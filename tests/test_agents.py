@@ -1,0 +1,49 @@
+"""Public agent profile commands in disposable games."""
+import json
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+
+CLI = Path(__file__).resolve().parents[1] / "bin/setup-game"
+
+
+class AgentProfilesTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.game = Path(tmp.name) / "my game"
+
+    def cli(self, *args, code=0):
+        result = subprocess.run([CLI, *args, "--path", self.game], capture_output=True, text=True)
+        self.assertEqual(result.returncode, code, result.stdout + result.stderr)
+        return result.stdout + result.stderr
+
+    def snapshot(self):
+        return {p.relative_to(self.game): p.read_bytes() for p in self.game.rglob("*") if p.is_file()}
+
+    def test_multiple_profiles_retry_and_upgrade(self):
+        args = ("init", "--agent", "claude", "--agent", "codex", "--agent", "claude")
+        self.cli(*args, "--dry-run")
+        self.assertFalse(self.game.exists())
+        self.game.mkdir()
+        (self.game / "CLAUDE.md").write_text("Team rules")
+        self.cli(*args)
+        rules = (self.game / "CLAUDE.md").read_text()
+        self.assertTrue(rules.startswith("Team rules"))
+        self.assertIn("AGENTS.md", rules)
+        before = self.snapshot()
+        self.cli("update")
+        self.assertEqual(before, self.snapshot())
+        self.assertEqual(len(list(self.game.rglob("SKILL.md"))), 3)
+        manifest = json.loads((self.game / ".game-dev/manifest.json").read_text())
+        self.assertEqual(manifest["agents"], ["claude", "codex"])
+
+    def test_conflict_prevents_partial_adoption(self):
+        self.game.mkdir()
+        (self.game / "project.godot").write_text("config_version=5\n")
+        (self.game / "GEMINI.md").write_text("<!-- game-dev-toolkit:begin -->")
+        before = self.snapshot()
+        self.assertIn("GEMINI.md", self.cli("init", "--existing", "--agent", "claude",
+                                          "--agent", "gemini", code=1))
+        self.assertEqual(before, self.snapshot())

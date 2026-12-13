@@ -170,6 +170,10 @@ class QualityGatesTests(unittest.TestCase):
     @unittest.skipUnless(os.environ.get("GAME_DEV_TEST_EXPORT") == "1", "Requires matching Web release templates")
     def test_export_isolation_checks_actual_pack(self):
         self.require_engine()
+        for name in ("CLAUDE.md", "GEMINI.md", ".github/copilot-instructions.md"):
+            path = self.game / name
+            path.parent.mkdir(exist_ok=True)
+            path.write_text("Development only")
         report = self.gate("production")
         evidence = report["gates"][6]["evidence"]
         pack = json.loads((self.game / next(path for path in evidence if path.endswith("production.json"))).read_text())

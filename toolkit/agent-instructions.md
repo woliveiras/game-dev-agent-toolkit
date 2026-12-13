@@ -1,0 +1,1 @@
+Before working on the game, read AGENTS.md at the project root and follow its development and validation instructions. Load the relevant .agents/skills/<name>/SKILL.md from the same root explicitly if needed. Report any unavailable checks.

@@ -13,8 +13,17 @@ import tempfile
 
 MANIFEST = ".game-dev/manifest.json"
 SKILLS = ("game-asset-development", "setup-game", "game-video-reference")
+AGENTS = {
+    "codex": "AGENTS.md",
+    "claude": "CLAUDE.md",
+    "gemini": "GEMINI.md",
+    "copilot": ".github/copilot-instructions.md",
+    "cursor": "AGENTS.md",
+    "opencode": "AGENTS.md",
+}
 MARKERS = {
-    "AGENTS.md": (b"<!-- game-dev-toolkit:begin -->", b"<!-- game-dev-toolkit:end -->"),
+    **{path: (b"<!-- game-dev-toolkit:begin -->", b"<!-- game-dev-toolkit:end -->")
+       for path in AGENTS.values()},
     ".gitignore": (b"# game-dev-toolkit:begin", b"# game-dev-toolkit:end"),
 }
 IGNORED = {".godot", ".git", ".game-dev", "__pycache__", ".DS_Store"}
@@ -56,7 +65,7 @@ def files_in(folder):
             yield relative.as_posix(), path
 
 
-def project_files(source, demo, existing):
+def project_files(source, demo, existing, agents=()):
     files = dict(files_in(source / "template"))
     if not demo:
         # Keep the labs' styling private to the harness. A game's own UI and
@@ -82,6 +91,9 @@ def project_files(source, demo, existing):
     guide = source / "docs/validation.md"
     if guide.is_file():
         files["docs/development/validation.md"] = guide
+    for agent in agents:
+        if AGENTS[agent] != "AGENTS.md":
+            files[AGENTS[agent]] = source / "toolkit/agent-instructions.md"
     return files.items()
 
 
@@ -198,6 +210,8 @@ def load_manifest(data):
         state = json.loads(data)
         if (state["schema"] == 1 and state["mode"] in ("new", "existing")
                 and isinstance(state["name"], str) and isinstance(state["files"], dict)
+                and isinstance(state.get("agents", []), list)
+                and all(agent in AGENTS for agent in state.get("agents", []))
                 and isinstance(state["preserved"], list) and isinstance(state.get("demo", True), bool)):
             return state
     except (ValueError, KeyError, TypeError):
@@ -205,9 +219,12 @@ def load_manifest(data):
     raise Conflict(f"{MANIFEST}: unsupported or invalid installation manifest")
 
 
-def project_plan(source, root, name, existing, update, accept_merged, demo):
+def project_plan(source, root, name, existing, update, accept_merged, demo, agents):
     previous_bytes = read_file(root, MANIFEST)
     state = load_manifest(previous_bytes)
+    agents = sorted(set(state.get("agents", [])).union(agents))
+    if not set(agents).issubset(AGENTS):
+        raise Conflict("Unknown agent profile")
     if state:
         # Installations predating opt-in demos always shipped the field survey.
         if demo and not state.get("demo", True):
@@ -238,7 +255,7 @@ def project_plan(source, root, name, existing, update, accept_merged, demo):
     actions = []
     conflicts = []
     accepted = set()
-    for relative, source_path in project_files(source, demo, mode == "existing"):
+    for relative, source_path in project_files(source, demo, mode == "existing", agents):
         desired = source_path.read_bytes()
         if not demo:
             desired = starter_content(relative, desired)
@@ -296,7 +313,7 @@ def project_plan(source, root, name, existing, update, accept_merged, demo):
     manifest = {
         "schema": 1, "toolkit_version": version, "template_version": version,
         "skill_versions": {skill: version for skill in SKILLS}, "engine": "godot",
-        "name": project_name, "mode": mode, "demo": demo,
+        "name": project_name, "mode": mode, "demo": demo, "agents": agents,
         "features": ["skills", "developer-hub", "playgrounds", "quality-gates"],
         "files": hashes, "preserved": sorted(preserved),
     }
@@ -307,19 +324,19 @@ def project_plan(source, root, name, existing, update, accept_merged, demo):
     return actions, changes
 
 
-def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=(), demo=False):
+def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=(), demo=False, agents=()):
     root = Path(project).expanduser().resolve()
     distribution_roots = {(source / name).resolve() for name in ("template", "starter", "skills")}
     if root == source.resolve() or distribution_roots.intersection((root, *root.parents)):
         raise Conflict("Choose a game directory outside the toolkit's distribution sources and checkout root")
     if root.exists() and not root.is_dir():
         raise Conflict("Project path must be a directory")
-    actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo)
+    actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo, agents)
     if dry_run or not changes:
         return actions
     root.mkdir(exist_ok=True, parents=True)
     with directory_lock(root):
-        actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo)
+        actions, changes = project_plan(source, root, name, existing, update, set(accept_merged), demo, agents)
         apply_plan(root, changes)
     return actions
 

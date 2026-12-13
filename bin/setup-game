@@ -9,7 +9,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from toolkit.setup import Conflict, configure, install_links
+from toolkit.setup import AGENTS, Conflict, configure, install_links
 
 
 def describe(binary):
@@ -54,6 +54,8 @@ def main():
             sub.add_argument("--accept-merged", action="append", default=[], metavar="PATH",
                              help="Keep a file you already merged and acknowledge its new upstream revision. Repeat per file.")
         if command == "init":
+            sub.add_argument("--agent", action="append", choices=sorted(AGENTS), default=[],
+                             help="Enable project instructions for an agent. Repeat to combine profiles.")
             sub.add_argument("--name", help="Display name for a new game (default: directory name).")
             sub.add_argument("--demo", action="store_true", help="Include the playable field survey and its example fixtures.")
             sub.add_argument("--existing", action="store_true", help="Require existing project settings.")
@@ -73,7 +75,8 @@ def main():
                 raise Conflict("Project gate runner missing. Check --path or initialize the toolkit.")
             return subprocess.call([sys.executable, str(project / "tools/gates.py"), "quality-gate"], cwd=project)
         actions = configure(ROOT, project, name=getattr(args, "name", None),
-                            existing=getattr(args, "existing", False), update=args.command == "update",
+                            agents=getattr(args, "agent", ()), existing=getattr(args, "existing", False),
+                            update=args.command == "update",
                             dry_run=args.dry_run, demo=getattr(args, "demo", False), accept_merged=getattr(args, "accept_merged", ()))
     if args.dry_run:
         print("Dry run")

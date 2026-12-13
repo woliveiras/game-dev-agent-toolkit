@@ -138,7 +138,8 @@ class Run:
                 "--script", str(self.root / "tools/inspect_pack.gd"), "--", *expected], project=False), "PACK")
             if not inspected["files"] or not inspected["main"]:
                 raise EngineError("The release PCK contains no inspectable game.")
-            root_tooling = {"res://AGENTS.md", "res://README.md", "res://game-dev", "res://export_presets.cfg"}
+            root_tooling = {"res://AGENTS.md", "res://CLAUDE.md", "res://GEMINI.md",
+                            "res://.github/copilot-instructions.md", "res://README.md", "res://game-dev", "res://export_presets.cfg"}
             leaked = [s for s in inspected["files"] if s.startswith(dev_dirs) or s in root_tooling]
             # Imported binary paths may survive even when the source path is absent.
             imported_hashes = {hashlib.md5(uri[:-len(".import")].encode()).hexdigest() for uri in

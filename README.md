@@ -48,6 +48,10 @@ The directory supplies the project name. You can also run `setup-game init --nam
 
 Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the relevant `SKILL.md` before working. Try asking the agent to add movement, attack and defeat animations to a character. The project instructions require the asset skill. It checks existing resources, defines the character's contract, exercises the actual character scene in the Animation Lab and Gameplay Gym, captures evidence and tests the production integration. The project decides which animations and states belong to each entity.
 
+### Choose project instructions
+
+The default installs `AGENTS.md` and three project skills. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
+
 ## Adopt or update
 
 From the root of an existing Godot game, run:
