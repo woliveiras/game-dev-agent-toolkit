@@ -24,6 +24,8 @@ For reversible actions, compare a direct press against selection plus confirmati
 
 ## Feel and presentation
 
+Before comparing movement profiles, place distinct stationary landmarks at known intervals in world space. Keep the route, camera framing and reference spacing consistent across runs. A repeated texture alone can hide speed and direction. Ask about stopping, reversing and orientation before revealing the parameters. Record no preference as a valid result and note when sparse scenery limited the comparison.
+
 Record input time, first movement, time to target speed, distance after release, reversal and first camera and feedback changes. Compare the same input sequence in the actual game and lab with physics fixed. Report ticks separately from sampled render times. Insert a known delay to test the observer. Timing can locate a difference. Ask separately which variant a player prefers.
 
 Verify the approved parent bytes, silhouette, scale and animation transitions in the game. A changed parent invalidates inherited approval. Exercise the same interaction with sound muted and remove the alternate cue as a negative control. Keep cue scheduling, listening review, rendered inspection and device testing separate. For production assets follow the project's asset skill.
