@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 24 tasks, including five with multiple fresh sessions. Seven pilots add 45 outcomes. To exercise all 69 outcomes with the same Codex configuration, use these eight commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 24 tasks, including five with multiple fresh sessions. Seven pilots add 49 outcomes. To exercise all 73 outcomes with the same Codex configuration, use these eight commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
@@ -121,7 +121,7 @@ The text answers evaluate specific decisions. They cannot establish that the age
 
 Run `python3 evals/run.py --pilot presentation --timeout 1000`. The control and candidate share instructions, planner, task, project fingerprint and grading. Only the candidate receives the [presentation reference](../skills/game-planner/references/presentation.md). Check the project-local reads, unchanged files and structured decisions in both arms. Arm order alternates.
 
-Three identical route requests have different constraints. Free retries support discovery, permanent debits require visible costs and review, and a reversible planning preview offers details on demand. The other pairs locate the first double debit, compare frame intervals across render rates and audit a changed parent with a missing silent cue. These planning tasks cannot measure actual timing, accessibility or player preference. Use the [native trials](response.md) and [Parcel Room controls](parcel-room.md) to check implementation. See the [0.7 development comparison](../evidence/0.7-development.md) for all attempts.
+Three identical route requests have different constraints. Free retries support discovery, permanent debits require visible costs and review, and a reversible planning preview offers details on demand. Two further pairs test whether the agent can remove a redundant ticker while preserving a storm alert, connect a signed cost to the HUD without assuming novice comprehension, and compare a solo run against both the previous finish and the session best. The remaining pairs locate the first double debit, compare frame intervals across render rates and audit a changed parent with a missing silent cue. These planning tasks cannot measure actual timing, accessibility or player preference. Use the [native trials](response.md) and [Parcel Room controls](parcel-room.md) to check implementation. See the [0.7 development comparison](../evidence/0.7-development.md) for all attempts.
 
 ## Prototype and vertical slice pilot
 

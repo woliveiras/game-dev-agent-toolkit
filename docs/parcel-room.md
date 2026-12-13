@@ -21,22 +21,36 @@ Run the room again with the same mechanics and reversed presentation order. To t
 "${GODOT_BIN:-godot}" --path "$room" -- --free
 ```
 
-## Run the observation sessions
+## Play the refined room
 
-Use two different people unfamiliar with the room, one per order for an initial qualitative comparison. Recruit additional pairs if the observations conflict. Before starting, obtain agreement to record game actions and anonymous notes locally. Explain that the interface and task are being evaluated. The observation launcher uses Brazilian Portuguese. Keep this page and the terminal out of view during play.
-
-From the toolkit checkout run one command per person. A lists the shortcut first. B lists the long route first. Only the order changes.
+From the checkout run either command. A puts the shortcut first. B puts the long route first. Both open the same mission in Brazilian Portuguese.
 
 ```sh
 python3 evals/parcel_session.py A
 python3 evals/parcel_session.py B
 ```
 
-Choose the layout separately from order A or B. The compact layout is the default. Use `--layout classic` for the unchanged 0.6 screen or `--layout planning` to expose exact forecasts with **Tempos** or T. Keep layout fixed when comparing order. The minus battery spends one charge. The checked battery preserves it. Both routes have accessible names and tooltips. Use S and L for direct selection or Tab to move focus. In confirmation mode Enter confirms a selected route, Escape cancels. Use a 900 × 640 window or the tested smaller 720 × 512 view.
+Choose **Iniciar partida** or press Enter. Click or tap a route, press S for the shortcut or L for the long route. Tab moves focus. Each choice starts one delivery. The controls lock during travel. Watch the package, battery and clock. The shortcut shows the HUD battery with −1. Its fill drains as the package moves. Travel time is simulated and independent of reaction speed.
 
-The current observation build adds a map, a moving package, an animated battery and clock, an arrival message and a comparison with the previous completed run in this window. Travel animates the committed result. Pausing freezes the animation. In confirmation layouts, selecting another route skips ahead. In [direct mode](#compare-commitment-and-pause), route controls stay locked until arrival. The simulated cost does not depend on reaction speed. Restarting an incomplete run preserves the last completed time. Closing the window clears the comparison.
+Use the top-right pause button or P. Continue with P or the focused action. To restart mid-run, open pause and choose **Reiniciar** or press R there. R during ordinary play has no effect. Restart skips the briefing. After both packages arrive, choose **Jogar de novo** or press R. The result shows your time, the lowest completed time in this window and, after a retry, the difference from the previous finish. An interrupted trip never replaces either comparison. Closing the window clears these scores.
 
-In the default layout, click a route and then **Entregar** for each parcel. The delivery button becomes available after selection. Keyboard shortcuts still work. Both orders share the same controls. Use the same build for both participants and keep earlier keyboard-only attempts separate.
+### Choose a comparison
+
+Add `--layout NAME` to either command. Hold the order fixed when comparing layouts. The refined screen changes multiple elements at once, so it cannot isolate the effect of one cue.
+
+| Layout | When to use it |
+| --- | --- |
+| `refined` (default) | Mission before play, expanded map, immediate action and personal results |
+| `direct` | Earlier immediate dispatch with the running commentary and visible restart |
+| `compact` | Earlier compact labels with confirmation. Choose a route then **Entregar** or Enter. Escape cancels. |
+| `planning` | Confirmation plus exact forecasts via **Tempos** or T |
+| `classic` | Original 0.6 observation interface |
+
+In confirmation layouts, selecting the next route can skip the previous travel animation. Both immediate layouts lock route controls until arrival. Use a 900 × 640 window or the tested smaller 720 × 512 view.
+
+## Run the observation sessions
+
+Before starting, obtain agreement to record game actions and anonymous notes locally. Keep this page and the terminal out of view during play. Record prior exposure. Familiarity affects interpretation, so distinguish a returning player's preference from first-use recognition. Record which layout and order you launched.
 
 1. Say “Deliver two parcels in as few minutes as you can.” Allow exploration. Note any help, interruption or previous exposure. Avoid demonstrating the keys or indicating which option to use.
 2. After the first delivery, ask what changed and what the player expects to be able to do next. Let them finish before asking about specific cues. Before a retry, ask “What choices did you have? What did you expect to happen? Why did you choose that route?” Record the spontaneous explanation. Then ask about the battery and what they would do differently. Distinguish prompted answers.
