@@ -33,9 +33,11 @@ func build_panel() -> void:
     for label in [time_label, best_label, record_label]:
         label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
         label.add_theme_font_size_override("font_size", 42 if label == time_label else 20)
+        label.hide()
         column.add_child(label)
     record_label.text = "Novo recorde!"
     record_label.add_theme_color_override("font_color", map.MINT)
+    actions[KEY_R].hide()
     actions[KEY_R].reparent(column, false)
     for button in [resume, actions[KEY_R]]:
         button.custom_minimum_size.y = 62
@@ -90,9 +92,6 @@ func refresh() -> void:
     pause_button.position = Vector2(816,21)
     pause_button.size = Vector2(58,56)
     var finished: bool = map.finished
-    var panel: PanelContainer = modal_title.get_parent().get_parent()
-    panel.size = Vector2(450, 364 if finished else 290)
-    panel.position = Vector2(225, 320 - panel.size.y / 2)
     overlay.visible = briefing or owner_state.paused or finished
     actions[KEY_R].visible = finished
     actions[KEY_R].text = "Jogar novamente"
@@ -110,6 +109,9 @@ func refresh() -> void:
         modal_title.text = "Entregue os dois pacotes\nno menor tempo" if briefing else "Jogo pausado"
     modal_title.add_theme_font_size_override("font_size", 26 if briefing else 32)
     resume.text = "Iniciar partida" if briefing else "Continuar  [P]"
+    var panel: PanelContainer = modal_title.get_parent().get_parent()
+    panel.size = Vector2(450, 364 if finished else 290)
+    panel.position = Vector2(225, 320 - panel.size.y / 2)
     if briefing:
         for button in actions.values():
             button.focus_mode = Control.FOCUS_NONE

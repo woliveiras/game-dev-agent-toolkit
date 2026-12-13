@@ -8,6 +8,8 @@ func run() -> void:
     await process_frame
     room = current_scene
     var state = room.owner_state
+    var card: Control = room.modal_title.get_parent().get_parent()
+    expect(card.size.y <= 290 and card.get_global_rect().get_center().y == 320, "Mission includes hidden result space")
     var short: Button = room.actions[KEY_S]
     var long: Button = room.actions[KEY_L]
     expect(room.resume.has_focus() and room.resume.get_theme_stylebox("focus") is StyleBoxEmpty,
