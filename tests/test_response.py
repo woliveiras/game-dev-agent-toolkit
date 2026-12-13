@@ -31,3 +31,14 @@ class ResponseTests(unittest.TestCase):
             trial.install_demo(game)
             trial.run(game, "--headless", "--import")
             trial.run(game, "--headless", "--script", Path(__file__).with_name("probe_wasd.gd").resolve())
+
+    def test_idle_courier_remains_visible_before_and_after_movement(self):
+        import tempfile
+        import response_trial as trial
+        if not trial.godot_binary():
+            self.skipTest("needs Godot")
+        with tempfile.TemporaryDirectory() as tmp:
+            game = Path(tmp) / "survey"
+            trial.install_demo(game)
+            trial.run(game, "--headless", "--import")
+            trial.run(game, "--headless", "--script", Path(__file__).with_name("probe_courier_visibility.gd").resolve())
