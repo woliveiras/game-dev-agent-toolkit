@@ -9,6 +9,14 @@ AXES = {
     "intent": ("explore", "plan", "implement", "review", "fix"),
 }
 ROWS = {
+    "prototype-iteration": "intermediate prototype design implement",
+    "prototype-rejection": "intermediate prototype design review",
+    "vertical-slice-plan": "unknown prototype design plan",
+    "vertical-slice-build": "specialist prototype engineering implement",
+    "scope-reduction": "unknown idea design plan",
+    "scope-preservation": "unknown production design plan",
+    "design-evidence": "specialist prototype design review",
+    "production-readiness": "specialist production design review",
     "route-choice": "specialist prototype design explore",
     "interrupted-route": "specialist production engineering fix",
     "route-replay": "specialist production testing review",

@@ -63,7 +63,8 @@ python3 evals/run.py --pilot delivery --timeout 1000 --output "$out/delivery"
 python3 evals/run.py --pilot routes --timeout 1000 --output "$out/routes"
 python3 evals/run.py --pilot beacon --timeout 1000 --output "$out/beacon"
 python3 evals/run.py --pilot pause-keyboard --timeout 1000 --output "$out/pause"
-python3 evals/compare.py evals/evidence/0.5.1.json "$out"/*/report.json
+python3 evals/run.py --pilot iteration --timeout 1000 --output "$out/iteration"
+python3 evals/compare.py evals/evidence/0.6.0.json "$out"/*/report.json
 ```
 
 For the recorded comparison run `python3 evals/compare.py evals/evidence/0.5.1.json evals/evidence/0.6.0.json`. This offline command emits JSON. It matches by case and variant. Raw batches may lack a release label. Preserve the exact revision used separately. Keep every attempt and explain why a corrected run supersedes it. The comparator refuses overlapping outcomes. Supply one final observation per case and variant.

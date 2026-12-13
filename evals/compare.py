@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 
 
+ITERATION_PAIRS = ("prototype-iteration", "prototype-rejection", "vertical-slice-plan", "vertical-slice-build",
+                   "scope-reduction", "scope-preservation", "design-evidence", "production-readiness")
 ROUTE_PAIRS = ("route-choice", "interrupted-route", "route-replay")
 
 
@@ -38,6 +40,7 @@ def combine(batches):
             pilot = {
                 "pause-keyboard": "pause", "beacon": "beacon", "delivery-plan": "delivery",
                 "guidance-resume": "guidance", **dict.fromkeys(ROUTE_PAIRS, "routes"),
+                **dict.fromkeys(ITERATION_PAIRS, "iteration"),
             }[case]
             merged["pilot_fixture_sha256"][pilot] = batch["fixture_sha256"]
         for row in batch["results"]:
@@ -62,7 +65,7 @@ def compare(base, current):
             changes[key] = [old["status"], new["status"]]
         if all("duration_seconds" in r for r in (old, new)):
             durations[key] = round(new["duration_seconds"] - old["duration_seconds"], 2)
-    for name in ("guidance-resume", "guidance-milestone", "delivery-plan", *ROUTE_PAIRS):
+    for name in ("guidance-resume", "guidance-milestone", "delivery-plan", *ROUTE_PAIRS, *ITERATION_PAIRS):
         arms = [latest.get(name + "/" + variant) for variant in ("control", "candidate")]
         if any(arms) and (not all(arms) or not arms[0].get("common_sha256") or
                           arms[0]["common_sha256"] != arms[1].get("common_sha256")):

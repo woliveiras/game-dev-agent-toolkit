@@ -9,13 +9,14 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 23 tasks, including five with multiple fresh sessions. Five pilots add seventeen outcomes. To exercise all 40 outcomes with the same Codex configuration, use these six commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 23 tasks, including five with multiple fresh sessions. Six pilots add 33 outcomes. To exercise all 56 outcomes with the same Codex configuration, use these seven commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
 python3 evals/run.py --pilot guidance --timeout 1000
 python3 evals/run.py --pilot delivery --timeout 1000
 python3 evals/run.py --pilot routes --timeout 1000
+python3 evals/run.py --pilot iteration --timeout 1000
 python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
 ```
@@ -112,6 +113,23 @@ Run `python3 evals/run.py --pilot routes --timeout 1000`. These three matched co
 - **route-replay** asks for the first divergent event in two supplied traces. The review stays read-only. Independent fixture tests replay the same faults in Godot.
 
 The text answers evaluate specific decisions. They cannot establish that the agent's broader design advice is sound. Media quality, human recognition, device behavior and production rollout remain separate checks.
+
+## Prototype and vertical slice pilot
+
+Run `python3 evals/run.py --pilot iteration --timeout 1000`. The control and candidate share instructions, planner, task and starting project. Only the candidate receives the [slice reference](../skills/game-planner/references/slice.md). Arm order alternates. The runner verifies local reads in each process. Compare both outcomes and common fingerprints before interpreting the result. A successful prompted read does not establish automatic discovery.
+
+| Pair | Independent evidence |
+| --- | --- |
+| prototype-iteration | Measure three route totals before and after the edit, pass observations to a fresh session and replay the retained change. |
+| prototype-rejection | Apply a worse cost, check the decision record and verify restoration of both source and outcomes. |
+| vertical-slice-plan | Preserve the second delivery, retry, presentation, integration and reserve within budget. |
+| vertical-slice-build | Complete the missing deadline rule in [Dispatch](dispatch.md). Reject out-of-scope edits. Replay failure, retry and an exact-boundary win from source and pack. |
+| scope-reduction | Defer both optional systems and preserve the approval trigger. |
+| scope-preservation | Reconcile an existing director decision with a newer backlog suggestion in an isolated session. |
+| design-evidence | Keep comprehension and causality unknown given synthetic choices alone. |
+| production-readiness | Separate verified checks from missing player, listening and cost evidence. |
+
+The five planning and review tasks use structured answers and unchanged game snapshots. They test specific decisions under supplied constraints. The scope recovery fixture starts with a prepared handoff. The build fixture supplies the room, visuals and sound. Neither task measures independent production from a blank project. The [human observation protocol](parcel-room.md#run-the-observation-sessions) remains separate.
 
 ## Paired gameplay pilot
 

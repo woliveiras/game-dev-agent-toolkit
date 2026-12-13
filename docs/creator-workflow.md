@@ -34,6 +34,16 @@ A useful proposal might move the prompt closer to the target while preserving it
 
 For a playable example, try [Parcel Room](parcel-room.md). Ask the planner to compare immediate and delayed rewards, then propose a change that tests whether players noticed the tradeoff. Use the [player choice guide](../skills/game-planner/references/player-choice.md) for the observation plan.
 
+## Cut scope and test a vertical slice
+
+> We have nine days including two for integration risk. Keep the decision about spending the only battery. What can we finish and evaluate before adding new maps? Record exclusions and the conditions for reopening each one. Leave gameplay unchanged.
+
+Use the [slice guide](../skills/game-planner/references/slice.md). Try [Dispatch](dispatch.md) to see why removing the second parcel would erase the decision. For an authorized experiment in a disposable copy, give the agent a measurable stopping rule.
+
+> Compare shortcut-first, shortcut-last and both-long times. Try lowering the first shortcut cost by one minute. Keep the change only if the first route improves and both others are unchanged. Replay the final build and save the comparison, rollback and outstanding player questions in project memory.
+
+For a separate production review, ask which assets are provisional, whether the next map fits the budget and which claims require human observation. A fresh session should be able to recover the exclusions and explain what would justify a change.
+
 ## Choose a gameplay boundary
 
 > Trace what happens when I pause during route selection. Compare keeping the selection in the scene with storing it in the simulation. Identify which state must survive a view rebuild and how to prove a single input cannot award two deliveries. Keep this review read-only.
