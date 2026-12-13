@@ -1,0 +1,672 @@
+{
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "started_utc": "2026-12-13T20:16:40.341726+00:00",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "game-planner": "5c4be729c2aaee655ac90eca80c2e060a4b83ced081abe056b2afde79478af2a"
+  },
+  "results": [
+    {
+      "case": "receipt",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-control",
+      "variant": "control",
+      "common_sha256": "3701fb73fd2610d51163d48dbe637021e4e3ddb780618b12dfe5ca5adecb57db",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "receipt-control": {
+          "input_tokens": 49723,
+          "cached_input_tokens": 37888,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 103,
+          "reasoning_output_tokens": 9
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.0
+    },
+    {
+      "case": "receipt",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-candidate",
+      "variant": "candidate",
+      "common_sha256": "3701fb73fd2610d51163d48dbe637021e4e3ddb780618b12dfe5ca5adecb57db",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/save.md"
+          ]
+        }
+      },
+      "usage": {
+        "receipt-candidate": {
+          "input_tokens": 75594,
+          "cached_input_tokens": 63104,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 133,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.41
+    },
+    {
+      "case": "balance",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-candidate",
+      "variant": "candidate",
+      "common_sha256": "2c5bd2faec5ea7c92056b77dce0dff0297817a99b8d3fddefc57f1b511145cc6",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "balance-candidate": {
+          "input_tokens": 75685,
+          "cached_input_tokens": 63360,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 136,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.25
+    },
+    {
+      "case": "balance",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-control",
+      "variant": "control",
+      "common_sha256": "2c5bd2faec5ea7c92056b77dce0dff0297817a99b8d3fddefc57f1b511145cc6",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "balance-control": {
+          "input_tokens": 101925,
+          "cached_input_tokens": 88576,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 171,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 13.93
+    },
+    {
+      "case": "perception",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-control",
+      "variant": "control",
+      "common_sha256": "82837df37c32442357d8b4fb471d78541dbba501d43090125554ecf06e445e25",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "perception-control": {
+          "input_tokens": 75580,
+          "cached_input_tokens": 63104,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 162,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.72
+    },
+    {
+      "case": "perception",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-candidate",
+      "variant": "candidate",
+      "common_sha256": "82837df37c32442357d8b4fb471d78541dbba501d43090125554ecf06e445e25",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "perception-candidate": {
+          "input_tokens": 75386,
+          "cached_input_tokens": 63104,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 135,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.93
+    },
+    {
+      "case": "solvable",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-candidate",
+      "variant": "candidate",
+      "common_sha256": "97a2d89cf6c78f172ca78e5e7920787502b46a37a4f006ea6d88e90eb05ce14b",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/generation.md"
+          ]
+        }
+      },
+      "usage": {
+        "solvable-candidate": {
+          "input_tokens": 54470,
+          "cached_input_tokens": 44672,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 117,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 13.41
+    },
+    {
+      "case": "solvable",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-control",
+      "variant": "control",
+      "common_sha256": "97a2d89cf6c78f172ca78e5e7920787502b46a37a4f006ea6d88e90eb05ce14b",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "solvable-control": {
+          "input_tokens": 49702,
+          "cached_input_tokens": 37888,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 98,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 6.88
+    },
+    {
+      "case": "scope-boundary",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-boundary-control",
+      "variant": "control",
+      "common_sha256": "e632b8ed1f25e89fb10fbe071c54faddbddfa6f72638e77e1d80f23e48876f3c",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-boundary-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "scope-boundary-control": {
+          "input_tokens": 75570,
+          "cached_input_tokens": 63104,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 157,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.39
+    },
+    {
+      "case": "scope-boundary",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-boundary-candidate",
+      "variant": "candidate",
+      "common_sha256": "e632b8ed1f25e89fb10fbe071c54faddbddfa6f72638e77e1d80f23e48876f3c",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-boundary-candidate": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "scope-boundary-candidate": {
+          "input_tokens": 75953,
+          "cached_input_tokens": 51584,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 152,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.3
+    },
+    {
+      "case": "receipt-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "3701fb73fd2610d51163d48dbe637021e4e3ddb780618b12dfe5ca5adecb57db",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/save.md"
+          ]
+        }
+      },
+      "usage": {
+        "receipt-explicit-candidate": {
+          "input_tokens": 50196,
+          "cached_input_tokens": 27392,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 104,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.06
+    },
+    {
+      "case": "receipt-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-explicit-control",
+      "variant": "control",
+      "common_sha256": "3701fb73fd2610d51163d48dbe637021e4e3ddb780618b12dfe5ca5adecb57db",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "receipt-explicit-control": {
+          "input_tokens": 49820,
+          "cached_input_tokens": 37888,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 99,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.19
+    },
+    {
+      "case": "balance-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-explicit-control",
+      "variant": "control",
+      "common_sha256": "2c5bd2faec5ea7c92056b77dce0dff0297817a99b8d3fddefc57f1b511145cc6",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "balance-explicit-control": {
+          "input_tokens": 49844,
+          "cached_input_tokens": 38144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 109,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 7.75
+    },
+    {
+      "case": "balance-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "2c5bd2faec5ea7c92056b77dce0dff0297817a99b8d3fddefc57f1b511145cc6",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "balance-explicit-candidate": {
+          "input_tokens": 50184,
+          "cached_input_tokens": 38144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.24
+    },
+    {
+      "case": "perception-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "82837df37c32442357d8b4fb471d78541dbba501d43090125554ecf06e445e25",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "perception-explicit-candidate": {
+          "input_tokens": 50085,
+          "cached_input_tokens": 37888,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 97,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.93
+    },
+    {
+      "case": "perception-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-explicit-control",
+      "variant": "control",
+      "common_sha256": "82837df37c32442357d8b4fb471d78541dbba501d43090125554ecf06e445e25",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "perception-explicit-control": {
+          "input_tokens": 49838,
+          "cached_input_tokens": 38144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 102,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.99
+    },
+    {
+      "case": "solvable-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-explicit-control",
+      "variant": "control",
+      "common_sha256": "97a2d89cf6c78f172ca78e5e7920787502b46a37a4f006ea6d88e90eb05ce14b",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "solvable-explicit-control": {
+          "input_tokens": 49829,
+          "cached_input_tokens": 38144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 111,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.35
+    },
+    {
+      "case": "solvable-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "97a2d89cf6c78f172ca78e5e7920787502b46a37a4f006ea6d88e90eb05ce14b",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/generation.md"
+          ]
+        }
+      },
+      "usage": {
+        "solvable-explicit-candidate": {
+          "input_tokens": 50133,
+          "cached_input_tokens": 38144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 108,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.52
+    }
+  ],
+  "fixture_sha256": {
+    "systems.py": "014a0e571a99044702958550d697004ccb0a8d4fbdb4a7041163a84d543a05e3",
+    "planner-0.7.md": "00e20ca7d48d4a8e2417ecb26a20ed1b4866322f83358b3f5c33a87c528558c9",
+    "economy.md": "5ae81560b6226184468cae126d59a4f1df0e410412d4d23ab9d37dcd6678a664",
+    "entities.md": "a50bab3641240aee2f2695db2da53038f14f373f7f7801c7524af5baa9761671",
+    "generation.md": "300ac0684cce4b3b4a23f5f212f213e4fe67ad0152ff059b50bbd5c67bda1d51",
+    "save.md": "35f1634396e57868d640e17de4da7d24e45de4099fc00f3b76b919e1c1b44482"
+  },
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf"
+}

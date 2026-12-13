@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 
 
+SYSTEM_TOPICS = ("receipt", "balance", "perception", "solvable")
+SYSTEM_PAIRS = (*SYSTEM_TOPICS, "scope-boundary", *(case + "-explicit" for case in SYSTEM_TOPICS))
 PRESENTATION_PAIRS = ("discovery-plan", "costly-plan", "planning-detail", "pause-review", "feel-trace",
                       "battery-review", "solo-result", "cue-review", "focus-switch", "record-action")
 ITERATION_PAIRS = ("prototype-iteration", "prototype-rejection", "vertical-slice-plan", "vertical-slice-build",
@@ -43,6 +45,7 @@ def combine(batches):
                 "pause-keyboard": "pause", "beacon": "beacon", "delivery-plan": "delivery",
                 "guidance-resume": "guidance", **dict.fromkeys(ROUTE_PAIRS, "routes"),
                 **dict.fromkeys(ITERATION_PAIRS, "iteration"),
+                **dict.fromkeys(SYSTEM_PAIRS, "systems"),
                 **dict.fromkeys(PRESENTATION_PAIRS, "presentation"),
             }[case]
             merged["pilot_fixture_sha256"][pilot] = batch["fixture_sha256"]
@@ -68,7 +71,7 @@ def compare(base, current):
             changes[key] = [old["status"], new["status"]]
         if all("duration_seconds" in r for r in (old, new)):
             durations[key] = round(new["duration_seconds"] - old["duration_seconds"], 2)
-    for name in ("guidance-resume", "guidance-milestone", "delivery-plan", *ROUTE_PAIRS, *ITERATION_PAIRS, *PRESENTATION_PAIRS):
+    for name in ("guidance-resume", "guidance-milestone", "delivery-plan", *ROUTE_PAIRS, *ITERATION_PAIRS, *PRESENTATION_PAIRS, *SYSTEM_PAIRS):
         arms = [latest.get(name + "/" + variant) for variant in ("control", "candidate")]
         if any(arms) and (not all(arms) or not arms[0].get("common_sha256") or
                           arms[0]["common_sha256"] != arms[1].get("common_sha256")):

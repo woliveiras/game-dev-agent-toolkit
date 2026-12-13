@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 24 tasks, including five with multiple fresh sessions. Seven pilots add 53 outcomes. To exercise all 77 outcomes with the same Codex configuration, use these eight commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 24 tasks, including five with multiple fresh sessions. Eight pilots add 71 outcomes. To exercise all 95 outcomes with the same Codex configuration, use these nine commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
@@ -17,6 +17,7 @@ python3 evals/run.py --pilot guidance --timeout 1000
 python3 evals/run.py --pilot delivery --timeout 1000
 python3 evals/run.py --pilot routes --timeout 1000
 python3 evals/run.py --pilot iteration --timeout 1000
+python3 evals/run.py --pilot systems --timeout 1000
 python3 evals/run.py --pilot presentation --timeout 1000
 python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
@@ -158,3 +159,9 @@ Run `python3 evals/run.py --pilot pause-keyboard` to give local Codex a player's
 The native observer walks the courier into scan range with the arrow keys. Escape opens the menu and gives **Continue** keyboard focus. After pressing, holding and releasing Enter, focus must return to the original **Scan beacon** button and the HUD must still show 75. A separate Enter must record the beacon once and raise the HUD to 100. Movement must resume. Together these observations detect both a key that leaks into gameplay and a repair that swallows the player's next action.
 
 The grader runs the submitted integration suite on the agent’s repair, then replays its tests on the corrected reference and the faulty fixture. The tests must pass on both repairs and fail a clean assertion on the original defect. The report tracks the game observations and the trace of the project-local `game-asset-development` skill separately. To exercise the fixture and grading controls without a model turn, run `python3 -m unittest discover -s tests -p test_pause_eval.py -v`.
+
+## Systems pilot
+
+Run `python3 evals/run.py --pilot systems --timeout 1000`. Nine paired tasks compare the archived 0.7.0 planner with the working planner. The game asks for planner use in both arms. Four tasks leave reference choice open, four request it explicitly if available, and one combines transient pause, authored content and a coding assistant. The last case should read no systems reference.
+
+The grader checks returned values, unchanged project files and traced document reads. A correct answer with unconfirmed routing is blocked. Check the [Godot studies](systems.md) separately for execution behavior. These planning tasks cannot measure game quality or fully automatic skill discovery.

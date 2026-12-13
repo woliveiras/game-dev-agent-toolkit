@@ -23,6 +23,7 @@ import delivery
 import routes
 import iteration
 import presentation
+import systems
 import slice_trial
 import lifecycle
 import guidance
@@ -151,7 +152,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    paired = presentation if case in presentation.PROMPTS else iteration
+    paired = systems if case in systems.PROMPTS else (presentation if case in presentation.PROMPTS else iteration)
     if case in paired.PROMPTS:
         prompt = paired.PROMPTS[case]
         result["variant"] = variant
@@ -295,6 +296,17 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     complete, planner = observed_turn(events, "game-planner", work)
                     if exit_code or not complete:
                         raise RuntimeError("Incomplete paired task")
+                    if paired is systems:
+                        if variant == "control":
+                            _, planner, _ = observed_document(events, systems.PLANNER, systems.BASE.read_text().strip(), work)
+                        refs = []
+                        for path in sorted(set(systems.REFS.values())):
+                            text = (ROOT / path.removeprefix(".agents/")).read_text().strip()
+                            if observed_document(events, path, text, work)[1]:
+                                refs.append(path)
+                        reads[folder.name] = {"planner": planner, "reference": refs}
+                        result["usage"][folder.name] = guidance.usage(events)
+                        return
                     ref = paired.REFERENCE
                     text = (ROOT / ref.removeprefix(".agents/")).read_text().strip()
                     _, source, _ = observed_document(events, ref, text, work)
@@ -312,6 +324,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                                                        cli, evidence, follow)
                 routed = all(r["planner"] and bool(r["reference"]) == (variant == "candidate")
                              for r in reads.values())
+                if paired is systems:
+                    expected = [systems.REFS[case]] if variant == "candidate" and case in systems.REFS else []
+                    routed = all(r["planner"] and r["reference"] == expected for r in reads.values())
                 result["routing_status"] = "PASS" if routed else "BLOCKED"
                 result["status"] = verdict(result["assertions"], routed)
                 return result
@@ -391,7 +406,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--pilot", choices=["presentation", "iteration", "routes", "delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
+    selection.add_argument("--pilot", choices=["systems", "presentation", "iteration", "routes", "delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
     selection.add_argument("--case", choices=(*PROMPTS, *CREATOR), action="append", help="run a named task (repeatable)")
     parser.add_argument("--candidate-first", action="store_true", help="reverse delivery pilot order")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
@@ -405,6 +420,7 @@ def main():
             print(f"{case}\n  {prompt}")
         for name, (request, _) in CREATOR.items():
             print(f"{name}\n  {request}")
+        print("--pilot systems: paired progress, economy, NPC and generation decisions")
         print("--pilot presentation: paired hierarchy, interaction, timing and cue decisions")
         print("--pilot iteration: paired scope, prototype and vertical slice tasks")
         print("--pilot routes: paired choice, interruption and replay tasks")
@@ -438,7 +454,11 @@ def main():
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     if args.pilot:
-        if args.pilot == "presentation":
+        if args.pilot == "systems":
+            tasks = [(case, variant) for i, case in enumerate(systems.PROMPTS)
+                     for variant in (("candidate", "control") if i % 2 else ("control", "candidate"))]
+            fixtures = [ROOT / "evals/systems.py", systems.BASE, *[ROOT / p.removeprefix(".agents/") for p in sorted(set(systems.REFS.values()))]]
+        elif args.pilot == "presentation":
             tasks = [(case, variant) for i, case in enumerate(presentation.PROMPTS)
                      for variant in (("candidate", "control") if i % 2 else ("control", "candidate"))]
             fixtures = [ROOT / "evals/presentation.py", ROOT / presentation.REFERENCE.removeprefix(".agents/")]
