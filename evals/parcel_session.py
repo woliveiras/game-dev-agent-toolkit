@@ -11,7 +11,7 @@ from cases import ROOT, godot_binary
 from routes import BASE
 
 
-def prepare(work):
+def prepare(work, layout="classic"):
     shutil.copytree(BASE, work)
     shutil.copyfile(ROOT / "evals/observe_parcel.gd", work / "observe.gd")
     shutil.copyfile(ROOT / "evals/parcel_map.gd", work / "parcel_map.gd")
@@ -20,16 +20,21 @@ def prepare(work):
                        .replace("viewport_width=760", "viewport_width=900")
                        .replace("viewport_height=420", "viewport_height=640"))
     scene = work / "main.tscn"
-    scene.write_text(scene.read_text().replace("res://room.gd", "res://observe.gd"))
+    script = "observe.gd"
+    if layout != "classic":
+        script = "compact_parcel.gd"
+        shutil.copyfile(ROOT / "evals" / script, work / script)
+    scene.write_text(scene.read_text().replace("res://room.gd", "res://" + script))
 
 
-def options(order):
-    return ["--swap"] if order == "B" else []
+def options(order, layout="classic"):
+    return (["--swap"] if order == "B" else []) + (["--planning"] if layout == "planning" else [])
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("order", choices=["A", "B"])
+    parser.add_argument("--layout", choices=["classic", "compact", "planning"], default="compact")
     args = parser.parse_args()
     godot = godot_binary()
     if not godot:
@@ -38,13 +43,13 @@ def main():
     out.mkdir(parents=True)
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp) / "room"
-        prepare(work)
+        prepare(work, args.layout)
         build = hashlib.sha256()
         for path in sorted(work.iterdir()):
             if path.suffix in {".godot", ".tscn", ".gd"}:
                 build.update(path.read_bytes())
         notes = out / "notes.md"
-        notes.write_text(f"# Parcel Room · order {args.order}\n\nBuild SHA256 `{build.hexdigest()}`\n\n"
+        notes.write_text(f"# Parcel Room · {args.layout} · order {args.order}\n\nBuild SHA256 `{build.hexdigest()}`\n\n"
             "Prior exposure and device category (no identifiers)\n\n"
             "First attempt, assistance and interruptions\n\n"
             "What changed after the first delivery (spontaneous, then prompted)\n\n"
@@ -53,7 +58,7 @@ def main():
             "Reason for the first choice and proposed change on retry\n\n"
             "Observer interpretation and uncertainty\n")
         print(f"Session notes: {notes}", flush=True)
-        result = subprocess.run([godot, "--path", work, "--", *options(args.order)])
+        result = subprocess.run([godot, "--path", work, "--", *options(args.order, args.layout)])
         actions = work / "actions.jsonl"
         if actions.is_file():
             shutil.copyfile(actions, out / actions.name)

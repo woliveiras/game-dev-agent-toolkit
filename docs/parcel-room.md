@@ -32,6 +32,8 @@ python3 evals/parcel_session.py A
 python3 evals/parcel_session.py B
 ```
 
+Choose the layout separately from order A or B. The compact layout is the default. Use `--layout classic` for the unchanged 0.6 screen or `--layout planning` to expose exact forecasts with **Tempos** or T. Keep layout fixed when comparing order. The minus battery spends one charge. The checked battery preserves it. Both routes have accessible names and tooltips. Use S and L for direct selection or Tab to move focus. In confirmation mode Enter confirms a selected route, Escape cancels. Use a 900 × 640 window or the tested smaller 720 × 512 view.
+
 The current observation build adds a map, a moving package, an animated battery and clock, an arrival message and a comparison with the previous completed run in this window. Travel animates the committed result. Pausing freezes the animation and selecting another route skips ahead. The simulated cost does not depend on reaction speed. Restarting an incomplete run preserves the last completed time. Closing the window clears the comparison.
 
 In the game window, click a route and then **Entregar** for each parcel. The delivery button becomes available after selection. Keyboard shortcuts still work. Both orders share the same controls. Use the same build for both participants and keep earlier keyboard-only attempts separate.
