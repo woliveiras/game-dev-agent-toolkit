@@ -6,6 +6,9 @@ var time_label := Label.new()
 var best_label := Label.new()
 var record_label := Label.new()
 var new_record := false
+var ring: StyleBox
+var no_ring := StyleBoxEmpty.new()
+var navigating := true
 
 func build_panel() -> void:
     direct = true
@@ -45,7 +48,30 @@ func build_panel() -> void:
             button.add_theme_stylebox_override(mode, style)
         for color in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
             button.add_theme_color_override(color, map.INK)
+    ring = resume.get_theme_stylebox("focus")
+    show_navigation(false)
     resume.grab_focus.call_deferred()
+
+func show_navigation(enabled: bool) -> void:
+    if navigating == enabled:
+        return
+    navigating = enabled
+    for button in actions.values() + [resume, retry]:
+        button.add_theme_stylebox_override("focus", ring if enabled else no_ring)
+
+func _input(event: InputEvent) -> void:
+    # Preserve focus ownership across pointer and navigation input.
+    if event is InputEventScreenTouch and event.pressed:
+        show_navigation(false)
+    elif event is InputEventMouseButton and event.pressed and event.device != InputEvent.DEVICE_ID_EMULATION:
+        show_navigation(false)
+    elif event is InputEventKey and event.pressed and not event.echo:
+        show_navigation(true)
+    elif event is InputEventJoypadButton and event.pressed:
+        show_navigation(true)
+    elif event is InputEventJoypadMotion and event.axis in [JOY_AXIS_LEFT_X, JOY_AXIS_LEFT_Y] and absf(event.axis_value) > 0.5:
+        show_navigation(true)
+    super(event)
 
 func draw_cost(route: Button) -> void:
     map.battery(route, Vector2(21,27), 0.8, float(owner_state.charge))
@@ -100,6 +126,8 @@ func act(key: int, source: String) -> void:
     if key == KEY_R and not owner_state.paused and not map.finished:
         return
     super(key, source)
+    if key == KEY_R:
+        actions[KEY_L if swapped else KEY_S].grab_focus()
 
 func advance(delta: float) -> void:
     var completed: bool = map.finished

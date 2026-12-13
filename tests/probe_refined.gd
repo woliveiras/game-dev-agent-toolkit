@@ -10,6 +10,12 @@ func run() -> void:
     var state = room.owner_state
     var short: Button = room.actions[KEY_S]
     var long: Button = room.actions[KEY_L]
+    expect(room.resume.has_focus() and room.resume.get_theme_stylebox("focus") is StyleBoxEmpty,
+        "Initial ring or missing keyboard entry")
+    key(KEY_TAB)
+    expect(room.resume.get_theme_stylebox("focus") is StyleBoxFlat, "Keyboard navigation has no ring")
+    root.push_input(InputEventMouseMotion.new(), true)
+    expect(room.resume.get_theme_stylebox("focus") is StyleBoxFlat, "Pointer drift hid keyboard focus")
     key(KEY_L)
     key(KEY_P)
     key(KEY_R)
@@ -25,6 +31,17 @@ func run() -> void:
     else:
         key(KEY_ENTER)
     expect(not room.overlay.visible and state.delivered == 0, "Start committed a route")
+    expect((long.get_theme_stylebox("focus") is StyleBoxEmpty) == room.swapped, "Wrong start modality")
+    if room.swapped:
+        var axis := InputEventJoypadMotion.new()
+        axis.axis_value = 0.1
+        root.push_input(axis, true)
+        expect(long.get_theme_stylebox("focus") is StyleBoxEmpty, "Stick drift exposed ring")
+        var pad := InputEventJoypadButton.new()
+        pad.button_index = JOY_BUTTON_DPAD_RIGHT
+        pad.pressed = true
+        root.push_input(pad, true)
+        expect(long.get_theme_stylebox("focus") is StyleBoxFlat and state.delivered == 0, "Pad navigation failed")
     expect(not room.hint.visible and not room.actions[KEY_R].visible, "Unexpected HUD clutter")
     expect(room.actions[KEY_P].position.y < 90 and short.position.y > 500, "Play area did not grow")
     expect((short.position.x > long.position.x) == room.swapped, "Order changed")
@@ -82,6 +99,10 @@ func run() -> void:
     await process_frame
     await click_at(room.actions[KEY_R].get_global_rect().get_center())
     expect(state.delivered == 0 and not room.overlay.visible, "Mouse replay failed")
+    expect(short.get_theme_stylebox("focus") is StyleBoxEmpty, "Mouse replay left a ring")
+    key(KEY_TAB)
+    expect(short.get_theme_stylebox("focus") is StyleBoxFlat and root.gui_get_focus_owner() != null,
+        "Keyboard focus lost after replay")
     await click_at(short.get_node("Cost").get_global_rect().get_center())
     expect(state.snapshot() == [1,0,2,"",false], "Cost label intercepted or duplicated the click")
     quit(int(errors > 0))
