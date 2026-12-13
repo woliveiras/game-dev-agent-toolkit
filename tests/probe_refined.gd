@@ -26,6 +26,7 @@ func run() -> void:
     expect(not room.hint.visible and not room.actions[KEY_R].visible, "Unexpected HUD clutter")
     expect(room.actions[KEY_P].position.y < 90 and short.position.y > 500, "Play area did not grow")
     expect((short.position.x > long.position.x) == room.swapped, "Order changed")
+    expect(long.has_node("Cost") and long.get_node("Cost").text == "0", "Free route cost missing")
     tap(long)
     room.advance(0.35)
     expect(room.map.energy == 1, "Free trip drained charge")
