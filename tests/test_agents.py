@@ -106,4 +106,5 @@ class AgentProfilesTest(unittest.TestCase):
         for directory in [personal / "skills", self.game / ".agents/skills"]:
             self.assertTrue((directory / "game-planner/SKILL.md").is_file())
             self.assertTrue((directory / "game-planner/references/playtest.md").is_file())
+            self.assertTrue((directory / "game-planner/references/engineering-plan.md").is_file())
         self.assertFalse((self.game / "docs/game-design.md").exists())

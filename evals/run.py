@@ -19,6 +19,7 @@ import time
 import adaptation
 import beacon
 import continuity
+import delivery
 import lifecycle
 import guidance
 import pause_keyboard
@@ -132,7 +133,10 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    if case in guidance.PAIRS:
+    if case == delivery.NAME:
+        prompt = delivery.PROMPT
+        result["variant"] = variant
+    elif case in guidance.PAIRS:
         prompt, skill, judge = guidance.PAIRS[case]
         result["variant"] = variant
     elif case in CREATOR:
@@ -172,10 +176,11 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
-            if case in guidance.PAIRS:
+            if case in guidance.PAIRS or case == delivery.NAME:
                 if not all(flag in caps for flag in ("--ignore-user-config", "--ephemeral")):
                     raise RuntimeError("The guidance comparison needs ephemeral runs without user config.")
-                before, result["common_sha256"] = guidance.prepare(case, work, variant)
+                if case in guidance.PAIRS:
+                    before, result["common_sha256"] = guidance.prepare(case, work, variant)
             else:
                 before = make_game(work)
             command = [cli, "exec", "--sandbox", "workspace-write", "--skip-git-repo-check", "--json",
@@ -190,6 +195,11 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             if args.model:
                 command.extend(["--model", args.model])
             command.append("-")
+            if case == delivery.NAME:
+                delivery.evaluate(work, variant, cli, evidence, result,
+                                  partial(invoke, command, timeout=args.timeout), observed_document)
+                result["status"] = verdict(result["assertions"], result["routing_status"] == "PASS")
+                return result
             if case in CREATOR:
                 reads = result["reads"] = {}
 
@@ -299,8 +309,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--pilot", choices=["guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
+    selection.add_argument("--pilot", choices=["delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
     selection.add_argument("--case", choices=(*PROMPTS, *CREATOR), action="append", help="run a named task (repeatable)")
+    parser.add_argument("--candidate-first", action="store_true", help="reverse delivery pilot order")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
     parser.add_argument("--codex", default=os.environ.get("CODEX_BIN", "codex"))
     parser.add_argument("--local-provider", help="use a configured local provider supported by codex exec --oss")
@@ -312,10 +323,13 @@ def main():
             print(f"{case}\n  {prompt}")
         for name, (request, _) in CREATOR.items():
             print(f"{name}\n  {request}")
+        print("--pilot delivery: compare engineering handoffs with and without the planning reference")
         print("--pilot guidance: compare project-only briefs with installed guidance")
         print("--pilot beacon: paired beacon and adjacent HUD tasks")
         print("--pilot pause-keyboard: resume play and record a signal with the keyboard")
         return 0
+    if args.candidate_first and args.pilot != "delivery":
+        parser.error("--candidate-first requires --pilot delivery")
     if args.timeout <= 0:
         parser.error("--timeout must be positive")
     date = datetime.now(timezone.utc)
@@ -339,7 +353,11 @@ def main():
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     if args.pilot:
-        if args.pilot == "guidance":
+        if args.pilot == "delivery":
+            order = ("candidate", "control") if args.candidate_first else ("control", "candidate")
+            tasks = [(delivery.NAME, variant) for variant in order]
+            fixtures = [ROOT / "evals/delivery.py", delivery.PROBE, ROOT / "skills/game-planner/references/engineering-plan.md"]
+        elif args.pilot == "guidance":
             tasks = [(case, variant) for i, case in enumerate(guidance.PAIRS)
                      for variant in (("control", "candidate") if i == 0 else ("candidate", "control"))]
             fixtures = [ROOT / "template/AGENTS.md", ROOT / "evals/guidance.py"]

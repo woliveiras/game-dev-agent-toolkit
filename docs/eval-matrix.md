@@ -32,6 +32,12 @@ Run `python3 evals/run.py --case lifecycle --timeout 1000`. Keep commit `b30168b
 
 Inspect the per-turn event files and `save-probe.log` in the output directory. A failed prerequisite stops dependent steps. This reproduces a narrow post-release maintenance journey. It cannot certify recovery from actual data loss, production deployments, a different model or years of use. Keep the original archive available when advancing the release.
 
+## Delivery planning comparison
+
+The [engineering handoff pilot](evals.md#engineering-handoff-pilot) varies one optional reference. It adds two intermediate production engineering rows, planning and implementation. These cover four previously missing pairs relative to 0.5.1. The inventory now covers 76 of 149 pairs. Both arms share those rows.
+
+Check the common project fingerprint across arms and again before each implementation. Inspect the planning and implementation durations and token counts separately. Input tokens include cached content. Record retries and cases where the agent had to recover from a plan. The release comparator rejects missing or mismatched arms. Keep repeated trials as separate reports because a release inventory accepts a single outcome per case and variant.
+
 ## Controlled local guidance pilot
 
 Run `python3 evals/run.py --pilot guidance --timeout 1000`. Use a fixed `--model` available to your Codex CLI for repeated trials. Each pair uses the same planning packet, team pointer, prompt, grading function, CLI settings and time limit. Resume runs control first. Milestone runs candidate first. Compare the two common SHA-256 fingerprints before interpreting results.

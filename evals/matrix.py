@@ -9,6 +9,8 @@ AXES = {
     "intent": ("explore", "plan", "implement", "review", "fix"),
 }
 ROWS = {
+    "delivery-plan": "intermediate production engineering plan",
+    "delivery-plan/implement": "intermediate production engineering implement",
     "timing-review": "intermediate prototype testing review",
     "guidance-resume": "unknown production design review",
     "guidance-milestone": "unknown release design plan",

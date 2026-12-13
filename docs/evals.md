@@ -9,11 +9,12 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 23 tasks, including five with multiple fresh sessions. Three pilots add nine outcomes. To exercise all 32 outcomes with the same Codex configuration, use these four commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 23 tasks, including five with multiple fresh sessions. Four pilots add eleven outcomes. To exercise all 34 outcomes with the same Codex configuration, use these five commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
 python3 evals/run.py --pilot guidance --timeout 1000
+python3 evals/run.py --pilot delivery --timeout 1000
 python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
 ```
@@ -81,6 +82,23 @@ The scorer and independent probe live outside the agent's disposable workspace. 
 ### Gate evidence in disposable projects
 
 Setup and UI fixtures start without gate reports. The grader checks `.game-dev/reports/latest.json` and the individual `run-*/report.json` files from the same disposable workspace. A later screenshot can replace the latest report. The grader still needs evidence for every required gate. Skipped gates do not count. A blocked gate establishes an attempt only. The gallery replay independently checks the live component.
+
+## Engineering handoff pilot
+
+Run a matched pair, then repeat in reverse order. Each invocation needs a new output directory. Both use Codex, Godot and the native sandbox. Four fresh model processes run per invocation.
+
+```sh
+python3 evals/run.py --pilot delivery --timeout 1000
+python3 evals/run.py --pilot delivery --candidate-first --timeout 1000
+```
+
+Both planners receive the same parcel delivery project, project instructions, planner skill, approved spec and user request. The control lacks only `game-planner/references/engineering-plan.md`. The identical planner text mentions the optional reference, so a control may look for it. Inspect the traces for unintended access. Both planners must read the local planner in full. Only the candidate must show a full local reference read. The check observes the files available locally and cannot certify isolation from all client metadata.
+
+Compare the source snapshot before and after planning. Review the saved `handoff.md` against the spec. Verify who owns each change, why the reader comes first, what remains deferred, when to roll back and which examples can fail. The automated plan checks recognize paths, command flags and recovery terms. They cannot establish semantic correctness. A fresh implementation process receives the returned plan as text and the common project without the optional reference. Only the reader and its regression test may change, excluding generated Godot metadata and sandbox state.
+
+The independent Godot script tries unseen totals, version 2 with exhausted charge, repeat decoding and an unsupported version against a live session. It verifies source preservation, exercises the submitted tests and injects a reader that replenishes zero. Both the probe and the submitted test must catch that fault. The test must reach the injected branch and exit 1 without unrelated engine errors. Finally restore the old reader in a disposable copy and load the original save.
+
+Keep each pair's report separate. Use the [matrix and comparison guide](eval-matrix.md) to compare cost, quality and missing evidence. Retain failures and review the plan before attributing any change to the reference.
 
 ## Paired gameplay pilot
 

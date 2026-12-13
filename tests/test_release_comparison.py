@@ -36,6 +36,18 @@ class ComparisonTests(unittest.TestCase):
             other = dict(row, variant="candidate", common_sha256=fingerprint)
             self.assertEqual(compare(self.base, record(self.row, row, other))["status"], status)
 
+    def test_delivery_needs_matched_plans_and_fresh_projects(self):
+        from compare import combine
+        a = dict(self.row, case="delivery-plan", variant="control", common_sha256="one", implementation_sha256="one")
+        b = dict(a, variant="candidate")
+        self.assertEqual(compare(self.base, record(self.row, a))["status"], "FAIL")
+        for field in ("implementation_sha256", "common_sha256"):
+            self.assertEqual(compare(self.base, record(self.row, a, dict(b, **{field: "two"})))["status"], "FAIL")
+        batch = dict(record(b, a), fixture_sha256={"probe": "hash"})
+        combined = combine([self.base, batch])
+        self.assertEqual(combined["pilot_fixture_sha256"]["delivery"], batch["fixture_sha256"])
+        self.assertEqual(compare(self.base, combined)["status"], "PASS")
+
     def test_batch_mismatch_and_duplicate_retries_are_rejected(self):
         from compare import combine
         a = dict(self.base, model="one")

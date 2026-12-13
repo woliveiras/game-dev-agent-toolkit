@@ -33,7 +33,7 @@ def combine(batches):
         if "fixture_sha256" in batch:
             case = batch["results"][0]["case"]
             pilot = {"pause-keyboard": "pause", "beacon": "beacon",
-                     "guidance-resume": "guidance"}[case]
+                     "delivery-plan": "delivery", "guidance-resume": "guidance"}[case]
             merged["pilot_fixture_sha256"][pilot] = batch["fixture_sha256"]
         for row in batch["results"]:
             merged["results"].append(dict(row, batch_started_utc=batch.get("started_utc")))
@@ -57,11 +57,14 @@ def compare(base, current):
             changes[key] = [old["status"], new["status"]]
         if all("duration_seconds" in r for r in (old, new)):
             durations[key] = round(new["duration_seconds"] - old["duration_seconds"], 2)
-    for name in ("guidance-resume", "guidance-milestone"):
+    for name in ("guidance-resume", "guidance-milestone", "delivery-plan"):
         arms = [latest.get(name + "/" + variant) for variant in ("control", "candidate")]
         if any(arms) and (not all(arms) or not arms[0].get("common_sha256") or
                           arms[0]["common_sha256"] != arms[1].get("common_sha256")):
             issues[name] = ["incomplete or unmatched guidance pair"]
+        elif name == "delivery-plan" and all(arms) and any(
+                arm.get("implementation_sha256") != arm["common_sha256"] for arm in arms):
+            issues[name] = ["implementation did not start from the common project"]
     removed = sorted(previous.keys() - latest.keys())
     failed = sorted(k for k, row in latest.items() if row["status"] == "FAIL")
     blocked = sorted(k for k, row in latest.items() if row["status"] == "BLOCKED")
