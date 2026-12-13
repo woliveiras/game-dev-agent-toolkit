@@ -2,6 +2,10 @@ extends "res://compact_parcel.gd"
 ## Give the goal once, then leave the map and immediate actions in view.
 
 var briefing := true
+var time_label := Label.new()
+var best_label := Label.new()
+var record_label := Label.new()
+var new_record := false
 
 func build_panel() -> void:
     direct = true
@@ -22,6 +26,25 @@ func build_panel() -> void:
         cost.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
         cost.add_theme_font_size_override("font_size", 20)
         route.add_child(cost)
+    var column := modal_title.get_parent()
+    for label in [time_label, best_label, record_label]:
+        label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+        label.add_theme_font_size_override("font_size", 42 if label == time_label else 20)
+        column.add_child(label)
+    record_label.text = "Novo recorde!"
+    record_label.add_theme_color_override("font_color", map.MINT)
+    actions[KEY_R].reparent(column, false)
+    for button in [resume, actions[KEY_R]]:
+        button.custom_minimum_size.y = 62
+        button.add_theme_font_size_override("font_size", 22)
+        for mode in ["normal", "hover", "pressed"]:
+            var style := StyleBoxFlat.new()
+            style.set_corner_radius_all(12)
+            style.bg_color = {"normal": map.GOLD, "hover": map.GOLD.lightened(0.16),
+                "pressed": map.GOLD.darkened(0.14)}[mode]
+            button.add_theme_stylebox_override(mode, style)
+        for color in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
+            button.add_theme_color_override(color, map.INK)
     resume.grab_focus.call_deferred()
 
 func draw_cost(route: Button) -> void:
@@ -40,11 +63,25 @@ func refresh() -> void:
     pause_button.tooltip_text = "Pausar [P]"
     pause_button.position = Vector2(816,21)
     pause_button.size = Vector2(58,56)
-    actions[KEY_R].visible = map.finished
-    actions[KEY_R].position = Vector2(314,532)
-    overlay.visible = briefing or owner_state.paused
-    retry.visible = not briefing
-    modal_title.text = "Entregue os dois pacotes\nno menor tempo" if briefing else "Jogo pausado"
+    var finished: bool = map.finished
+    var panel: PanelContainer = modal_title.get_parent().get_parent()
+    panel.size = Vector2(450, 364 if finished else 290)
+    panel.position = Vector2(225, 320 - panel.size.y / 2)
+    overlay.visible = briefing or owner_state.paused or finished
+    actions[KEY_R].visible = finished
+    actions[KEY_R].text = "Jogar novamente"
+    actions[KEY_R].tooltip_text = "Jogar novamente [R]"
+    resume.visible = not finished
+    retry.visible = owner_state.paused
+    time_label.visible = finished
+    best_label.visible = finished
+    record_label.visible = finished and new_record
+    if finished:
+        modal_title.text = "Entregas concluídas"
+        time_label.text = "%d min" % owner_state.minutes
+        best_label.text = "Melhor tempo: %d min" % map.best
+    else:
+        modal_title.text = "Entregue os dois pacotes\nno menor tempo" if briefing else "Jogo pausado"
     modal_title.add_theme_font_size_override("font_size", 26 if briefing else 32)
     resume.text = "Iniciar partida" if briefing else "Continuar  [P]"
     if briefing:
@@ -70,14 +107,13 @@ func advance(delta: float) -> void:
     if completed or not map.finished:
         return
     var minutes: int = owner_state.minutes
-    if last_result >= 0:
-        var difference := minutes - last_result
-        if difference == 0:
-            map.comparison = "Mesmo tempo da partida anterior"
-        else:
-            var direction := "menos" if difference < 0 else "mais"
-            map.comparison = "%d min a %s que na partida anterior" % [absi(difference), direction]
-    last_result = minutes
+    new_record = map.best >= 0 and minutes < map.best
     map.best = minutes if map.best < 0 else mini(minutes, map.best)
+    refresh()
     actions[KEY_R].grab_focus()
-    map.queue_redraw()
+
+func touch_target(point: Vector2) -> Button:
+    if map.finished:
+        var replay: Button = actions[KEY_R]
+        return replay if replay.get_global_rect().has_point(point) else null
+    return super(point)

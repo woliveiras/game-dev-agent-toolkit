@@ -71,7 +71,8 @@ func refresh() -> void:
     actions[KEY_R].text = "Jogar de novo  [R]" if done else "Reiniciar  [R]"
     for key in [KEY_S, KEY_L, KEY_ENTER, KEY_ESCAPE, KEY_P]:
         actions[key].visible = not map.finished
-    actions[KEY_R].position = Vector2(314,436) if map.finished else Vector2(602,568)
+    if not map.expanded:
+        actions[KEY_R].position = Vector2(314,436) if map.finished else Vector2(602,568)
     if map.finished and state.paused:
         actions[KEY_P].show()
     if state.paused:

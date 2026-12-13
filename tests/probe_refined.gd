@@ -18,6 +18,8 @@ func run() -> void:
     if errors:
         quit(1)
         return
+    expect(room.resume.get_theme_stylebox("normal").bg_color != room.retry.get_theme_stylebox("normal").bg_color,
+        "Mission action has no emphasis")
     if room.swapped:
         tap(room.resume)
     else:
@@ -49,14 +51,21 @@ func run() -> void:
     expect(room.map.energy == 0 and short.disabled and "vazia" in short.accessibility_name, "Empty state missing")
     tap(long)
     room.advance(4.0)
-    expect(room.map.finished and room.map.comparison == "", "First run compared against nothing")
-    replay(KEY_S, KEY_L)
-    expect("Mesmo tempo" in room.map.comparison, "Solo comparison missing")
+    expect(room.map.finished and room.overlay.visible and room.overlay.is_ancestor_of(room.actions[KEY_R]),
+        "Replay is not inside the finish panel")
     if errors:
         quit(1)
         return
+    expect(room.modal_title.text == "Entregas concluídas" and room.time_label.text == "8 min", "Wrong result")
+    expect(room.best_label.text == "Melhor tempo: 8 min" and not room.record_label.visible, "First run celebrated")
+    await process_frame
+    await process_frame
+    tap(room.actions[KEY_R])
+    expect(state.delivered == 0 and not room.overlay.visible, "Touch did not replay")
+    replay(KEY_S, KEY_L)
+    expect(not room.record_label.visible and room.best_label.text == "Melhor tempo: 8 min", "Tie celebrated")
     replay(KEY_L, KEY_S)
-    expect(room.map.best == 5 and "3 min a menos" in room.map.comparison, "Improvement missing")
+    expect(room.map.best == 5 and room.record_label.is_visible_in_tree(), "Improvement missing")
     key(KEY_R)
     tap(long)
     room.advance(4.0)
@@ -65,9 +74,12 @@ func run() -> void:
     key(KEY_R)
     expect(room.map.best == 5 and state.delivered == 0, "Restart cleared record")
     replay(KEY_L, KEY_L)
-    expect(room.map.best == 5 and "5 min a mais" in room.map.comparison, "Slower run changed best")
+    expect(room.map.best == 5 and not room.record_label.visible, "Slower run changed best")
     replay(KEY_S, KEY_L)
-    expect(room.map.best == 5 and "2 min a menos" in room.map.comparison, "Previous confused with best")
+    expect(room.map.best == 5 and not room.record_label.visible and room.time_label.text == "8 min", "Previous confused with best")
+    # Resolve the result container before measuring the replay target.
+    await process_frame
+    await process_frame
     await click_at(room.actions[KEY_R].get_global_rect().get_center())
     expect(state.delivered == 0 and not room.overlay.visible, "Mouse replay failed")
     await click_at(short.get_node("Cost").get_global_rect().get_center())

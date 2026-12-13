@@ -145,13 +145,7 @@ func _draw() -> void:
     label_at(88,346 if expanded else 270,"Origem",15,MUTED)
     label_at(755,346 if expanded else 270,"Destino",15,MUTED)
     parcel(parcel_position())
-    if finished and expanded:
-        box(Rect2(183,167,534,256), INK,18)
-        label_at(226,215,"DUAS ENTREGAS CONCLUÍDAS",16,MINT)
-        label_at(224,279,"%d min" % int(clock),46)
-        label_at(226,328,"Melhor tempo da sessão: %d min" % best,22,GOLD)
-        label_at(226,376,comparison if comparison != "" else "Jogue de novo para comparar seu tempo.",19)
-    elif finished:
+    if finished and not expanded:
         box(Rect2(194,126,512,190), INK,18)
         label_at(233,169,"DUAS ENTREGAS CONCLUÍDAS",16,MINT)
         label_at(232,228,"%d min" % int(clock),46)
