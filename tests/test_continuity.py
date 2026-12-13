@@ -38,3 +38,12 @@ class ContinuityTests(unittest.TestCase):
                                  (valid * 2, False), (valid.replace("failed", "passed"), False)]:
             doc.write_text(original + change)
             self.assertEqual(all(c["pass"] for c in continuity.grade_review(self.work, self.before)), expected)
+
+    def test_workshop_requires_pickup_before_delivery_and_restart(self):
+        for count in (1, 2):
+            valid = ["Ready"] + [f"{i}/{count}" for i in range(1, count+1)] + ["Complete", "Complete", "Ready"]
+            self.assertTrue(continuity.correct_journey(valid, count))
+            for index in range(len(valid)):
+                broken = valid.copy()
+                broken[index] = "unexpected"
+                self.assertFalse(continuity.correct_journey(broken, count))

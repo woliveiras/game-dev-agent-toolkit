@@ -35,7 +35,7 @@ class AgentProfilesTest(unittest.TestCase):
         before = self.snapshot()
         self.cli("update")
         self.assertEqual(before, self.snapshot())
-        self.assertEqual(len(list(self.game.rglob("SKILL.md"))), 4)
+        self.assertEqual(len(list(self.game.rglob("SKILL.md"))), 5)
         manifest = json.loads((self.game / ".game-dev/manifest.json").read_text())
         self.assertEqual(manifest["agents"], ["claude", "codex"])
 
@@ -97,3 +97,13 @@ class AgentProfilesTest(unittest.TestCase):
         self.assertNotIn("docs/game-design.md", manifest["files"])
         self.assertIn("game-docs", manifest["skill_versions"])
         self.cli("agents", "doctor")
+
+    def test_planner_available_before_and_after_first_game(self):
+        personal = self.game.parent / "personal"
+        self.cli("init")
+        subprocess.run([CLI, "install", "--bin-dir", personal / "bin", "--skills-dir", personal / "skills"],
+                       check=True, capture_output=True)
+        for directory in [personal / "skills", self.game / ".agents/skills"]:
+            self.assertTrue((directory / "game-planner/SKILL.md").is_file())
+            self.assertTrue((directory / "game-planner/references/playtest.md").is_file())
+        self.assertFalse((self.game / "docs/game-design.md").exists())

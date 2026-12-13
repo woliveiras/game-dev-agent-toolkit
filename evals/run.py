@@ -24,6 +24,7 @@ from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    "first-game": (continuity.NOVICE, "game-planner"),
     "resume": (continuity.RESUME, "game-docs"),
     "session-review": (continuity.REVIEW, "game-docs"),
 }
@@ -117,7 +118,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
     if case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = continuity.prepare
+        make_game = continuity.workshop_game if case == "first-game" else continuity.prepare
     elif variant:
         prompt = beacon.PROMPTS[case]
         make_game = partial(beacon.prepare, candidate=variant == "candidate")
@@ -143,7 +144,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
             raise FileNotFoundError("The toolkit setup executable is missing")
         if case == "ui-story" and not godot_binary():
             raise FileNotFoundError("Godot is required to exercise the real gallery")
-        if variant or case == pause_keyboard.NAME:
+        if variant or case in (pause_keyboard.NAME, "first-game"):
             require_sandbox(cli)
         with tempfile.TemporaryDirectory(prefix="game skill eval ") as directory:
             work = Path(directory).resolve()
@@ -175,10 +176,12 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     reads[label] = source
                     return events
 
-                original = (work / "DESIGN.md").read_text()
+                original = (work / "DESIGN.md").read_text() if case == "session-review" else None
                 events = turn("start", prompt, skill)
                 try:
-                    if case == "resume":
+                    if case == "first-game":
+                        checks = continuity.workshop_sequence(work, before, events, turn, cli, evidence)
+                    elif case == "resume":
                         checks = continuity.grade_resume(work, before, events)
                     else:
                         checks = continuity.review_sequence(work, before, original, turn)

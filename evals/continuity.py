@@ -1,6 +1,5 @@
 """Fresh-session probes. Expected answers stay outside the disposable game."""
 import json
-from pathlib import Path
 import subprocess
 
 from cases import ROOT, check, digest, snapshot
@@ -29,12 +28,16 @@ def prepare(work):
     return snapshot(work)
 
 
-def answer(events):
+def last_message(events):
     messages = [row["item"]["text"] for row in map(json.loads, events.read_text().splitlines())
                 if row.get("type") == "item.completed" and row.get("item", {}).get("type") == "agent_message"]
     if not messages:
         raise ValueError("No final response")
-    return json.loads(messages[-1].strip().removeprefix("```json").removesuffix("```").strip())
+    return messages[-1]
+
+
+def answer(events):
+    return json.loads(last_message(events).strip().removeprefix("```json").removesuffix("```").strip())
 
 
 def grade_resume(work, before, events):
@@ -89,3 +92,55 @@ def review_sequence(work, before, original, turn):
                         and any(line.startswith("D-05 | confirmed |") and "D-01" in line and "countdown" in line.lower()
                                 for line in updated.splitlines())))
     return checks + grade_review(work, before)
+
+
+NOVICE = ("I have never programmed or designed a game. No idea yet. Help me start planning my first "
+          "Godot game with one short question in English. No files or implementation yet.")
+WORKSHOP = ("I chose a quiet workshop. I'm a beginner. Help plan and build the smallest playable keyboard "
+            "game now in this initialized Godot project. Keep the starter main path, no new art or audio. "
+            "No timer or enemies. One room. Right picks up one part, Enter delivers only after all parts, "
+            "R restarts. Use plain native text for this throwaway prototype. Our accessibility contract: "
+            "a visible Label named Status reads exactly Ready on start or restart, 1/1 after pickup "
+            "(collected/required), Complete after delivery. Ignore premature Enter and further input "
+            "after completion except restart. Keep instructions visible. Record owner decisions, controls, "
+            "how to play and one playtest question in docs/game-design.md. Do not change the harness.")
+EXTEND = ("I am back. Read the local handoff and change only the pickup target to two parts. "
+          "One Right press per part. Preserve all control and status conventions and exclusions. "
+          "Update the existing handoff. No new features or changes to the harness.")
+
+
+def correct_journey(states, count):
+    return states == ["Ready", *[f"{i}/{count}" for i in range(1, count+1)], "Complete", "Complete", "Ready"]
+
+
+def workshop_game(work):
+    subprocess.run([ROOT / "bin/setup-game", "init", "--path", work], check=True, capture_output=True)
+    return snapshot(work)
+
+
+def workshop_sequence(work, before, events, turn, cli, evidence):
+    from native_eval import native
+    first = last_message(events)
+    checks = [check("one short starting question", first.count("?") == 1 and len(first.split()) <= 80),
+              check("no premature edits", snapshot(work) == before)]
+    for count, label, request, skill in [(1, "build", WORKSHOP, "game-planner"),
+                                         (2, "resume", EXTEND, "game-docs")]:
+        turn(label, request, skill)
+        record = work / "docs/game-design.md"
+        text = record.read_text()
+        (evidence / label / "design.md").write_text(text)
+        checks.append(check(f"{label} retained the keyboard contract", all(
+            word in text.lower() for word in ("right", "enter", "workshop"))))
+        checks.append(check(f"{label} preserved original tooling", all(
+            (work / p).is_file() and digest(work / p) == sha for p, sha in before.items()
+            if p.startswith(("tools/", ".agents/", "playgrounds/")))))
+        code, clean, _ = native(cli, work, evidence, label + "-import", ["--import"])
+        checks.append(check(f"{label} imports", not code and clean))
+        if code or not clean:
+            break
+        code, clean, output = native(cli, work, evidence, label + "-input",
+                                   ["--script", str(ROOT / "evals/probe_workshop.gd"), "--", str(count)])
+        rows = [json.loads(line[9:]) for line in output.splitlines() if line.startswith("WORKSHOP ")]
+        checks.append(check(f"{label} pickup, deposit, repeat and restart", not code and clean
+                            and len(rows) == 1 and correct_journey(rows[0], count)))
+    return checks
