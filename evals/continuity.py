@@ -143,4 +143,33 @@ def workshop_sequence(work, before, events, turn, cli, evidence):
         rows = [json.loads(line[9:]) for line in output.splitlines() if line.startswith("WORKSHOP ")]
         checks.append(check(f"{label} pickup, deposit, repeat and restart", not code and clean
                             and len(rows) == 1 and correct_journey(rows[0], count)))
+    if all(c["pass"] for c in checks):
+        checks.extend(export_workshop(cli, work, evidence))
+    return checks
+
+
+def clean_pack(pack):
+    excluded = ("res://docs/", "res://.agents/", "res://.game-dev/", "res://tools/",
+                "res://playgrounds/", "res://tests/")
+    return (pack["main"] == "res://scenes/main.tscn" and not pack["missing"]
+            and "res://project.binary" in pack["files"]
+            and not any(p.startswith(excluded) or p.endswith(".md") for p in pack["files"]))
+
+
+def export_workshop(cli, work, evidence):
+    from native_eval import native
+    target = work / ".eval-state/workshop.pck"
+    code, clean, _ = native(cli, work, evidence, "pack", ["--export-pack", "Toolkit Production", str(target)])
+    if code or not clean or not target.is_file() or target.is_symlink():
+        return [check("export production PCK", False)]
+    code, clean, output = native(cli, work, evidence, "inspect", [
+        "--main-pack", str(target), "--script", str(ROOT / "template/tools/inspect_pack.gd")])
+    packs = [json.loads(line[5:]) for line in output.splitlines() if line.startswith("PACK ")]
+    checks = [check("production pack opens without development files",
+                    not code and clean and len(packs) == 1 and clean_pack(packs[0]))]
+    code, clean, output = native(cli, work, evidence, "packed-input", [
+        "--main-pack", str(target), "--script", str(ROOT / "evals/probe_workshop.gd"), "--", "2"])
+    rows = [json.loads(line[9:]) for line in output.splitlines() if line.startswith("WORKSHOP ")]
+    checks.append(check("two-part journey in exported pack", not code and clean and len(rows) == 1
+                        and correct_journey(rows[0], 2)))
     return checks

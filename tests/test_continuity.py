@@ -47,3 +47,11 @@ class ContinuityTests(unittest.TestCase):
                 broken = valid.copy()
                 broken[index] = "unexpected"
                 self.assertFalse(continuity.correct_journey(broken, count))
+
+    def test_pack_replay_rejects_missing_scene_and_leaked_guidance(self):
+        pack = {"main": "res://scenes/main.tscn", "missing": [], "files": ["res://project.binary"]}
+        self.assertTrue(continuity.clean_pack(pack))
+        self.assertFalse(continuity.clean_pack(dict(pack, missing=["res://scenes/main.tscn"])))
+        for path in ["res://docs/game-design.md", "res://.agents/skills/game-docs/SKILL.md",
+                     "res://AGENTS.md", "res://tools/gates.py"]:
+            self.assertFalse(continuity.clean_pack(dict(pack, files=pack["files"] + [path])))

@@ -69,7 +69,7 @@ def native(cli, work, evidence, label, args):
     # Set Godot's transient paths inside the sandbox, after Codex filters the parent environment.
     local = work / ".eval-state"
     local.mkdir(exist_ok=True)
-    env = [f"HOME={local}", f"CFFIXED_USER_HOME={local}", f"XDG_DATA_HOME={local / 'data'}",
+    env = [f"TMPDIR={local}", f"HOME={local}", f"CFFIXED_USER_HOME={local}", f"XDG_DATA_HOME={local / 'data'}",
            f"XDG_CACHE_HOME={local / 'cache'}", f"XDG_CONFIG_HOME={local / 'config'}"]
     proc = subprocess.run([*sandbox_command(cli), "env", *env, godot_binary(), "--headless", "--path", str(work),
                            "--log-file", str(local / "godot.log"), *args], cwd=work,
