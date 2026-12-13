@@ -20,3 +20,14 @@ class ResponseTests(unittest.TestCase):
     def test_rendered_observer(self):
         import response_trial as trial
         self.assertEqual(len(trial.measure()), 9)
+
+    def test_demo_keyboard_movement(self):
+        import tempfile
+        import response_trial as trial
+        if not trial.godot_binary():
+            self.skipTest("needs Godot")
+        with tempfile.TemporaryDirectory() as tmp:
+            game = Path(tmp) / "survey"
+            trial.install_demo(game)
+            trial.run(game, "--headless", "--import")
+            trial.run(game, "--headless", "--script", Path(__file__).with_name("probe_wasd.gd").resolve())

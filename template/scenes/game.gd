@@ -41,10 +41,23 @@ func _fit_positions() -> void:
 	layout_size = size
 	queue_redraw()
 
+func movement_input() -> Vector2:
+	# Keep UI navigation bindings intact, including analog dead zones.
+	var axis := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+	var left := Input.is_physical_key_pressed(KEY_A)
+	var right := Input.is_physical_key_pressed(KEY_D)
+	var up := Input.is_physical_key_pressed(KEY_W)
+	var down := Input.is_physical_key_pressed(KEY_S)
+	if left or right:
+		axis.x = float(right or Input.is_action_pressed("ui_right")) - float(left or Input.is_action_pressed("ui_left"))
+	if up or down:
+		axis.y = float(down or Input.is_action_pressed("ui_down")) - float(up or Input.is_action_pressed("ui_up"))
+	return axis.limit_length()
+
 func _physics_process(delta: float) -> void:
 	if not interactive or size.x <= 0 or size.y <= 0:
 		return
-	var direction := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+	var direction := movement_input()
 	$Courier.walk(direction, delta)
 	$Courier.position = $Courier.position.clamp(Vector2(24, 72), (size - Vector2(24, 60)).max(Vector2(24, 72)))
 
