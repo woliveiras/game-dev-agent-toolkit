@@ -10,9 +10,13 @@ When learning through cheap retries is the challenge, try leaving exact outcomes
 
 Trace the first objective, first action, interruption and result. For each visible element ask what decision it supports. Give the playable area priority. Move infrequent actions into pause if they remain reachable. Present a short goal before the first move or through the world when that suits the game. Keep objectives available for recall when needed. Remove running commentary that duplicates the HUD, preserving unique warnings and accessible equivalents.
 
-Follow one resource from its HUD symbol to the action cost and back to the changed balance. Reuse its shape, show the signed amount beside the action and animate the actual debit where the balance lives. Leave a readable final state after motion stops. Check a free action, an empty balance, interruption and replay. Ask for a prediction before the first spend. Recognition by a returning player cannot establish first-use comprehension.
+Give the next primary action a clear label, contrast and position within its decision surface. For example, put replay beside the result it acts on. Check it is recognizable without a focus ring or color alone. Keep secondary and destructive actions distinct.
 
-For solo scores, name the comparison and its lifetime. Test first completion, equal, better, worse and an abandoned run. A faster time than the last attempt can still miss a personal best. Check whether fixed challenges invite replay separately from whether the comparison is understood.
+Separate focus ownership from the visible navigation cue. A pointer or touch activation can leave keyboard navigation ready without drawing a ring. Reveal focus when keyboard or controller navigation begins, preserve it across dialogs and test switching devices without activating the next action. Ignore incidental pointer drift and stick noise. Respect explicit accessibility preferences.
+
+Follow one resource from its HUD symbol to the action cost and back to the changed balance. Reuse its shape, show the signed amount beside the action and animate the actual debit where the balance lives. When comparing alternatives that use the same resource, show zero with the same symbol if omission could imply an unknown cost. Leave a readable final state after motion stops. Check a free action, an empty balance, interruption and replay. Ask for a prediction before the first spend. Recognition by a returning player cannot establish first-use comprehension.
+
+For solo scores, decide which comparison matters and how long it lasts. If the goal is beating a best, show the current result and the best together. Celebrate only a strict improvement over a prior completed record. Omit previous-run commentary unless it supports a separate goal. Test first completion, equal, better, worse and an abandoned run. A faster time than the last attempt can still miss a personal best. Check whether fixed challenges invite replay separately from whether the comparison is understood.
 
 ## Commitment and interruption
 
