@@ -1,23 +1,27 @@
 ---
 name: game-planner
-description: Help a first-time creator find an original game idea, decide what the player does, plan and build the first playable Godot loop, or choose the next milestone from playtest evidence. Skip routine installation, status-only requests and isolated technical fixes.
+description: Plan Godot game development at any stage. Use for game concepts, feature scope, iteration from playtests, milestone tradeoffs and release priorities. Skip routine installation, status-only requests and isolated technical fixes.
 ---
 
-# Guide the creator from idea to play
+# Plan the next game development decision
 
-Use the creator's language and assume no coding, editor or game design experience unless they indicate otherwise. For an existing game start with its instructions and decisions. Use [game-docs](../game-docs/SKILL.md) for recovery, decisions and handoff. Preserve the creator's bigger vision while limiting the first experiment.
+Match the user's language, vocabulary and requested depth. Project maturity and experience are independent. An experienced developer can start from an empty repository. A designer may want detailed help with Godot and already know how to evaluate a mechanic. Start from the brief. Avoid proficiency interviews and unsolicited editor tutorials.
 
-## Find the next decision
+## Plan from the current state
 
-- With no idea, ask about an activity they enjoy repeating or a moment they like in a game. Offer up to three original directions based on that experience. With a clear idea, start there. Skip answered questions.
-- Ask one consequential question at a time. Recommend a choice and explain its effect on play in ordinary words. Respect alternatives and delegated choices. Explain unfamiliar terms at the decision that needs them.
-- Identify who plays, what they do, what changes, why they repeat it and how to recover. Consider time, budget, controls, available art or sound and first device only as they affect scope. Keep Godot as the engine. Flag target constraints early.
-- Agree on one small playable situation with visible feedback, a finish or repeat condition, a restart and an observation that would justify the next change. Identify what waits. Avoid treating a trial value as permanent.
+- Identify the decision, intended player experience and constraints. Use available evidence before asking for missing information. When a product choice blocks progress, ask one focused question with a recommendation and its consequence.
+- In an existing game, inspect relevant instructions, current decisions, active work, affected scenes and recent evidence. Use [game-docs](../game-docs/SKILL.md) for recovery, decisions and handoff. Preserve established terminology, architecture, approved art, save compatibility and scope unless the task changes them.
+- For feature or milestone planning, compare viable options against the same goal, cost, dependencies and regression risks. Recommend a specific change, state what waits and define an observable acceptance criterion. Follow the project's own planning format. A planning request ends with the requested analysis or plan.
+- For iteration, read [playtesting](references/playtest.md). Separate observations from hypotheses. Check which build, platform and player group produced each result. Identify what would change the recommendation. For release decisions, distinguish verified builds from pending platform checks and human review. Publishing requires explicit authorization.
 
-## Make the first milestone usable
+## Explore an idea when needed
 
-A planning request ends with the decision or short plan. For authorized creation, proceed once the next action is clear. Use [setup-game](../setup-game/SKILL.md) from the checkout or installed skills. Prefer the minimal project. Keep the starter empty until a specific game is requested. Preserve existing settings during adoption. Record meaningful decisions as they happen, including scope and exclusions.
+With a clear concept, work directly from its constraints. With no idea, ask about an activity or experience the player should enjoy repeating. Offer a few original directions and explain the tradeoffs. For someone seeking guidance, introduce concepts at the decision that needs them, one question at a time.
 
-Build the smallest complete interaction using the game's own scenes. Prefer readable temporary shapes and native controls for a first experiment when no art is approved. Use [asset development](../game-asset-development/SKILL.md) for production assets and UI. Exercise real input, consequences, failure and retry. Give the creator the actual project path, how to open it in Godot, which Play button to use, what to press, what to expect and how to restart. Separate what ran from what still needs their eyes or hands.
+For a prototype, agree on a playable interaction, visible feedback, a way to retry and a question the experiment can answer. Preserve the larger vision. Use [setup-game](../setup-game/SKILL.md) when initialization or adoption is requested. Keep the starter minimal by default.
 
-Read [playtesting](references/playtest.md) when planning a trial or interpreting feedback. At a milestone, review the handoff with game-docs. Recommend one next experiment. Later milestones can add a representative polished encounter, progression and content, then target checks, export and distribution guidance. Verify the intended build before claiming readiness. Publishing requires explicit authorization.
+## Carry out authorized work
+
+Implement the requested scope in the game's own scenes. Use [asset development](../game-asset-development/SKILL.md) for production assets and UI. Exercise relevant input, consequences, failure and recovery. Report changes, evidence and remaining risks. When the user needs help running the game, include the project path, Godot launch steps, controls, expected result and restart. For technical requests, give reproducible checks and concise results.
+
+Record material decisions and exclusions with game-docs. Review the handoff at a meaningful boundary. Keep read-only work unchanged.

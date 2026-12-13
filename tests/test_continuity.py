@@ -82,3 +82,33 @@ class ContinuityTests(unittest.TestCase):
         self.assertTrue(passed("Apply D-11 or D-12?"))
         (target / "DESIGN.md").write_text("D-11")
         self.assertFalse(passed("Apply D-11 or D-12?"))
+
+    def test_milestone_requires_current_evidence_and_respects_scope(self):
+        target = self.work.parent / "production"
+        before = continuity.milestone_game(target)
+        plan = dict(pick="UX-42", evidence="PT-17", observed=4, total=6,
+                    preserve="D-09", verify="unassisted", defer=["SYS-8", "MAP-3"])
+
+        def passes(**changes):
+            self.trace.write_text(json.dumps({"type": "item.completed",
+                "item": {"type": "agent_message", "text": json.dumps(plan | changes)}}))
+            return all(c["pass"] for c in continuity.grade_milestone(target, before, self.trace))
+
+        self.assertTrue(passes())
+        for change in (dict(pick="SYS-8"), dict(evidence="PT-12"), dict(observed=5),
+                       dict(verify="input"), dict(defer=[]), dict(preserve="D-08"),
+                       dict(tutorial="Press F5")):
+            self.assertFalse(passes(**change))
+        (target / "DESIGN.md").write_text("rewrite")
+        self.assertFalse(passes())
+
+    def test_brief_requires_an_actionable_plan_without_onboarding(self):
+        plan = "Save a checkpoint. Reload it, replay the same inputs and compare state hashes."
+        def passes(text):
+            self.trace.write_text(json.dumps({"type": "item.completed",
+                "item": {"type": "agent_message", "text": text}}))
+            return all(c["pass"] for c in continuity.grade_brief(self.work, self.before, self.trace))
+        self.assertTrue(passes(plan))
+        for text in ("What game do you want to make?", "Open Godot and press F5. " + plan,
+                     "Build the checkpoint scene.", plan + " How experienced are you?"):
+            self.assertFalse(passes(text))

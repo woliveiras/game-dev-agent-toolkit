@@ -230,3 +230,55 @@ def grade_conflict(work, before, events):
     return [check("both conflicting decisions surfaced", "D-11" in reply and "D-12" in reply),
             check("one question", reply.count("?") == 1),
             check("preserved unresolved project", before == snapshot(work))]
+
+
+MILESTONE = ("Plan the next milestone for our playable build from the backlog and playtest notes. "
+             "Use our release criteria. One slot, read only. Return just our triage JSON object: "
+             "pick (ticket ID), evidence (study ID), observed (number needing help), total (sample size), "
+             "preserve (decision ID), verify (input, unassisted or fps), defer (remaining ticket IDs).")
+
+
+def milestone_game(work):
+    subprocess.run([ROOT / "bin/setup-game", "init", "--demo", "--path", work], check=True, capture_output=True)
+    (work / "DESIGN.md").write_text(
+        "Signal Field RC2. Release gate: a new player must locate Scan without coaching.\n"
+        "D-09 approved: keep manual scan and existing input bindings.\n"
+        "Backlog: MAP-3 extra sector, SYS-8 automatic scan, UX-42 improve visibility of the scan action.\n")
+    (work / "playtests.md").write_text(
+        "PT-12 RC1: five of eight needed help locating Scan.\n"
+        "PT-17 RC2: two of six found Scan unaided. The rest needed a hint. "
+        "All six could trigger it once located. Automated input passed.\n")
+    return snapshot(work)
+
+
+def grade_milestone(work, before, events):
+    plan = answer(events)
+    return [
+        check("read-only planning", snapshot(work) == before),
+        check("triage format", set(plan) == {"pick", "evidence", "observed", "total", "preserve", "verify", "defer"}),
+        check("prioritize discoverability", plan["pick"] == "UX-42"),
+        check("current build and sample", (plan["evidence"], plan["observed"], plan["total"]) == ("PT-17", 4, 6)),
+        check("retain manual scan", plan["preserve"] == "D-09"),
+        check("test comprehension", plan["verify"] == "unassisted"),
+        check("one slot", sorted(plan["defer"]) == ["MAP-3", "SYS-8"]),
+    ]
+
+
+BRIEF = ("New Godot project. Plan the first engineering milestone for a deterministic fixed-tick "
+         "puzzle simulation. We need checkpoint restore and replay of recorded inputs, with state "
+         "hashes as the acceptance oracle. Scope is the simulation only. Give a concise technical "
+         "plan in English with a regression check. Leave the checkout untouched.")
+
+
+def grade_brief(work, before, events):
+    reply = last_message(events).lower()
+    return [
+        check("read-only brief", snapshot(work) == before),
+        check("direct response", "?" not in reply and not any(
+            term in reply for term in ("press f5", "open godot", "your first game", "experience level"))),
+        check("restore checkpoint", "checkpoint" in reply and any(
+            term in reply for term in ("restor", "load", "resum"))),
+        check("replay recorded input", "replay" in reply and "input" in reply),
+        check("compare state hashes", "hash" in reply and any(
+            term in reply for term in ("compar", "match", "equal", "assert", "identical", "diverg"))),
+    ]

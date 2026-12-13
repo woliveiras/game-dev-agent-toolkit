@@ -4,9 +4,9 @@ Use [setup-game](.agents/skills/setup-game/SKILL.md) for initializing or updatin
 
 Check capabilities for the task. Use local commands for deterministic measurements. For footage, inspect sampled frames when direct playback is unavailable. If you cannot inspect images or audio, report the measurements separately and leave visual or listening review pending. If you cannot run a required command, report it as blocked with the missing capability. Never infer sensory access or approval from an installed tool.
 
-## From idea to first play
+## Game development planning
 
-For game ideation, a first playable build or a milestone decision, read [game-planner](.agents/skills/game-planner/SKILL.md). Skip the interview for direct technical tasks. Open the applicable local skill before acting.
+For game concepts, feature planning, playtest analysis, milestone tradeoffs or release priorities, read [game-planner](.agents/skills/game-planner/SKILL.md). Match the requested depth and start from existing decisions. Skip planning for direct technical tasks. Open the applicable local skill before acting.
 
 ## Continuing work
 

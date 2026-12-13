@@ -24,6 +24,8 @@ from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    "technical-brief": (continuity.BRIEF, "game-planner"),
+    "milestone": (continuity.MILESTONE, "game-planner"),
     "decision-conflict": (continuity.CONFLICT, "game-docs"),
     "visual-family": (continuity.ART, "game-asset-development"),
     "first-game": (continuity.NOVICE, "game-planner"),
@@ -126,7 +128,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
     if case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = {"first-game": continuity.workshop_game, "visual-family": continuity.art_game,
+        make_game = {"technical-brief": continuity.workshop_game,
+                     "milestone": continuity.milestone_game,
+                     "first-game": continuity.workshop_game, "visual-family": continuity.art_game,
                      "decision-conflict": continuity.conflict_game}.get(case, continuity.prepare)
     elif variant:
         prompt = beacon.PROMPTS[case]
@@ -190,6 +194,10 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 try:
                     if case == "first-game":
                         checks = continuity.workshop_sequence(work, before, events, turn, cli, evidence)
+                    elif case == "technical-brief":
+                        checks = continuity.grade_brief(work, before, events)
+                    elif case == "milestone":
+                        checks = continuity.grade_milestone(work, before, events)
                     elif case == "decision-conflict":
                         checks = continuity.grade_conflict(work, before, events)
                     elif case == "visual-family":

@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 17 tasks, including two with multiple fresh sessions. Both pilots are separate. To exercise all 22 outcomes with the same Codex configuration, use these three commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 19 tasks, including two with multiple fresh sessions. Both pilots are separate. To exercise all 24 outcomes with the same Codex configuration, use these three commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py
@@ -23,12 +23,14 @@ The Python unit tests, fixture definitions and game gates work offline. Live eva
 
 The migration fixture requires Git and the local 0.3.0 commit `13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. Check with `git cat-file -t 13cc4df872685b8b1d20865ceecec83f9dbf2e5a`. In a shallow checkout fetch the missing history first. The fixture extracts the distribution with `git archive` into a temporary directory, runs the original installer there, then adds a local edit. It leaves the working branch untouched. A missing commit blocks the live migration case and prevents its offline test from passing.
 
-## Creator and continuity cases
+## Planning and continuity cases
 
-Run `python3 evals/run.py --case resume --case session-review --case decision-conflict --case first-game --case visual-family`. Each turn gets a fresh Codex process. Only game files carry context. The runner records a per-turn prompt, trace and skill read. A correct answer with no observable local read is blocked. These cases measure handoff behavior using Codex alone.
+Run `python3 evals/run.py --case technical-brief --case milestone --case resume --case session-review --case decision-conflict --case first-game --case visual-family`. Each turn gets a fresh Codex process. Only game files carry context. The runner records a per-turn prompt, trace and skill read. A correct answer with no observable local read is blocked. These cases measure handoff behavior using Codex alone.
 
 | Case | Independent checks |
 | --- | --- |
+| `technical-brief` | Plan checkpoint restore and deterministic replay in an empty starter. Check for input replay, hash comparison, no questions or common onboarding phrases and no file changes. These text checks are limited signals. Review the actual plan for engineering quality. |
+| `milestone` | Prioritize one ticket in a playable demo from the current playtest sample. Preserve manual input, distinguish discovery from input handling, defer competing work and leave the project unchanged. |
 | `resume` | Read an existing DESIGN.md, reconcile a rejected timer, a provisional count, an unreviewed variant and a stale scene digest. Preserve the whole file snapshot. |
 | `session-review` | Four turns record a decision, suggestion and failed test, repeat the review without edits, recover the distinctions and explicitly replace a rule while keeping its rationale. The line format belongs to this fixture only. |
 | `decision-conflict` | Two equally authoritative restart decisions require one question naming both IDs. No project edits allowed. |
