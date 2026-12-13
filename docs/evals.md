@@ -72,6 +72,10 @@ The runner uses `codex exec` with a workspace-write sandbox and a bounded turn. 
 
 The scorer and independent probe live outside the agent's disposable workspace. To add a case, define the user request and fixture in `evals/cases.py`, implement an outcome check with an independently defined expected value, then add a failing-example test in `tests/test_evals.py`. Include the actual project resources whenever the task concerns runtime behavior. If a valid alternative implementation fails an assertion, inspect the fixture and acceptance criteria before changing either the skill or the grader.
 
+### Gate evidence in disposable projects
+
+Setup and UI fixtures start without gate reports. The grader checks `.game-dev/reports/latest.json` and the individual `run-*/report.json` files from the same disposable workspace. A later screenshot can replace the latest report. The grader still needs evidence for every required gate. Skipped gates do not count. A blocked gate establishes an attempt only. The gallery replay independently checks the live component.
+
 ## Paired gameplay pilot
 
 Run `python3 evals/run.py --pilot beacon --output ./beacon-round-1` for one comparison. Repeat with a fresh output directory and the same model settings. Each round runs two player requests in a control game and a candidate game. The control uses the installed guidance. Only the candidate receives a short project reference and a discovery hint in its instructions. The reference stays in the eval fixtures. Both variants use the installed demo with the historical field script and integration suite restored and an expanding viewport configured.

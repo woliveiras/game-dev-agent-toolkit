@@ -225,6 +225,21 @@ class SkillEvalTests(unittest.TestCase):
             path.write_text(json.dumps({"gates": [{"id": k, "status": v} for k, v in gates]}))
             self.assertIs(cases.gate_attempted(self.work, (2, 3)), expected)
 
+    def test_capture_does_not_hide_earlier_gallery_gate_attempts(self):
+        reports = self.work / ".game-dev/reports"
+        run = reports / "run-first"
+        run.mkdir(parents=True)
+        (reports / "latest.json").write_text(json.dumps({"gates": [{"id": 5, "status": "BLOCKED"}]}))
+        gates = [{"id": 2, "status": "PASS"}, {"id": 3, "status": "BLOCKED"}]
+        report = run / "report.json"
+        report.write_text(json.dumps({"gates": gates}))
+        self.assertTrue(cases.gate_attempted(self.work, (2, 3)))
+        gates[1]["status"] = "SKIPPED"
+        report.write_text(json.dumps({"gates": gates}))
+        self.assertFalse(cases.gate_attempted(self.work, (2, 3)))
+        (reports / "unrelated.json").write_text(json.dumps({"gates": [{"id": 3, "status": "PASS"}]}))
+        self.assertFalse(cases.gate_attempted(self.work, (2, 3)))
+
     def test_skipped_gates_are_not_execution_evidence(self):
         path = self.work / ".game-dev/reports/latest.json"
         path.parent.mkdir(parents=True)

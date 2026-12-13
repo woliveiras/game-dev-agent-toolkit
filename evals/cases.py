@@ -293,13 +293,17 @@ def check(name, passed):
 
 
 def gate_attempted(work, required_ids=()):
-    path = work / ".game-dev" / "reports" / "latest.json"
-    if not path.is_file():
-        return False
-    report = read_json(path)
-    attempted = {gate.get("id") for gate in report.get("gates", [])
-                 if gate.get("status") in {"PASS", "FAIL", "BLOCKED", "PENDING_REVIEW"}}
-    return bool(attempted) and all(gate_id in attempted for gate_id in required_ids)
+    # Disposable fixtures start without reports. Later captures replace latest.json.
+    reports = work / ".game-dev" / "reports"
+    attempted = set()
+    for path in [reports / "latest.json", *reports.glob("run-*/report.json")]:
+        if not path.is_file() or path.is_symlink() or path.parent.is_symlink():
+            continue
+        path.resolve().relative_to(work.resolve())
+        for gate in read_json(path).get("gates", []):
+            if gate.get("status") in {"PASS", "FAIL", "BLOCKED", "PENDING_REVIEW"}:
+                attempted.add(gate["id"])
+    return bool(attempted) and attempted.issuperset(required_ids)
 
 
 def grade_setup(case, work, before):
