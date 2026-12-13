@@ -66,3 +66,9 @@ The gate resolves main-scene and autoload dependencies with Godot, audits the co
 ## Toolkit regression tests
 
 From the toolkit checkout run `python3 -m unittest discover -s tests -p test_gates.py -v`. Set `GAME_DEV_TEST_EXPORT=1` and `GAME_DEV_TEST_GRAPHICS=1` to run the real export and screenshot regression tests on a suitable host. The tests change only temporary games. They simulate missing resources, missing stories, unregistered assets, improper dependencies, missing test discovery, missing displays, changed review bytes, leaked exported content, and deliberate visible regressions.
+
+## Asset family review
+
+For visual work, keep a direction, an approved reference, identity constraints and comparison criteria alongside each family's edit history. The optional `art_record` property on a catalog asset links an exact version in a game-owned JSON document below `res://docs/`. See `.agents/skills/game-asset-development/references/visual-memory.md` in the installed game for the format and example.
+
+Run `./game-dev review`. A stale parent digest, changed or unavailable source, pending selection, missing brief or prompt, or circular ancestry requires review. Unsafe paths and invalid record structures can fail the command. An unrelated rejected experiment does not prevent using the approved version. The original runtime hash, license and provenance checks still apply to every asset. The review cannot establish artistic quality, prompt accuracy or permission to publish.

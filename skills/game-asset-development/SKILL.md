@@ -5,6 +5,8 @@ description: Create, change, import, integrate or fix reusable Godot game assets
 
 # Game asset development
 
+For visual creation, editing or review, first read [visual memory](references/visual-memory.md). Locate the approved family and parent, check what must stay unchanged, then preserve the exact prompt or manual brief and the outcome. Keep candidates separate. For a read-only review, leave the records untouched.
+
 1. Read the game's instructions and the acceptance criteria. Inspect the nearest production resource, its consumers, the project’s art or sound direction, its gallery entry and any existing test. Identify reusable scenes, themes and import settings before authoring.
 2. Define what an observer should see, hear or be able to do. Identify relevant states, failure cases and supported devices. Mark subjective choices that need an owner’s decision.
 3. Build or adapt the production resource. Parameterize an existing component when only its values change. Record source, author, tool, license and provenance, including AI involvement when applicable. Use `unknown` for missing facts. Resolve rights before release.

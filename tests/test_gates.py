@@ -64,6 +64,49 @@ class QualityGatesTests(unittest.TestCase):
         self.assertIn("missing stories", failures)
         self.assertEqual(report["gates"][2]["status"], "BLOCKED")
 
+    def test_art_family_tracks_manual_and_generated_sources(self):
+        asset = self.catalog["assets"][0]
+        folder = self.game / "docs/art"
+        folder.mkdir(parents=True)
+        reference = folder / "master.png"
+        reference.write_bytes((self.game / asset["path"][6:]).read_bytes())
+        sha = hashlib.sha256(reference.read_bytes()).hexdigest()
+        asset["art_record"] = {"path": "res://docs/art/courier.json", "version": "walk"}
+        self.save_catalog()
+        master = {"method": "manual", "brief": "Draw the courier at rest.", "status": "approved",
+                  "source": "res://docs/art/master.png", "sha256": sha}
+        walk = {"method": "generated", "prompt": "Make the courier walk.", "status": "approved",
+                "source": asset["path"], "sha256": sha, "parent": "idle", "parent_sha256": sha}
+        family = {"direction": "v1", "invariants": ["same pivot"], "compare": ["check foot contact"],
+                  "versions": {"idle": master, "walk": walk, "old": {"status": "rejected"}}}
+
+        def review(code):
+            (folder / "courier.json").write_text(json.dumps(family))
+            return " ".join(self.gate("review", expected=code)["gates"][7]["items"])
+
+        review(0)
+        master["status"] = "rejected"
+        self.assertIn("idle", review(3))
+        master["status"] = "approved"
+        walk["parent_sha256"] = "0" * 64
+        self.assertIn("parent", review(3))
+        walk["parent_sha256"] = sha
+        walk["prompt"] = ""
+        self.assertIn("prompt", review(3))
+        walk["prompt"] = "Make the courier walk."
+        reference.write_bytes(b"changed")
+        self.assertIn("idle", review(3))
+        reference.unlink()
+        self.assertIn("idle", review(3))
+        walk["parent"] = "walk"
+        self.assertIn("cycle", review(3))
+        asset["art_record"]["path"] = None
+        self.save_catalog()
+        review(1)
+        asset["art_record"]["path"] = "res://../outside.json"
+        self.save_catalog()
+        review(1)
+
     def test_review_bound_to_reviewed_bytes(self):
         for row in self.catalog["assets"]:
             data = (self.game / row["path"][6:]).read_bytes()
@@ -182,6 +225,11 @@ class QualityGatesTests(unittest.TestCase):
             path = self.game / name
             path.parent.mkdir(exist_ok=True)
             path.write_text("Development only")
+        family = self.game / "docs/art"
+        family.mkdir(parents=True)
+        (family / "private-prompt.txt").write_text("Private test brief")
+        (family / "family.json").write_text("{}")
+        shutil.copyfile(self.game / "assets/sprites/courier.png", family / "source.png")
         report = self.gate("production")
         evidence = report["gates"][6]["evidence"]
         pack = json.loads((self.game / next(path for path in evidence if path.endswith("production.json"))).read_text())

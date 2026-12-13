@@ -107,12 +107,63 @@ def script_boundaries(root, policy, game_dependencies):
     return errors
 
 
+def art_review(root, record):
+    """Check only the selected ancestry. Keep unrelated studies in the same family."""
+    import hashlib
+    import json
+
+    if not isinstance(record, dict):
+        raise ValueError("Expected art_record with path and version")
+    path = local_path(root, record["path"])
+    path.relative_to(root / "docs")
+    if not path.is_file():
+        return "missing art family record"
+    family = json.loads(path.read_text())
+    if not isinstance(family, dict) or not isinstance(family.get("versions"), dict):
+        raise ValueError("Expected an art family with versions")
+    if not isinstance(family.get("direction"), str) or not family["direction"].strip():
+        return "missing art direction"
+    for field in ("invariants", "compare"):
+        values = family.get(field)
+        if not isinstance(values, list) or not any(isinstance(v, str) and v.strip() for v in values):
+            return f"missing {field}"
+    version = record["version"]
+    seen = set()
+    while True:
+        if not isinstance(version, str) or not version.strip():
+            raise ValueError("Expected a non-empty art version ID")
+        if version in seen:
+            return f"cycle in art ancestry at {version}"
+        seen.add(version)
+        row = family["versions"].get(version)
+        if not isinstance(row, dict) or row.get("status") != "approved":
+            return f"{version} missing or not approved"
+        field = {"generated": "prompt", "manual": "brief"}.get(row.get("method"))
+        if not field or not isinstance(row.get(field), str) or not row[field].strip():
+            return f"{version} missing {field or 'method'}"
+        if not row.get("source"):
+            return f"{version} source unavailable"
+        source = local_path(root, row["source"])
+        if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != row.get("sha256"):
+            return f"{version} source missing or changed"
+        if "parent" not in row:
+            return f"{version} missing parent" if "parent_sha256" in row else None
+        version = row["parent"]
+        parent = family["versions"].get(version)
+        if not isinstance(parent, dict) or not row.get("parent_sha256") or row["parent_sha256"] != parent.get("sha256"):
+            return f"stale or missing parent {version}"
+
+
 def review_items(root, catalog):
     """Bind approvals to source bytes so a replacement returns to review."""
     import hashlib
 
     pending = []
     for asset in catalog["assets"]:
+        if "art_record" in asset:
+            issue = art_review(root, asset["art_record"])
+            if issue:
+                pending.append(f"Asset {asset['id']}: {issue}")
         review = asset.get("human_review", "pending")
         digest = hashlib.sha256(local_path(root, asset["path"]).read_bytes()).hexdigest()
         if (not isinstance(review, dict) or review.get("status") != "approved"

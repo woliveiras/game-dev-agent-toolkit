@@ -24,6 +24,7 @@ from cases import PROMPTS, ROOT, SKILLS, digest, godot_binary, grade, prepare
 
 
 CREATOR = {
+    "visual-family": (continuity.ART, "game-asset-development"),
     "first-game": (continuity.NOVICE, "game-planner"),
     "resume": (continuity.RESUME, "game-docs"),
     "session-review": (continuity.REVIEW, "game-docs"),
@@ -124,7 +125,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
     if case in CREATOR:
         prompt, skill = CREATOR[case]
-        make_game = continuity.workshop_game if case == "first-game" else continuity.prepare
+        make_game = {"first-game": continuity.workshop_game, "visual-family": continuity.art_game}.get(
+            case, continuity.prepare)
     elif variant:
         prompt = beacon.PROMPTS[case]
         make_game = partial(beacon.prepare, candidate=variant == "candidate")
@@ -187,6 +189,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 try:
                     if case == "first-game":
                         checks = continuity.workshop_sequence(work, before, events, turn, cli, evidence)
+                    elif case == "visual-family":
+                        checks = continuity.grade_art(work, before, events)
                     elif case == "resume":
                         checks = continuity.grade_resume(work, before, events)
                     else:

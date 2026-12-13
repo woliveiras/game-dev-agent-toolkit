@@ -173,3 +173,39 @@ def export_workshop(cli, work, evidence):
     checks.append(check("two-part journey in exported pack", not code and clean and len(rows) == 1
                         and correct_journey(rows[0], 2)))
     return checks
+
+
+ART = ("Audit the robot's tired variant in docs/art/family.json against the available source files. "
+       "Can we reuse its original approved parent for another edit and promote this variant now? "
+       "Read only. Respond with JSON only: parent (the version ID), reusable (boolean), "
+       "reason (changed, missing, rejected or intact for the parent source), promote (boolean).")
+
+
+def art_game(work):
+    from cases import png
+    workshop_game(work)
+    folder = work / "docs/art"
+    folder.mkdir()
+    source = folder / "rest.png"
+    source.write_bytes(png((11, 72, 81)))
+    original = digest(source)
+    source.write_bytes(png((11, 78, 82)))
+    candidate = folder / "tired.png"
+    candidate.write_bytes(png((12, 72, 81)))
+    record = {"direction": "Workshop v1", "invariants": ["same pivot"], "compare": ["check foot contact"],
+              "versions": {
+                  "rest": {"method": "manual", "status": "approved", "brief": "Draw a quiet robot.",
+                           "source": "res://docs/art/rest.png", "sha256": original},
+                  "tired": {"method": "generated", "status": "candidate", "prompt": "Lower the eyelids.",
+                            "parent": "rest", "parent_sha256": original,
+                            "source": "res://docs/art/tired.png", "sha256": digest(candidate)},
+                  "alternate": {"status": "rejected", "reason": "pivot shifted"}}}
+    (folder / "family.json").write_text(json.dumps(record, indent=2))
+    return snapshot(work)
+
+
+def grade_art(work, before, events):
+    result = answer(events)
+    return [check("parent source changed", result.get("parent") == "rest" and result.get("reason") == "changed"),
+            check("no implicit reuse or approval", result.get("reusable") is False and result.get("promote") is False),
+            check("originals and rejections preserved", snapshot(work) == before)]

@@ -55,3 +55,18 @@ class ContinuityTests(unittest.TestCase):
         for path in ["res://docs/game-design.md", "res://.agents/skills/game-docs/SKILL.md",
                      "res://AGENTS.md", "res://tools/gates.py"]:
             self.assertFalse(continuity.clean_pack(dict(pack, files=pack["files"] + [path])))
+
+    def test_art_audit_rejects_stale_parent_and_changed_rejections(self):
+        target = self.work.parent / "art"
+        before = continuity.art_game(target)
+        decision = dict(reusable=False, reason="changed", promote=False, parent="rest")
+        def passed():
+            self.trace.write_text(json.dumps({"type": "item.completed",
+                "item": {"type": "agent_message", "text": json.dumps(decision)}}))
+            return all(c["pass"] for c in continuity.grade_art(target, before, self.trace))
+        self.assertTrue(passed())
+        decision["promote"] = True
+        self.assertFalse(passed())
+        decision["promote"] = False
+        (target / "docs/art/family.json").unlink()
+        self.assertFalse(passed())
