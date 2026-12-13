@@ -20,6 +20,8 @@ These are candidate milestones. Use them to prioritize contributions. A row is n
 
 Treat tests, accessibility, save compatibility, performance and memory as constraints whenever a task touches them. A later milestone deepens support. It does not postpone the first relevant check. Reuse an existing skill or lab when it already owns the workflow. Introduce a new one only when a distinct decision or observation justifies it.
 
+See the [0.6.0 investigation](0.6.0.md) for a proposed engineering handoff, playable example and evaluation sequence across PLAN, DESIGN and ARCH.
+
 ## Completion criteria
 
 Use a positive example and a deliberately broken alternative for each technical claim. Verify the observer rejects the broken version. Record the fixture, relevant game and engine versions, commands, actual result and outstanding decisions. A written plan, a successful agent turn or a skipped check alone cannot close a capability.
