@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Compare [compact routes, forecast details and direct delivery](docs/parcel-room.md) with a modal pause in the observation launcher. The classic profile preserves the earlier study.
+- Use the planner’s [presentation guide](skills/game-planner/references/presentation.md), [native motion and cue trials](docs/response.md) and [Codex comparisons](evidence/0.7-development.md).
+
 ## 0.6.1
 
 - Plan reversible prototype experiments and explicit scope cuts with the [slice guide](skills/game-planner/references/slice.md). Try [Dispatch](docs/dispatch.md) and the [eight paired evaluations](docs/evals.md#prototype-and-vertical-slice-pilot).

@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 24 tasks, including five with multiple fresh sessions. Six pilots add 33 outcomes. To exercise all 57 outcomes with the same Codex configuration, use these seven commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 24 tasks, including five with multiple fresh sessions. Seven pilots add 45 outcomes. To exercise all 69 outcomes with the same Codex configuration, use these eight commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
@@ -17,6 +17,7 @@ python3 evals/run.py --pilot guidance --timeout 1000
 python3 evals/run.py --pilot delivery --timeout 1000
 python3 evals/run.py --pilot routes --timeout 1000
 python3 evals/run.py --pilot iteration --timeout 1000
+python3 evals/run.py --pilot presentation --timeout 1000
 python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
 ```
@@ -115,6 +116,12 @@ Run `python3 evals/run.py --pilot routes --timeout 1000`. These three matched co
 - **route-replay** asks for the first divergent event in two supplied traces. The review stays read-only. Independent fixture tests replay the same faults in Godot.
 
 The text answers evaluate specific decisions. They cannot establish that the agent's broader design advice is sound. Media quality, human recognition, device behavior and production rollout remain separate checks.
+
+## Presentation pilot
+
+Run `python3 evals/run.py --pilot presentation --timeout 1000`. The control and candidate share instructions, planner, task, project fingerprint and grading. Only the candidate receives the [presentation reference](../skills/game-planner/references/presentation.md). Check the project-local reads, unchanged files and structured decisions in both arms. Arm order alternates.
+
+Three identical route requests have different constraints. Free retries support discovery, permanent debits require visible costs and review, and a reversible planning preview offers details on demand. The other pairs locate the first double debit, compare frame intervals across render rates and audit a changed parent with a missing silent cue. These planning tasks cannot measure actual timing, accessibility or player preference. Use the [native trials](response.md) and [Parcel Room controls](parcel-room.md) to check implementation. See the [0.7 development comparison](../evidence/0.7-development.md) for all attempts.
 
 ## Prototype and vertical slice pilot
 

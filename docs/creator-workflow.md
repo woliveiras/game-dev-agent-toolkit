@@ -44,6 +44,12 @@ Use the [slice guide](../skills/game-planner/references/slice.md). Try [Dispatch
 
 For a separate production review, ask which assets are provisional, whether the next map fits the budget and which claims require human observation. A fresh session should be able to recover the exclusions and explain what would justify a change.
 
+## Plan a control around its consequences
+
+> Players overlook the cost line on this screen. Compare a compact control against an optional details view. Keep the current confirmation rule. Explain which information must remain visible and how to check the choice with keyboard, touch and sound off.
+
+Use the [presentation guide](../skills/game-planner/references/presentation.md) and the [Parcel Room layouts](parcel-room.md). Check predicted costs before changing the action. If timing is the concern, replay the [response and cue trials](response.md) before tuning motion or attributing a preference.
+
 ## Choose a gameplay boundary
 
 > Trace what happens when I pause during route selection. Compare keeping the selection in the scene with storing it in the simulation. Identify which state must survive a view rebuild and how to prove a single input cannot award two deliveries. Keep this review read-only.
