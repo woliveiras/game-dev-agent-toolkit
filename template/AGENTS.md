@@ -1,6 +1,8 @@
 # Development instructions
 
-Use `setup-game` for initializing or updating the harness. Agents MUST use `game-asset-development` for creating, changing, importing, replacing, integrating or repairing art, animation, UI, audio and assets tied to mechanics. For gameplay recording advice, video analysis, footage-driven implementation or comparison, read [game-video-reference](.agents/skills/game-video-reference/SKILL.md) and its [guide](.agents/skills/game-video-reference/references/video.md). Project skills live in `.agents/skills/`.
+Use [setup-game](.agents/skills/setup-game/SKILL.md) for initializing or updating the harness. Agents MUST use [game-asset-development](.agents/skills/game-asset-development/SKILL.md) for creating, changing, importing, replacing, integrating or repairing art, animation, UI, audio and assets tied to mechanics. For gameplay recording advice, video analysis, footage-driven implementation or comparison, read [game-video-reference](.agents/skills/game-video-reference/SKILL.md) and its [guide](.agents/skills/game-video-reference/references/video.md). Read the relevant SKILL.md directly if your agent does not discover it. Resolve its references from the skill directory.
+
+Check capabilities for the task. Use local commands for deterministic measurements. For footage, inspect sampled frames when direct playback is unavailable. If you cannot inspect images or audio, report the measurements separately and leave visual or listening review pending. If you cannot run a required command, report it as blocked with the missing capability. Never infer sensory access or approval from an installed tool.
 
 ## Production and playgrounds
 

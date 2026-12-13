@@ -5,7 +5,7 @@ description: Initialize a Godot game with the local setup-game CLI, add its deve
 
 # Set up a game
 
-Inspect the target directory, its project settings, instructions, existing skills, test framework and managed installation before choosing a command. Infer the name from the directory when appropriate. For existing games preserve the main scene, controls, renderer, platform settings and export presets. Confirm product choices only when the requested work needs them. Use the existing Godot and Codex installations as evidence about this environment. Record any missing capability alongside the check it blocks.
+Inspect the target directory, its project settings, instructions, existing skills, test framework and managed installation before choosing a command. Infer the name from the directory when appropriate. For existing games preserve the main scene, controls, renderer, platform settings and export presets. Confirm product choices only when the requested work needs them. Check the available Godot editor and local tools. Setup needs file and terminal access. Record any missing capability alongside the check it blocks.
 
 Use the real `setup-game` executable. Inspect `setup-game --help` if its interface differs from these examples. In a toolkit checkout the executable is `bin/setup-game`. If it is unavailable, report the missing installation.
 
@@ -18,4 +18,4 @@ Use the real `setup-game` executable. Inspect `setup-game --help` if its interfa
 
 A preview request ends after the dry run and its report. Preserve custom instructions, existing skills, source files and locally edited managed files. Report the conflicting paths and the available merge choices. Request a decision only for a conflicting change that would discard user work. Keep setup local to the requested target. Do not edit shell profiles or install unrelated tools.
 
-After installation, run `setup-game doctor`, then `setup-game validate` in the game. Check the report for the individual gate statuses. Verify that Codex can discover all project-local skills in `.agents/skills/` and that the Developer Hub can start independently of the player's main scene. Report installed features, preserved customizations, conflicts, verification commands, evidence paths and any pending checks.
+After installation, run `setup-game doctor`, then `setup-game validate` in the game. Check the report for the individual gate statuses. Check the project-local files under `.agents/skills/`. If automatic discovery is unavailable, read the relevant SKILL.md explicitly. Distinguish file access from observed automatic discovery. Verify that the Developer Hub can start independently of the player's main scene. Report installed features, preserved customizations, conflicts, verification commands, evidence paths and any pending checks.

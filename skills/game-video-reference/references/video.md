@@ -57,7 +57,7 @@ Look for twelve frames per run, a visible pose change and eleven transition valu
 
 ## Ask your agent
 
-Use one of these requests with your own file and event. In Codex, name `$game-video-reference` to select the skill explicitly. The example case ID only works if registered in your game.
+Use one of these requests with your own file and event. To select the skill explicitly, ask the agent to read `.agents/skills/game-video-reference/SKILL.md`. The example case ID only works if registered in your game.
 
 - **Analyze** — “Study seconds 12–14 of ../jump.mp4. Report anticipation, takeoff, apex and landing with frame evidence. Leave the game unchanged.”
 - **Implement** — “Use the measured anticipation interval to tune our original jump animation. Preserve collision timing. Add a test and show the result in our Animation Lab.”

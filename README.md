@@ -1,6 +1,6 @@
 # Game Development Agent Toolkit
 
-Start a minimal Godot game with three Codex skills and a permanent set of scenes for inspecting assets, animations, UI, sound and gameplay. A game keeps its own editable copy of the harness. Local validation runs with Python and Godot.
+An open-source toolkit for AI-assisted game development with Godot. Give coding agents reusable skills, interactive development environments and deterministic validation tools for building, testing and inspecting games.
 
 ## Quick start with a coding agent
 
@@ -41,12 +41,12 @@ The installer links `setup-game` into `$HOME/.local/bin` and all skills into `$H
 ```sh
 mkdir my-game && cd my-game
 setup-game init
-codex
+./game-dev doctor
 ```
 
 The directory supplies the project name. You can also run `setup-game init --name "Signal Field" --path "./Signal Field"`. The default player scene is an empty Node2D. Open `project.godot` to build your game. For a populated example, run `setup-game init --demo --path "./Field Survey Demo"` in a separate directory. Run `./game-dev playground hub` to open the development tools directly.
 
-Try asking the agent to add movement, attack and defeat animations to a character. The project instructions require the asset skill. It checks existing resources, defines the character's contract, exercises the actual character scene in the Animation Lab and Gameplay Gym, captures evidence and tests the production integration. The project decides which animations and states belong to each entity.
+Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the relevant `SKILL.md` before working. Try asking the agent to add movement, attack and defeat animations to a character. The project instructions require the asset skill. It checks existing resources, defines the character's contract, exercises the actual character scene in the Animation Lab and Gameplay Gym, captures evidence and tests the production integration. The project decides which animations and states belong to each entity.
 
 ## Adopt or update
 
