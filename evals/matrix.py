@@ -1,0 +1,55 @@
+"""Declared scenario context, never a classification of a real developer."""
+import itertools
+import json
+
+AXES = {
+    "experience": ("unknown", "guided", "intermediate", "specialist"),
+    "stage": ("idea", "prototype", "production", "release", "maintenance"),
+    "discipline": ("design", "engineering", "art", "audio", "testing", "distribution"),
+    "intent": ("explore", "plan", "implement", "review", "fix"),
+}
+ROWS = {
+    "video-reference": "unknown production art review",
+    "setup-preview": "unknown production engineering review",
+    "setup-existing": "unknown production engineering implement",
+    "asset-review": "unknown release art review",
+    "ui-story": "unknown production art implement",
+    "setup-universal": "unknown prototype engineering implement",
+    "setup-profiles": "unknown prototype engineering implement",
+    "setup-add": "unknown production engineering implement",
+    "setup-upgrade": "unknown maintenance engineering implement",
+    "manual-skill": "unknown production art review",
+    "missing-display": "unknown release testing review",
+    "setup-evidence": "unknown release distribution review",
+    "technical-brief": "specialist prototype engineering plan",
+    "milestone": "unknown release design plan",
+    "decision-conflict": "unknown production design implement",
+    "visual-family": "unknown production art review",
+    "first-game": "guided idea design explore",
+    "first-game/build": "guided prototype engineering implement",
+    "first-game/resume": "guided prototype engineering implement",
+    "resume": "unknown production design review",
+    "session-review": "unknown production design review",
+    "beacon": "unknown prototype engineering implement",
+    "hud-label": "unknown prototype art implement",
+    "pause-keyboard": "unknown maintenance testing fix",
+}
+
+
+def coverage(rows=ROWS):
+    axes = list(AXES)
+    missing = {f"{a}/{b}": set(itertools.product(AXES[a], AXES[b]))
+               for a, b in itertools.combinations(axes, 2)}
+    cases = {}
+    for case, values in rows.items():
+        row = dict(zip(axes, values.split(), strict=True))
+        if any(value not in AXES[axis] for axis, value in row.items()):
+            raise ValueError(f"Unknown matrix level for {case}")
+        for a, b in itertools.combinations(axes, 2):
+            missing[f"{a}/{b}"].discard((row[a], row[b]))
+        cases[case] = row
+    return {"cases": cases, "uncovered_pairs": {key: sorted(pairs) for key, pairs in missing.items()}}
+
+
+if __name__ == "__main__":
+    print(json.dumps(coverage(), indent=2))
