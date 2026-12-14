@@ -31,3 +31,14 @@ Interview closed on the variable package build at `e823094`. The local action lo
 **Requested presentation changes.** Introduce rules incrementally. Lead with the goal, show income and expiry when relevant, retire repeated instructions, match the HUD coin icon to the offer cards, clarify the purchase action and reduce result copy with contextual icons. Test those changes separately.
 
 **Requested record policy.** Track one personal best across markets and launches. The player expected recognition for 13, the highest logged result. Celebrate a new high with sound, a pre-result animation and a visible highlight on the final screen. This differs from Parcel Room's per-challenge timing. Persistence and celebration remain unimplemented.
+
+## Record trial · 14 December 2026
+
+Closed at the player's request. Development revision `1594845`, Godot 4.7.2 on macOS, variable market, seed 1, isolated four-point starting record. The player knew the earlier rules. The question was whether the player would notice a new record and predict what survives a tie, a lower finish and a restart.
+
+- **Spontaneous observation.** The player mentioned the animated record screen first. They described it as satisfying and wanted to beat their own score. They valued visual polish, hierarchy, icons and prominent controls. They found the interface cleaner and easy to use, while explicitly reserving judgment about first-time comprehension.
+- **Logged results.** The first window ended runs at 7, 7, 12 and 0. The player associated two unused coins with a possible opportunity to score more. This is a strategy hypothesis. Before repeating the same choices they correctly predicted a tie without another celebration.
+- **Assistance.** Asked to finish lower, the player instead reached 12. The facilitator then supplied the three no-purchase actions. The player reported a clear zero and no celebration. This demonstrates recognition of a deliberately induced result. It gives no evidence about the natural frequency of zero scores.
+- **Reopening.** Before closing the player predicted the highest score would survive the zero. The first launch saved a 12-point marker. After reopening the same trial the player reported seeing both the current result and the retained 12. The second window's action log was not yet exported at review time. No exact score is attributed to that run.
+
+Keep the record behavior. The player requested a distinct poor-result screen for zero points with no additional gameplay penalty. This remains a presentation proposal. If implemented, compare zero with a low positive score and verify that the personal best remains intact. No other change was requested.
