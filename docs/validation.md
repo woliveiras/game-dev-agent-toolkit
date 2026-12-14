@@ -72,3 +72,14 @@ From the toolkit checkout run `python3 -m unittest discover -s tests -p test_gat
 For visual work, keep a direction, an approved reference, identity constraints and comparison criteria alongside each family's edit history. The optional `art_record` property on a catalog asset links an exact version in a game-owned JSON document below `res://docs/`. See `.agents/skills/game-asset-development/references/visual-memory.md` in the installed game for the format and example.
 
 Run `./game-dev review`. A stale parent digest, changed or unavailable source, pending selection, missing brief or prompt, or circular ancestry requires review. Unsafe paths and invalid record structures can fail the command. An unrelated rejected experiment does not prevent using the approved version. The original runtime hash, license and provenance checks still apply to every asset. The review cannot establish artistic quality, prompt accuracy or permission to publish.
+
+## Keep the inspected build
+
+From an installed game with a Web preset and matching export templates, choose a new directory outside the game. Paths are relative to the project root.
+
+```sh
+./game-dev candidate --output ../candidate-A --revision "$REVISION" --game-version "$GAME_VERSION"
+./game-dev verify-candidate --manifest ../candidate-A/manifest.json --sha256 "$PAYLOAD_SHA256"
+```
+
+Record the printed payload SHA-256 independently. The optional digest pins file names, sizes and bytes. Without it verification only checks internal consistency. Keep the manifest outside the served `payload/` directory. Record any dirty files, custom template fingerprint, public flags, license review, target smoke evidence and authorization separately. This command runs the production inspection only. Run the full quality gate as well. A valid package does not authorize distribution. The original `production` command still deletes the temporary export.

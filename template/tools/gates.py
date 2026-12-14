@@ -20,7 +20,7 @@ GATES = ("Asset validation", "Playground coverage", "Component testing", "Integr
 COMMANDS = {
     "quality-gate": range(1, 9), "validate": range(1, 9), "validate-assets": (1, 2),
     "validate-ui": (2, 3, 6), "test": (3, 4), "test-unit": (3,), "test-integration": (4,),
-    "test-visual": (5,), "screenshots": (5,), "health": (6,), "production": (7,), "review": (8,),
+    "test-visual": (5,), "screenshots": (5,), "health": (6,), "candidate": (7,), "production": (7,), "review": (8,),
 }
 PRIORITY = {"SKIPPED": 0, "PASS": 1, "PENDING_REVIEW": 2, "BLOCKED": 3, "FAIL": 4}
 EXIT_CODES = {"PASS": 0, "SKIPPED": 0, "FAIL": 1, "BLOCKED": 2, "PENDING_REVIEW": 3}
@@ -154,6 +154,17 @@ class Run:
             write_json(manifest, {"preset": preset, "release_files": sorted(p.name for p in Path(tmp).iterdir()),
                                   "pck_sha256": hashlib.sha256(pack.read_bytes()).hexdigest(), **inspected})
             result.artifact(self, manifest)
+            if self.args.command == "candidate" and result.status == "PASS":
+                from candidate import retain, verify
+                section = next(s for s in presets.sections() if presets.get(s, "name", fallback="").strip('"') == preset)
+                version = self.engine("version", ["--version"], project=False).strip()
+                retained = retain(Path(tmp), self.args.output, self.root, {
+                    "revision": self.args.revision, "game_version": self.args.game_version,
+                    "preset": preset, "target": presets.get(section,"platform",fallback="").strip('"'),
+                    "entry": filename, "godot": version, "template": "verify against editor or document custom template",
+                    "licenses": "review separately", "build": "export-release",
+                    "preset_sha256": hashlib.sha256(preset_file.read_bytes()).hexdigest()})
+                print("Candidate SHA-256:", verify(retained)["identity"])
             result.items.append(f"Exported {preset!r}; inspected {len(inspected['files'])} PCK entries and loaded {inspected['main']}.")
 
     def check(self, number, result):
@@ -233,13 +244,17 @@ def main(argv=None):
         return video_main(argv[1:])
     parser = argparse.ArgumentParser(description=__doc__, epilog="For reference footage see ./game-dev video --help.")
     parser.add_argument("command", nargs="?", default="quality-gate",
-                        choices=[*COMMANDS, "capture-sequence", "doctor", "playground", "approve-baseline"])
+                        choices=[*COMMANDS, "verify-candidate", "capture-sequence", "doctor", "playground", "approve-baseline"])
     parser.add_argument("lab", nargs="?", help="Registered lab ID, or hub.")
     parser.add_argument("--project", default=Path(__file__).resolve().parents[1], help="Godot project root.")
     parser.add_argument("--case", help="Single visual fixture ID for screenshots, test-visual or approval.")
     parser.add_argument("--reviewer", help="Human who explicitly approved these exact pixels.")
     parser.add_argument("--sha256", help="Digest of the reviewed candidate.")
     parser.add_argument("--fixture", help="Open a playground on a named fixture.")
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--manifest", type=Path)
+    parser.add_argument("--revision")
+    parser.add_argument("--game-version")
     parser.add_argument("--preset", help="Existing production export preset.")
     parser.add_argument("--export-filename", help="Filename expected by the target, such as index.html.")
     parser.add_argument("--timeout", type=int, default=120, help="Maximum seconds per non-interactive Godot process.")
@@ -249,6 +264,14 @@ def main(argv=None):
     if args.timeout <= 0 or (args.case and args.command not in ("approve-baseline", "screenshots", "test-visual", "capture-sequence")):
         parser.error("Use a positive timeout and select cases only for visual subcommands.")
     try:
+        if args.command == "verify-candidate":
+            from candidate import verify
+            if not args.manifest:
+                parser.error("Provide --manifest and optionally --sha256 from your trusted record.")
+            print("Verified SHA-256:", verify(args.manifest, args.sha256)["identity"])
+            return 0
+        if args.command == "candidate" and not (args.output and args.revision and args.game_version):
+            parser.error("Provide --output, --revision and --game-version.")
         run = Run(args)
         if args.command == "capture-sequence":
             print(capture_sequence(run))
