@@ -25,6 +25,7 @@ def prepare(work, layout="classic"):
         script = "compact_parcel.gd"
         shutil.copyfile(ROOT / "evals" / script, work / script)
     if layout in ("refined", "challenge", "district"):
+        shutil.copyfile(ROOT / "evals/fixtures/systems/celebration.gd", work / "celebration.gd")
         script = "refined_parcel.gd"
         shutil.copyfile(ROOT / "evals" / script, work / script)
     if layout in ("challenge", "district"):
@@ -44,6 +45,8 @@ def main():
     parser.add_argument("order", choices=["A", "B"])
     parser.add_argument("--layout", choices=["classic", "compact", "planning", "direct", "refined", "challenge", "district"], default="refined")
     parser.add_argument("--seed", type=int, help="challenge starting seed (0 to 2147483647)")
+    parser.add_argument("--mute", action="store_true")
+    parser.add_argument("--reduce-motion", action="store_true", help="skip record animation")
     args = parser.parse_args()
     if args.seed is not None and (args.layout not in ("challenge", "district") or not 0 <= args.seed <= 2147483647):
         parser.error("--seed requires challenge or district layout and a nonnegative 31-bit integer")
@@ -75,7 +78,8 @@ def main():
                 stream.write(f"\nStarting seed {args.seed or 0}. What influenced the first route? "
                              "What changed your next choice? Did you want another challenge?\n")
         print(f"Session notes: {notes}", flush=True)
-        result = subprocess.run([godot, "--path", work, "--", *options(args.order, args.layout, args.seed or 0)])
+        result = subprocess.run([godot, "--path", work, "--", *options(args.order, args.layout, args.seed or 0),
+                                 *(["--mute"] if args.mute else []), *(["--reduce-motion"] if args.reduce_motion else [])])
         actions = work / "actions.jsonl"
         if actions.is_file():
             shutil.copyfile(actions, out / actions.name)

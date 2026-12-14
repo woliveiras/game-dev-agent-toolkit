@@ -1,6 +1,7 @@
 extends "res://compact_parcel.gd"
 ## Give the goal once, then leave the map and immediate actions in view.
 
+var celebration := preload("celebration.gd").new()
 var briefing := true
 var time_label := Label.new()
 var best_label := Label.new()
@@ -13,6 +14,7 @@ var navigating := true
 func build_panel() -> void:
     direct = true
     super()
+    add_child(celebration)
     map.expanded = true
     hint.hide()
     for key in [KEY_L, KEY_S]:
@@ -129,6 +131,7 @@ func act(key: int, source: String) -> void:
         return
     super(key, source)
     if key == KEY_R:
+        celebration.cancel()
         actions[KEY_L if swapped else KEY_S].grab_focus()
 
 func advance(delta: float) -> void:
@@ -140,6 +143,8 @@ func advance(delta: float) -> void:
     new_record = map.best >= 0 and minutes < map.best
     map.best = minutes if map.best < 0 else mini(minutes, map.best)
     refresh()
+    if new_record:
+        celebration.play_record()
     actions[KEY_R].grab_focus()
 
 func touch_target(point: Vector2) -> Button:

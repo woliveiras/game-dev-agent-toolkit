@@ -82,3 +82,5 @@ godot --headless --path "$study" -s study.gd -- favor resume
 ```
 
 A rescue on day two grants one quest reward and a temporary discount. The price starts at 8 and returns toward 10 by one coin per game day. A new favor after the day-three visit renews the courtesy. The next price is 9 with reinforcement and 10 without it. Replaying the original rescue on day four has no effect. By day five both paths charge 10. The merchant still remembers the rescue and greets a returning customer. Compare the save and resume outputs together with continuous play. No system time enters the calculation.
+
+District capacity changes briefly show a signed difference beside the battery. A faster repeat of the same challenge plays a short chime and animates the record notice. The first time, ties and slower runs stay quiet. Retry clears the cue. Pass `--mute` or `--reduce-motion` to the Parcel Room launcher to silence the chime or skip the record scaling effect.

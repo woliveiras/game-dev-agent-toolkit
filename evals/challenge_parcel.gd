@@ -70,9 +70,19 @@ func change_challenge() -> void:
         challenge = first_seed + offset
     else:
         challenge = challenge ^ 1
+    var previous: int = owner_state.capacity
     configure()
     log_challenge()
     act(KEY_R, "button")
+    if previous != owner_state.capacity:
+        var cue := Label.new()
+        cue.text = "%+d" % (owner_state.capacity - previous)
+        cue.position = Vector2(455, 44)
+        cue.add_theme_font_size_override("font_size", 25)
+        cue.add_theme_color_override("font_color", map.GOLD)
+        cue.mouse_filter = Control.MOUSE_FILTER_IGNORE
+        add_child(cue)
+        get_tree().create_timer(1.0).timeout.connect(cue.queue_free)
 
 func refresh() -> void:
     super()
