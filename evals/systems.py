@@ -65,7 +65,7 @@ REVIEW = {
 CASES.update(REVIEW)
 for case, (topic, task, _, _) in REVIEW.items():
     REFS[case] = PLANNER.replace("SKILL.md", f"references/{topic}.md")
-    PROMPTS[case] = f"Read {REFS[case]}. " + task
+    PROMPTS[case] = f"Read SKILL.md and DESIGN.md as instructed. Under references, open only this reference: {REFS[case]}. " + task
 
 
 def prepare(work, case, variant):

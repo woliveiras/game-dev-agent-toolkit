@@ -34,3 +34,10 @@ class SystemsPilot(unittest.TestCase):
                     {"case": case, "variant": variant, "status": "BLOCKED", "common_sha256": "a"}]}
                 merged = compare.combine([baseline, batch])
                 self.assertIn(case, compare.compare(baseline, merged)["coverage_issues"])
+
+    def test_explicit_comparisons_specify_reference_boundary(self):
+        for case in systems.REVIEW:
+            self.assertIn("only this reference", systems.PROMPTS[case])
+            self.assertIn(systems.REFS[case], systems.PROMPTS[case])
+        for case in ("balance", "perception", "receipt", "solvable"):
+            self.assertNotIn(".md", systems.PROMPTS[case])
