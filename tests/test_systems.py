@@ -148,6 +148,7 @@ class Systems(unittest.TestCase):
         self.assertEqual(play(high, "other"), high)
         self.assertEqual(broken.read_text(), "invalid")
         self.assertEqual(play(high, "zero"), high)
+        self.assertEqual(play(high, "low"), high)
 
     def test_market_session(self):
         for flags in [[], ["--classic"]]:

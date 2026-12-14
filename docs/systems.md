@@ -100,3 +100,7 @@ Ask the agent to conduct the trial, one question at a time. Stop after the first
 From a checkout with the 0.8.0 commit available, run `python3 evals/repair_trial.py`. The rehearsal extracts only the study scripts from Git. It uses separate temporary directories for the old version, patch, backup, restored copy and ordinary upgrade. It never accepts a live save path.
 
 The old writer could publish generation 2147483647 after a corrupt high-number slot even though its reader rejected that generation. The patch returns `exhausted` before writing. Retain the original for recovery. On the healthy profile the exercise migrates, interrupts acknowledgement, reopens twice and retries a reward. It verifies the backup before restoring and checks progress with the original reader. This covers the released toolkit study. A shipped game's own executable and profile still require a game-specific check.
+
+## Zero-point finish
+
+The market uses **Você perdeu** only when a completed run earns zero. The result still shows the current score, personal best, expired coins and both replay actions. There is no extra cost or forced restart. To reproduce, save on the first two days and finish without buying. Repeat with a daily purchase on the final day for the positive-score control.

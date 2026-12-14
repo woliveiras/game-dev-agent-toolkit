@@ -19,7 +19,7 @@ func run():
     assert(ui.subtitle.text.contains("+2"))
     ui.choose("wait")
     assert(ui.subtitle.text.contains("expiram"))
-    ui.choose("wait" if args[1] == "zero" else "buy")
+    ui.choose("offer" if args[1] == "low" else ("wait" if args[1] == "zero" else "buy"))
     var points = ui.game.points
     var improved = previous >= 0 and points > previous
     assert(ui.celebration.visible == improved)
@@ -28,5 +28,14 @@ func run():
         await ui.celebration.finished
     assert(ui.replay.visible and ui.best == max(previous, points))
     assert(ui.title.text.contains("recorde") == improved)
+    assert(ui.another.visible and ui.subtitle.text.begins_with("%d pontos" % points))
+    if args[1] == "zero":
+        assert(points == 0 and ui.title.text == "Você perdeu")
+    elif args[1] == "low":
+        assert(points > 0 and points < previous and ui.title.text == "Mercado encerrado")
+    var saved = ui.best
+    ui.replay.pressed.emit()
+    assert(ui.game.day == 0 and ui.game.ledger.coins == 2 and ui.best == saved)
+    assert(ui.title.text == "Dia 1 de 3")
     print("BEST ", ui.best)
     quit()

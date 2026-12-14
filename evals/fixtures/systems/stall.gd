@@ -5,6 +5,7 @@ const SEEDS := [1, 101, 2, 102]
 const INK := Color("102032")
 const GOLD := Color("ffce72")
 const MINT := Color("63e3c2")
+const CORAL := Color("ff9c89")
 const PAPER := Color("f5f6ea")
 var variable := not OS.get_cmdline_user_args().has("--classic")
 var index := 0
@@ -210,6 +211,9 @@ func refresh() -> void:
         return
     if done:
         title.text = "Novo recorde!" if improved else "Mercado encerrado"
+        if game.points == 0:
+            title.text = "Você perdeu"
+            title.add_theme_color_override("font_color", CORAL)
         subtitle.text = "%d pontos    ·    Melhor: %d" % [game.points, best]
         if save_failed:
             subtitle.text += "\nRecorde salvo apenas nesta sessão"
