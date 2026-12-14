@@ -72,3 +72,20 @@ The player noticed both legs and inferred that dots represented time. Familiarit
 They wanted another planning problem and saw little reason to repeat a solved one. When the original layout returned they recognized the solution and the repeating cycle. They understood which challenge the best time belonged to and requested no further control or interface changes.
 
 Keep both legs visible, the time cues and separate records for this experiment. Prioritize testing changes to delivery count, travel times and available charges that require different choices. Neighborhood changes were suggested for a sense of progression. These are candidate changes. The interview supports short-term interest in replanning. Prior exposure, prompting and two schedules limit conclusions about first use and sustained engagement.
+
+## District A · 14 December 2026
+
+Build `73895f5ef571c229f4090dfa2a3f0ddfbf4d9955264610a4597b4fcc7e3ef322`, rules `district1/catalog1/map`. The local action log covered six consecutive challenges. Compare with the [enumerated optima](0.8-refinements.md#parcel-room).
+
+| Mission | Shortcut legs | Charges used | Minutes | Minimum |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 1/1 | 9 | 9 |
+| 2 | 1, 3 | 2/2 | 11 | 11 |
+| 3 | 2 | 1/1 | 5 | 5 |
+| 4 | 2 | 1/2 | 10 | 6 |
+| 5 | 1 | 1/1 | 18 | 14 |
+| 6 | 1, 4 | 2/2 | 11 | 11 |
+
+The player initially compared dots by sight. More decisions and watching deliveries made executing a settled plan enjoyable. The familiar two-leg third mission provided relief, and the next increase felt natural. Counting dense dots felt like an attainable challenge. The last two runs favored intuition and momentum. The player wanted to continue. Four optimal finishes and one unused charge describe outcomes. They cannot explain intent or establish long-term engagement.
+
+Retain the variation and explore alternating recovery and challenge. The player requested a stronger best-score celebration. For a full casual game they preferred a single top five with nicknames and larger rewards for harder missions. Difficulty weights, penalties and the ranking of imperfect versus perfect runs remain open. Keep raw time comparisons within a schedule. The proposed leaderboard is specific to the game and has not been implemented.
