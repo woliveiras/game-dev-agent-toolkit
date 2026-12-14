@@ -1,0 +1,64 @@
+{
+  "godot": "4.7.2.stable.official.ed1daf0bf",
+  "runtime": "headless desktop, mounted AAB assets",
+  "before": {
+    "version": "0.18.0",
+    "archive_sha256": "9c6006c5b9a6eb7b23cf8f83fce903f3973b118d1b568f9671205fe26babb97b",
+    "aab_sha256": "2f9829d48e192e735e6adf3402867b4cb1972322b69714349eb285583772d9bc",
+    "certificate_sha256": "78c036d21b052af974fcadc21b153483b24d1b0cc901a2ef28edb62a999ef7a6",
+    "traffic": [
+      {
+        "accepted": true,
+        "closed": true,
+        "preview": true,
+        "unchanged": false
+      },
+      {
+        "accepted": true,
+        "closed": false,
+        "preview": true,
+        "unchanged": false
+      }
+    ]
+  },
+  "after": {
+    "version": "0.19.1",
+    "archive_sha256": "b53eec03e7d05c53f0d160fa9021b5b569252d273e3d6ca663952dfb47f6f21f",
+    "aab_sha256": "2dfd67b5393ac51266a08b8db5ceafbd4a511cb2c4533146aeee8aaf008aac2a",
+    "certificate_sha256": "78c036d21b052af974fcadc21b153483b24d1b0cc901a2ef28edb62a999ef7a6",
+    "traffic": [
+      {
+        "accepted": false,
+        "closed": true,
+        "preview": false,
+        "unchanged": true
+      },
+      {
+        "accepted": true,
+        "closed": false,
+        "preview": true,
+        "unchanged": false
+      }
+    ]
+  },
+  "backup_sha256": {
+    "progress.json": "b85470a9677dbeab655ba64c68d08688b7ce17c0b4555f273dfd3420752fdc4e",
+    "progress.json.bak": "0fc61569cd32264f805293b46699fa2a95d241ae61e9dc4f3adc7622cfe3acfd",
+    "settings.cfg": "332cd88c10af46a1f285ded33be624b3f21e3b8b365f7ba283fb09f0e2c40286",
+    "upgrade-expectation.json": "7b07dde1d2858c8c53232e3991de7e31ce6b4dab857774740732ec0218523c9b"
+  },
+  "migration_write_block": "save",
+  "schema": [
+    8,
+    9
+  ],
+  "reloads": 2,
+  "moves_left": [
+    17,
+    16
+  ],
+  "old_retry": "stale_revision",
+  "new_retry": "duplicate",
+  "downgrade": "refused unchanged",
+  "restore": "matched"
+}

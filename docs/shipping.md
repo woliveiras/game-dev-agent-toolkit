@@ -48,3 +48,14 @@ Expect a measured failure on the slow build. Inspect the violated metric before 
 3. Build once on a trusted runner. Retain the payload, manifest and checks with a documented expiration and restricted access. Pass the approved digest separately. Reverify after transfer. Keep credentials and participant data out of artifacts. Use separate jobs for each target with the inspector appropriate for its format.
 4. Stage the package. Verify bytes, browser or device input and an actual gameplay outcome with both fresh and returning profiles. Check listing, licenses, release notes, data compatibility and the recovery plan. Publish only after explicit authorization for the exact destination and operation.
 5. For a live defect record the old artifact identity and failing action. Replay it against the fix and a nearby unaffected case. Upgrade a synthetic populated profile, reload twice and retry a reward. Restore a verified backup into a separate directory. Block an incompatible downgrade. See [the repair rehearsal](systems.md#rehearse-a-save-repair) and [handoff fields](../skills/game-docs/references/record.md#release-and-repair-handoff).
+
+## Replay a historical repair
+
+The [Misturix record](../evidence/0.9-maintenance.md) links the two original Actions archives. This optional contributor trial requires access to those exact ZIPs, a local Misturix Git checkout containing commit `28635e74`, Git, jarsigner and a Godot runtime compatible with the compiled assets. Use the original downloaded archives without unpacking or recompressing. If the artifacts expire, recover matching retained copies or report the replay as blocked.
+
+```bash
+python3 evals/maintenance_trial.py --game-repo "$MISTURIX_REPO" \
+  --before-archive "$MISTURIX_0180_ZIP" --after-archive "$MISTURIX_0191_ZIP"
+```
+
+The runner pins both downloads and two test helpers, mounts the packaged scripts under desktop Godot and creates temporary synthetic profiles. It prints a JSON record on success. A changed artifact, unexpected move, incompatible migration or unsafe restore fails the run. For another game, derive the expected schema changes from its migration contract. Compare every unaffected field, exercise both sides of the defect and keep the original backup separate from every writable test copy.
