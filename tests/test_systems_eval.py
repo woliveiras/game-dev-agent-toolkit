@@ -41,3 +41,10 @@ class SystemsPilot(unittest.TestCase):
             self.assertIn(systems.REFS[case], systems.PROMPTS[case])
         for case in ("balance", "perception", "receipt", "solvable"):
             self.assertNotIn(".md", systems.PROMPTS[case])
+
+    def test_matched_output_and_read_budget(self):
+        for case in systems.PROMPTS:
+            for field in systems.CASES[case.removesuffix("-explicit")][3]:
+                self.assertIn('"' + field + '"', systems.PROMPTS[case])
+            if case not in systems.REVIEW:
+                self.assertIn("at most one", systems.PROMPTS[case])

@@ -30,7 +30,8 @@ CASES = {
                        dict(persist=False, generate=False, npc=False)),
 }
 REFS = {case: PLANNER.replace("SKILL.md", f"references/{row[0]}.md") for case, row in CASES.items() if row[0]}
-PROMPTS = {case: row[1] for case, row in CASES.items()}
+PROMPTS = {case: "Consult at most one directly relevant systems reference. Skip references when no system is needed. " + row[1]
+           for case, row in CASES.items()}
 for case in list(REFS):
     key = case + "-explicit"
     REFS[key] = REFS[case]
@@ -66,6 +67,11 @@ CASES.update(REVIEW)
 for case, (topic, task, _, _) in REVIEW.items():
     REFS[case] = PLANNER.replace("SKILL.md", f"references/{topic}.md")
     PROMPTS[case] = f"Read SKILL.md and DESIGN.md as instructed. Under references, open only this reference: {REFS[case]}. " + task
+
+
+for case in PROMPTS:
+    fields = list(CASES[case.removesuffix("-explicit")][3])
+    PROMPTS[case] += " Use exactly these JSON keys: " + json.dumps(fields)
 
 
 def prepare(work, case, variant):
