@@ -64,6 +64,8 @@ static func run(args: PackedStringArray) -> Dictionary:
     if next == current:
         current.recovered = current.generation < highest
         return current
+    if highest >= 2147483646:
+        return {"error": "exhausted"}
     next.generation = highest + 1
     var fault := args[2] if args.size() > 2 else ""
     const TEMP := "res://slot.pending"

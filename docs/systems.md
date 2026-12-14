@@ -94,3 +94,9 @@ A rescue on day two grants one quest reward and a temporary discount. The price 
 Run `python3 evals/market_session.py --trial .game-dev/reports/trial-01`. Use a new directory for a fresh participant. Repeat the command with the same directory to reopen after closing the window. This variable market starts with a four-point record and copies earned records to the trial directory. Each launch has its own action log. Keep the directory local. The normal profile remains untouched.
 
 Ask the agent to conduct the trial, one question at a time. Stop after the first result and leave the window open. The facilitator should ask what stood out before mentioning a record. Compare a repeat with the same choices, a lower result and a relaunch. Ask for the prediction before reopening. Follow the [interview protocol](../skills/game-planner/references/playtest.md#facilitate-a-live-session) and preserve any hints in the handoff.
+
+## Rehearse a save repair
+
+From a checkout with the 0.8.0 commit available, run `python3 evals/repair_trial.py`. The rehearsal extracts only the study scripts from Git. It uses separate temporary directories for the old version, patch, backup, restored copy and ordinary upgrade. It never accepts a live save path.
+
+The old writer could publish generation 2147483647 after a corrupt high-number slot even though its reader rejected that generation. The patch returns `exhausted` before writing. Retain the original for recovery. On the healthy profile the exercise migrates, interrupts acknowledgement, reopens twice and retries a reward. It verifies the backup before restoring and checks progress with the original reader. This covers the released toolkit study. A shipped game's own executable and profile still require a game-specific check.

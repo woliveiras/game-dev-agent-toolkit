@@ -51,6 +51,13 @@ class Systems(unittest.TestCase):
                 self.assertEqual(self.run_game("claim", 1)["error"], "stale")
                 self.assertEqual(old.read_bytes(), original)
 
+    def test_exhausted_generation(self):
+        self.legacy()
+        (self.root/"slot.2147483646").write_text("{")
+        self.assertEqual(self.run_game("claim",0), {"error":"exhausted"})
+        self.assertFalse((self.root/"slot.2147483647").exists())
+        self.assertEqual(self.run_game("load")["coins"],7)
+
     def test_recovery(self):
         self.assertIn("error", self.run_game("load"))
         old = self.legacy()
