@@ -81,3 +81,7 @@ For the original development comparison run `python3 evals/compare.py evals/evid
 - Exit 2 indicates a blocked run or invalid input. Check stderr for an invalid report. Restore missing prerequisites before drawing conclusions. A lost assertion can accompany a blocker and takes precedence as a coverage failure.
 
 Inspect changed metadata and duration deltas separately. Compare the same task and grader revision before attributing a change to the agent. Names cannot detect a weaker assertion under the same name. Review the diff, negative fixtures, newly added cases, matrix gaps and earlier failed attempts. A baseline comparison cannot detect a new case omitted from both inputs. Confirm full inventory against `python3 evals/run.py --list`. Durations include harness overhead. Concurrent jobs and provider load affect them. Use repeated matched trials before setting a performance threshold.
+
+## Systems decisions
+
+The [revised systems pilot](evals.md#systems-pilot) adds four paired decisions to the first nine. The inventory now describes 72 contexts including substeps, covering 93 of 149 value pairs. The four additions deepen existing combinations and leave 56 pairs open. Compare [observed reads and results](../evidence/0.8-refinements.md) separately from this inventory.

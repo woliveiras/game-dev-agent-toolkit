@@ -22,7 +22,7 @@ Treat tests, accessibility, save compatibility, performance and memory as constr
 
 The [0.6 closing review](0.6-readiness.md) records the route decision and its limits. The [0.7 closing review](0.7-readiness.md) records FEEL and ART decisions, playtests and limits against the [plan](0.7.0.md).
 
-The [0.8 workspace investigation](0.8-workspace-review.md) informs the [0.8.0 technical plan](0.8.0.md) for SAVE, ECON, AI, PROC and the Parcel Room replay experiment. The [development checks](../../evidence/0.8-development.md) record implementation, comparative results and pending judgments.
+The [0.8 workspace investigation](0.8-workspace-review.md) informs the [0.8.0 technical plan](0.8.0.md) for SAVE, ECON, AI, PROC and the Parcel Room replay experiment. The [development checks](../../evidence/0.8-development.md) record the first implementation. The [refinement report](../../evidence/0.8-refinements.md) covers revised decisions, evaluation results and pending playtests.
 
 See the [0.6.0 investigation](0.6.0.md) and [release report](../../evidence/0.6.0.md) for the engineering handoff, playable example and evaluation sequence across PLAN, DESIGN and ARCH.
 
