@@ -68,6 +68,8 @@ python3 evals/run.py --pilot presentation --timeout 1000 --output "$out/presenta
 python3 evals/compare.py evals/evidence/0.6-series.json "$out"/*/report.json
 ```
 
+Compare 0.8.0 against 0.7.0 using `python3 evals/compare.py evals/evidence/0.7.0.json evals/evidence/0.8.0.json`. The [release review](../evidence/0.8.0.md) separates shared outcomes from new pairs.
+
 Compare the final development candidate with 0.7.0 using `python3 evals/compare.py evals/evidence/0.7-actions.json evals/evidence/0.7.0.json`.
 
 Compare the previous two 0.7 candidates with `python3 evals/compare.py evals/evidence/0.7-refined.json evals/evidence/0.7-actions.json`. The focus and record cases add behavior within existing axis combinations.
