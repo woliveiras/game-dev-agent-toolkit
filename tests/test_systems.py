@@ -186,3 +186,31 @@ class Systems(unittest.TestCase):
             _, y, z = r["packages"]
             expected = {"daily": a+b+c, "early": y+c, "late": a+z}
             self.assertEqual(r["points"], expected[r["policy"]])
+
+    def test_perceived_routes(self):
+        blocked = self.run_game("knowledge", "closed")
+        hidden = self.run_game("knowledge", "unseen")
+        self.assertEqual(blocked, hidden)
+        self.assertEqual([e["action"] for e in blocked], [
+            "reserve", "pickup", "blocked", "explore", "blocked", "wait", "wait", "wait"])
+        self.assertEqual(blocked[-1]["routes"], {"bridge": False, "lane": False})
+        self.assertEqual(blocked[-1]["remaining"], 0)
+        for source in ["letter", "sight", "check"]:
+            observed = self.run_game("knowledge", source)
+            self.assertEqual(observed[:-1], blocked[:-1])
+            self.assertEqual(observed[-1]["action"], "deliver")
+            self.assertEqual(observed[-1]["source"], source)
+            self.assertEqual(observed[-1]["delivered"], 1)
+        self.assertEqual(self.run_game("knowledge", "rumor"), hidden)
+
+    def test_character_checkpoint(self):
+        expected = self.run_game("knowledge", "letter")
+        self.assertEqual(self.run_game("knowledge", "checkpoint"), expected[:5])
+        self.assertEqual(self.run_game("knowledge", "restore"), expected[5:])
+        self.assertEqual(self.run_game("knowledge", "restore-hidden"), self.run_game("knowledge", "closed")[5:])
+        self.assertEqual(self.run_game("knowledge", "restore")[0]["greeting"], "returning")
+        self.assertEqual(expected[0]["greeting"], "welcome")
+        self.assertEqual(expected[-1]["reactions"], {"friend": "grateful", "rival": "resentful", "stranger": "neutral"})
+        self.assertEqual(expected[5]["reactions"]["friend"], "neutral")
+        (self.root / "character.json").write_text("{}")
+        self.assertIn("error", self.run_game("knowledge", "restore"))

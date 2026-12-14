@@ -47,3 +47,21 @@ Run `godot --headless --path evals/fixtures/systems -s study.gd -- market contin
 
 
 For the revised economy replace `market continuous` with `market variable` or `market variable-resume`. Compare buying daily, saving then buying the package on day two and spending the rest, or buying on day one and saving for a final package. These are sample strategies. They do not predict the player’s choice or prove an optimum.
+
+## Knowledge, messages and memory
+
+From the checkout run `godot --headless --path evals/fixtures/systems -s study.gd -- knowledge unseen` and compare with `knowledge closed`. The courier remembers a bridge, observes its closure, explores a lane and finds it blocked too. The bridge reopens out of sight at tick 6 only in the first world. Both traces must remain identical. Compare `sight`, `check`, `letter` and `rumor`. The first three provide a credible observation at tick 7. An unverified rumor changes nothing in this scenario.
+
+The rival saw the player help a merchant. A friend receives a letter about that event at tick 6. The stranger has no source. Compare their reactions before and after the letter. The second encounter should recognize the player. These examples exercise a scripted event and two relationships. They cannot establish general social behavior, actual visibility geometry or travel time.
+
+Try a restart in a fresh directory. The checkpoint command refuses an existing character file. Each command starts a new Godot process.
+
+```sh
+study=$(mktemp -d)
+cp -R evals/fixtures/systems/. "$study/"
+godot --headless --path "$study" -s study.gd -- knowledge checkpoint
+godot --headless --path "$study" -s study.gd -- knowledge restore-hidden
+godot --headless --path "$study" -s study.gd -- knowledge restore
+```
+
+Both branches start from the same blocked snapshot with one parcel, no remaining attempts, two known closures and an undelivered social message. Only the last branch receives a separate road report. Compare ticks 5–7 against continuous play. The reader accepts only this synthetic checkpoint. Use the separate SAVE study for migration and interrupted publication.
