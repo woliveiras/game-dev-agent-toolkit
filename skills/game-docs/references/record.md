@@ -29,3 +29,7 @@ D-12 approved. Persist a reward with its receipt before showing success. The ear
 ## Optional playtest checkpoint
 
 Keep one entry per build and attempt. Include the question under study, task, device, layout, seed, prior exposure, recording consent where applicable and a local evidence pointer. Distinguish the logged action, spontaneous statement, prompted statement, intervention and hypothesis. Preserve contradictions. On interruption record the last confirmed state and next unanswered question. Mark a stopped session closed. Record the owner's decision and remaining uncertainty separately from implementation status. Omit identifying details and raw recordings.
+
+## Release and repair handoff
+
+For each shipped game version retain its revision, package identity, target, toolchain, previous compatible version, schema range, release notes, known limitations and distribution decision. For an incident link the affected builds, observed failure, regression, repaired digest, synthetic profile result, backup identity, next action, rollback compatibility and remaining risks. Mark a rebuild explicitly. Keep credentials, actual player data and personalized paths out of the record.

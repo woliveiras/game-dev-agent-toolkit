@@ -11,6 +11,8 @@ Match the user's language, vocabulary and requested depth. Project maturity and 
 
 - Identify the decision, intended player experience and constraints. Use available evidence before asking for missing information. When a product choice blocks progress, ask one focused question with a recommendation and its consequence.
 - In an existing game, inspect relevant instructions, current decisions, active work, affected scenes and recent evidence. Use [game-docs](../game-docs/SKILL.md) for recovery, decisions and handoff. Preserve established terminology, architecture, approved art, save compatibility and scope unless the task changes them.
+- For a performance investigation, benchmark or slowdown, consult [performance](references/performance.md).
+- For package verification, CI delivery, rollback or a released-game repair, consult [release and recovery](references/release.md).
 - For durable progress, save migration or recovery, read [durable progress](references/save.md) when available.
 - For resource balance, rewards, upgrade pacing or strategy dominance, read [economy](references/economy.md) when available.
 - For NPC perception, social memory, relationships, entity decisions or path recovery, read [game entities](references/entities.md) when available.
