@@ -7,3 +7,9 @@ Name a specific decision, two legal policies and the point where a player should
 - Compare equal costs and side effects across the stated contexts. Weak dominance needs a result at least as good everywhere and strictly better somewhere. A high average can hide a counterexample.
 - Pair strategies on identical seeds, separate tie-break randomness, reserve holdout scenarios and compare continuous with restored runs. Count active runs at the limit separately. Report first unlock, sustained eligibility, failures, depletion and uncertainty.
 - Ask a player when they chose to wait or spend and why. Preserve the observed decision and a keep, revise or defer judgment separately from simulated results.
+
+## Does the next turn still matter?
+
+List the legal actions at each balance with the information available that day. Separate the player's prediction from a hindsight optimum. Include purchase limits, future income, expiry and what the player can still buy tomorrow. When saving becomes automatic, try moving an unlock earlier or varying its value. Preserve uncertainty when risk is intended. A dominated choice can be part of discovery. Check whether another meaningful decision remains.
+
+Compare on matched daily offers. Record displayed values, action, balance before and after, points and expired funds. Ask when a later offer changed the plan. Check whether the player noticed the objective and understood the exchange before interpreting an ignored option as a balance problem. Test presentation separately from price changes.

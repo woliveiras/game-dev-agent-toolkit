@@ -5,3 +5,7 @@ Capture generator, catalog, rules, engine build, seed, attempt and constraints. 
 Validate with an independent search over legal moves including inventory, locks, objectives and exit. Give a witness. Inject a disconnected goal and a key behind its own door. Set a retry budget, keep each rejection reason and refuse invalid layouts after exhaustion. Authored levels can use the validator directly.
 
 For replay, distinguish retrying a challenge from selecting another. Compare records only within equivalent rules, information mode, revision and seed. Enumerate legal strategies when feasible. Check how often the best choice changes, the cost of a mistake and whether clues are visible before commitment. Ask what influenced the next choice. Variation alone cannot establish replay value.
+
+## Replay or progression?
+
+Ask for a prediction before commitment and distinguish a retry from a new challenge. Test whether a familiar solution transfers without thought. Vary constraints such as task count, travel times and shared charges. Enumerate optimal allocations and ties, including the first move and the penalty for reusing a solved strategy. Keep the cues for all relevant choices visible together when planning ahead matters. A new landscape can convey progression while preserving the same decision. Ask about each motivation separately.
