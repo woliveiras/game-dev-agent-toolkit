@@ -2,13 +2,14 @@
 
 Choose the claim you need to make. Check the game itself for its current settings and ownership rules. The [roadmap](planning/roadmap.md) describes candidate capabilities and the evidence required before claiming them.
 
-The development checkout adds [system studies](systems.md) and an optional [Parcel Room challenge](parcel-room.md#replay-experiment--development-build). See [first observations](../evidence/0.8-development.md) and [revised studies and limits](../evidence/0.8-refinements.md).
+The toolkit checkout includes [system studies](systems.md) and an optional [Parcel Room challenge](parcel-room.md#replay-experiment--development-build). See [first observations](../evidence/0.8-development.md) and [revised studies and limits](../evidence/0.8-refinements.md).
 
-| Goal | Available in 0.7.0 | Remaining responsibility |
+| Goal | Available in 0.8.0 | Remaining responsibility |
 | --- | --- | --- |
 | Make a planning decision | The planner supports reversible engineering handoffs, [player choices](parcel-room.md), state ownership and playtest interpretation. | Validate the chosen architecture on the actual game. Detailed design, balancing and simulation services remain project work. |
 | Resume a project | Game-owned records, review instructions and fresh-session checks. | Keep decisions in source control. Resolve conflicting product choices. Closing the client triggers no automatic session review. |
 | Inspect presentation | [Field Survey](response.md) compares movement and camera profiles, animation and muted scan feedback. [Parcel Room](parcel-room.md) compares information density, input and commitment. Labs retain reference hashes and family history. | Supply authorized sources, register coverage and inspect actual rendered and audible results. No general art, rights or accessibility certification. |
+| Review game systems | [Save recovery, spending, NPC memory and generated paths](systems.md) with reproducible Godot studies. | Define trusted sources, tuning limits, compatible versions and meaningful rewards in the game. |
 | Protect gameplay | Independent scene, input, regression and export checks in specific fixtures, including scene-driven and fixed-step route replays. | Extend fixtures to the actual game's mechanics. The save migration eval exercises an adapter in a disposable game. It installs no save subsystem in user projects. |
 | Prepare a release | Inspect configured production roots and package contents. Run project tests and check the target. | Platform deployment, store submission, data recovery and post-release support require game-specific work and authorization. |
 | Work across clients | Universal file access and six installable instruction profiles. | Live behavioral evidence covers Codex only. A CLI version and default model setting cannot identify every underlying model revision. |

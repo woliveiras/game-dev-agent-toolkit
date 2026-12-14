@@ -8,6 +8,8 @@ The [development harness](docs/vision.md) brings project memory, experiments and
 
 For a complete short run, try [Dispatch](docs/dispatch.md). To observe player choices without the deadline, use the [Parcel Room playtest](docs/parcel-room.md#run-the-observation-sessions). Compare two movement profiles, then try the same interaction with sound on and off in the [Field Survey playtest](docs/response.md#run-a-movement-and-audio-playtest). These experiments run from the checkout and stay outside installed games.
 
+Try the [three-day market](docs/systems.md) to compare spending strategies or [district deliveries](docs/parcel-room.md#variable-deliveries) to plan routes with limited charges. See the [0.8.0 release checks](evidence/0.8.0.md) for scope and limitations.
+
 ## Work on a Godot game
 
 Start with the task at hand. The [development workflow](docs/creator-workflow.md) includes examples for planning features, investigating regressions, reviewing assets and preparing a build.

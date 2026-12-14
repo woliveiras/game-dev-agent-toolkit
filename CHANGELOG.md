@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0
+
+- Plan save migration, economy checks, NPC knowledge and generated level validation with the [Godot system studies](docs/systems.md). The minimal starter stays unchanged.
+- Compare spending strategies over three days. Market records persist locally across offers in each ruleset. Explore six [Parcel Room districts](docs/parcel-room.md#variable-deliveries) with changing capacity and separate times.
+- Trace a courier's response to a rumor, trusted report or scheduled inspection. Restore a merchant's recognition independently of a temporary discount.
+- Run the [systems pilot](docs/evals.md#systems-pilot) and review the [Codex results and upgrade checks](evidence/0.8.0.md).
+
 ## 0.7.0
 
 - Plan information hierarchy, reversible actions, feedback and movement comparisons with the [presentation guide](skills/game-planner/references/presentation.md). Use visible resource costs and keep accessible navigation available across input methods.
