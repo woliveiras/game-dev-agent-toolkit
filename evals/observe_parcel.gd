@@ -53,7 +53,7 @@ func build_panel() -> void:
 
 func refresh() -> void:
     var state = owner_state
-    var done: bool = state.delivered == 2
+    var done: bool = state.delivered == state.total()
     var locked: bool = state.paused or done
     var selected: bool = state.selected != ""
     map.chosen = state.selected
@@ -98,7 +98,7 @@ func advance(delta: float) -> void:
     map.energy = lerpf(initial_charge, owner_state.charge, minf(map.progress * 1.6, 1))
     if map.progress >= 1:
         map.count = owner_state.delivered
-        map.finished = map.count == 2
+        map.finished = map.count == owner_state.total()
         refresh()
     map.queue_redraw()
 
@@ -110,7 +110,7 @@ func track(key: int, selection: String, before: Array) -> void:
         map.route = ""
         map.progress = 0
         map.count = 0
-        map.energy = 1
+        map.energy = owner_state.capacity
         map.clock = 0
         map.finished = false
         map.comparison = ""
@@ -124,7 +124,7 @@ func track(key: int, selection: String, before: Array) -> void:
         map.count = before[0]
         receipt = "+%d min   •   " % (owner_state.minutes - departure)
         receipt += "Bateria esgotada" if owner_state.charge < initial_charge else "Sem gasto de bateria"
-        if owner_state.delivered == 2 and not map.expanded:
+        if owner_state.delivered == owner_state.total() and not map.expanded:
             if last_result >= 0:
                 var difference: int = owner_state.minutes - last_result
                 var change := "Empate"

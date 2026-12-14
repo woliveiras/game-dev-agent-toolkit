@@ -76,7 +76,7 @@ func _input(event: InputEvent) -> void:
     super(event)
 
 func draw_cost(route: Button) -> void:
-    map.battery(route, Vector2(21,27), 0.8, float(owner_state.charge))
+    map.battery(route, Vector2(21,27), 0.8, float(owner_state.charge) / owner_state.capacity)
 
 func refresh() -> void:
     super()

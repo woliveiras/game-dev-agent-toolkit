@@ -15,6 +15,7 @@ const PATHS := {
 }
 
 var schedule := []
+var capacity := 1
 var expanded := false
 
 func on_map(point: Vector2) -> Vector2:
@@ -24,7 +25,7 @@ func on_map(point: Vector2) -> Vector2:
 
 func route_points(id: String) -> PackedVector2Array:
     if schedule:
-        return leg_points(mini(count, 1), id == "short")
+        return leg_points(mini(count, schedule.size()-1), id == "short")
     var points := PackedVector2Array(PATHS[id])
     if expanded:
         for i in points.size():
@@ -104,12 +105,12 @@ func _draw() -> void:
     draw_rect(Rect2(0,0,900,640), INK)
     parcel(Vector2(50,49))
     label_at(88, 42, "ENTREGAS", 14, MUTED)
-    label_at(88, 73, "%d / 2" % count, 26)
+    label_at(88, 73, "%d / %d" % [count, schedule.size() if schedule else 2], 26)
     label_at(374, 42, "BATERIA", 14, MUTED)
-    label_at(374, 73, "%d / 1" % roundi(energy), 26)
-    battery(self, Vector2(302,34), 1.0, energy)
-    if expanded and energy > 0 and energy < 1:
-        label_at(445, 55 + energy * 18, "−1", 22, GOLD)
+    label_at(374, 73, "%d / %d" % [roundi(energy),capacity], 26)
+    battery(self, Vector2(302,34), 1.0, energy/capacity)
+    if expanded and not is_equal_approx(energy, roundf(energy)):
+        label_at(445, 55 + fmod(energy,1.0) * 18, "−1", 22, GOLD)
     var center := Vector2(648,49)
     draw_circle(center,22,MINT,false,3,true)
     draw_line(center,center + Vector2.UP.rotated(clock * TAU / 10.0)*16,MINT,3,true)
@@ -123,7 +124,9 @@ func _draw() -> void:
         for y in range(120,490 if expanded else 340,24):
             draw_circle(Vector2(x,y),1,Color("345462"))
     var trees := [68, 96, 130, 295, 319, 590, 764, 806, 829]
-    if schedule:
+    if schedule.size() > 2:
+        trees = [68, 829]
+    elif schedule:
         trees = [68, 96, 130, 407, 435, 470, 764, 806, 829]
     for x in trees:
         for y in [135, 308]:
@@ -162,16 +165,18 @@ func _draw() -> void:
         label_at(233,279,comparison if comparison != "" else "Jogue de novo para comparar seu tempo.",19,result_color)
 
 func leg_points(leg: int, short: bool) -> PackedVector2Array:
-    var x := 92 + leg * 358
+    var width := 716.0 / schedule.size()
+    var x := 92 + leg * width
     var cost: int = schedule[leg][int(short)]
     var y := 296 + (-1 if short else 1) * (22 + cost * 19)
-    return PackedVector2Array([Vector2(x,296), Vector2(x+64,y), Vector2(x+294,y), Vector2(x+358,296)])
+    return PackedVector2Array([Vector2(x,296), Vector2(x+width*0.18,y), Vector2(x+width*0.82,y), Vector2(x+width,296)])
 
 func draw_challenge() -> void:
-    for leg in 2:
-        var x := 92 + leg * 358
+    var width := 716.0 / schedule.size()
+    for leg in schedule.size():
+        var x := 92 + leg * width
         var tint := PAPER if count == leg else MUTED
-        label_at(x+128, 138, "Entrega %d" % (leg+1), 18, tint)
+        label_at(x+width/2-46, 138, "Entrega %d" % (leg+1), 18, tint)
         for short in [false, true]:
             var path := leg_points(leg, short)
             var color := GOLD if short else MINT
@@ -185,11 +190,11 @@ func draw_challenge() -> void:
                 draw_circle(spot, 8, INK)
                 draw_circle(spot, 5, color)
             if short:
-                bolt(Vector2(x+179,path[1].y-26), GOLD)
+                bolt(Vector2(x+width/2,path[1].y-26), GOLD)
         draw_circle(Vector2(x,296), 26, INK)
         draw_circle(Vector2(x,296), 24, tint, false, 3, true)
     draw_circle(Vector2(808,296), 26, INK)
     draw_line(Vector2(803,310),Vector2(803,282),PAPER,3)
     poly([Vector2(803,282), Vector2(824,288), Vector2(803,295)],MINT)
-    if count < 2:
-        parcel(parcel_position() if route != "" and progress < 1 else Vector2(92+count*358,296))
+    if count < schedule.size():
+        parcel(parcel_position() if route != "" and progress < 1 else Vector2(92+count*width,296))

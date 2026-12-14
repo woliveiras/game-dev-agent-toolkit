@@ -42,3 +42,7 @@ class HierarchyTests(unittest.TestCase):
     def test_seeded_challenges(self):
         for order in ("A", "B"):
             self.replay("probe_challenge.gd", "challenge", order)
+
+    def test_district(self):
+        for order in ["A", "B"]:
+            self.replay("probe_district.gd", "district", order)

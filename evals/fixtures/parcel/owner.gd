@@ -6,14 +6,19 @@ var minutes := 0
 var selected := ""
 var paused := false
 var schedule := []
+var capacity := 1
 var free_pass := false
+
+func total() -> int:
+    return schedule.size() if schedule else 2
+
 
 func command(key: int) -> void:
     if key == KEY_R:
-        restore([0, 1, 0, "", false])
+        restore([0, capacity, 0, "", false])
     elif key == KEY_P:
         paused = not paused
-    elif paused or delivered == 2:
+    elif paused or delivered >= total():
         return
     elif key == KEY_ESCAPE:
         selected = ""

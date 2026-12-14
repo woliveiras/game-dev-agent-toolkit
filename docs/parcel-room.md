@@ -107,3 +107,11 @@ Run `python3 evals/parcel_session.py A --layout challenge --seed 0` from the che
 **Tentar novamente** repeats that seed. **Novo desafio** switches to its partner in a pair of consecutive seeds starting at an even number. There are exactly two curated schedules. Even seeds use the original costs. Odd seeds reverse the advantage. The build compares best times only within this session, seed, rules, schedule revision and information mode. No scores carry over to a new window.
 
 Before explaining the symbols, ask what influenced the first route. After a retry, ask what changed the plan and whether another challenge is appealing. Record prior exposure, spontaneous answers and any hints separately in the generated notes. The action log records the rules, seed and schedule when they change. Solving both schedules cannot establish lasting replay value.
+
+## Variable deliveries
+
+Use `python3 evals/parcel_session.py A --layout district --seed 0` for six curated challenges. B reverses the action order. The seed picks the starting schedule modulo six. New challenges advance through the set and return to the initial seed after six. The original two-schedule experiment remains available with `--layout challenge`.
+
+Read all legs together before committing. Each stage has two to four deliveries and one or two charges. Retry preserves capacity, schedule and the session best for that seed. The map highlights the active leg. Time dots and shortcuts keep the previous meaning. There is no new scenery or infinite generator.
+
+Ask what influenced the first route before explaining the markings. On a new challenge ask whether the previous plan still works and which deliveries deserve a charge. Distinguish noticing a different map from deciding to change strategy. Check interest in a fresh challenge separately from repeating a solved one.
