@@ -29,3 +29,9 @@ Before comparing movement profiles, place distinct stationary landmarks at known
 Record input time, first movement, time to target speed, distance after release, reversal and first camera and feedback changes. Compare the same input sequence in the actual game and lab with physics fixed. Report ticks separately from sampled render times. Insert a known delay to test the observer. Timing can locate a difference. Ask separately which variant a player prefers.
 
 Verify the approved parent bytes, silhouette, scale and animation transitions in the game. A changed parent invalidates inherited approval. Exercise the same interaction with sound muted and remove the alternate cue as a negative control. Keep cue scheduling, listening review, rendered inspection and device testing separate. For production assets follow the project's asset skill.
+
+## Teach at the decision
+
+Lead with the objective. Introduce income when granted, expiry before a consequential choice, and help on demand after learning. Retire repeated instructions once the interface conveys the rule. Match HUD symbols to costs and rewards, make the whole purchase target identifiable, and leave the reason for a disabled option visible. Ask what changed before explaining it. Distinguish an overlooked cue from a deliberate risk.
+
+When capacity varies between missions, mark the change next to the resource and show the total in an accessible form. Check recognition again after a familiar mission. For a strict new personal best, consider a brief, skippable celebration before the result with an optional sound and a persistent visual label. Preserve the result with sound off and reduced motion. Do not let the skip gesture trigger a retry. Agree on the comparison scope before persisting records.

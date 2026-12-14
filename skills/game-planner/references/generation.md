@@ -9,3 +9,9 @@ For replay, distinguish retrying a challenge from selecting another. Compare rec
 ## Replay or progression?
 
 Ask for a prediction before commitment and distinguish a retry from a new challenge. Test whether a familiar solution transfers without thought. Vary constraints such as task count, travel times and shared charges. Enumerate optimal allocations and ties, including the first move and the penalty for reusing a solved strategy. Keep the cues for all relevant choices visible together when planning ahead matters. A new landscape can convey progression while preserving the same decision. Ask about each motivation separately.
+
+## Pace a sequence
+
+Alternate demanding decisions with a familiar recovery challenge when playtest evidence supports it. Increase complexity again in steps. Track both the number of choices and the effort to read them. Try a player who estimates by sight and one who counts. Ask whether executing a settled plan remains enjoyable. A lower score alone cannot explain a missed cue or a preference for experimentation.
+
+Rank raw times only under comparable conditions. If a game calls for a shared leaderboard across different goals, define difficulty weights, performance penalties, ties and persistence with the designer first. Check whether a difficult imperfect run should beat an easy perfect one. Keep nicknames and rankings optional.
