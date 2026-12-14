@@ -201,7 +201,24 @@ class Systems(unittest.TestCase):
             self.assertEqual(observed[-1]["action"], "deliver")
             self.assertEqual(observed[-1]["source"], source)
             self.assertEqual(observed[-1]["delivered"], 1)
-        self.assertEqual(self.run_game("knowledge", "rumor"), hidden)
+        rumor = self.run_game("knowledge", "rumor")
+        false_tip = self.run_game("knowledge", "false-rumor")
+        self.assertEqual(rumor[:7], hidden[:7])
+        self.assertEqual(rumor[:8], false_tip[:8])
+        self.assertEqual(rumor[7]["routes"], hidden[7]["routes"])
+        self.assertEqual([e["action"] for e in rumor[7:9]], ["inspect", "deliver"])
+        self.assertEqual(rumor[8]["source"], "check")
+        self.assertEqual(false_tip[8]["action"], "wait")
+        self.assertTrue(all(e["cargo"] == 1 for e in false_tip[7:]))
+
+    def test_scheduled_inspection(self):
+        periodic = self.run_game("knowledge", "periodic")
+        closed = self.run_game("knowledge", "periodic-closed")
+        self.assertEqual(periodic[:9], closed[:9])
+        self.assertEqual([e["action"] for e in periodic[8:10]], ["inspect", "deliver"])
+        self.assertEqual([e["tick"] for e in closed if e["action"] == "inspect"], [8, 13])
+        self.run_game("knowledge", "checkpoint")
+        self.assertEqual(self.run_game("knowledge", "restore-periodic"), periodic[5:])
 
     def test_character_checkpoint(self):
         expected = self.run_game("knowledge", "letter")

@@ -9,6 +9,9 @@ var met := false
 var news := {}
 var pending := []
 var revision := 0
+const CHECK_INTERVAL := 4
+var next_check := -1
+var inspecting := false
 
 func observe(route: String, available: bool, channel: String) -> void:
     if channel not in ["sight", "letter", "check"]:
@@ -44,6 +47,11 @@ func tick(i: int, signal_data: Dictionary) -> Dictionary:
         action = "explore"
     else:
         action = decide(["B"], revision, routes[road])
+    if action == "blocked" and not state.remaining:
+        next_check = i + CHECK_INTERVAL
+    if action == "wait" and (signal_data.get("source") == "rumor" or i >= next_check):
+        action = "inspect"
+        inspecting = true
     return {"tick": i, "action": action, "road": road, "routes": routes.duplicate(),
         "source": source, "remaining": state.remaining, "cargo": state.cargo,
         "delivered": state.delivered, "greeting": greeting, "reactions": react(),
@@ -86,23 +94,32 @@ func restore_checkpoint() -> bool:
     var msg: Dictionary = data.pending[0]
     if msg.get("recipient") != "friend" or msg.get("due") != 6 or msg.get("event") != "merchant_helped" or msg.get("source") != "letter":
         return false
+    next_check = data.next_tick - 1 + CHECK_INTERVAL
     for field in ["state", "routes", "road", "source", "met", "news", "pending", "revision"]:
         set(field, data[field])
     return true
 
 func study(mode: String) -> Variant:
-    var resume := mode in ["restore", "restore-hidden"]
+    var resume := mode in ["restore", "restore-hidden", "restore-periodic"]
     if resume and not restore_checkpoint():
         return {"error": "invalid checkpoint"}
     var trace := []
-    for i in range(5 if resume else 0, 5 if mode == "checkpoint" else 8):
+    var extended := mode in ["rumor", "false-rumor", "periodic", "restore-periodic", "periodic-closed"]
+    var end := 15 if extended else 8
+    for i in range(5 if resume else 0, 5 if mode == "checkpoint" else end):
         var observation := {}
         if i == 2:
             observation = {"road": "bridge", "open": false, "source": "sight"}
         if i == 4:
             observation = {"road": "lane", "open": false, "source": "sight"}
-        var bridge_open := i >= 6 and mode != "closed"
-        if i == 7 and mode not in ["unseen", "restore-hidden", "closed"]:
+        var bridge_open := i >= 6 and mode not in ["closed", "false-rumor", "periodic-closed"]
+        if inspecting:
+            inspecting = false
+            next_check = i + CHECK_INTERVAL
+            observation = {"road": "bridge", "open": bridge_open, "source": "check"}
+        elif i == 7 and mode in ["rumor", "false-rumor"]:
+            observation = {"road": "bridge", "open": true, "source": "rumor"}
+        elif i == 7 and not extended and mode not in ["unseen", "restore-hidden", "closed"]:
             observation = {"road": "bridge", "open": bridge_open,
                 "source": "letter" if resume else mode}
         trace.append(tick(i, observation))
