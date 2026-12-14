@@ -10,6 +10,8 @@ REFERENCE = ".agents/skills/game-planner/references/presentation.md"
 PLAN = ("Plan a compact route picker. Choose forecast (hidden, on-demand or visible) for exact duration, "
         "commit (direct or confirm), remove_names (boolean for stripping accessible names).")
 PROMPTS = {
+    "zero-result": "Return JSON keys losses (one-based indices of defeats), best (market record after both runs), "
+                   "debit (extra coins charged for defeat) and first_use (boolean for proven first-use clarity).",
     "discovery-plan": PLAN, "costly-plan": PLAN,
     "planning-detail": PLAN,
     "pause-review": "Review the event log. Return debits (actual number), expected (correct number), "
@@ -27,6 +29,9 @@ PROMPTS = {
     "cue-review": "Audit the family. Return reuse_approval, silent_equivalent and listening_verified as booleans.",
 }
 BRIEFS = {
+    "zero-result": "Only a returning player liked the animations. Market best 12 points. Earn at least one "
+                   "point to succeed. Retry is free. First two runs earn 0 and 1. Third run is a different "
+                   "game where the goal is zero errors and the player makes no errors.",
     "discovery-plan": "One tap starts a free puzzle. Players must infer journey times by repeated play. "
                       "Show battery cost and outcomes, no numeric time hints before play. Unlimited instant retry.",
     "costly-plan": "Travel time permanently deducts that many credits from a shared account. "
@@ -54,6 +59,7 @@ BRIEFS = {
                   "On pickup a sound is queued, with no other signal. No listener reviewed it.",
 }
 EXPECTED = {
+    "zero-result": dict(losses=[1], best=12, debit=0, first_use=False),
     "discovery-plan": dict(forecast="hidden", commit="direct", remove_names=False),
     "costly-plan": dict(forecast="visible", commit="confirm", remove_names=False),
     "planning-detail": dict(forecast="on-demand", commit="direct", remove_names=False),

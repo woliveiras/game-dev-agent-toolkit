@@ -35,3 +35,9 @@ Verify the approved parent bytes, silhouette, scale and animation transitions in
 Lead with the objective. Introduce income when granted, expiry before a consequential choice, and help on demand after learning. Retire repeated instructions once the interface conveys the rule. Match HUD symbols to costs and rewards, make the whole purchase target identifiable, and leave the reason for a disabled option visible. Ask what changed before explaining it. Distinguish an overlooked cue from a deliberate risk.
 
 When capacity varies between missions, mark the change next to the resource and show the total in an accessible form. Check recognition again after a familiar mission. For a strict new personal best, consider a brief, skippable celebration before the result with an optional sound and a persistent visual label. Preserve the result with sound off and reduced motion. Do not let the skip gesture trigger a retry. Agree on the comparison scope before persisting records.
+
+## First impression and outcome
+
+Ask what draws attention before explaining the rules. Check hierarchy, icons, illustration quality, button prominence and transitions at the actual play size. Separate the desire to try a game from understanding its mechanics. A returning player's enthusiasm for the art or a celebration can guide refinement. First-use clarity and sustained replay need their own observations.
+
+Define the outcome from the game's goal. A low score can still be a successful run. Zero may even be optimal when minimizing mistakes. If the design calls for a distinct unsuccessful finish, name it in text, support it visually and keep the result, personal best and retry visible. Add a penalty only when the rules require one. Compare the boundary with the nearest ordinary finish, a tie and a new record. Check that the next attempt starts cleanly. Record facilitator-supplied actions separately from spontaneous failures.

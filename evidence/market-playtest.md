@@ -41,4 +41,12 @@ Closed at the player's request. Development revision `1594845`, Godot 4.7.2 on m
 - **Assistance.** Asked to finish lower, the player instead reached 12. The facilitator then supplied the three no-purchase actions. The player reported a clear zero and no celebration. This demonstrates recognition of a deliberately induced result. It gives no evidence about the natural frequency of zero scores.
 - **Reopening.** Before closing the player predicted the highest score would survive the zero. The first launch saved a 12-point marker. After reopening the same trial the player reported seeing both the current result and the retained 12. The second window's action log was not yet exported at review time. No exact score is attributed to that run.
 
-Keep the record behavior. The player requested a distinct poor-result screen for zero points with no additional gameplay penalty. This remains a presentation proposal. If implemented, compare zero with a low positive score and verify that the personal best remains intact. No other change was requested.
+Keep the record behavior. The player requested a distinct poor-result screen for zero points with no additional gameplay penalty. No other change was requested.
+
+## Outcome follow-up
+
+Revision `677a7c8` adds [zero-point feedback](../docs/systems.md#zero-point-finish). The regression failed before implementation. The systems suite passed all 19 tests after the change, including the zero and positive controls, best preservation and clean retry. A rendered 800×540 capture was inspected. The new state has not had a human retest.
+
+On 14 December 2026, `python3 evals/run.py --pilot presentation --timeout 1000` produced [22 passing outcomes](../evals/evidence/0.9-market.json) with 22 verified routing results on macOS, Codex CLI 0.171.0 defaults, Python 3.15.0 and Godot 4.7.2. Comparing only the presentation rows of the [earlier run](../evals/evidence/0.9-development.json) with `compare.compare` found 20 shared outcomes, unchanged statuses, matched pair inputs and no lost assertions. The pilot fixture fingerprint changed.
+
+Both new arms identified the zero-point defeat, distinguished one point and zero errors, preserved the 12-point best, charged no penalty and withheld a first-use claim. The control also passed, so this run establishes scenario coverage without demonstrating a benefit over the control. This was a targeted pilot. The full 131-outcome run remains for release validation.

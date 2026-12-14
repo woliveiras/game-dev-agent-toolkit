@@ -41,3 +41,10 @@ class PresentationTests(unittest.TestCase):
         score = dict(primary="replay", location="result", free_cost=0, celebrations=[3])
         self.assertTrue(pilot.correct("record-action", score))
         self.assertFalse(pilot.correct("record-action", dict(score, celebrations=[1, 3, 4])))
+
+    def test_outcome_depends_on_goal(self):
+        import presentation as pilot
+        outcome = dict(losses=[1], best=12, debit=0, first_use=False)
+        self.assertTrue(pilot.correct("zero-result", outcome))
+        for bad in [dict(losses=[1, 2]),dict(losses=[1,3]),dict(best=0),dict(debit=1),dict(first_use=True)]:
+            self.assertFalse(pilot.correct("zero-result", {**outcome,**bad}))

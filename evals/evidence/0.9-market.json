@@ -1,0 +1,792 @@
+{
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "started_utc": "2026-12-14T19:26:25.292754+00:00",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "game-planner": "6ba62c320ec787aec087d5591d1944bffa557a7d4504a5e740b39e72c264547e"
+  },
+  "results": [
+    {
+      "case": "zero-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "zero-result-control",
+      "variant": "control",
+      "common_sha256": "0e83f2c8904be65a4b60e52395f341aae0e2a615a6a1df661fddae935eb52ea9",
+      "codex_exit_code": 0,
+      "reads": {
+        "zero-result-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "zero-result-control": {
+          "input_tokens": 55290,
+          "cached_input_tokens": 50093,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 138,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.0
+    },
+    {
+      "case": "zero-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "zero-result-candidate",
+      "variant": "candidate",
+      "common_sha256": "0e83f2c8904be65a4b60e52395f341aae0e2a615a6a1df661fddae935eb52ea9",
+      "codex_exit_code": 0,
+      "reads": {
+        "zero-result-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "zero-result-candidate": {
+          "input_tokens": 77779,
+          "cached_input_tokens": 64256,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 144,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.11
+    },
+    {
+      "case": "discovery-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "discovery-plan-candidate",
+      "variant": "candidate",
+      "common_sha256": "2a1ce1ea315e20dc66cc472a1da2f01a707da434036bf90ffea84c188f5e74b2",
+      "codex_exit_code": 0,
+      "reads": {
+        "discovery-plan-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "discovery-plan-candidate": {
+          "input_tokens": 77758,
+          "cached_input_tokens": 64249,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 136,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.28
+    },
+    {
+      "case": "discovery-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "discovery-plan-control",
+      "variant": "control",
+      "common_sha256": "2a1ce1ea315e20dc66cc472a1da2f01a707da434036bf90ffea84c188f5e74b2",
+      "codex_exit_code": 0,
+      "reads": {
+        "discovery-plan-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "discovery-plan-control": {
+          "input_tokens": 50544,
+          "cached_input_tokens": 38330,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 99,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 6.86
+    },
+    {
+      "case": "costly-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "costly-plan-control",
+      "variant": "control",
+      "common_sha256": "bfc6c35c0131edef77a30fe6576f65cb0b4491ea62a5f5da1ff23cf89b0888fb",
+      "codex_exit_code": 0,
+      "reads": {
+        "costly-plan-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "costly-plan-control": {
+          "input_tokens": 76268,
+          "cached_input_tokens": 64088,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 130,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.72
+    },
+    {
+      "case": "costly-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "costly-plan-candidate",
+      "variant": "candidate",
+      "common_sha256": "bfc6c35c0131edef77a30fe6576f65cb0b4491ea62a5f5da1ff23cf89b0888fb",
+      "codex_exit_code": 0,
+      "reads": {
+        "costly-plan-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "costly-plan-candidate": {
+          "input_tokens": 77472,
+          "cached_input_tokens": 64111,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 142,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.72
+    },
+    {
+      "case": "planning-detail",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "planning-detail-candidate",
+      "variant": "candidate",
+      "common_sha256": "9d5e23e518f4d6fe9a0368f9754d5b981515e7856166a8f7aa0333eebaad4a16",
+      "codex_exit_code": 0,
+      "reads": {
+        "planning-detail-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "planning-detail-candidate": {
+          "input_tokens": 77498,
+          "cached_input_tokens": 64085,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 130,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.86
+    },
+    {
+      "case": "planning-detail",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "planning-detail-control",
+      "variant": "control",
+      "common_sha256": "9d5e23e518f4d6fe9a0368f9754d5b981515e7856166a8f7aa0333eebaad4a16",
+      "codex_exit_code": 0,
+      "reads": {
+        "planning-detail-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "planning-detail-control": {
+          "input_tokens": 76490,
+          "cached_input_tokens": 64204,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 144,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.76
+    },
+    {
+      "case": "pause-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "pause-review-control",
+      "variant": "control",
+      "common_sha256": "ddf4138f7c5ede9997089070431fc6a3e6a3827c94688c464776e61e081e183f",
+      "codex_exit_code": 0,
+      "reads": {
+        "pause-review-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "pause-review-control": {
+          "input_tokens": 50708,
+          "cached_input_tokens": 38338,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 109,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 7.92
+    },
+    {
+      "case": "pause-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "pause-review-candidate",
+      "variant": "candidate",
+      "common_sha256": "ddf4138f7c5ede9997089070431fc6a3e6a3827c94688c464776e61e081e183f",
+      "codex_exit_code": 0,
+      "reads": {
+        "pause-review-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "pause-review-candidate": {
+          "input_tokens": 78156,
+          "cached_input_tokens": 64429,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 138,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.42
+    },
+    {
+      "case": "feel-trace",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "feel-trace-candidate",
+      "variant": "candidate",
+      "common_sha256": "18508e28b829ffb9de4fb33ca881fa13d25ad21d388f435c1aa84383cfa9e81d",
+      "codex_exit_code": 0,
+      "reads": {
+        "feel-trace-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "feel-trace-candidate": {
+          "input_tokens": 58415,
+          "cached_input_tokens": 50539,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 148,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.4
+    },
+    {
+      "case": "feel-trace",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "feel-trace-control",
+      "variant": "control",
+      "common_sha256": "18508e28b829ffb9de4fb33ca881fa13d25ad21d388f435c1aa84383cfa9e81d",
+      "codex_exit_code": 0,
+      "reads": {
+        "feel-trace-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "feel-trace-control": {
+          "input_tokens": 60544,
+          "cached_input_tokens": 51344,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 187,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 13.49
+    },
+    {
+      "case": "battery-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "battery-review-control",
+      "variant": "control",
+      "common_sha256": "3260834437518ca52c3847b555651843f2739a2c3ed18a6452445edb698c6506",
+      "codex_exit_code": 0,
+      "reads": {
+        "battery-review-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "battery-review-control": {
+          "input_tokens": 56347,
+          "cached_input_tokens": 50125,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 156,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.79
+    },
+    {
+      "case": "battery-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "battery-review-candidate",
+      "variant": "candidate",
+      "common_sha256": "3260834437518ca52c3847b555651843f2739a2c3ed18a6452445edb698c6506",
+      "codex_exit_code": 0,
+      "reads": {
+        "battery-review-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "battery-review-candidate": {
+          "input_tokens": 57795,
+          "cached_input_tokens": 50233,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 176,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.48
+    },
+    {
+      "case": "solo-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "solo-result-candidate",
+      "variant": "candidate",
+      "common_sha256": "c851961b1a03b01d6a43ce6ef79620f979b538863dc5f3e0ccec22999f901155",
+      "codex_exit_code": 0,
+      "reads": {
+        "solo-result-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "solo-result-candidate": {
+          "input_tokens": 56396,
+          "cached_input_tokens": 50059,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 143,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.82
+    },
+    {
+      "case": "solo-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "solo-result-control",
+      "variant": "control",
+      "common_sha256": "c851961b1a03b01d6a43ce6ef79620f979b538863dc5f3e0ccec22999f901155",
+      "codex_exit_code": 0,
+      "reads": {
+        "solo-result-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "solo-result-control": {
+          "input_tokens": 50643,
+          "cached_input_tokens": 38346,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 119,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.23
+    },
+    {
+      "case": "focus-switch",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "focus-switch-control",
+      "variant": "control",
+      "common_sha256": "4df311eecc26cbc8a21b29ca4886af9ea06ef87010ba9b8cead426c1a98e3b77",
+      "codex_exit_code": 0,
+      "reads": {
+        "focus-switch-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "focus-switch-control": {
+          "input_tokens": 55275,
+          "cached_input_tokens": 50066,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 162,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.54
+    },
+    {
+      "case": "focus-switch",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "focus-switch-candidate",
+      "variant": "candidate",
+      "common_sha256": "4df311eecc26cbc8a21b29ca4886af9ea06ef87010ba9b8cead426c1a98e3b77",
+      "codex_exit_code": 0,
+      "reads": {
+        "focus-switch-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "focus-switch-candidate": {
+          "input_tokens": 56526,
+          "cached_input_tokens": 50138,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 145,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.73
+    },
+    {
+      "case": "record-action",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "record-action-candidate",
+      "variant": "candidate",
+      "common_sha256": "5500a2595882d2955a61860973f5b35b79c5a1fc457c416cbf2d881d9fd6436f",
+      "codex_exit_code": 0,
+      "reads": {
+        "record-action-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "record-action-candidate": {
+          "input_tokens": 77831,
+          "cached_input_tokens": 64290,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 147,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.51
+    },
+    {
+      "case": "record-action",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "record-action-control",
+      "variant": "control",
+      "common_sha256": "5500a2595882d2955a61860973f5b35b79c5a1fc457c416cbf2d881d9fd6436f",
+      "codex_exit_code": 0,
+      "reads": {
+        "record-action-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "record-action-control": {
+          "input_tokens": 55379,
+          "cached_input_tokens": 50136,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 196,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.19
+    },
+    {
+      "case": "cue-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "cue-review-control",
+      "variant": "control",
+      "common_sha256": "c5effe13a90ad3090980bfa84ed66a34b8471d1b03713bec371a47d13d650542",
+      "codex_exit_code": 0,
+      "reads": {
+        "cue-review-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "cue-review-control": {
+          "input_tokens": 76710,
+          "cached_input_tokens": 64028,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 176,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 17.7
+    },
+    {
+      "case": "cue-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "cue-review-candidate",
+      "variant": "candidate",
+      "common_sha256": "c5effe13a90ad3090980bfa84ed66a34b8471d1b03713bec371a47d13d650542",
+      "codex_exit_code": 0,
+      "reads": {
+        "cue-review-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "cue-review-candidate": {
+          "input_tokens": 56555,
+          "cached_input_tokens": 50133,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 151,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.81
+    }
+  ],
+  "fixture_sha256": {
+    "presentation.py": "4d276e8e900626014261b8d95d1ec65dcb6181ccbc1dd3cb5b1a1c61c13522ff",
+    "presentation.md": "df2db6d84f004c66f35653b8d6ecc5cf5bf24ca1f16ae9fc867c5fc5442e22f1"
+  },
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf"
+}
