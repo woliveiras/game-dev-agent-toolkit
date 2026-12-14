@@ -10,6 +10,8 @@ For a complete short run, try [Dispatch](docs/dispatch.md). To observe player ch
 
 Try the [three-day market](docs/systems.md) to compare spending strategies or [district deliveries](docs/parcel-room.md#variable-deliveries) to plan routes with limited charges. See the [0.8.0 release checks](evidence/0.8.0.md) for scope and limitations.
 
+For the 0.9 development checkout, try [retaining a candidate](docs/validation.md#keep-the-inspected-build), [profiling and rehearsing a Web rollback](docs/shipping.md) or [running an isolated record playtest](docs/systems.md#facilitate-a-record-playtest). See [current release evidence](docs/planning/0.9-readiness.md).
+
 ## Work on a Godot game
 
 Start with the task at hand. The [development workflow](docs/creator-workflow.md) includes examples for planning features, investigating regressions, reviewing assets and preparing a build.

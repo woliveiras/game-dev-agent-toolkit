@@ -1,0 +1,244 @@
+{
+  "slow": {
+    "status": "FAIL",
+    "violations": [
+      [
+        0,
+        "p95_ms"
+      ],
+      [
+        0,
+        "regression"
+      ],
+      [
+        1,
+        "p95_ms"
+      ],
+      [
+        1,
+        "regression"
+      ],
+      [
+        2,
+        "p95_ms"
+      ],
+      [
+        2,
+        "regression"
+      ]
+    ],
+    "baseline": [
+      {
+        "run": 0,
+        "p50_ms": 16.7,
+        "p95_ms": 16.7,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52980817,
+        "change_bytes": 2826460
+      },
+      {
+        "run": 1,
+        "p50_ms": 16.7,
+        "p95_ms": 16.7,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52991813,
+        "change_bytes": 2825724
+      },
+      {
+        "run": 2,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52983201,
+        "change_bytes": 2819780
+      }
+    ],
+    "candidate": [
+      {
+        "run": 0,
+        "p50_ms": 49.9,
+        "p95_ms": 50.1,
+        "p99_ms": 50.1,
+        "peak_ms": 50.10000000000218,
+        "peak_bytes": 56672066,
+        "change_bytes": -39725009
+      },
+      {
+        "run": 1,
+        "p50_ms": 50.0,
+        "p95_ms": 50.1,
+        "p99_ms": 50.1,
+        "peak_ms": 50.10000000000218,
+        "peak_bytes": 58787634,
+        "change_bytes": -46462065
+      },
+      {
+        "run": 2,
+        "p50_ms": 49.9,
+        "p95_ms": 50.1,
+        "p99_ms": 50.1,
+        "peak_ms": 50.10000000000218,
+        "peak_bytes": 51088242,
+        "change_bytes": -32588965
+      }
+    ],
+    "target": [
+      "Apple M5 Pro",
+      "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+      "158.0.8127.108",
+      "4.7.2.stable.official.ed1daf0bf",
+      "Chromium headless 960x640",
+      "JS heap bytes"
+    ],
+    "scenario": "Field Survey seed 42 Enter",
+    "policy": {
+      "baseline": "5a2218badc3f2521732be4e580408862e9e0137dd0c60ce9bae4dd712f5a1404",
+      "p95_ms": 35,
+      "peak_bytes": 536870912,
+      "noise_ms": 8,
+      "samples": 600,
+      "runs": 3,
+      "target": [
+        "Apple M5 Pro",
+        "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "158.0.8127.108",
+        "4.7.2.stable.official.ed1daf0bf",
+        "Chromium headless 960x640",
+        "JS heap bytes"
+      ]
+    },
+    "warmup": 120,
+    "candidate_sha256": "deb3cb82bb4b50a0a09a9eef8c8e840065a69f9c287cc7687989811b5c71c7fc"
+  },
+  "repaired": {
+    "status": "PASS",
+    "violations": [],
+    "baseline": [
+      {
+        "run": 0,
+        "p50_ms": 16.7,
+        "p95_ms": 16.7,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52980817,
+        "change_bytes": 2826460
+      },
+      {
+        "run": 1,
+        "p50_ms": 16.7,
+        "p95_ms": 16.7,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52991813,
+        "change_bytes": 2825724
+      },
+      {
+        "run": 2,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52983201,
+        "change_bytes": 2819780
+      }
+    ],
+    "candidate": [
+      {
+        "run": 0,
+        "p50_ms": 16.7,
+        "p95_ms": 16.7,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52996937,
+        "change_bytes": 2830436
+      },
+      {
+        "run": 1,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 53000181,
+        "change_bytes": 2830168
+      },
+      {
+        "run": 2,
+        "p50_ms": 16.7,
+        "p95_ms": 16.7,
+        "p99_ms": 16.8,
+        "peak_ms": 16.80000000000109,
+        "peak_bytes": 52968705,
+        "change_bytes": 2827476
+      }
+    ],
+    "target": [
+      "Apple M5 Pro",
+      "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+      "158.0.8127.108",
+      "4.7.2.stable.official.ed1daf0bf",
+      "Chromium headless 960x640",
+      "JS heap bytes"
+    ],
+    "scenario": "Field Survey seed 42 Enter",
+    "policy": {
+      "baseline": "5a2218badc3f2521732be4e580408862e9e0137dd0c60ce9bae4dd712f5a1404",
+      "p95_ms": 35,
+      "peak_bytes": 536870912,
+      "noise_ms": 8,
+      "samples": 600,
+      "runs": 3,
+      "target": [
+        "Apple M5 Pro",
+        "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "158.0.8127.108",
+        "4.7.2.stable.official.ed1daf0bf",
+        "Chromium headless 960x640",
+        "JS heap bytes"
+      ]
+    },
+    "warmup": 120,
+    "candidate_sha256": "5a2218badc3f2521732be4e580408862e9e0137dd0c60ce9bae4dd712f5a1404"
+  },
+  "staging2/result": {
+    "previous": "5a2218badc3f2521732be4e580408862e9e0137dd0c60ce9bae4dd712f5a1404",
+    "candidate": "deb3cb82bb4b50a0a09a9eef8c8e840065a69f9c287cc7687989811b5c71c7fc",
+    "preflight": "Candidate identity or inventory mismatch",
+    "detected": "delivery mismatch: index.pck",
+    "restored": "5a2218badc3f2521732be4e580408862e9e0137dd0c60ce9bae4dd712f5a1404",
+    "hud": [
+      "f5b85e0af70c8dc1db07393b691dbe11687b402d299f6d67cc9e5b8321486988",
+      "6467759d6ecdc45da94a1b9b9d3342f9ced7336245914bfa3e86c01e8b09b25a"
+    ],
+    "browser": "158.0.8127.108",
+    "scope": "loopback, same browser profile, no player saves"
+  },
+  "repair": {
+    "source": "521fd27",
+    "failure": {
+      "error": "invalid generation"
+    },
+    "backup": {
+      "slot.2147483646": "021fb596db81e6d02bf3d2586ee3981fe519f275c0ac9ca76bbcf2ebb4097d96",
+      "slot.0": "9a6b7ce4c7d768bc67351ad6a76a9e8baca905b114a1c10ed52381db605104e4"
+    },
+    "restored": {
+      "claimed": false,
+      "coins": 7,
+      "generation": 0,
+      "recovered": true,
+      "version": 1,
+      "victories": 3
+    },
+    "upgraded": {
+      "claimed": true,
+      "coins": 10,
+      "generation": 2,
+      "recovered": false,
+      "version": 2,
+      "victories": 3
+    }
+  }
+}
