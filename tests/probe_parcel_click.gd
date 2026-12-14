@@ -23,6 +23,9 @@ func run() -> void:
     change_scene_to_file("res://main.tscn")
     await scene_changed
     await process_frame
+    # Wait for the resized canvas to be drawn before sending viewport coordinates.
+    if DisplayServer.get_name() != "headless":
+        await RenderingServer.frame_post_draw
     var buttons := current_scene.find_children("*", "Button", true, false)
     if buttons.size() != 6:
         printerr("Expected two clickable routes and four actions")
