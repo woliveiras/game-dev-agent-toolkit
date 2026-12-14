@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 24 tasks, including five with multiple fresh sessions. Eight pilots add 81 outcomes. To exercise all 105 outcomes with the same Codex configuration, use these nine commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 24 tasks, including five with multiple fresh sessions. Nine pilots add 105 outcomes. To exercise all 129 outcomes with the same Codex configuration, use these ten commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
@@ -18,6 +18,7 @@ python3 evals/run.py --pilot delivery --timeout 1000
 python3 evals/run.py --pilot routes --timeout 1000
 python3 evals/run.py --pilot iteration --timeout 1000
 python3 evals/run.py --pilot systems --timeout 1000
+python3 evals/run.py --pilot shipping --timeout 1000
 python3 evals/run.py --pilot presentation --timeout 1000
 python3 evals/run.py --pilot beacon --timeout 1000
 python3 evals/run.py --pilot pause-keyboard --timeout 1000
@@ -167,3 +168,9 @@ Run `python3 evals/run.py --pilot systems --timeout 1000`. Nine paired tasks com
 The grader checks returned values, unchanged project files and traced document reads. A correct answer with unconfirmed routing is blocked. Check the [Godot studies](systems.md) separately for execution behavior. These planning tasks cannot measure game quality or fully automatic skill discovery.
 
 Five additional pairs use the archived planner and references from `6a7e82e` as controls. Both arms explicitly read the relevant reference. The cases cover second-day spending, replay strategy, remembered road closures, social knowledge and the duration of a favor. The pilot has 28 outcomes in total. Keep these five comparisons separate from the nine pairs against 0.7.0.
+
+## Shipping pilot
+
+Run `python3 evals/run.py --pilot shipping --timeout 1000`. Twelve paired read-only tasks cover prompted recall, conflicting testimony, interview resumption, target identity, missing memory, a fast but incomplete repair, changed loaders, stale caches, distribution authority, false reproduction, duplicate rewards and a blocked downgrade. The archived 0.8 planner includes its original playtest reference. Both arms are asked to consult the relevant local reference if present. The pilot checks exact typed answers, unchanged files and observed reads. These decisions cannot establish that an agent can conduct a complete interview or operate a deployment.
+
+For an additional routing experiment run `python3 evals/entry_trial.py --out .game-dev/reports/entry-01`. This contacts Codex for eight more turns. Use a new directory each time. The project asks for relevant skills without naming a file. One arm offers the planner reference. The other also exposes the same guidance through an experimental standalone skill. Review observed reads separately from answer correctness. See the [development report](../evidence/0.9-development.md).

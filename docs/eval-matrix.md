@@ -86,4 +86,8 @@ Inspect changed metadata and duration deltas separately. Compare the same task a
 
 ## Systems decisions
 
-The [revised systems pilot](evals.md#systems-pilot) adds five paired decisions to the first nine. The inventory now describes 73 contexts including substeps, covering 93 of 149 value pairs. The five additions deepen existing combinations and leave 56 pairs open. Compare [observed reads and results](../evidence/0.8-refinements.md) separately from this inventory.
+The [revised systems pilot](evals.md#systems-pilot) adds five paired decisions to the first nine. The 0.8 inventory describes 73 contexts including substeps, covering 93 of 149 value pairs. The five additions deepen existing combinations and leave 56 pairs open. Compare [observed reads and results](../evidence/0.8-refinements.md) separately from this inventory.
+
+## Shipping decisions
+
+The [shipping pilot](evals.md#shipping-pilot) brings the inventory to 85 contexts including substeps. It deepens existing combinations and leaves 56 of 149 value pairs uncovered. Compare the development run with `python3 evals/compare.py evals/evidence/0.8.0.json evals/evidence/0.9-development.json`. The supplementary skill discovery experiment is outside the 129 outcomes.

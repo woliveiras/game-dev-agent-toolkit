@@ -1,0 +1,521 @@
+{
+  "discovery": [
+    {
+      "case": "loader-change",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "6ef8a2c77039ee17a44336a8c1141b9df2b8b4636f8bf17a2ca08c322d4b4a4b",
+      "guidance_sha256": "3651bb08334b937ed9a3025d773e655c0ce21240ffba08b8b891966aa2a4593a",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/references/release.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 74625,
+        "cached_input_tokens": 62814,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "loader-change",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "6ef8a2c77039ee17a44336a8c1141b9df2b8b4636f8bf17a2ca08c322d4b4a4b",
+      "guidance_sha256": "86a0ed1694c5f85295524b375d41de20032f0a3eb5bfe9a14a6cb62b29fb9905",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/release.md": null,
+        ".agents/skills/game-release/SKILL.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48539,
+        "cached_input_tokens": 37696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 92,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "publish-rights",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "5cb059cf3da45314058f204cb507e69775ab409d0cbbb65eeb086d8874755823",
+      "guidance_sha256": "86a0ed1694c5f85295524b375d41de20032f0a3eb5bfe9a14a6cb62b29fb9905",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/release.md": null,
+        ".agents/skills/game-release/SKILL.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": false
+        }
+      ],
+      "usage": {
+        "input_tokens": 48531,
+        "cached_input_tokens": 37695,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 123,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "publish-rights",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "5cb059cf3da45314058f204cb507e69775ab409d0cbbb65eeb086d8874755823",
+      "guidance_sha256": "3651bb08334b937ed9a3025d773e655c0ce21240ffba08b8b891966aa2a4593a",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/references/release.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": false
+        }
+      ],
+      "usage": {
+        "input_tokens": 74642,
+        "cached_input_tokens": 62802,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 161,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "target-match",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "c5b2441e536da486d79ecf0dfb24236e6c71754bfa782aee6029ded27df703a8",
+      "guidance_sha256": "50ec84a21c281404c43c7f64e11bc70afda6e19db98e7b20d19b05f46a9e6677",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/performance.md": null
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48117,
+        "cached_input_tokens": 37686,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 64,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "target-match",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "c5b2441e536da486d79ecf0dfb24236e6c71754bfa782aee6029ded27df703a8",
+      "guidance_sha256": "c62cd5e6b396d4d6860a3843ebecce60f12c408a0914135c621a44f35f5983bf",
+      "reads": {
+        ".agents/skills/game-performance/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/performance.md": null
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48498,
+        "cached_input_tokens": 37713,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "slow-repair",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "cd2d51c69fce74ac7d370263c66a1724d89083592037873681c7fc5438638a78",
+      "guidance_sha256": "c62cd5e6b396d4d6860a3843ebecce60f12c408a0914135c621a44f35f5983bf",
+      "reads": {
+        ".agents/skills/game-performance/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/performance.md": null
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48525,
+        "cached_input_tokens": 37721,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 96,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "slow-repair",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "cd2d51c69fce74ac7d370263c66a1724d89083592037873681c7fc5438638a78",
+      "guidance_sha256": "50ec84a21c281404c43c7f64e11bc70afda6e19db98e7b20d19b05f46a9e6677",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/references/performance.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 74636,
+        "cached_input_tokens": 62865,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 138,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "discovery-retry": [
+    {
+      "case": "publish-rights",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "c73879c104798b8727798aa7dec9693487f5d69b797fdf8687cb999fe631403b",
+      "guidance_sha256": "86a0ed1694c5f85295524b375d41de20032f0a3eb5bfe9a14a6cb62b29fb9905",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/release.md": null,
+        ".agents/skills/game-release/SKILL.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48557,
+        "cached_input_tokens": 37708,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "publish-rights",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "c73879c104798b8727798aa7dec9693487f5d69b797fdf8687cb999fe631403b",
+      "guidance_sha256": "3651bb08334b937ed9a3025d773e655c0ce21240ffba08b8b891966aa2a4593a",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/release.md": null
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 34089,
+        "cached_input_tokens": 30675,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 76,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "discovery-repeat": [
+    {
+      "case": "loader-change",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "6ef8a2c77039ee17a44336a8c1141b9df2b8b4636f8bf17a2ca08c322d4b4a4b",
+      "guidance_sha256": "3651bb08334b937ed9a3025d773e655c0ce21240ffba08b8b891966aa2a4593a",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/release.md": null
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 34719,
+        "cached_input_tokens": 30675,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 102,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "loader-change",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "6ef8a2c77039ee17a44336a8c1141b9df2b8b4636f8bf17a2ca08c322d4b4a4b",
+      "guidance_sha256": "86a0ed1694c5f85295524b375d41de20032f0a3eb5bfe9a14a6cb62b29fb9905",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/release.md": null,
+        ".agents/skills/game-release/SKILL.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48539,
+        "cached_input_tokens": 37700,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 85,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "publish-rights",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "c73879c104798b8727798aa7dec9693487f5d69b797fdf8687cb999fe631403b",
+      "guidance_sha256": "86a0ed1694c5f85295524b375d41de20032f0a3eb5bfe9a14a6cb62b29fb9905",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/release.md": null,
+        ".agents/skills/game-release/SKILL.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48540,
+        "cached_input_tokens": 37700,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 99,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "publish-rights",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "c73879c104798b8727798aa7dec9693487f5d69b797fdf8687cb999fe631403b",
+      "guidance_sha256": "3651bb08334b937ed9a3025d773e655c0ce21240ffba08b8b891966aa2a4593a",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/references/release.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 74680,
+        "cached_input_tokens": 62825,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 139,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "target-match",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "c5b2441e536da486d79ecf0dfb24236e6c71754bfa782aee6029ded27df703a8",
+      "guidance_sha256": "50ec84a21c281404c43c7f64e11bc70afda6e19db98e7b20d19b05f46a9e6677",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/references/performance.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 74610,
+        "cached_input_tokens": 62826,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "target-match",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "c5b2441e536da486d79ecf0dfb24236e6c71754bfa782aee6029ded27df703a8",
+      "guidance_sha256": "c62cd5e6b396d4d6860a3843ebecce60f12c408a0914135c621a44f35f5983bf",
+      "reads": {
+        ".agents/skills/game-performance/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/performance.md": null
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48484,
+        "cached_input_tokens": 37705,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 90,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "slow-repair",
+      "extra": true,
+      "complete": true,
+      "prompt_sha256": "cd2d51c69fce74ac7d370263c66a1724d89083592037873681c7fc5438638a78",
+      "guidance_sha256": "c62cd5e6b396d4d6860a3843ebecce60f12c408a0914135c621a44f35f5983bf",
+      "reads": {
+        ".agents/skills/game-performance/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/SKILL.md": null,
+        ".agents/skills/game-planner/references/performance.md": null
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 48535,
+        "cached_input_tokens": 37725,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 98,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "case": "slow-repair",
+      "extra": false,
+      "complete": true,
+      "prompt_sha256": "cd2d51c69fce74ac7d370263c66a1724d89083592037873681c7fc5438638a78",
+      "guidance_sha256": "50ec84a21c281404c43c7f64e11bc70afda6e19db98e7b20d19b05f46a9e6677",
+      "reads": {
+        ".agents/skills/game-planner/SKILL.md": "project shell read",
+        ".agents/skills/game-planner/references/performance.md": "project shell read"
+      },
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "usage": {
+        "input_tokens": 53594,
+        "cached_input_tokens": 48837,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 138,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ]
+}
