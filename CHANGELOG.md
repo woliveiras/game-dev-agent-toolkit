@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.0
+
+- Conduct [playtest interviews](evidence/market-playtest.md#record-trial--14-december-2026) that distinguish spontaneous observations, predictions and prompted actions. The three-day market now recognizes a zero-point loss without charging for retry.
+- [Inspect a Web build](docs/shipping.md), measure the same input under a controlled slowdown, detect stale delivery and rehearse recovery on loopback.
+- Plan a [post-release repair](evidence/0.9-maintenance.md) with identified artifacts, migration checks and verified backup restoration.
+- Review [Codex comparisons and installation checks](evidence/0.9.0.md). The starter remains minimal. Browser experiments and archived-game trials run separately from setup.
+
 ## 0.8.0
 
 - Plan save migration, economy checks, NPC knowledge and generated level validation with the [Godot system studies](docs/systems.md). The minimal starter stays unchanged.

@@ -24,7 +24,7 @@ The [0.6 closing review](0.6-readiness.md) records the route decision and its li
 
 The [0.8 workspace investigation](0.8-workspace-review.md) informs the [0.8.0 technical plan](0.8.0.md) for SAVE, ECON, AI, PROC and the Parcel Room replay experiment. The [development checks](../../evidence/0.8-development.md) record the first implementation. The [refinement report](../../evidence/0.8-refinements.md) covers revised decisions and playtests. The [0.8 closing review](0.8-readiness.md) maps each criterion to its evidence and limits.
 
-The [0.9 workspace review](0.9-workspace-review.md) informs the [0.9.0 technical plan](0.9.0.md). The [readiness tracker](0.9-readiness.md) distinguishes planned work from verified release evidence.
+The [0.9 workspace review](0.9-workspace-review.md) informs the [0.9.0 technical plan](0.9.0.md). The [closing review](0.9-readiness.md) maps PERF, SHIP and MAINT to the [release checks](../../evidence/0.9.0.md) and their limits.
 
 See the [0.6.0 investigation](0.6.0.md) and [release report](../../evidence/0.6.0.md) for the engineering handoff, playable example and evaluation sequence across PLAN, DESIGN and ARCH.
 

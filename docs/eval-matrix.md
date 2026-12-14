@@ -90,4 +90,4 @@ The [revised systems pilot](evals.md#systems-pilot) adds five paired decisions t
 
 ## Shipping decisions
 
-The [market outcome pair](evals.md#presentation-pilot) brings the inventory to 86 contexts including substeps. It deepens existing combinations and leaves 56 of 149 value pairs uncovered. Compare the development run with `python3 evals/compare.py evals/evidence/0.8.0.json evals/evidence/0.9-development.json`. The supplementary skill discovery experiment is outside the historical 129 outcomes. The current suite has 131 outcomes.
+The [market outcome pair](evals.md#presentation-pilot) brings the inventory to 86 contexts including substeps. It deepens existing combinations and leaves 56 of 149 value pairs uncovered. Compare the [release results](../evidence/0.9.0.md) with `python3 evals/compare.py evals/evidence/0.8.0.json evals/evidence/0.9.0.json`. The supplementary skill discovery experiment is outside the historical 129 outcomes. The current suite has 131 outcomes.
