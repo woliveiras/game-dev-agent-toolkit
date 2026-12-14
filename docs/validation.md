@@ -83,3 +83,19 @@ From an installed game with a Web preset and matching export templates, choose a
 ```
 
 Record the printed payload SHA-256 independently. The optional digest pins file names, sizes and bytes. Without it verification only checks internal consistency. Keep the manifest outside the served `payload/` directory. Record any dirty files, custom template fingerprint, public flags, license review, target smoke evidence and authorization separately. This command runs the production inspection only. Run the full quality gate as well. A valid package does not authorize distribution. The original `production` command still deletes the temporary export.
+
+## Score a performance comparison
+
+Run `./game-dev frame-budget --policy policy.json --baseline a0.json a1.json a2.json --candidate b0.json b1.json b2.json` in the installed game. Each file describes one run. Match the baseline identity and target array exactly in the policy. Choose the policy before examining candidate results. Use the same input sequence, output state, renderer, hardware, runtime, warm-up, sample count and units. Do not mix simulation costs with browser frame intervals.
+
+A minimal input example for testing the format follows. Real measurements need representative samples and repeated runs.
+
+```json
+{"identity":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","target":["device","OS","browser","engine","viewport","JS heap bytes"],"scenario":"room 1, seed 42, Enter","warmup":120,"run":0,"lost":false,"frames_ms":[16.7,16.6,16.7],"memory_bytes":[800000,810000]}
+```
+
+```json
+{"baseline":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","target":["device","OS","browser","engine","viewport","JS heap bytes"],"runs":1,"samples":3,"p95_ms":35,"peak_bytes":536870912,"noise_ms":8}
+```
+
+Run numbers start at zero. Optional `hud` hashes must match across samples. Percentiles use linear interpolation at fraction times (count minus one). The report includes per-run peak and memory change. Each candidate run must satisfy absolute p95 and peak memory budgets and stay within the allowed p95 increase over its paired baseline. Exit 0 means pass, 1 means measured regression or budget violation, 2 means incomplete or incompatible evidence. A positive memory delta alone does not establish a leak.

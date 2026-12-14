@@ -239,10 +239,13 @@ class Run:
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv[:1] == ["frame-budget"]:
+        from frame_budget import main as frame_main
+        return frame_main(argv[1:])
     if argv[:1] == ["video"]:
         from video import main as video_main
         return video_main(argv[1:])
-    parser = argparse.ArgumentParser(description=__doc__, epilog="For reference footage see ./game-dev video --help.")
+    parser = argparse.ArgumentParser(description=__doc__, epilog="See also ./game-dev frame-budget --help and ./game-dev video --help.")
     parser.add_argument("command", nargs="?", default="quality-gate",
                         choices=[*COMMANDS, "verify-candidate", "capture-sequence", "doctor", "playground", "approve-baseline"])
     parser.add_argument("lab", nargs="?", help="Registered lab ID, or hub.")
