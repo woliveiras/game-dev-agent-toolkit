@@ -32,7 +32,7 @@ func run():
     var ui = current_scene
     assert(not ui.start.has_focus())
     await key(KEY_TAB)
-    assert(ui.start.has_focus())
+    assert(ui.start.has_focus() and ui.start.get_theme_stylebox("focus") == ui.ring)
     await key(KEY_ENTER)
     await process_frame
     assert(ui.game.day == 0 and ui.offer.is_visible_in_tree())
@@ -41,6 +41,7 @@ func run():
     await click(ui.buy)
     assert(ui.game.day == 0)
     await click(ui.wait_turn)
+    assert(ui.offer.get_theme_stylebox("focus") == ui.blank)
     assert(ui.game.day == 1 and not ui.buy.disabled)
     await click(ui.buy)
     assert(ui.game.day == 2 and ui.buy.disabled)

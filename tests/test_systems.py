@@ -124,6 +124,24 @@ class Systems(unittest.TestCase):
                 self.assertIsNone(row["first_unlock"])
             self.assertEqual(row["split"], "tuning" if row["seed"] < 100 else "holdout")
 
+    def test_market_records(self):
+        def play(previous, route):
+            result = subprocess.run([godot_binary(), "--headless", "--path", self.root, "-s",
+                str(Path(__file__).with_name("probe_best.gd").resolve()), "--quit-after", "500",
+                "--", str(previous), route, "--local-best"], capture_output=True, text=True, timeout=12)
+            self.assertNotIn("ERROR", result.stderr)
+            self.assertIn("BEST ", result.stdout)
+            return int(result.stdout.split("BEST ")[-1].split()[0])
+        self.assertEqual(play(-1, "zero"), 0)
+        high = play(0, "other")
+        self.assertGreater(high, 0)
+        broken = self.root / "variable-15.score"
+        broken.write_text("invalid")
+        (self.root / "classic-15.score").write_text("15")
+        self.assertEqual(play(high, "other"), high)
+        self.assertEqual(broken.read_text(), "invalid")
+        self.assertEqual(play(high, "zero"), high)
+
     def test_market_session(self):
         for flags in [[], ["--classic"]]:
             self.check_market(flags)

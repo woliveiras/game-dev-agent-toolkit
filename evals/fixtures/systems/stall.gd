@@ -21,6 +21,55 @@ var another := Button.new()
 var intro := true
 var attempt := 0
 var log_file: FileAccess
+var best := -1
+var improved := false
+var celebration := preload("celebration.gd").new()
+var storage := ""
+var save_failed := false
+var ring := style(Color.TRANSPARENT)
+var blank := StyleBoxEmpty.new()
+
+# At most three five-point offers or one nine-point package and one offer.
+# A separate immutable marker per score preserves the previous best on failure.
+func marker(points: int) -> String:
+    return storage + ("variable-" if variable else "classic-") + str(points) + ".score"
+
+func read_best() -> void:
+    var args := OS.get_cmdline_user_args()
+    if args.has("--local-best"):
+        storage = "res://"
+    elif args.has("--persist-best"):
+        storage = "user://"
+    if storage.is_empty():
+        return
+    for points in range(15, -1, -1):
+        var path := marker(points)
+        if FileAccess.file_exists(path) and FileAccess.get_file_as_string(path) == str(points):
+            best = points
+            return
+
+func finish() -> void:
+    improved = best >= 0 and game.points > best
+    if game.points > best:
+        best = game.points
+        if not storage.is_empty():
+            var path := marker(best)
+            save_failed = true
+            if not FileAccess.file_exists(path) and not DirAccess.open(storage).is_link(path.get_file()):
+                var file := FileAccess.open(path, FileAccess.WRITE)
+                if file:
+                    file.store_string(str(best))
+                    file.close()
+                    save_failed = FileAccess.get_file_as_string(path) != str(best)
+    if improved:
+        celebration.play_record()
+
+func _input(event: InputEvent) -> void:
+    var keyboard := event is InputEventKey or event is InputEventJoypadButton
+    if keyboard or event is InputEventMouseButton or event is InputEventScreenTouch:
+        for button in [start, offer, buy, wait_turn, replay, another]:
+            button.add_theme_stylebox_override("focus", ring if keyboard else blank)
+
 
 func style(tint: Color) -> StyleBoxFlat:
     var box := StyleBoxFlat.new()
@@ -40,13 +89,13 @@ func action(parent: Control, button: Button, caption: String, primary: bool) -> 
         button.add_theme_stylebox_override(mode, style(tint))
         button.add_theme_color_override("font_" + ("" if mode == "normal" else mode+"_") + "color", INK if primary else PAPER)
     button.add_theme_color_override("font_focus_color", INK if primary else PAPER)
-    var focus := style(Color.TRANSPARENT)
-    focus.set_border_width_all(3)
-    focus.border_color = PAPER
-    focus.set_expand_margin_all(4)
-    button.add_theme_stylebox_override("focus", focus)
+    ring.set_border_width_all(3)
+    ring.border_color = PAPER
+    ring.set_expand_margin_all(4)
+    button.add_theme_stylebox_override("focus", blank)
 
 func _ready() -> void:
+    read_best()
     color = INK
     set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
     if OS.get_cmdline_user_args().has("--record"):
@@ -77,6 +126,10 @@ func _ready() -> void:
     action(column, wait_turn, "", false)
     action(column, replay, "Tentar novamente", true)
     action(column, another, "Novo mercado", false)
+    add_child(celebration)
+    celebration.finished.connect(refresh)
+    score.custom_minimum_size = Vector2(400, 40)
+    score.draw.connect(draw_balance)
     start.pressed.connect(begin)
     offer.pressed.connect(choose.bind("offer"))
     buy.pressed.connect(choose.bind("buy"))
@@ -104,7 +157,9 @@ func draw_offer(button: Button) -> void:
     button.draw_colored_polygon(star,MINT)
     button.draw_string(font, Vector2(209,91), str(value), HORIZONTAL_ALIGNMENT_LEFT,-1,28,tint)
     var missing: int = price-game.ledger.coins
-    button.draw_string(font, Vector2(0,135), "Faltam %d moedas" % missing if missing > 0 else "Comprar", HORIZONTAL_ALIGNMENT_CENTER,286,18,tint if button.disabled else GOLD)
+    if missing <= 0:
+        button.draw_style_box(style(GOLD), Rect2(48,108,190,40))
+    button.draw_string(font, Vector2(0,135), "Faltam %d moedas" % missing if missing > 0 else "Comprar", HORIZONTAL_ALIGNMENT_CENTER,286,18,tint if button.disabled else INK)
 
 func begin() -> void:
     intro = false
@@ -112,6 +167,7 @@ func begin() -> void:
 
 func reset(offset: int) -> void:
     index = (index + offset) % SEEDS.size()
+    improved = false
     attempt += 1
     game = Market.new(SEEDS[index], variable)
     refresh()
@@ -122,6 +178,8 @@ func choose(command: String) -> void:
     var day: int = game.day
     var before: int = game.ledger.coins
     game.choose(command)
+    if game.day == 3:
+        finish()
     if log_file and game.day != day:
         log_file.store_line(JSON.stringify({"seed": SEEDS[index], "attempt": attempt, "variable": variable,
             "day": day+1, "daily": game.offers[day], "package": game.packages[day], "price": game.ledger.price,
@@ -132,6 +190,14 @@ func choose(command: String) -> void:
 
 func refresh() -> void:
     var done: bool = game.day == 3
+    if celebration.visible:
+        start.get_parent().hide()
+        celebration.position.y = (size.y - celebration.size.y)/2
+        return
+    start.get_parent().show()
+    score.visible = not intro
+    score.queue_redraw()
+    title.add_theme_color_override("font_color", GOLD if improved else PAPER)
     start.visible = intro
     offer.get_parent().visible = not intro and not done
     for button in [offer, buy, wait_turn]:
@@ -140,17 +206,19 @@ func refresh() -> void:
     another.visible = done
     if intro:
         title.text = "Mercado de três dias"
-        subtitle.text = "Faça o máximo de pontos em três dias.\nReceba 2 moedas por dia e escolha até uma compra."
-        score.text = "As moedas que sobrarem no final expiram."
+        subtitle.text = "Faça o máximo de pontos em três dias."
         return
     if done:
-        title.text = "Mercado encerrado"
-        subtitle.text = "%d pontos" % game.points
-        score.text = "%d moedas gastas   ·   %d expiradas" % [game.ledger.spent,game.expired]
+        title.text = "Novo recorde!" if improved else "Mercado encerrado"
+        subtitle.text = "%d pontos    ·    Melhor: %d" % [game.points, best]
+        if save_failed:
+            subtitle.text += "\nRecorde salvo apenas nesta sessão"
+        score.accessibility_name = "%d moedas expiradas" % game.expired
+        score.visible = game.expired > 0
         return
     title.text = "Dia %d de 3" % (game.day+1)
-    subtitle.text = "Troque moedas por pontos"
-    score.text = "%d moedas    /    %d pontos" % [game.ledger.coins, game.points]
+    subtitle.text = ["", "+2 moedas", "+2 moedas   ·   Sobras expiram hoje"][game.day]
+    score.accessibility_name = "%d moedas, %d pontos" % [game.ledger.coins, game.points]
     buy.disabled = game.ledger.coins < game.ledger.price
     for button in [offer, buy]:
         var cost: int = game.ledger.price if button == buy else 2
@@ -158,3 +226,22 @@ func refresh() -> void:
         button.accessibility_name = "%s, %d moedas por %d pontos" % ["Pacote especial" if button == buy else "Oferta do dia",cost,gain]
         button.queue_redraw()
     wait_turn.text = "Encerrar sem comprar" if game.day == 2 else "Guardar para amanhã"
+
+func draw_balance() -> void:
+    if intro:
+        return
+    var x := score.size.x / 2
+    var done: bool = game.day == 3
+    var coin := Vector2(x - 86, 20)
+    score.draw_circle(coin, 13, GOLD)
+    score.draw_circle(coin, 9, INK, false, 2)
+    var font := ThemeDB.fallback_font
+    if done:
+        score.draw_string(font, coin + Vector2(24,7), "%d expiradas" % game.expired, HORIZONTAL_ALIGNMENT_LEFT, -1, 20, PAPER)
+        return
+    score.draw_string(font, coin + Vector2(24,9), str(game.ledger.coins), HORIZONTAL_ALIGNMENT_LEFT, -1, 26, PAPER)
+    var star := PackedVector2Array()
+    for i in 10:
+        star.append(Vector2(x+42,20)+Vector2.UP.rotated(i*TAU/10)*(16 if i%2==0 else 8))
+    score.draw_colored_polygon(star, MINT)
+    score.draw_string(font, Vector2(x+66,29), str(game.points), HORIZONTAL_ALIGNMENT_LEFT, -1, 26, PAPER)

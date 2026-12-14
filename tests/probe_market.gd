@@ -35,6 +35,8 @@ func run():
     ui.buy.pressed.emit()
     assert(ui.game.expired == (2 if ui.variable else 0))
     assert(ui.game.ledger.coins == 0)
+    if ui.celebration.visible:
+        await ui.celebration.finished
     ui.another.pressed.emit()
     assert(ui.game.day == 0 and ui.index == 1)
     var expected := 0
