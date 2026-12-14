@@ -18,6 +18,6 @@ func _init() -> void:
         var graph = preload("graph.gd")
         result = graph.run(args[1].to_int(), args[2], args[3] if args.size() == 4 else graph.VERSION)
     elif args.size() == 2 and args[0] == "market":
-        result = preload("market.gd").study(args[1] == "resume")
+        result = preload("market.gd").study(args[1].ends_with("resume"), args[1].begins_with("variable"))
     print(JSON.stringify(result))
     quit()

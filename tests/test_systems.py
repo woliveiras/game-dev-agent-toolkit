@@ -125,12 +125,20 @@ class Systems(unittest.TestCase):
             self.assertEqual(row["split"], "tuning" if row["seed"] < 100 else "holdout")
 
     def test_market_session(self):
+        for flags in [[], ["--classic"]]:
+            self.check_market(flags)
+
+    def check_market(self, flags):
         p = subprocess.run([godot_binary(), "--headless", "--path", self.root, "-s",
-                            str(Path(__file__).with_name("probe_market.gd").resolve())],
+                            str(Path(__file__).with_name("probe_market.gd").resolve()), "--", "--record", *flags],
                            capture_output=True, text=True, timeout=12)
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertNotIn("ERROR", p.stderr)
         self.assertIn("MARKET_OK", p.stdout)
+        rows = list(map(json.loads, (self.root / "actions.jsonl").read_text().splitlines()))
+        self.assertEqual(len(rows), 9)
+        self.assertEqual(rows[5]["expired"], 0 if flags else 2)
+        self.assertEqual(rows[6]["seed"], 101)
 
     def test_bad_index_and_broken_generation(self):
         self.legacy()
@@ -163,3 +171,18 @@ class Systems(unittest.TestCase):
         (self.root / "slot.3").write_text('{"version":99}')
         source.write_text(original.replace('return {"error": "future"}', 'return {}'))
         self.assertNotEqual(self.run_game("load").get("error"), "future")
+
+    def test_variable_market(self):
+        rows = self.run_game("market", "variable")
+        self.assertEqual(len(rows), 12)
+        self.assertEqual(rows, self.run_game("market", "variable-resume"))
+        fixed = self.run_game("market", "continuous")
+        for r in rows:
+            self.assertEqual(r["offers"], next(f["offers"] for f in fixed if r["seed"] == f["seed"]))
+            self.assertEqual(len(set(r["packages"])), 3)
+            self.assertEqual(r["spent"] + r["expired"], 6)
+            self.assertEqual(r["coins"], 0)
+            a, b, c = r["offers"]
+            _, y, z = r["packages"]
+            expected = {"daily": a+b+c, "early": y+c, "late": a+z}
+            self.assertEqual(r["points"], expected[r["policy"]])
