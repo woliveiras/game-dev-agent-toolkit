@@ -24,6 +24,7 @@ import routes
 import iteration
 import presentation
 import systems
+import shipping
 import slice_trial
 import lifecycle
 import guidance
@@ -152,7 +153,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
     evidence.mkdir()
     started = time.monotonic()
     result = {"case": case, "status": "BLOCKED", "assertions": [], "evidence": name}
-    paired = systems if case in systems.PROMPTS else (presentation if case in presentation.PROMPTS else iteration)
+    paired = shipping if case in shipping.PROMPTS else systems if case in systems.PROMPTS else (presentation if case in presentation.PROMPTS else iteration)
     if case in paired.PROMPTS:
         prompt = paired.PROMPTS[case]
         result["variant"] = variant
@@ -296,15 +297,15 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     complete, planner = observed_turn(events, "game-planner", work)
                     if exit_code or not complete:
                         raise RuntimeError("Incomplete paired task")
-                    if paired is systems:
+                    if paired in (systems, shipping):
                         if variant == "control":
-                            baseline = systems.ARCHIVE / "planner.md" if case in systems.REVIEW else systems.BASE
-                            _, planner, _ = observed_document(events, systems.PLANNER, baseline.read_text().strip(), work)
+                            baseline = paired.ARCHIVE / "planner.md" if paired is shipping or case in paired.REVIEW else paired.BASE
+                            _, planner, _ = observed_document(events, paired.PLANNER, baseline.read_text().strip(), work)
                         refs = []
-                        for path in sorted(set(systems.REFS.values())):
+                        for path in sorted(set(paired.REFS.values())):
                             text = (ROOT / path.removeprefix(".agents/")).read_text().strip()
-                            archived = systems.ARCHIVE / Path(path).name
-                            if case in systems.REVIEW and variant == "control" and archived.exists():
+                            archived = paired.ARCHIVE / Path(path).name
+                            if case in paired.REVIEW and variant == "control" and archived.exists():
                                 text = archived.read_text().strip()
                             if observed_document(events, path, text, work)[1]:
                                 refs.append(path)
@@ -328,8 +329,8 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                                                        cli, evidence, follow)
                 routed = all(r["planner"] and bool(r["reference"]) == (variant == "candidate")
                              for r in reads.values())
-                if paired is systems:
-                    expected = [systems.REFS[case]] if (variant == "candidate" or case in systems.REVIEW) and case in systems.REFS else []
+                if paired in (systems, shipping):
+                    expected = [paired.REFS[case]] if (variant == "candidate" or case in paired.REVIEW) and case in paired.REFS else []
                     routed = all(r["planner"] and r["reference"] == expected for r in reads.values())
                 result["routing_status"] = "PASS" if routed else "BLOCKED"
                 result["status"] = verdict(result["assertions"], routed)
@@ -410,7 +411,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--list", action="store_true", help="list tasks without contacting a model")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--pilot", choices=["systems", "presentation", "iteration", "routes", "delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
+    selection.add_argument("--pilot", choices=["shipping", "systems", "presentation", "iteration", "routes", "delivery", "guidance", "beacon", pause_keyboard.NAME], help="run a named gameplay evaluation")
     selection.add_argument("--case", choices=(*PROMPTS, *CREATOR), action="append", help="run a named task (repeatable)")
     parser.add_argument("--candidate-first", action="store_true", help="reverse delivery pilot order")
     parser.add_argument("--output", type=Path, help="new directory for local transcripts, artifacts and report")
@@ -424,6 +425,7 @@ def main():
             print(f"{case}\n  {prompt}")
         for name, (request, _) in CREATOR.items():
             print(f"{name}\n  {request}")
+        print("--pilot shipping: paired playtest, performance, delivery and repair decisions")
         print("--pilot systems: paired progress, economy, NPC and generation decisions")
         print("--pilot presentation: paired hierarchy, interaction, timing and cue decisions")
         print("--pilot iteration: paired scope, prototype and vertical slice tasks")
@@ -458,7 +460,11 @@ def main():
               "started_utc": date.isoformat(), "codex_observed": version, "model": args.model or "CLI default", "provider": args.local_provider or "CLI default",
               "skills_sha256": {s: digest(ROOT / "skills" / s / "SKILL.md") for s in SKILLS}, "results": []}
     if args.pilot:
-        if args.pilot == "systems":
+        if args.pilot == "shipping":
+            tasks = [(case, variant) for i, case in enumerate(shipping.PROMPTS)
+                     for variant in (("candidate", "control") if i % 2 else ("control", "candidate"))]
+            fixtures = [ROOT / "evals/shipping.py", *[ROOT / p.removeprefix(".agents/") for p in sorted(set(shipping.REFS.values()))]]
+        elif args.pilot == "systems":
             tasks = [(case, variant) for i, case in enumerate(systems.PROMPTS)
                      for variant in (("candidate", "control") if i % 2 else ("control", "candidate"))]
             fixtures = [ROOT / "evals/systems.py", systems.BASE, *[ROOT / p.removeprefix(".agents/") for p in sorted(set(systems.REFS.values()))]]
@@ -492,6 +498,8 @@ def main():
             tasks = [(case, variant) for case in beacon.PROMPTS for variant in ("control", "candidate")]
             fixtures = [beacon.FIXTURE / name for name in ("game.gd", "run.gd", "journey.md")]
         report["fixture_sha256"] = {path.name: digest(path) for path in fixtures}
+        if args.pilot == "shipping":
+            report["fixture_sha256"].update({"pre-09/" + p.name: digest(p) for p in shipping.ARCHIVE.glob("*.md")})
         if args.pilot == "systems":
             report["fixture_sha256"].update({"pre-review/" + p.name: digest(p) for p in systems.ARCHIVE.glob("*.md")})
         godot = godot_binary()

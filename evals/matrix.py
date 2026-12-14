@@ -15,6 +15,19 @@ SYSTEM_ROWS = {
     "solvable": "unknown prototype testing plan",
 }
 ROWS = {
+    "hint-recall": "unknown prototype testing review",
+    "charge-log": "unknown prototype testing review",
+    "interview-resume": "unknown prototype testing review",
+    "target-match": "unknown production engineering review",
+    "missing-memory": "unknown production engineering review",
+    "slow-repair": "unknown production engineering review",
+    "loader-change": "unknown release distribution review",
+    "warm-cache": "unknown release distribution review",
+    "publish-rights": "unknown release distribution review",
+    "old-failure": "unknown maintenance testing review",
+    "reward-retry": "unknown maintenance testing review",
+    "downgrade": "unknown maintenance testing review",
+
     **SYSTEM_ROWS,
     "favor-memory": "unknown production design review",
     "news": "unknown production design review",
