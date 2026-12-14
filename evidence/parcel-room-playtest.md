@@ -86,6 +86,8 @@ Build `73895f5ef571c229f4090dfa2a3f0ddfbf4d9955264610a4597b4fcc7e3ef322`, rules 
 | 5 | 1 | 1/1 | 18 | 14 |
 | 6 | 1, 4 | 2/2 | 11 | 11 |
 
-The player initially compared dots by sight. More decisions and watching deliveries made executing a settled plan enjoyable. The familiar two-leg third mission provided relief, and the next increase felt natural. Counting dense dots felt like an attainable challenge. The last two runs favored intuition and momentum. The player wanted to continue. Four optimal finishes and one unused charge describe outcomes. They cannot explain intent or establish long-term engagement.
+The player initially compared dots by sight. More decisions and watching deliveries made executing a settled plan enjoyable. The familiar two-leg third mission provided relief, and the next increase felt natural. Counting dense dots felt like an attainable challenge. The last two runs favored intuition and momentum. The player wanted to continue. Four optimal finishes describe performance during this session. Long-term engagement remains unverified.
+
+After seeing the log, the player confirmed they had missed the second available charge in mission 4. They had spontaneously noticed both charges in mission 2. Treat the unused charge as a missed cue. The cause remains unknown. In a future comparison, check whether a change in capacity is noticed before prompting or explaining the best strategy.
 
 Retain the variation and explore alternating recovery and challenge. The player requested a stronger best-score celebration. For a full casual game they preferred a single top five with nicknames and larger rewards for harder missions. Difficulty weights, penalties and the ranking of imperfect versus perfect runs remain open. Keep raw time comparisons within a schedule. The proposed leaderboard is specific to the game and has not been implemented.
