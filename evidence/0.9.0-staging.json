@@ -1,0 +1,13 @@
+{
+  "previous": "5bf5b2ce40a2739a14a15b19ee72da8d9c38a0a2883feb9c2b3d65478619ccc5",
+  "candidate": "f5e225d0f95532073387f8b52508f8845f051d43959ec1391da3aedc32badbf7",
+  "preflight": "Candidate identity or inventory mismatch",
+  "detected": "delivery mismatch: index.pck",
+  "restored": "5bf5b2ce40a2739a14a15b19ee72da8d9c38a0a2883feb9c2b3d65478619ccc5",
+  "hud": [
+    "f5b85e0af70c8dc1db07393b691dbe11687b402d299f6d67cc9e5b8321486988",
+    "6467759d6ecdc45da94a1b9b9d3342f9ced7336245914bfa3e86c01e8b09b25a"
+  ],
+  "browser": "158.0.8127.108",
+  "scope": "loopback, same browser profile, no player saves"
+}
