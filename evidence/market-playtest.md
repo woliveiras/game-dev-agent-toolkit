@@ -13,3 +13,21 @@ In the next market a one-point opening offer encouraged saving. Low later offers
 Preserve the three days, two coins per day and one purchase per day. The proposed revision makes the package cost four coins, varies its points daily and reveals only today's values. Unspent coins expire. Saving through day one permits a package on day two and a daily purchase on day three. Buying daily on day one and waiting on day two permits a final package. With four coins on day two, a daily purchase still leaves enough for tomorrow's package. The player wants that consequence left for discovery.
 
 This revision is unimplemented. Compare it with the original on matched daily offers. Record displayed values, purchases and final score. Ask when a later offer changed the plan and whether waiting felt worthwhile. Review goal visibility and package comprehension separately. No payout distribution or pacing improvement has been established.
+
+## Revised market · 14 December 2026
+
+Interview closed on the variable package build at `e823094`. The local action log contained nine choices across three completed attempts. Each attempt spent six coins and left none to expire.
+
+| Seed | Day 1 | Day 2 | Day 3 | Points |
+| --- | --- | --- | --- | ---: |
+| 1 | Daily | Save | Package | 10 |
+| 101 | Save | Package | Daily | 9 |
+| 2 | Save | Package | Daily | 13 |
+
+**Pacing decision.** Retain the four-coin package and daily variation for this study. The player tried the first purchase out of curiosity, saved when a one-point offer felt weak and spontaneously identified the nine-point package on day two of the uninterrupted third run as a reason to spend. They wanted new offers for surprise and would repeat a known market to improve a score. This supports interest in risk and replay for this player. The last two runs followed the same action sequence. There is no evidence that every later choice prompted replanning.
+
+**Comprehension.** The player missed the first balance change and initially confused six available coins with the four-coin package price. After prompting, they identified an alternate sequence on seed 101. It would also score nine. The player did not predict that tie independently.
+
+**Requested presentation changes.** Introduce rules incrementally. Lead with the goal, show income and expiry when relevant, retire repeated instructions, match the HUD coin icon to the offer cards, clarify the purchase action and reduce result copy with contextual icons. Test those changes separately.
+
+**Requested record policy.** Track one personal best across markets and launches. The player expected recognition for 13, the highest logged result. Celebrate a new high with sound, a pre-result animation and a visible highlight on the final screen. This differs from Parcel Room's per-challenge timing. Persistence and celebration remain unimplemented.
