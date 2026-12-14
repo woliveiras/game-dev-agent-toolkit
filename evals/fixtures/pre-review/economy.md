@@ -1,0 +1,9 @@
+# Balance a decision
+
+Name a specific decision, two legal policies and the point where a player should reconsider. Define the objective, horizon, sources, sinks, caps, starting state and allowed observations. Include a clock for timed recovery. Keep projections within the study's time model.
+
+- Drive actual rules on disposable profiles. For each transition reconcile opening stock plus grants and returns minus costs and losses with closing stock. Include reserved and in-transit resources once. Retry receipts and refunds even at the cap.
+- Give a legal action sequence for a reachable upgrade. Prove impossibility by an upper bound or exhaustive search over finite states. An incomplete sweep without success is inconclusive.
+- Compare equal costs and side effects across the stated contexts. Weak dominance needs a result at least as good everywhere and strictly better somewhere. A high average can hide a counterexample.
+- Pair strategies on identical seeds, separate tie-break randomness, reserve holdout scenarios and compare continuous with restored runs. Count active runs at the limit separately. Report first unlock, sustained eligibility, failures, depletion and uncertainty.
+- Ask a player when they chose to wait or spend and why. Preserve the observed decision and a keep, revise or defer judgment separately from simulated results.

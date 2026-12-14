@@ -18,7 +18,12 @@ class SystemsPilot(unittest.TestCase):
                 a, common = systems.prepare(Path(tmp)/"a", case, "control")
                 b, other = systems.prepare(Path(tmp)/"b", case, "candidate")
                 self.assertEqual(common, other)
-                self.assertEqual(set(b) - set(a), set(systems.REFS.values()))
+                if case in systems.REVIEW:
+                    self.assertEqual(set(a), set(b))
+                    self.assertNotEqual(a[systems.REFS[case]], b[systems.REFS[case]])
+                    self.assertNotEqual(a[systems.PLANNER], b[systems.PLANNER])
+                else:
+                    self.assertEqual(set(b) - set(a), set(systems.REFS.values()))
 
     def test_comparison_rejects_mismatched_tasks(self):
         import compare

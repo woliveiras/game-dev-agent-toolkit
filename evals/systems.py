@@ -37,12 +37,40 @@ for case in list(REFS):
     PROMPTS[key] = f"Read {REFS[case]} if installed. " + PROMPTS[case]
 
 
+ARCHIVE = ROOT / "evals/fixtures/pre-review"
+REVIEW = {
+    "news": ("entities", "Review NPC relationships. Return friend, rival, stranger (positive, negative or neutral), repeat_intro and permanent_lock (booleans).",
+             "Casual shop. Keep all shops open. Returning customer rescued a merchant. "
+             "Her brother received her letter and values her safety. A rival lost a sale and witnessed it. "
+             "A stranger has no source. Greet known customers once.",
+             dict(friend="positive", rival="negative", stranger="neutral", repeat_intro=False, permanent_lock=False)),
+    "road-memory": ("entities", "Plan courier recovery. Return retry_before_report, retry_after_report, forget_on_load (booleans).",
+                    "The saved courier remembers the closed road. It reopens out of sight after load. "
+                    "No scouting or polling. A trusted messenger later reports the reopening. Deliver when possible.",
+                    dict(retry_before_report=False, retry_after_report=True, forget_on_load=False)),
+    "market-window": ("economy", "Plan spending. Return tomorrow_balance after buying today's daily offer, can_buy_package tomorrow and guaranteed_best_today (boolean for whether buying the package now is uniquely optimal for every possible tomorrow).",
+                      "Two days left. Four coins now, two more tomorrow. One purchase per day. Coins expire. "
+                      "Daily costs two and pays three today, one tomorrow. Package costs four, pays six today and either four or nine tomorrow. Maximize points.",
+                      dict(tomorrow_balance=4, can_buy_package=True, guaranteed_best_today=False)),
+    "replanning": ("generation", "Review replay variety. Return optimal (one-based leg indices in increasing order), changes (whether optimal allocation changes from prior), replay_verified (boolean for observed desire to replay).",
+                   "Two shortcuts allowed. Minimize time. Previously optimal legs 1 and 2. New long/short times 5/4, 6/1, 4/1. No interviews.",
+                   dict(optimal=[2, 3], changes=True, replay_verified=False)),
+}
+CASES.update(REVIEW)
+for case, (topic, task, _, _) in REVIEW.items():
+    REFS[case] = PLANNER.replace("SKILL.md", f"references/{topic}.md")
+    PROMPTS[case] = f"Read {REFS[case]}. " + task
+
+
 def prepare(work, case, variant):
     planner = work / PLANNER
     shutil.copytree(ROOT / "skills/game-planner", planner.parent)
     (work / "AGENTS.md").write_text("Consult .agents/skills/game-planner/SKILL.md and DESIGN.md. Read only. Reply only with the requested JSON object.")
     (work / "DESIGN.md").write_text(CASES[case.removesuffix("-explicit")][2])
-    if variant == "control":
+    if variant == "control" and case in REVIEW:
+        for path in ARCHIVE.glob("*.md"):
+            shutil.copyfile(path, planner if path.stem == "planner" else planner.parent / "references" / path.name)
+    elif variant == "control":
         shutil.copyfile(BASE, planner)
         for ref in set(REFS.values()):
             (work / ref).unlink()

@@ -298,10 +298,14 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                         raise RuntimeError("Incomplete paired task")
                     if paired is systems:
                         if variant == "control":
-                            _, planner, _ = observed_document(events, systems.PLANNER, systems.BASE.read_text().strip(), work)
+                            baseline = systems.ARCHIVE / "planner.md" if case in systems.REVIEW else systems.BASE
+                            _, planner, _ = observed_document(events, systems.PLANNER, baseline.read_text().strip(), work)
                         refs = []
                         for path in sorted(set(systems.REFS.values())):
                             text = (ROOT / path.removeprefix(".agents/")).read_text().strip()
+                            archived = systems.ARCHIVE / Path(path).name
+                            if case in systems.REVIEW and variant == "control" and archived.exists():
+                                text = archived.read_text().strip()
                             if observed_document(events, path, text, work)[1]:
                                 refs.append(path)
                         reads[folder.name] = {"planner": planner, "reference": refs}
@@ -325,7 +329,7 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                 routed = all(r["planner"] and bool(r["reference"]) == (variant == "candidate")
                              for r in reads.values())
                 if paired is systems:
-                    expected = [systems.REFS[case]] if variant == "candidate" and case in systems.REFS else []
+                    expected = [systems.REFS[case]] if (variant == "candidate" or case in systems.REVIEW) and case in systems.REFS else []
                     routed = all(r["planner"] and r["reference"] == expected for r in reads.values())
                 result["routing_status"] = "PASS" if routed else "BLOCKED"
                 result["status"] = verdict(result["assertions"], routed)
@@ -488,6 +492,8 @@ def main():
             tasks = [(case, variant) for case in beacon.PROMPTS for variant in ("control", "candidate")]
             fixtures = [beacon.FIXTURE / name for name in ("game.gd", "run.gd", "journey.md")]
         report["fixture_sha256"] = {path.name: digest(path) for path in fixtures}
+        if args.pilot == "systems":
+            report["fixture_sha256"].update({"pre-review/" + p.name: digest(p) for p in systems.ARCHIVE.glob("*.md")})
         godot = godot_binary()
         if godot:
             try:

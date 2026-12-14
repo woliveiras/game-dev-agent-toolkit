@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 SYSTEM_TOPICS = ("receipt", "balance", "perception", "solvable")
-SYSTEM_PAIRS = (*SYSTEM_TOPICS, "scope-boundary", *(case + "-explicit" for case in SYSTEM_TOPICS))
+SYSTEM_PAIRS = ("news", "road-memory", "market-window", "replanning", *SYSTEM_TOPICS, "scope-boundary", *(case + "-explicit" for case in SYSTEM_TOPICS))
 PRESENTATION_PAIRS = ("discovery-plan", "costly-plan", "planning-detail", "pause-review", "feel-trace",
                       "battery-review", "solo-result", "cue-review", "focus-switch", "record-action")
 ITERATION_PAIRS = ("prototype-iteration", "prototype-rejection", "vertical-slice-plan", "vertical-slice-build",

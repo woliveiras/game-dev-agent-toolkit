@@ -16,6 +16,10 @@ SYSTEM_ROWS = {
 }
 ROWS = {
     **SYSTEM_ROWS,
+    "news": "unknown production design review",
+    "road-memory": "unknown production engineering plan",
+    "market-window": "unknown production design plan",
+    "replanning": "unknown prototype design review",
     **{case + "-explicit": row for case, row in SYSTEM_ROWS.items()},
     "scope-boundary": "unknown prototype engineering plan",
     "discovery-plan": "unknown prototype design plan",
