@@ -21,5 +21,7 @@ func _init() -> void:
         result = preload("market.gd").study(args[1].ends_with("resume"), args[1].begins_with("variable"))
     elif args.size() == 2 and args[0] == "knowledge":
         result = preload("knowledge.gd").new().study(args[1])
+    elif args.size() == 2 and args[0] == "favor":
+        result = preload("favor.gd").new().study(args[1])
     print(JSON.stringify(result))
     quit()

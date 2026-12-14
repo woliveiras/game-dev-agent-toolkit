@@ -65,3 +65,20 @@ godot --headless --path "$study" -s study.gd -- knowledge restore
 ```
 
 Both branches start from the same blocked snapshot with one parcel, no remaining attempts, two known closures and an undelivered social message. Only the last branch receives a separate road report. Compare ticks 5–7 against continuous play. The reader accepts only this synthetic checkpoint. Use the separate SAVE study for migration and interrupted publication.
+
+## Remembering a favor after its influence fades
+
+Ask the planner which facts stay true after a shopkeeper's gratitude fades. Identify the benefit the shopkeeper promised and which events could renew it. See [entity memory](../skills/game-planner/references/entities.md#remembering-an-event-and-acting-on-it-over-time).
+
+Run the merchant study in a new disposable directory. Prices and days are illustrative. The scripted reader accepts only this day-two checkpoint and refuses to replace an existing file.
+
+```sh
+study=$(mktemp -d)
+cp -R evals/fixtures/systems/. "$study/"
+godot --headless --path "$study" -s study.gd -- favor continuous
+godot --headless --path "$study" -s study.gd -- favor no-new-favor
+godot --headless --path "$study" -s study.gd -- favor save
+godot --headless --path "$study" -s study.gd -- favor resume
+```
+
+A rescue on day two grants one quest reward and a temporary discount. The price starts at 8 and returns toward 10 by one coin per game day. A new favor after the day-three visit renews the courtesy. The next price is 9 with reinforcement and 10 without it. Replaying the original rescue on day four has no effect. By day five both paths charge 10. The merchant still remembers the rescue and greets a returning customer. Compare the save and resume outputs together with continuous play. No system time enters the calculation.

@@ -222,3 +222,24 @@ class Systems(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertNotIn("ERROR", p.stderr)
         self.assertIn("INPUT_OK", p.stdout)
+
+    def test_favor_influence(self):
+        visits = self.run_game("favor", "continuous")
+        self.assertEqual([v["day"] for v in visits], [2, 3, 4, 5])
+        self.assertEqual([v["price"] for v in visits], [8, 9, 9, 10])
+        self.assertEqual([v["greeting"] for v in visits], ["welcome"] + ["returning"]*3)
+        self.assertEqual([v["reward"] for v in visits], [1, 0, 0, 0])
+        self.assertTrue(all(v["remembers_rescue"] for v in visits))
+        self.assertEqual(self.run_game("favor", "no-new-favor")[2]["price"], 10)
+
+    def test_favor_restart(self):
+        import os
+        visits = self.run_game("favor", "continuous")
+        self.assertIn("error", self.run_game("favor", "resume"))
+        self.assertEqual(self.run_game("favor", "save"), visits[:1])
+        save = self.root / "merchant.json"
+        os.utime(save, (1, 1))
+        self.assertEqual(self.run_game("favor", "resume"), visits[1:])
+        self.assertIn("error", self.run_game("favor", "save"))
+        save.write_text("{}")
+        self.assertIn("error", self.run_game("favor", "resume"))
