@@ -1,0 +1,105 @@
+{
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "started_utc": "2026-12-14T08:41:39.713884+00:00",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "game-planner": "22eae593a3c730e788bde19e3cfd30b11cd155504a7e9bdf8ae5100812f83e02"
+  },
+  "results": [
+    {
+      "case": "road-memory",
+      "status": "BLOCKED",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "road-memory-control",
+      "variant": "control",
+      "common_sha256": "aa09439dee819d730018d84003af1d967a9412fde9038e28704efa58e51248aa",
+      "codex_exit_code": 0,
+      "reads": {
+        "road-memory-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md",
+            ".agents/skills/game-planner/references/save.md"
+          ]
+        }
+      },
+      "usage": {
+        "road-memory-control": {
+          "input_tokens": 102709,
+          "cached_input_tokens": 77312,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 188,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "BLOCKED",
+      "duration_seconds": 11.32
+    },
+    {
+      "case": "road-memory",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "road-memory-candidate",
+      "variant": "candidate",
+      "common_sha256": "aa09439dee819d730018d84003af1d967a9412fde9038e28704efa58e51248aa",
+      "codex_exit_code": 0,
+      "reads": {
+        "road-memory-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "road-memory-candidate": {
+          "input_tokens": 50573,
+          "cached_input_tokens": 38144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 119,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.19
+    }
+  ],
+  "fixture_sha256": {
+    "systems.py": "5900c13275483ced4d0c819bf4bcc95ac29eabdc56a1fc369e0eb2f71f7270e6",
+    "planner-0.7.md": "00e20ca7d48d4a8e2417ecb26a20ed1b4866322f83358b3f5c33a87c528558c9",
+    "economy.md": "6cb049dc58700459854cf174eb693a72b029de4df543a491a04bfa22c042fd2e",
+    "entities.md": "3b4de6eb84decee99b3b7e8bc47bef2684122621f161a3da78cbd2d908dfa5b5",
+    "generation.md": "416ea2333893ee0d197dd78de58ad6339f0949c8ab9ed672b9df0796c677f975",
+    "save.md": "35f1634396e57868d640e17de4da7d24e45de4099fc00f3b76b919e1c1b44482",
+    "pre-review/entities.md": "a50bab3641240aee2f2695db2da53038f14f373f7f7801c7524af5baa9761671",
+    "pre-review/generation.md": "300ac0684cce4b3b4a23f5f212f213e4fe67ad0152ff059b50bbd5c67bda1d51",
+    "pre-review/economy.md": "5ae81560b6226184468cae126d59a4f1df0e410412d4d23ab9d37dcd6678a664",
+    "pre-review/planner.md": "5c4be729c2aaee655ac90eca80c2e060a4b83ced081abe056b2afde79478af2a"
+  },
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf"
+}

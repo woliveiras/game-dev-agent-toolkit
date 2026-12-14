@@ -39,6 +39,12 @@ for case in list(REFS):
 
 ARCHIVE = ROOT / "evals/fixtures/pre-review"
 REVIEW = {
+    "favor-memory": ("entities", "Review NPC memory. Return clock (game or wall), discounts (three booleans in visit order), "
+                     "remembers_rescue, repeat_intro and regrant_reward (booleans at last visit).",
+                     "Single-player adventure. No offline mechanics. A shopkeeper met the player, witnessed a defining rescue "
+                     "and paid the quest reward on game day 2. A separate courtesy discount lasts two game days from each new favor. "
+                     "Visit on day 3 after six months away. Another favor on day 3 refreshes the discount. Visit on days 4 and 5.",
+                     dict(clock="game", discounts=[True, True, False], remembers_rescue=True, repeat_intro=False, regrant_reward=False)),
     "news": ("entities", "Review NPC relationships. Return friend, rival, stranger (positive, negative or neutral), repeat_intro and permanent_lock (booleans).",
              "Casual shop. Keep all shops open. Returning customer rescued a merchant. "
              "Her brother received her letter and values her safety. A rival lost a sale and witnessed it. "

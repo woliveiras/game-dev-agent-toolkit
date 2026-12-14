@@ -9,7 +9,7 @@ python3 evals/run.py --case ui-story --output ./local-story-run
 python3 -m unittest discover -s tests -p 'test_*eval*.py' -v
 ```
 
-The default run covers 24 tasks, including five with multiple fresh sessions. Eight pilots add 79 outcomes. To exercise all 103 outcomes with the same Codex configuration, use these nine commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
+The default run covers 24 tasks, including five with multiple fresh sessions. Eight pilots add 81 outcomes. To exercise all 105 outcomes with the same Codex configuration, use these nine commands from the toolkit root. Give each invocation its own output directory if you supply `--output`.
 
 ```sh
 python3 evals/run.py --timeout 1000
@@ -166,4 +166,4 @@ Run `python3 evals/run.py --pilot systems --timeout 1000`. Nine paired tasks com
 
 The grader checks returned values, unchanged project files and traced document reads. A correct answer with unconfirmed routing is blocked. Check the [Godot studies](systems.md) separately for execution behavior. These planning tasks cannot measure game quality or fully automatic skill discovery.
 
-Four additional pairs use the archived planner and references from `6a7e82e` as controls. Both arms explicitly read the relevant reference. The cases cover second-day spending, replay strategy, remembered road closures and social knowledge. The pilot has 26 outcomes in total. Keep these four comparisons separate from the nine pairs against 0.7.0.
+Five additional pairs use the archived planner and references from `6a7e82e` as controls. Both arms explicitly read the relevant reference. The cases cover second-day spending, replay strategy, remembered road closures, social knowledge and the duration of a favor. The pilot has 28 outcomes in total. Keep these five comparisons separate from the nine pairs against 0.7.0.

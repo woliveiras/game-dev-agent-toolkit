@@ -84,4 +84,4 @@ Inspect changed metadata and duration deltas separately. Compare the same task a
 
 ## Systems decisions
 
-The [revised systems pilot](evals.md#systems-pilot) adds four paired decisions to the first nine. The inventory now describes 72 contexts including substeps, covering 93 of 149 value pairs. The four additions deepen existing combinations and leave 56 pairs open. Compare [observed reads and results](../evidence/0.8-refinements.md) separately from this inventory.
+The [revised systems pilot](evals.md#systems-pilot) adds five paired decisions to the first nine. The inventory now describes 73 contexts including substeps, covering 93 of 149 value pairs. The five additions deepen existing combinations and leave 56 pairs open. Compare [observed reads and results](../evidence/0.8-refinements.md) separately from this inventory.

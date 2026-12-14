@@ -16,6 +16,7 @@ SYSTEM_ROWS = {
 }
 ROWS = {
     **SYSTEM_ROWS,
+    "favor-memory": "unknown production design review",
     "news": "unknown production design review",
     "road-memory": "unknown production engineering plan",
     "market-window": "unknown production design plan",
