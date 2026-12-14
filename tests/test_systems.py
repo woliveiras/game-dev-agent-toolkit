@@ -214,3 +214,11 @@ class Systems(unittest.TestCase):
         self.assertEqual(expected[5]["reactions"]["friend"], "neutral")
         (self.root / "character.json").write_text("{}")
         self.assertIn("error", self.run_game("knowledge", "restore"))
+
+    def test_market_small_window_input(self):
+        p = subprocess.run([godot_binary(), "--headless", "--path", self.root, "-s",
+                            str(Path(__file__).with_name("probe_market_input.gd").resolve()),
+                            "--quit-after", "100"], capture_output=True, text=True, timeout=12)
+        self.assertEqual(p.returncode, 0, p.stderr)
+        self.assertNotIn("ERROR", p.stderr)
+        self.assertIn("INPUT_OK", p.stdout)
