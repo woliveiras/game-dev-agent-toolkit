@@ -144,7 +144,7 @@ func advance(delta: float) -> void:
     map.best = minutes if map.best < 0 else mini(minutes, map.best)
     refresh()
     if new_record:
-        celebration.play_record()
+        celebration.play_record(true)
     actions[KEY_R].grab_focus()
 
 func touch_target(point: Vector2) -> Button:

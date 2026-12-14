@@ -85,7 +85,7 @@ func run() -> void:
     expect(not room.record_label.visible and room.best_label.text == "Melhor tempo: 8 min", "Tie celebrated")
     replay(KEY_L, KEY_S)
     expect(room.map.best == 5 and room.record_label.is_visible_in_tree(), "Improvement missing")
-    expect(room.celebration.visible, "Missing record cue")
+    expect(room.celebration.visible and room.celebration.text.is_empty(), "Missing record cue")
     key(KEY_R)
     tap(long)
     room.advance(4.0)

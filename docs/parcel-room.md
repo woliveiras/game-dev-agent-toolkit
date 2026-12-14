@@ -115,3 +115,5 @@ Use `python3 evals/parcel_session.py A --layout district --seed 0` for six curat
 Read all legs together before committing. Each stage has two to four deliveries and one or two charges. Retry preserves capacity, schedule and the session best for that seed. The map highlights the active leg. Time dots and shortcuts keep the previous meaning. There is no new scenery or infinite generator.
 
 Ask what influenced the first route before explaining the markings. On a new challenge ask whether the previous plan still works and which deliveries deserve a charge. Distinguish noticing a different map from deciding to change strategy. Check interest in a fresh challenge separately from repeating a solved one.
+
+District capacity changes briefly show a signed difference beside the battery. A faster repeat of the same challenge plays a short chime and animates three stars above the result. The first time, ties and slower runs stay quiet. Retry clears the cue. Pass `--mute` or `--reduce-motion` to the Parcel Room launcher to silence the chime or skip the record scaling effect.

@@ -30,9 +30,18 @@ func cancel() -> void:
     sound.stop()
     hide()
 
-func play_record() -> void:
+func _draw() -> void:
+    if text.is_empty():
+        for offset in [-54, 0, 54]:
+            var star := PackedVector2Array()
+            var radius := 26.0 if offset == 0 else 17.0
+            for i in 10:
+                star.append(size/2 + Vector2(offset,0) + Vector2.UP.rotated(i*TAU/10)*radius*(1.0 if i%2==0 else 0.5))
+            draw_colored_polygon(star, Color("ffce72"))
+
+func play_record(stars := false) -> void:
     cancel()
-    text = "Novo recorde!"
+    text = "" if stars else "Novo recorde!"
     size = Vector2(400, 60)
     position = Vector2((get_parent().size.x-size.x)/2, 20)
     pivot_offset = size/2
