@@ -1,6 +1,6 @@
 ---
 name: game-planner
-description: Plan Godot game development at any stage. Use for game concepts, gameplay architecture, technical sequencing, compatibility planning, scope cuts, vertical slices, prototype iteration from playtests, milestone tradeoffs and release priorities. Skip routine installation, status-only requests and isolated technical fixes.
+description: Plan Godot game development at any stage. Use for game concepts, gameplay architecture, technical sequencing, compatibility planning, scope cuts, vertical slices, live playtest facilitation, prototype iteration from playtests, milestone tradeoffs and release priorities. Skip routine installation, status-only requests and isolated technical fixes.
 ---
 
 # Plan the next game development decision
@@ -20,7 +20,7 @@ Match the user's language, vocabulary and requested depth. Project maturity and 
 - For tradeoffs between player strategies or level design, use [player choice](references/player-choice.md) when available. For state ownership, simulation boundaries or interrupted gameplay transitions, use [gameplay architecture](references/gameplay-architecture.md) when available.
 - For UI hierarchy, cost visibility, commitment, pause, response timing or audiovisual feedback plans, consult [presentation](references/presentation.md) when available.
 - For scope cuts, prototype experiments, vertical slices or readiness to scale production, use the [slice and iteration guide](references/slice.md) when available.
-- For iteration, unclear feedback or a gap between correct behavior and player understanding, read [playtesting](references/playtest.md). Separate observations from hypotheses. Check which build, platform and player group produced each result. Identify what would change the recommendation. For release decisions, distinguish verified builds from pending platform checks and human review. Publishing requires explicit authorization.
+- For conducting or resuming a playtest, iteration, unclear feedback or a gap between correct behavior and player understanding, read [playtesting](references/playtest.md). Separate observations from hypotheses. Check which build, platform and player group produced each result. Identify what would change the recommendation. For release decisions, distinguish verified builds from pending platform checks and human review. Publishing requires explicit authorization.
 
 ## Explore an idea when needed
 

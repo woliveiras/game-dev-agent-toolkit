@@ -21,3 +21,15 @@ Separate three questions in the game record. For each, report the evidence and w
 If the rule holds, preserve it while testing the weakest cue. Show the cost before commitment, connect action to consequence during the transition and leave a readable summary afterwards. Pair motion, shape and color with brief labels. Never make a fleeting animation the only evidence. When lower is better, compare completed attempts in the same units, state the direction and handle the first result and ties explicitly. Exclude abandoned attempts.
 
 Record task order, prior exposure and assistance. A returning participant can test improvement but cannot establish a fresh first impression. When several cues change together, evaluate the combined experience and leave individual causes unknown. Keep observed behavior and recollection side by side when they differ.
+
+## Facilitate a live session
+
+When asked to conduct a playtest, identify the decision, one thing to observe and what would justify a change. Check the launcher and choose an isolated profile for score or save experiments. Give the player just the start command, controls needed to begin, a goal and a stopping point. Verify the window responds before drawing conclusions. Resolve launch trouble first. Ask permission before recording media. Avoid personal identifiers and leave raw logs local.
+
+Wait for the player. Ask **one neutral question per turn**, then stop. Begin with “What caught your attention?” Follow a reported action with “What led to that choice?” Ask about expectations before revealing a rule. If the player already answered a planned question, skip it. Mark any hint, including naming a previously unmentioned cue. Preserve uncertainty when the player forgets. Never simulate their reply.
+
+On interruption, keep a short local checkpoint with build, layout, seed, device, prior exposure, last answer, assistance, unanswered question and whether the same run is still open. On resume, check whether the build and state still match. Continue with the unanswered question or label a new attempt. Honor requests to stop immediately. Do not reopen an ended interview without a request.
+
+For a changing battery, ask what changed between missions before asking about capacity. Leaving a charge unused can be deliberate. For a record trial, use a known isolated baseline, improve it, tie, finish lower and reopen. Ask what the player expects to persist before showing the result. Keep an observation separate from an inferred cause.
+
+At closure give a compact handoff with observed actions, spontaneous and prompted reports, conflicting evidence, hypotheses, owner decision, open questions and a single retest. Use the project's record convention. A simulator can establish reachable results. Only the player can report why they returned.

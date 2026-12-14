@@ -25,3 +25,7 @@ When records grow, retain one short entry point and link the authoritative detai
 ## Optional system handoff
 
 D-12 approved. Persist a reward with its receipt before showing success. The earlier proposal to commit on closing the dialog is superseded. Example check at rules v2 with synthetic slot S and grant R, starting at 7. Interrupt after publication, relaunch and retry R. Expect 10 and one receipt. Record the project command, observed generation, actual balance, device and remaining recovery risks when run. Keep raw player data out of this record.
+
+## Optional playtest checkpoint
+
+Keep one entry per build and attempt. Include the question under study, task, device, layout, seed, prior exposure, recording consent where applicable and a local evidence pointer. Distinguish the logged action, spontaneous statement, prompted statement, intervention and hypothesis. Preserve contradictions. On interruption record the last confirmed state and next unanswered question. Mark a stopped session closed. Record the owner's decision and remaining uncertainty separately from implementation status. Omit identifying details and raw recordings.

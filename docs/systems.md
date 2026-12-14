@@ -88,3 +88,9 @@ godot --headless --path "$study" -s study.gd -- favor resume
 ```
 
 A rescue on day two grants one quest reward and a temporary discount. The price starts at 8 and returns toward 10 by one coin per game day. A new favor after the day-three visit renews the courtesy. The next price is 9 with reinforcement and 10 without it. Replaying the original rescue on day four has no effect. By day five both paths charge 10. The merchant still remembers the rescue and greets a returning customer. Compare the save and resume outputs together with continuous play. No system time enters the calculation.
+
+## Facilitate a record playtest
+
+Run `python3 evals/market_session.py --trial .game-dev/reports/trial-01`. Use a new directory for a fresh participant. Repeat the command with the same directory to reopen after closing the window. This variable market starts with a four-point record and copies earned records to the trial directory. Each launch has its own action log. Keep the directory local. The normal profile remains untouched.
+
+Ask the agent to conduct the trial, one question at a time. Stop after the first result and leave the window open. The facilitator should ask what stood out before mentioning a record. Compare a repeat with the same choices, a lower result and a relaunch. Ask for the prediction before reopening. Follow the [interview protocol](../skills/game-planner/references/playtest.md#facilitate-a-live-session) and preserve any hints in the handoff.
