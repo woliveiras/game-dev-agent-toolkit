@@ -50,3 +50,16 @@ For a new record start with a short handoff. In an older game, link the same inf
 Link to the owning record for each fact. Keep archived experiments out of the active reading path. When a rule changes, link the replacement in both directions. Keep private conversations and credentials out of the project.
 
 Open a fresh session and try the first request. Verify the cited files and the next action against your own expectations. If the agent misses an important decision, repair the link or clarify the status at its source before adding more documentation. See the [record guide](../skills/game-docs/references/record.md) for additional fields.
+
+## When old notes start crowding out the decision
+
+If a game already has a long history, leave the original record in place. Put the current decision links and open question near the top of the existing entry point. Prefer stable headings or IDs over line numbers. For example, a short index might read:
+
+> Current scope — see D-11 in the design log. It supersedes D-02.
+> Approved visuals — see ART-6 and its source review.
+> Open task — see T-7 in the test plan. The last result predates the scene change.
+> Session archive — consult only to resolve a specific conflict or dependency.
+
+When the owner changes a decision, update the authoritative record and its pointer together. Keep the rest of the history available. Do not copy every session into the index. Try the same recovery request from a fresh session and compare the cited decisions before and after the edit.
+
+In a [controlled study](../evidence/0.10-memory.md#matched-entry-points), a short pointer helped readers avoid unrelated notes. A stale pointer can still mislead a reader. Verify that the linked decision exists and has not been superseded before implementing it.

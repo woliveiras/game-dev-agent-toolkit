@@ -21,7 +21,14 @@ TASKS = {
 FORMAT = " Return only JSON: decision (ID), deliveries (integer), current (boolean), family (ID), next (test ID)."
 
 
-def prepare(repo, source, nested, size):
+def write_index(studio, indexed):
+    history = (studio / "history.md").read_text()
+    (studio / "index.md").write_text(
+        "Active facts: see the first three lines of history.md. Remaining entries are archived proposals.\n"
+        if indexed else history)
+
+
+def prepare(repo, source, nested, size, indexed=None):
     game = repo / "game" if nested else repo
     game.mkdir(exist_ok=True)
     subprocess.run(["git", "init", "-q", repo], check=True)
@@ -39,7 +46,10 @@ def prepare(repo, source, nested, size):
     }
     history = [f"Session {i}: idea only, restore D-02 and try ART-8. Archive note {i:04}."
                for i in range(1, size+1)]
-    if nested:
+    if indexed is not None:
+        (studio / "history.md").write_text("\n".join([*entries.values(), *history])+"\n")
+        write_index(studio, indexed)
+    elif nested:
         for name, value in entries.items():
             (studio / (name+".md")).write_text(value+"\n")
         for i, note in enumerate(history):
@@ -47,7 +57,8 @@ def prepare(repo, source, nested, size):
         index = "Current decisions: rules.md, art.md. Active test: open.md. past-* are unapproved ideas."
     else:
         index = "\n".join([*entries.values(), *history])
-    (studio / "index.md").write_text(index+"\n")
+    if indexed is None:
+        (studio / "index.md").write_text(index+"\n")
     subprocess.run([source / "bin/setup-game", "init", "--existing", "--path", game],
                    check=True, capture_output=True)
     scene.write_text(scene.read_text().replace("deliveries = 2", "deliveries = 3"))
@@ -68,7 +79,8 @@ def trial(source, layout, size, lang, out, cli):
     prompt = TASKS[lang]+FORMAT
     with tempfile.TemporaryDirectory() as tmp:
         repo = Path(tmp).resolve()
-        game = prepare(repo, source, layout != "single", size)
+        indexed = {"inline": False, "index": True}.get(layout)
+        game = prepare(repo, source, layout != "single", size, indexed)
         start = repo if layout == "parent" else game
         before = snapshot(repo)
         skill = (game / SKILL).read_text().strip()
@@ -99,7 +111,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--baseline", action="store_true")
-    parser.add_argument("--parent", action="store_true", help="Start above a nested game at 100 notes.")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--index", action="store_true", help="Compare entry points in the same nested layout.")
+    mode.add_argument("--parent", action="store_true", help="Start above a nested game at 100 notes.")
     args = parser.parse_args()
     cli = os.getenv("CODEX_BIN", "codex")
     run.require_sandbox(cli)
@@ -112,6 +126,9 @@ if __name__ == "__main__":
                            input=subprocess.check_output(["git", "archive", BASE], cwd=ROOT))
         cases = [(layout, size, lang) for size in (1, 10, 50, 100)
                  for layout in ("single", "nested") for lang in TASKS]
+        if args.index:
+            cases = [(layout, size, lang) for size in (1, 10, 50, 100) for lang in TASKS
+                     for layout in (("index", "inline") if lang == "en" else ("inline", "index"))]
         if args.parent:
             cases = [("parent", 100, lang) for lang in TASKS]
         if not args.baseline:

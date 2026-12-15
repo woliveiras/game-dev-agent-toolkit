@@ -67,3 +67,18 @@ class MemoryTrial(unittest.TestCase):
                     "command":"/bin/zsh -lc '"+cmd+"'"}}))
                 self.assertEqual(bool(trial.run.observed_document(
                     events, "game/"+trial.SKILL, "full", repo)[1]), expected)
+
+    def test_matched_index_pair(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            game = trial.prepare(repo, trial.ROOT, True, 100, indexed=False)
+            initial = trial.snapshot(repo)
+            archive = (repo / "studio/history.md").read_text()
+            self.assertEqual(archive.count("Archive note"), 100)
+            self.assertEqual((repo / "studio/index.md").read_text(), archive)
+            self.assertEqual(game, repo / "game")
+            trial.write_index(repo / "studio", True)
+            after = trial.snapshot(repo)
+            self.assertEqual({key for key in initial if initial[key] != after[key]}, {"studio/index.md"})
+            self.assertEqual(initial.keys(), after.keys())
+            self.assertNotIn("Archive note", (repo / "studio/index.md").read_text())
