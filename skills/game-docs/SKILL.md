@@ -7,6 +7,12 @@ description: Recover a game's intent after a break, reconcile decisions with its
 
 Use the creator's language and the game's own files. Start with the project's instructions and the current design entry point. Locate the relevant decision, feature, art family or test record. Read just enough history to resolve conflicts. Leave read-only requests, previews and audits unchanged.
 
+## Find the game before reading its history
+
+Locate both the Godot directory and the repository containing it. Within the authorized workspace, check applicable instructions from the repository root down to the game. A game adopted later may keep decisions, specs and art outside the engine directory. Follow the established entry point even when the toolkit is installed deeper. Never borrow records from a sibling game. If several games fit, resolve the target from the request and current files before choosing a history.
+
+Start with the current handoff and index. In a long combined document, search for active headings, IDs, replacement links and relevant approval or revocation before reading selected ranges. Skip unrelated archives and repeated idea lists. Check for later authoritative changes before relying on an early match. Open an old spec only to resolve a specific dependency or contradiction.
+
 ## Returning to a game
 
 Compare the recorded milestone with the actual branch, local edits, scenes, tests and reports. Check the revision or digest behind a result before treating it as current. Report the player's goal, confirmed constraints, what works, what remains unverified and one bounded next action. A request for status ends there. A roadmap item alone grants no permission to implement it.

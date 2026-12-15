@@ -10,6 +10,12 @@ Keep the existing language and structure. Use the following headings only where 
 
 A confirmed decision may be unbuilt. A working experiment may still be rejected. Use a separate status for each axis. A provisional value needs an observation that could change it.
 
+## As a game grows
+
+Keep the next unanswered question and its prerequisites near the current work. Link to the owning decision rather than restating the answer across features. If the record becomes costly to search, keep a short current index pointing to stable IDs and move detailed evidence only when authorized. Preserve existing links and ownership. Link approved art to the actual family source and review. A newer rejected variation cannot replace it.
+
+At handoff, distinguish the owner’s decision, current implementation and last verified build. Name any mismatch and the smallest check that would resolve it. A new collaborator should be able to run that check without the original chat. If an interruption left code ahead of the record, preserve uncommitted changes and report the gap. A deferred test remains pending.
+
 ## Example
 
 **Now.** One room. The lever opens the door in the prototype. Next verify that restarting closes it. No inventory this milestone.

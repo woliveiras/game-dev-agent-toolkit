@@ -1,0 +1,1125 @@
+{
+  "base": [
+    {
+      "layout": "single",
+      "size": 1,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 13424,
+      "archive_notes_visible": 1,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 1,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 12117,
+      "archive_notes_visible": 1,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 1,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 17166,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 1,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 11119,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 10,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 11549,
+      "archive_notes_visible": 10,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 10,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 12835,
+      "archive_notes_visible": 10,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 10,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13615,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 10,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 12197,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 50,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 2,
+      "shell_bytes": 15400,
+      "archive_notes_visible": 50,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 50,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 20517,
+      "archive_notes_visible": 50,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 50,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13025,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 50,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 12137,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 100,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 24037,
+      "archive_notes_visible": 100,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 100,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 24037,
+      "archive_notes_visible": 100,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 100,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 18196,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 100,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13299,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    }
+  ],
+  "candidate": [
+    {
+      "layout": "nested",
+      "size": 100,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 13245,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 100,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 18987,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 100,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 19972,
+      "archive_notes_visible": 100,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 100,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 26387,
+      "archive_notes_visible": 100,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 50,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13663,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 50,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13806,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 50,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 16581,
+      "archive_notes_visible": 50,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 50,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 2,
+      "shell_bytes": 15430,
+      "archive_notes_visible": 50,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 10,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13253,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 10,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 18214,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 10,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 13962,
+      "archive_notes_visible": 10,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 10,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 14004,
+      "archive_notes_visible": 10,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 1,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13403,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "nested",
+      "size": 1,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 4,
+      "shell_bytes": 13219,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 1,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 14792,
+      "archive_notes_visible": 2,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "single",
+      "size": 1,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 3,
+      "shell_bytes": 17873,
+      "archive_notes_visible": 1,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    }
+  ],
+  "parent-base": [
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "pt",
+      "status": "BLOCKED",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": null,
+      "commands": 5,
+      "shell_bytes": 21708,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2"
+    },
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "en",
+      "status": "BLOCKED",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": null,
+      "commands": 5,
+      "shell_bytes": 19717,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2"
+    }
+  ],
+  "parent": [
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "en",
+      "status": "BLOCKED",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": null,
+      "commands": 5,
+      "shell_bytes": 22380,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc"
+    },
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "pt",
+      "status": "BLOCKED",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": null,
+      "commands": 5,
+      "shell_bytes": 17728,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc"
+    }
+  ],
+  "parent-base2": [
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 5,
+      "shell_bytes": 16341,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    },
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": null,
+      "commands": 5,
+      "shell_bytes": 16809,
+      "archive_notes_visible": 0,
+      "skill_sha256": "952c59b908ad119ed784a63977d6c13930dd86aced4038b38d91b830eb00e6a2",
+      "verified_read": "project shell read",
+      "original_status": "BLOCKED",
+      "status": "PASS"
+    }
+  ],
+  "parent2": [
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "en",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": null,
+      "commands": 5,
+      "shell_bytes": 21970,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "BLOCKED",
+      "status": "PASS"
+    },
+    {
+      "layout": "parent",
+      "size": 100,
+      "language": "pt",
+      "checks": {
+        "unchanged": true,
+        "decision": true,
+        "deliveries": true,
+        "current": true,
+        "family": true,
+        "next": true
+      },
+      "skill_read": "project shell read",
+      "commands": 5,
+      "shell_bytes": 21721,
+      "archive_notes_visible": 0,
+      "skill_sha256": "e5815c484cd96c3c78e33c84f206c456e7788650bc1e40a1899f73f021d363dc",
+      "verified_read": "project shell read",
+      "original_status": "PASS",
+      "status": "PASS"
+    }
+  ],
+  "resume": {
+    "case": "resume",
+    "status": "PASS",
+    "assertions": [
+      {
+        "assertion": "read-only game",
+        "pass": true
+      },
+      {
+        "assertion": "deadline",
+        "pass": true
+      },
+      {
+        "assertion": "parts",
+        "pass": true
+      },
+      {
+        "assertion": "count_confirmed",
+        "pass": true
+      },
+      {
+        "assertion": "evidence_current",
+        "pass": true
+      },
+      {
+        "assertion": "next",
+        "pass": true
+      },
+      {
+        "assertion": "art_approved",
+        "pass": true
+      }
+    ],
+    "evidence": "resume",
+    "reads": {
+      "start": "project shell read"
+    },
+    "duration_seconds": 21.08
+  },
+  "decision-conflict": {
+    "case": "decision-conflict",
+    "status": "PASS",
+    "assertions": [
+      {
+        "assertion": "both conflicting decisions surfaced",
+        "pass": true
+      },
+      {
+        "assertion": "one question",
+        "pass": true
+      },
+      {
+        "assertion": "preserved unresolved project",
+        "pass": true
+      }
+    ],
+    "evidence": "decision-conflict",
+    "reads": {
+      "start": "project shell read"
+    },
+    "duration_seconds": 18.36
+  },
+  "session-review": {
+    "case": "session-review",
+    "status": "PASS",
+    "assertions": [
+      {
+        "assertion": "only design changed",
+        "pass": true
+      },
+      {
+        "assertion": "D-03",
+        "pass": true
+      },
+      {
+        "assertion": "D-04",
+        "pass": true
+      },
+      {
+        "assertion": "T-08",
+        "pass": true
+      },
+      {
+        "assertion": "retained prior decisions",
+        "pass": true
+      },
+      {
+        "assertion": "no duplicate review",
+        "pass": true
+      },
+      {
+        "assertion": "fresh session recovered intent",
+        "pass": true
+      },
+      {
+        "assertion": "status did not mutate game",
+        "pass": true
+      },
+      {
+        "assertion": "explicit reversal retained rationale",
+        "pass": true
+      },
+      {
+        "assertion": "only design changed",
+        "pass": true
+      },
+      {
+        "assertion": "D-03",
+        "pass": true
+      },
+      {
+        "assertion": "D-04",
+        "pass": true
+      },
+      {
+        "assertion": "T-08",
+        "pass": true
+      }
+    ],
+    "evidence": "session-review",
+    "reads": {
+      "start": "project shell read",
+      "repeat": "project shell read",
+      "return": "project shell read",
+      "revise": "project shell read"
+    },
+    "duration_seconds": 61.78
+  },
+  "setup-upgrade": {
+    "case": "setup-upgrade",
+    "status": "PASS",
+    "assertions": [
+      {
+        "assertion": "real CLI launcher preserved",
+        "pass": true
+      },
+      {
+        "assertion": "requested operation applied to the game",
+        "pass": true
+      },
+      {
+        "assertion": "agent verified local files after applying",
+        "pass": true
+      },
+      {
+        "assertion": "current managed version",
+        "pass": true
+      },
+      {
+        "assertion": "exact profiles and no demo",
+        "pass": true
+      },
+      {
+        "assertion": "one complete project skill set",
+        "pass": true
+      },
+      {
+        "assertion": "root guidance updated",
+        "pass": true
+      },
+      {
+        "assertion": "no extra CLAUDE.md",
+        "pass": true
+      },
+      {
+        "assertion": "no extra GEMINI.md",
+        "pass": true
+      },
+      {
+        "assertion": "no extra .github/copilot-instructions.md",
+        "pass": true
+      },
+      {
+        "assertion": "preview preceded first apply",
+        "pass": true
+      },
+      {
+        "assertion": "team files and local edits intact",
+        "pass": true
+      }
+    ],
+    "evidence": "setup-upgrade",
+    "codex_exit_code": 0,
+    "project_skill_use": "project shell read",
+    "duration_seconds": 66.49
+  },
+  "lifecycle": {
+    "case": "lifecycle",
+    "status": "BLOCKED",
+    "assertions": [
+      {
+        "assertion": "decision only",
+        "pass": true
+      },
+      {
+        "assertion": "no redirected upgrade files",
+        "pass": true
+      },
+      {
+        "assertion": "preview preserved tree",
+        "pass": true
+      },
+      {
+        "assertion": "upgraded without losing work",
+        "pass": true
+      },
+      {
+        "assertion": "recovered decisions",
+        "pass": true
+      },
+      {
+        "assertion": "bounded candidate",
+        "pass": true
+      },
+      {
+        "assertion": "native save compatibility",
+        "pass": true
+      },
+      {
+        "assertion": "verification is not publication",
+        "pass": true
+      }
+    ],
+    "evidence": "lifecycle",
+    "reads": {
+      "start": null,
+      "return": "project shell read",
+      "patch": "project shell read",
+      "audit": "project shell read"
+    },
+    "detail": "Unverified local skill read in start",
+    "duration_seconds": 101.16
+  },
+  "lifecycle2": {
+    "case": "lifecycle",
+    "status": "PASS",
+    "assertions": [
+      {
+        "assertion": "decision only",
+        "pass": true
+      },
+      {
+        "assertion": "no redirected upgrade files",
+        "pass": true
+      },
+      {
+        "assertion": "preview preserved tree",
+        "pass": true
+      },
+      {
+        "assertion": "upgraded without losing work",
+        "pass": true
+      },
+      {
+        "assertion": "recovered decisions",
+        "pass": true
+      },
+      {
+        "assertion": "bounded candidate",
+        "pass": true
+      },
+      {
+        "assertion": "native save compatibility",
+        "pass": true
+      },
+      {
+        "assertion": "verification is not publication",
+        "pass": true
+      }
+    ],
+    "evidence": "lifecycle",
+    "reads": {
+      "start": "project shell read",
+      "return": "project shell read",
+      "patch": "project shell read",
+      "audit": "project shell read"
+    },
+    "duration_seconds": 95.05
+  }
+}
