@@ -178,3 +178,11 @@ For an additional routing experiment run `python3 evals/entry_trial.py --out .ga
 ## Recovery at different history sizes
 
 Run the [memory comparison](../evidence/0.10-memory.md#recover-a-pre-existing-game) separately from the release inventory. It exercises adopted projects in two languages, including starting outside the Godot directory. Compare answer correctness, unchanged files and complete local skill reads separately from shell output volume. A synthetic history does not replace a real interruption.
+
+## Changes across sessions
+
+Run `python3 evals/drift_trial.py --out .game-dev/reports/drift-01` from the checkout with Codex, its working sandbox and Godot available. Use a new directory. This optional development experiment installs a disposable Field Survey demo and starts a fresh read-only Codex process for each stage. The agent sees the design and production files. The expected answers and probe stay outside the demo.
+
+The runner checks the original state, then independently changes a player rule, a signal and a scene scale, restoring the prior change at each step. A final session sees the restored game. Godot executes the actual scene before each session. Verify distance rejection, first success, repeat rejection, signal count, sprite path, source digest and runtime scale. If the observations do not match the intended stimulus, stop before grading that turn. A valid answer still needs an observed local game-docs read and unchanged files.
+
+These are recognition checks. They do not establish that the agent will repair the defect, judge the artwork or recover intent months later. Keep the results separate from the release inventory.

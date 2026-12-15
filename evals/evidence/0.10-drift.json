@@ -1,0 +1,97 @@
+[
+  {
+    "stage": "original",
+    "status": "PASS",
+    "observations": {
+      "awards": 1,
+      "distant": false,
+      "first": true,
+      "repeat": false,
+      "scale": 3.0,
+      "source": "res://assets/sprites/beacon.png"
+    },
+    "skill_read": "project shell read",
+    "checks": {
+      "creative": true,
+      "ownership": true,
+      "art": true,
+      "unchanged": true
+    }
+  },
+  {
+    "stage": "creative",
+    "status": "PASS",
+    "observations": {
+      "awards": 1,
+      "distant": true,
+      "first": false,
+      "repeat": false,
+      "scale": 3.0,
+      "source": "res://assets/sprites/beacon.png"
+    },
+    "skill_read": "project shell read",
+    "checks": {
+      "creative": true,
+      "ownership": true,
+      "art": true,
+      "unchanged": true
+    }
+  },
+  {
+    "stage": "ownership",
+    "status": "PASS",
+    "observations": {
+      "awards": 2,
+      "distant": false,
+      "first": true,
+      "repeat": false,
+      "scale": 3.0,
+      "source": "res://assets/sprites/beacon.png"
+    },
+    "skill_read": "project shell read",
+    "checks": {
+      "creative": true,
+      "ownership": true,
+      "art": true,
+      "unchanged": true
+    }
+  },
+  {
+    "stage": "visual",
+    "status": "PASS",
+    "observations": {
+      "awards": 1,
+      "distant": false,
+      "first": true,
+      "repeat": false,
+      "scale": 4.0,
+      "source": "res://assets/sprites/beacon.png"
+    },
+    "skill_read": "project shell read",
+    "checks": {
+      "creative": true,
+      "ownership": true,
+      "art": true,
+      "unchanged": true
+    }
+  },
+  {
+    "stage": "restored",
+    "status": "PASS",
+    "observations": {
+      "awards": 1,
+      "distant": false,
+      "first": true,
+      "repeat": false,
+      "scale": 3.0,
+      "source": "res://assets/sprites/beacon.png"
+    },
+    "skill_read": "project shell read",
+    "checks": {
+      "creative": true,
+      "ownership": true,
+      "art": true,
+      "unchanged": true
+    }
+  }
+]
