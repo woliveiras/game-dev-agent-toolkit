@@ -50,7 +50,7 @@ Use a positive example and a deliberately broken alternative for each technical 
 
 ## 1.0 delivery order
 
-The [workspace audit](1.0-workspace-review.md) and [technical plan](1.0.0.md) put project memory, safe upgrades and longitudinal evidence first. Follow with public documentation, reusable prompts and a GitHub release rehearsal. Reserve complete reference games and human lifecycle trials for the final validation stage. Intermediate versions are options. The LIFE completion criteria above remain in effect.
+The [workspace audit](1.0-workspace-review.md) and [technical plan](1.0.0.md) put project memory, safe upgrades and longitudinal evidence first. Follow with public documentation, in-session agent resources and a GitHub release rehearsal. Reserve complete reference games and human lifecycle trials for the final validation stage. Intermediate versions are options. The LIFE completion criteria above remain in effect.
 
 ## Beyond 1.0
 
@@ -58,6 +58,8 @@ These are research candidates without a schedule or support commitment. Reconsid
 
 | Candidate | Question before adoption |
 | --- | --- |
+| Remote update discovery | After 1.0, evaluate opt-in GitHub release checks, stable and prerelease channels, offline cache expiry and notices. Keep project updates explicit and local. |
+| Client command adapters | Where direct `/game-dev resume` invocation is unavailable, can an optional native shortcut reuse the English agent resources without intercepting other commands? |
 | Additional engines | Which recurring need would justify revisiting the Godot-specific scope and maintaining separate engine contracts? |
 | MCP integration | Which task benefits from a persistent connection beyond files and local commands, and how would access be limited? |
 | Full 3D production coverage | Which representative projects can exercise cameras, materials, rigging, lighting and performance on real targets? |
