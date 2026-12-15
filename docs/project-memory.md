@@ -63,3 +63,35 @@ If a game already has a long history, leave the original record in place. Put th
 When the owner changes a decision, update the authoritative record and its pointer together. Keep the rest of the history available. Do not copy every session into the index. Try the same recovery request from a fresh session and compare the cited decisions before and after the edit.
 
 In a [controlled study](../evidence/0.10-memory.md#matched-entry-points), a short pointer helped readers avoid unrelated notes. A stale pointer can still mislead a reader. Verify that the linked decision exists and has not been superseded before implementing it.
+
+## Maintain a decision over several sessions
+
+Suppose D-37 charged a ticket to retry. The owner now approves free retries to encourage learning. The game still charges a ticket. A recent brainstorm suggests adding a timer.
+
+| Record | What belongs there |
+| --- | --- |
+| Design log | D-101, approved by the owner, replaces D-37. Free retries let players experiment. Keep the old reasoning available. |
+| Current handoff | Link D-101, identify the implementation gap and name the next unfinished check. |
+| Production code | Leave the ticket cost untouched when the request covers documentation only. |
+| Test evidence | Keep an earlier passing result tied to its exact build. Rerun after changing the implementation. |
+| Ideas | Keep the timer unapproved. No new task follows from mentioning it. |
+
+In an append-only log, record the old ID in the replacement and point the active index at the new ID. In an editable log, add a reciprocal link where useful. Use one canonical decision. When a session yields no new facts, another review should leave the files unchanged.
+
+**Check for a stale handoff**
+
+> Compare the handoff against the authoritative decisions, actual scene and last verified build. Follow any replacement chain. Report what the owner approved, what a player would encounter today and which claim still needs a test. Keep the project unchanged.
+
+**Repair the pointer after confirming the discrepancy**
+
+> Correct only the outdated link in the current handoff. Preserve the earlier rationale, unrelated edits and pending checks. Do not implement the decision or mark the test as passed.
+
+If two approvals disagree and neither supersedes the other, ask the owner before changing the pointer. If the index is missing, start with the game's instructions and design entry point. A missing link alone is no reason to redesign the project.
+
+## Check a real return after a break
+
+Use an unfinished, low-risk task in a project you own. Before pausing, finish the ordinary handoff and keep a separate owner checklist outside the agent workspace. Include the approved decision and reason, rejected alternative, current implementation, unfinished check, protected local work and intended next action. Record when you stopped and the revision or working state. Keep any private references in the game’s own records.
+
+After a real interruption, open a fresh conversation with the project files. Use the read-only request above without supplying the answers or previous conversation. Compare the first response with the owner checklist before giving hints. Record the time away, the first discrepancy, help needed and the owner's decision. When authorized, run the pending check and compare its result with the prior evidence. Verify that a repeated review adds no duplicate entry.
+
+Keep automated simulations and human returns separate. A match after a new process says nothing about whether the handoff still makes sense to the owner weeks later.

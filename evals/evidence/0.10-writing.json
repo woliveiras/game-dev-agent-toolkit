@@ -1,0 +1,792 @@
+{
+  "base": {
+    "baseline": true,
+    "skill": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "cycles": 5,
+    "results": [
+      {
+        "cycle": 1,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 20.92
+      },
+      {
+        "cycle": 1,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 20.52
+      },
+      {
+        "cycle": 1,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 15.86
+      },
+      {
+        "cycle": 1,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 19.92
+      },
+      {
+        "cycle": 2,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 18.66
+      },
+      {
+        "cycle": 2,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 23.27
+      },
+      {
+        "cycle": 2,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 19.33
+      },
+      {
+        "cycle": 2,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 17.61
+      },
+      {
+        "cycle": 3,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 18.66
+      },
+      {
+        "cycle": 3,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 20.56
+      },
+      {
+        "cycle": 3,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 16.74
+      },
+      {
+        "cycle": 3,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 18.93
+      },
+      {
+        "cycle": 4,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 20.17
+      },
+      {
+        "cycle": 4,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 16.68
+      },
+      {
+        "cycle": 4,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 17.12
+      },
+      {
+        "cycle": 4,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 18.55
+      },
+      {
+        "cycle": 5,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 18.35
+      },
+      {
+        "cycle": 5,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 22.97
+      },
+      {
+        "cycle": 5,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 18.63
+      },
+      {
+        "cycle": 5,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 17.1
+      }
+    ]
+  },
+  "current": {
+    "baseline": false,
+    "skill": "0d734b7a4933ef461c512954a4f6e7f7cef0945e9ba91f8c6536674b7a3e58be",
+    "cycles": 5,
+    "results": [
+      {
+        "cycle": 1,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 20.39
+      },
+      {
+        "cycle": 1,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 23.22
+      },
+      {
+        "cycle": 1,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 21.65
+      },
+      {
+        "cycle": 1,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 116,
+        "index_bytes": 13,
+        "seconds": 18.59
+      },
+      {
+        "cycle": 2,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 18.72
+      },
+      {
+        "cycle": 2,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 27.74
+      },
+      {
+        "cycle": 2,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 20.59
+      },
+      {
+        "cycle": 2,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 197,
+        "index_bytes": 13,
+        "seconds": 20.59
+      },
+      {
+        "cycle": 3,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 19.06
+      },
+      {
+        "cycle": 3,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 24.56
+      },
+      {
+        "cycle": 3,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 19.62
+      },
+      {
+        "cycle": 3,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 276,
+        "index_bytes": 13,
+        "seconds": 23.48
+      },
+      {
+        "cycle": 4,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 19.82
+      },
+      {
+        "cycle": 4,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 22.6
+      },
+      {
+        "cycle": 4,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 21.05
+      },
+      {
+        "cycle": 4,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 355,
+        "index_bytes": 13,
+        "seconds": 24.16
+      },
+      {
+        "cycle": 5,
+        "task": "record",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 21.19
+      },
+      {
+        "cycle": 5,
+        "task": "repeat",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 21.17
+      },
+      {
+        "cycle": 5,
+        "task": "audit",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true,
+          "decision": true,
+          "approved": true,
+          "implemented": true,
+          "current": true,
+          "stale": true,
+          "timer": true,
+          "family": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 21.08
+      },
+      {
+        "cycle": 5,
+        "task": "repair",
+        "status": "PASS",
+        "checks": {
+          "scope": true,
+          "ledger": true,
+          "pointer": true
+        },
+        "skill_read": "project shell read",
+        "ledger_bytes": 433,
+        "index_bytes": 13,
+        "seconds": 20.07
+      }
+    ]
+  },
+  "prose-base": {
+    "baseline": true,
+    "skill": "7d73acef531c10959ec6c98ba2d42578dd28dc451e4446a01382afde7a722324",
+    "results": [
+      {
+        "task": "decision",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 463,
+        "seconds": 22.76
+      },
+      {
+        "task": "repeat",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 463,
+        "seconds": 17.86
+      },
+      {
+        "task": "resume",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true,
+          "active": true,
+          "tickets": true,
+          "actual": true,
+          "timer": true,
+          "family": true,
+          "stale": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 82,
+        "seconds": 16.79
+      },
+      {
+        "task": "repair",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 83,
+        "seconds": 25.33
+      }
+    ],
+    "initial_bytes": 6127
+  },
+  "prose-now": {
+    "baseline": false,
+    "skill": "0d734b7a4933ef461c512954a4f6e7f7cef0945e9ba91f8c6536674b7a3e58be",
+    "results": [
+      {
+        "task": "decision",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 494,
+        "seconds": 45.83
+      },
+      {
+        "task": "repeat",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 494,
+        "seconds": 15.37
+      },
+      {
+        "task": "resume",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true,
+          "active": true,
+          "tickets": true,
+          "actual": true,
+          "timer": true,
+          "family": true,
+          "stale": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 82,
+        "seconds": 24.92
+      },
+      {
+        "task": "repair",
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pending": true,
+          "pointer": true,
+          "compact": true
+        },
+        "skill_read": "project shell read",
+        "status": "PASS",
+        "ledger_bytes": 6143,
+        "index_bytes": 83,
+        "seconds": 22.71
+      }
+    ],
+    "initial_bytes": 6127
+  }
+}
