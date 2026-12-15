@@ -68,14 +68,15 @@ def trial(source, layout, size, lang, out, cli):
     prompt = TASKS[lang]+FORMAT
     with tempfile.TemporaryDirectory() as tmp:
         repo = Path(tmp).resolve()
-        game = prepare(repo, source, layout == "nested", size)
+        game = prepare(repo, source, layout != "single", size)
+        start = repo if layout == "parent" else game
         before = snapshot(repo)
         skill = (game / SKILL).read_text().strip()
         code = run.invoke([cli, "exec", "--sandbox", "read-only", "--ephemeral",
                            "--ignore-user-config", "--skip-git-repo-check", "--json", "-"],
-                          game, folder, prompt, 1000)
+                          start, folder, prompt, 1000)
         events = folder / "events.jsonl"
-        completed, read, _ = run.observed_document(events, SKILL, skill, game)
+        completed, read, _ = run.observed_document(events, (game / SKILL).relative_to(start).as_posix(), skill, start)
         try:
             result = answer(events)
         except (ValueError, KeyError):
@@ -98,6 +99,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--baseline", action="store_true")
+    parser.add_argument("--parent", action="store_true", help="Start above a nested game at 100 notes.")
     args = parser.parse_args()
     cli = os.getenv("CODEX_BIN", "codex")
     run.require_sandbox(cli)
@@ -110,6 +112,8 @@ if __name__ == "__main__":
                            input=subprocess.check_output(["git", "archive", BASE], cwd=ROOT))
         cases = [(layout, size, lang) for size in (1, 10, 50, 100)
                  for layout in ("single", "nested") for lang in TASKS]
+        if args.parent:
+            cases = [("parent", 100, lang) for lang in TASKS]
         if not args.baseline:
             cases.reverse()
         rows = []

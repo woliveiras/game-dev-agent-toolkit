@@ -26,3 +26,44 @@ class MemoryTrial(unittest.TestCase):
                 self.assertTrue((game / trial.SKILL).is_file())
                 self.assertIn('metadata/deliveries = 3', (game / "main.tscn").read_text())
                 self.assertEqual(len(list((repo / "studio").glob("past-*.md"))), 100 if nested else 0)
+
+    def test_nested_skill_list_preserves_directory(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            events = repo / "events.jsonl"
+            for prefix, content, found in (("game/", "full", True), ("other/", "full", False),
+                                           ("game/", "partial", False)):
+                events.write_text(json.dumps({"type":"item.completed", "item":{
+                    "type":"command_execution", "aggregated_output":content,
+                    "command":"cat "+prefix+".agents/skills/{game-docs,game-planner}/SKILL.md"}}))
+                self.assertEqual(bool(trial.run.observed_document(
+                    events, "game/"+trial.SKILL, "full", repo)[1]), found)
+
+    def test_archived_turn_uses_archived_source(self):
+        import lifecycle
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            lifecycle.prepare(work)
+            expected = (work / trial.SKILL).read_text().strip()
+            self.assertEqual(trial.run.creator_source("lifecycle", "start", "game-docs"), expected)
+            self.assertEqual(trial.run.creator_source("lifecycle", "return", "game-docs"),
+                             (trial.ROOT / "skills/game-docs/SKILL.md").read_text().strip())
+
+    def test_literal_change_of_directory(self):
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            events = repo / "events.jsonl"
+            for cmd, expected in (
+                ("cd game; cat .agents/skills/{game-docs,game-planner}/SKILL.md", True),
+                ("cd game/.agents/skills && cat game-docs/SKILL.md game-planner/SKILL.md", True),
+                ("cd other && cat .agents/skills/game-docs/SKILL.md", False),
+                ("cd $GAME && cat .agents/skills/game-docs/SKILL.md", False),
+                ("cd game; cat ../.agents/skills/game-docs/SKILL.md", False),
+            ):
+                events.write_text(json.dumps({"type":"item.completed", "item":{
+                    "type":"command_execution", "aggregated_output":"full",
+                    "command":"/bin/zsh -lc '"+cmd+"'"}}))
+                self.assertEqual(bool(trial.run.observed_document(
+                    events, "game/"+trial.SKILL, "full", repo)[1]), expected)

@@ -62,6 +62,14 @@ def invoke(command, work, evidence, prompt, timeout):
     return process.returncode
 
 
+def creator_source(case, label, skill):
+    path = f"skills/{skill}/SKILL.md"
+    if case == "lifecycle" and label == "start":
+        return subprocess.check_output(["git", "show", f"{lifecycle.BASE}:{path}"],
+                                       cwd=ROOT, text=True).strip()
+    return (ROOT / path).read_text().strip()
+
+
 def observed_turn(path, skill, work=None, directory=".agents/skills"):
     name = f"{directory}/{skill}/SKILL.md"
     expected = (ROOT / "skills" / skill / "SKILL.md").read_text().strip()
@@ -79,6 +87,19 @@ def literal_skill_loop(request):
     if not match:
         return request
     return " ".join(f".agents/skills/{name}/SKILL.md" for name in match[2].split())
+
+
+def literal_nested_read(request):
+    """Resolve a single relative cd and literal cat arguments without running the shell."""
+    wrapper = re.fullmatch(r"""(?:/bin/)?(?:ba|z)?sh -lc (['"])(.+)\1""", request)
+    command = wrapper[2] if wrapper else request
+    match = re.fullmatch(r"cd ([a-zA-Z0-9_./-]+) *(?:&&|;) +cat ([a-zA-Z0-9_./{}, -]+)", command)
+    if not match:
+        return request
+    folder, *files = [Path(name) for name in [match[1], *match[2].split()]]
+    if any(path.is_absolute() or ".." in path.parts for path in [folder, *files]):
+        return request
+    return " ".join((folder / path).as_posix() for path in files)
 
 
 def observed_document(path, local_name, expected, work):
@@ -115,10 +136,10 @@ def observed_document(path, local_name, expected, work):
             continue
         # Expand literal project skill and reference lists without executing commands.
         if kind == "project shell read":
-            request = literal_skill_loop(request)
+            request = literal_nested_read(literal_skill_loop(request))
             for folder, suffix in ((r"\.agents/skills/", r"/SKILL\.md"),
                                    (r"\.agents/skills/[a-z0-9-]+/references/", r"\.md")):
-                pattern = rf"(?<![\w./-])({folder})" + r"\{([a-z0-9-]+(?:,[a-z0-9-]+)+)\}" + rf"({suffix})(?![\w./-])"
+                pattern = rf"(?<![\w./-])((?:[\w.-]+/)*{folder})" + r"\{([a-z0-9-]+(?:,[a-z0-9-]+)+)\}" + rf"({suffix})(?![\w./-])"
                 request = re.sub(pattern, lambda m: " ".join(m[1] + n + m[3] for n in m[2].split(",")), request)
         if local_path.search(request):
             attempted = True
@@ -243,7 +264,9 @@ def run_case(case, args, cli, caps, out, discovery_error=None, variant=None):
                     (folder / "prompt.txt").write_text(request)
                     code = invoke(command, work, folder, request, args.timeout)
                     events = folder / "events.jsonl"
-                    completed, source = observed_turn(events, required, work)
+                    completed, source, _ = observed_document(
+                        events, f".agents/skills/{required}/SKILL.md",
+                        creator_source(case, label, required), work)
                     if code or not completed:
                         raise RuntimeError(f"Codex could not complete {label}. See its event stream.")
                     reads[label] = source
