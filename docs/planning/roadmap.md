@@ -47,3 +47,22 @@ Use a positive example and a deliberately broken alternative for each technical 
 | SHIP | Inspect the actual package, launch on the intended target and rehearse a failed delivery and rollback in staging. Keep distribution authorization separate from a successful build. |
 | MAINT | Reproduce a defect on a released build, apply the patch, replay the regression on both versions, upgrade a populated profile and restore a backup. Retain the compatibility record and remaining risks. |
 | LIFE | Repeat from concept to maintenance on different games. Include an actual interruption, a fresh collaborator, owner review, a toolkit upgrade and a post-release repair. Publish limitations by game and platform. |
+
+## 1.0 delivery order
+
+The [workspace audit](1.0-workspace-review.md) and [technical plan](1.0.0.md) put project memory, safe upgrades and longitudinal evidence first. Follow with public documentation, reusable prompts and a GitHub release rehearsal. Reserve complete reference games and human lifecycle trials for the final validation stage. Intermediate versions are options. The LIFE completion criteria above remain in effect.
+
+## Beyond 1.0
+
+These are research candidates without a schedule or support commitment. Reconsider each against a demonstrated game development need.
+
+| Candidate | Question before adoption |
+| --- | --- |
+| Additional engines | Which recurring need would justify revisiting the Godot-specific scope and maintaining separate engine contracts? |
+| MCP integration | Which task benefits from a persistent connection beyond files and local commands, and how would access be limited? |
+| Full 3D production coverage | Which representative projects can exercise cameras, materials, rigging, lighting and performance on real targets? |
+| Multiplayer | Which game needs repeatable network, authority and reconnect tests? |
+| Backend infrastructure | What requires a service beyond local saves and how would ownership and recovery work? |
+| Automated store publication | How would approvals bind to exact artifacts, accounts and destinations with recovery rehearsed? |
+| Hosted asset generation | What gap remains after supporting user-selected tools and project-owned visual records? |
+| Live behavioral evaluation across clients | Which clients can run comparable isolated tasks and provide independent evidence of guidance use? |
