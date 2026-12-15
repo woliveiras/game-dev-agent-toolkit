@@ -51,7 +51,7 @@ Expect a measured failure on the slow build. Inspect the violated metric before 
 
 ## Replay a historical repair
 
-The [Misturix record](../evidence/0.9-maintenance.md) links the two original Actions archives. This optional contributor trial requires access to those exact ZIPs, a local Misturix Git checkout containing commit `28635e74`, Git, jarsigner and a Godot runtime compatible with the compiled assets. Use the original downloaded archives without unpacking or recompressing. If the artifacts expire, recover matching retained copies or report the replay as blocked.
+The [Misturix record](../evidence/0.9-maintenance.md) summarizes a private trial. For a public alternative, use the [save repair rehearsal](systems.md#rehearse-a-save-repair). This optional contributor trial requires access to the two original release ZIPs, a local Misturix Git checkout with the repaired release tag, Git, jarsigner and a Godot runtime compatible with the compiled assets. Use the original downloaded archives without unpacking or recompressing. If the artifacts expire, recover matching retained copies or report the replay as blocked.
 
 ```bash
 python3 evals/maintenance_trial.py --game-repo "$MISTURIX_REPO" \

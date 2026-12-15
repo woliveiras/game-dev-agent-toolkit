@@ -37,3 +37,7 @@ Use the minimal game to check the default experience. The demo supplies populate
 Write the contribution in English. Keep each commit focused on one meaningful change, with its regression test or documentation alongside it. In the pull request, describe the user-visible effect, how a reviewer can reproduce it, and which checks you ran. Call out any blocked checks or pending human approvals. For a visual change, include the candidate or diff so the reviewer can inspect the affected state.
 
 Routine contributions keep `VERSION` unchanged. The [repository instructions](AGENTS.md) define when to change it for a release.
+
+## Examples from private games
+
+Use a game name only with the owner's permission. Publish the transferable lesson, test outcome and limitations. Keep private repository URLs, commit IDs, CI run links, unreleased content, solutions, seeds and tuning tables in owner-controlled records. Use synthetic examples in public tests. Review tracked files and the history being published before pushing. Deleting a reference in a later commit leaves earlier commits intact. Retain revision links for this toolkit so its own evaluations remain reproducible.

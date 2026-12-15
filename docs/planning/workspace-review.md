@@ -1,6 +1,6 @@
 # What to bring into the Godot toolkit
 
-Research snapshot, 13 December 2026. See the [proposed delivery plan](continuity-plan.md) for priorities. This review covers the files, recorded experiments and installed skill instructions in local checkouts. It does not establish how the games play today. Revisions identify the inspected history. Paths below are relative to the named repository and do not require access to another checkout to use the toolkit.
+Research snapshot, 13 December 2026. See the [proposed delivery plan](continuity-plan.md) for priorities. This review covers the files, recorded experiments and installed skill instructions in local checkouts. It does not establish how the games play today. Game examples summarize transferable practices. Keep source revisions and gameplay details in the owning project.
 
 ## Main finding
 
@@ -14,57 +14,39 @@ The current toolkit at `971ae12` gives a game reproducible checks and an editabl
 
 ## Evidence and transfer decisions
 
-### First Game Planner · 41d7274
+### First Game Planner
 
 `skills/first-game-planner/SKILL.md` and `references/handoff.md` ask about constraints, recommend a choice and carry accepted or provisional answers into a small playable milestone with exclusions and a playtest question. The interview assumes an experienced programmer, includes engine selection and stops before implementation.
 
 **Adapt** the interview, including the path for someone without an idea. Explain a concept when the player needs to decide. Keep Godot fixed and continue through opening, playing and evaluating the first scene. A one-mechanic experiment should be possible without a complete GDD or a set of feature files.
 
-### Game Design Principles · 7427752
+### Game Design Principles
 
 `skills/game-design-principles/references/principles.md` contains 13 principles. The worksheet in `assets/level-design-checklist.md` ties a decision to entry knowledge, feedback, failure and recovery. The entry skill separates observed behavior from hypotheses about what a player noticed.
 
 **Adapt** these as references for concrete design and playtest questions. Use one relevant test at a time. A first session should not become a 13-point questionnaire. Preserve the link from a design choice to the observation that could change it.
 
-### Formikarium · ec52dfc
-
-`docs/README.md`, `docs/99-management/decision-log.md` and `open-questions.md` distinguish an answer from a confirmed rule. They record attribution, delegation, rationale and dependencies. For example, later biome decisions wait on validation of the first biome.
+### Formikarium
 
 **Adopt** durable identifiers, reasoning, a pointer to the authoritative rule and an explicit condition for revisiting deferred work. Start with one document. Add the separate index only when locating decisions becomes difficult. A long design record can describe a complete idea with no playable evidence.
 
-### Ant’s Farm · fdcfb76
-
-`AGENTS.md` routes work by topic. The open list in `specs/README.md` distinguishes implemented work awaiting device or human review from work still being built. `docs/visual_guide/prompts/ant-study-001/record.md` preserves an original prompt, a request to remove eyes, an input hash and a separate pending art decision. `docs/visual_guide/asset-register.md` separates permission to integrate from final aesthetic approval.
+### Ant’s Farm
 
 **Adopt** targeted reading, scope of approval and edit lineage. Keep deferred verification separate from the current task. An old open item should not automatically become the next assignment. Leave portrait layout, specific camera rules and biological content in the game.
 
-### Rusted · 70c83b5
-
-`AGENTS.md` distinguishes maintenance, changes to a player decision and higher-risk work. `GLOSSARY.md` and `docs/decisions/README.md` stabilize language and expensive decisions. The resolved-battle reload report in `docs/bugfixes/2026-08-02-resolved-battle-reopens-after-reload.md` records a concrete failure. Reloading after seeing a result could reopen preparation. The durable rule is to save at the irreversible decision, before dismissing the result screen.
-
-`assets/art/README.md` separates raw work, canonical sources, contracts, reference cards and runtime derivatives. In `assets/art/prompts/factory/boss/assembly-overseer/damaged.md` a damaged state can change panels while preserving the number of arm mounts, ground contact and silhouette.
+### Rusted
 
 **Adopt** proportional documentation, regression examples and per-state visual constraints. The save defect suggests an eval that interrupts a game between commitment and presentation. Leave Phaser, DOM, infrastructure and project-specific approval gates behind. The art skill here mentions Codex directly. Prefer the tool-independent source below.
 
-### Misturix · 2cca0835
-
-`specs/README.md` connects stable scenario IDs to tests and platform evidence. `docs/balanceamento/qualidade-das-decisoes.md` pairs measurable options with questions for people. Counting legal moves cannot tell us whether someone noticed a meaningful choice.
-
-`docs/direcao_visual/sistema/prompt-base-atual.md` specifies what lighting variants may change while preserving layout. `tools/art/paper_mache_sources.json` maps an identity to source hash, prompt and derivative profiles. `AGENTS.md` keeps current documentation concise and relies on Git for history.
+### Misturix
 
 **Adopt** a current visual reference per identity and explicit evidence requirements. Reconcile this with Ant’s Farm by keeping the current decision easy to find and linking historical attempts by stable revision or record. Git alone cannot recover an input that was never stored. Avoid automatic deletion of older material.
 
-### Junta · e3a319a
-
-`docs/sdd/README.md` separates implemented flows from open questions about experience. `docs/sdd/matriz-comportamento.md` specifies different recovery rules for a cancelled drag and a deliberate pause, with the origin of each expected result. `docs/playtest-escolha.md` compares simulated policies using paired seeds and fresh confirmation seeds, and explicitly limits what these results say about player motivation.
-
-`docs/galinhas-tematicas-producao.md` records a family prompt, character-specific reference choices and resizing for runtime. It describes originals held outside the repository. A collaborator can know the intended pose while lacking the actual input.
+### Junta
 
 **Adopt** behavior examples with independent expectations, experiment boundaries and an availability check for external art. Leave full review matrices optional. Treat an unavailable source as a reproducibility gap and preserve the existing approved output.
 
-### Electropanic · 7def906
-
-`AGENTS.md` connects the active GDD to playtests on a known revision, distinguishing developer impressions, player reports and measurements. It changes one group of tuning parameters at a time. `docs/arte/README.md` records the relationship between authored views, mirroring, frame layout and runtime aim, while leaving a design choice open.
+### Electropanic
 
 **Adopt** a short playtest note, an explicit protected behavior and a change to compare. Include animation geometry alongside style references. A visible prototype is insufficient evidence that a future mechanic was selected.
 

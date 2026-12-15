@@ -12,7 +12,6 @@ from cases import godot_binary
 
 BEFORE = "9c6006c5b9a6eb7b23cf8f83fce903f3973b118d1b568f9671205fe26babb97b"
 AFTER = "b53eec03e7d05c53f0d160fa9021b5b569252d273e3d6ca663952dfb47f6f21f"
-PATCH = "28635e74387a64e09cfcfbdc3b3da913b9fad6f9"
 ARCHIVE = "progress.json.pre-rewards-v1.json"
 
 
@@ -64,7 +63,7 @@ def trial(args, root):
     ]:
         helper = project / dest
         helper.parent.mkdir(parents=True, exist_ok=True)
-        helper.write_bytes(subprocess.check_output(["git", "-C", args.game_repo, "show", PATCH + ":" + path]))
+        helper.write_bytes(subprocess.check_output(["git", "-C", args.game_repo, "show", f"refs/tags/v{after['version']}:{path}"]))
         require(digest(helper) == sha, "Unexpected test helper")
 
     engine = godot_binary()
