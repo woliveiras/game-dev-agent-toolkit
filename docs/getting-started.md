@@ -74,6 +74,8 @@ setup-game validate
 
 Keep your game's existing settings and configure its production roots and export preset in `tools/validation.json`. Exclude the [instruction files](compatibility.md) from custom exports. Adoption preserves the existing export preset. If the game already has a toolkit manifest, use `update` instead.
 
+Before changing an installation, compare `setup-game --version` with `toolkit_version` in the game’s `.game-dev/manifest.json`. Use a matching or newer checkout. Current development builds refuse to overwrite newer toolkit, template or skill versions during init, update and profile changes, including previews. Older executables through 0.9.0 can silently downgrade a game. Replace the old CLI first. If metadata is damaged, recover a matching backup rather than editing version strings.
+
 For a 0.3.0 game, first update the checkout that supplies the CLI. Check `setup-game --version`, then run the following in the game.
 
 ```sh

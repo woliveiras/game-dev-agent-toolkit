@@ -203,12 +203,45 @@ def apply_plan(root, changes):
         raise
 
 
+def version_key(value):
+    """Compare release precedence, including legacy major.minor installations."""
+    identifier = r"[0-9A-Za-z-]+"
+    sequence = rf"{identifier}(?:[.]{identifier})*"
+    match = re.fullmatch(
+        rf"([0-9]+[.][0-9]+(?:[.][0-9]+)?)(?:-({sequence}))?(?:[+]({sequence}))?",
+        value, re.ASCII) if isinstance(value, str) else None
+    if not match:
+        raise Conflict("Invalid toolkit version. Check VERSION and restore a valid installation manifest.")
+    core = match[1].split(".")
+    suffix = match[2].split(".") if match[2] else []
+    if any(len(part) > 1 and part.startswith("0") and part.isdigit() for part in core + suffix):
+        raise Conflict("Invalid toolkit version with leading zeros")
+    # Compare digit strings by length first to avoid integer size limits.
+    def number(part):
+        return len(part), part
+    return (tuple(number(part) for part in (core + ["0"])[:3]), not suffix,
+            tuple((0, number(part)) if part.isdigit() else (1, part) for part in suffix))
+
+
+def check_versions(version, state):
+    available = version_key(version)
+    if not state:
+        return
+    skills = state.get("skill_versions")
+    if not isinstance(skills, dict) or not skills:
+        raise Conflict(f"{MANIFEST}: invalid skill versions. Restore a verified manifest.")
+    for installed in (state.get("toolkit_version"), state.get("template_version"), *skills.values()):
+        if version_key(installed) > available:
+            raise Conflict(f"Refusing downgrade from installed version {installed} to {version}. "
+                           "Use a matching or newer toolkit and preview the update again.")
+
+
 def load_manifest(data):
     if data is None:
         return {}
     try:
         state = json.loads(data)
-        if (state["schema"] == 1 and state["mode"] in ("new", "existing")
+        if (type(state["schema"]) is int and state["schema"] == 1 and state["mode"] in ("new", "existing")
                 and isinstance(state["name"], str) and isinstance(state["files"], dict)
                 and isinstance(state.get("agents", []), list)
                 and all(agent in AGENTS for agent in state.get("agents", []))
@@ -254,6 +287,8 @@ def inspect_agents(root, check=False):
 def project_plan(source, root, name, existing, update, accept_merged, demo, agents, profiles_only):
     previous_bytes = read_file(root, MANIFEST)
     state = load_manifest(previous_bytes)
+    version = (source / "VERSION").read_text().strip()
+    check_versions(version, state)
     agents = sorted(set(state.get("agents", [])).union(agents))
     if not set(agents).issubset(AGENTS):
         raise Conflict("Unknown agent profile")
@@ -279,7 +314,6 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
         raise Conflict("Choose a non-empty project name without control characters")
     if name and state and project_name != name:
         raise Conflict("Project already initialized. Change its name in project.godot.")
-    version = (source / "VERSION").read_text().strip()
     owned = state.get("files", {})
     preserved = set(state.get("preserved", []))
     hashes = owned.copy() if profiles_only else {}
