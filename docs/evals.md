@@ -186,3 +186,25 @@ Run `python3 evals/drift_trial.py --out .game-dev/reports/drift-01` from the che
 The runner checks the original state, then independently changes a player rule, a signal and a scene scale, restoring the prior change at each step. A final session sees the restored game. Godot executes the actual scene before each session. Verify distance rejection, first success, repeat rejection, signal count, sprite path, source digest and runtime scale. If the observations do not match the intended stimulus, stop before grading that turn. A valid answer still needs an observed local game-docs read and unchanged files.
 
 These are recognition checks. They do not establish that the agent will repair the defect, judge the artwork or recover intent months later. Keep the results separate from the release inventory.
+
+## Writing and maintaining game memory
+
+Run these four optional studies from a toolkit checkout with Git history, Godot and an authenticated Codex CLI. Each command requires a new output directory. They use independent Codex sessions, with no external model grader. The baseline uses the archived 0.9.0 installer at `3bcbf19`. These studies are separate from the 131 release outcomes.
+
+```sh
+python3 evals/writing_trial.py --baseline --out .game-dev/reports/writing-old
+python3 evals/writing_trial.py --out .game-dev/reports/writing-new
+python3 evals/writing_trial.py --baseline --prose --out .game-dev/reports/markdown-old
+python3 evals/writing_trial.py --prose --out .game-dev/reports/markdown-new
+```
+
+The default study uses **20 live sessions per installation**. Use `--cycles 1` for a four-session smoke test. Each cycle uses the same game and fresh processes for all four tasks.
+
+1. Record an explicit reversal and a proposal. Preserve the earlier rationale and move the active pointer to the approved decision.
+2. Repeat the review with write access and no new facts. Compare all file contents with the prior snapshot.
+3. Simulate an interrupted edit by restoring yesterday's pointer and changing the production script outside the agent. Recover intent, actual implementation, test freshness and creative constraints with read-only access.
+4. Repair the pointer with write access. Leave the script, decision history, verification and unrelated files unchanged.
+
+The Markdown study uses **four live sessions per installation**. It starts with 100 synthetic decisions. An approved reversal affects retries. A later idea conflicts with both the approved pacing and art direction. The handoff becomes stale before the fresh reader returns. The expected retry cost comes from the owner's decision. The implemented cost comes from a field in the disposable scene. Neither constitutes an observed gameplay result.
+
+Review `summary.json` for per-turn checks, skill read, file sizes and timing. A failed state check stops the chain so later turns cannot conceal the failure. Missing evidence of a complete local skill read blocks the affected turn. Keep prompts, transcripts and raw output local. Compare growth within a format and inspect changes in meaning before drawing conclusions about document size. See the [owner's return exercise](project-memory.md#check-a-real-return-after-a-break) for a separate human check.
