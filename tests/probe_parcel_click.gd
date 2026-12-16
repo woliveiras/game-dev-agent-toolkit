@@ -19,11 +19,10 @@ func click(button: Button) -> void:
 func run() -> void:
     # Keep physical pointer motion out of this synthetic replay.
     DisplayServer.window_set_input_event_callback(Callable())
-    root.size = Vector2i(760, 420)
     change_scene_to_file("res://main.tscn")
     await scene_changed
     await process_frame
-    # Wait for the resized canvas to be drawn before sending viewport coordinates.
+    # Use the configured 900 x 640 canvas. Finish startup before injecting a press.
     if DisplayServer.get_name() != "headless":
         await RenderingServer.frame_post_draw
     var buttons := current_scene.find_children("*", "Button", true, false)
