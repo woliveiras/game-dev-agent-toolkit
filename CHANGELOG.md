@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0
+
+- [Resume an existing game](docs/project-memory.md) from the repository root or its Godot folder. Follow current decisions, unfinished work and visual approvals across sessions.
+- The active agent reviews durable changes before finishing. Within scope it corrects stale facts, preserves superseded decisions and asks before resolving unexplained conflicts. Read-only requests leave files untouched.
+- [Update safely](docs/getting-started.md#adopt-or-upgrade-a-game) with the 0.10.0 installer. It checks manifest compatibility and refuses newer toolkit, template or skill versions before writing. Replace older setup executables before updating a game.
+- Review [release checks](evidence/0.10.0.md) and [18 additional Codex scenarios](evidence/0.10-safety.md) covering rollback, handoffs, privacy and adoption. No additional reviewer or database is required.
+
 ## 0.9.0
 
 - Conduct [playtest interviews](evidence/market-playtest.md#record-trial--14-december-2026) that distinguish spontaneous observations, predictions and prompted actions. The three-day market now recognizes a zero-point loss without charging for retry.

@@ -28,6 +28,8 @@ The [0.9 workspace review](0.9-workspace-review.md) informs the [0.9.0 technical
 
 See the [0.6.0 investigation](0.6.0.md) and [release report](../../evidence/0.6.0.md) for the engineering handoff, playable example and evaluation sequence across PLAN, DESIGN and ARCH.
 
+The [0.10.0 release checks](../../evidence/0.10.0.md) cover memory, handoffs and installer safeguards. The [technical plan](1.0.0.md) keeps broader lifecycle validation open.
+
 ## Completion criteria
 
 Use a positive example and a deliberately broken alternative for each technical claim. Verify the observer rejects the broken version. Record the fixture, relevant game and engine versions, commands, actual result and outstanding decisions. A written plan, a successful agent turn or a skipped check alone cannot close a capability.
