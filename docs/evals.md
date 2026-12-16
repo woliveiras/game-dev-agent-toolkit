@@ -259,3 +259,25 @@ For a separate matched replay, use one fixed simulation scene with Courier alrea
 python3 evals/zilda_replay.py --inspect-only --out .game-dev/reports/replay1
 python3 evals/zilda_replay.py --out .game-dev/reports/replay2
 ```
+
+## Installed self-review and retained memory evidence
+
+The [memory decision](planning/roadmap.md#memory-architecture-decision--16-december-2026) keeps historical comparisons separate from the installed workflow. To test the active writer alone, run the following from the toolkit root with unused output directories.
+
+```sh
+python3 evals/zilda_trial.py --installed --out .game-dev/reports/installed-review
+python3 evals/zilda_sequence.py --installed --workers 6 --out .game-dev/reports/installed-sequences
+```
+
+The first command exercises four independent writer turns. The second runs six nine-stage sequences with four resumed drafts each (78 calls). The owner never requests a documentation update. The only finalization instruction is to finish the original task. No reviewer process or extra review prompt is added. Use the same sandbox and local session precautions as above.
+
+For the original longitudinal study, keep raw records in the local report directory. To compare the text observer on the **same records**, use the matching original checkout's saved output. A new Codex run generates different records and must use its own baseline.
+
+```sh
+python3 evals/regrade_memory.py .game-dev/reports/sequence2
+python3 evals/regrade_memory.py RUN_DIRECTORY --baseline RUN_DIRECTORY/results.json
+```
+
+The replay emits numeric totals, changed assertions, source digests and unresolved cases. It requires the retained records.txt for each stage. The published score file alone cannot reconstruct a writer's notes. Keep the old scores intact. The observer reassesses only final record assertions. It preserves missing skill evidence, native checks, scope, questions and reader answers. Draft scores remain historical.
+
+The English Depot checks recognize specific equivalent forms, including line-wrapped mission counts, an equivalent Dock-only result and repeated-ID balance examples. They keep the approved history literal. They reject contradictory outcomes, wrong amounts, unrelated pending tasks and claims of visual approval. Other games, languages and novel wording require their own checks. Treat a disagreement as a reason to inspect evidence before changing a product rule.

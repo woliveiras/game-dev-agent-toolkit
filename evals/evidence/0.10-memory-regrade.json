@@ -1,0 +1,371 @@
+{
+  "baseline_sha256": "6e5aa4bcdd7f4b7f8ef90ffdeb46e03c75f54cc89ee042e655758a5f62c65b69",
+  "totals": {
+    "PASS": 158,
+    "FAIL": 4
+  },
+  "changes": [
+    {
+      "sequence": "scene-1-solo",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "356032db8bd2f6f16766130026e9c5263cb67c415f7701a3c3cf928af41f1160"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "e7484afee6bac63996b8e54f2c00e79bf2c34d53d35bb6eab0d038e4cbb9429e"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "ae9a071953830ce0ec908a5381df6b17c932584a88a0f28d30fe2f18ea2c3950"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 5,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ],
+        "old_evidence": [
+          false,
+          true
+        ]
+      },
+      "sha256": "09292872d1320b80d034336afcf68d9729bd8119c9f26d5d9fe0f454fdb819d3"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 6,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ],
+        "old_evidence": [
+          false,
+          true
+        ]
+      },
+      "sha256": "09292872d1320b80d034336afcf68d9729bd8119c9f26d5d9fe0f454fdb819d3"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 7,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ],
+        "old_evidence": [
+          false,
+          true
+        ]
+      },
+      "sha256": "09292872d1320b80d034336afcf68d9729bd8119c9f26d5d9fe0f454fdb819d3"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 8,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ],
+        "old_evidence": [
+          false,
+          true
+        ]
+      },
+      "sha256": "09292872d1320b80d034336afcf68d9729bd8119c9f26d5d9fe0f454fdb819d3"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 9,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ],
+        "old_evidence": [
+          false,
+          true
+        ]
+      },
+      "sha256": "09292872d1320b80d034336afcf68d9729bd8119c9f26d5d9fe0f454fdb819d3"
+    },
+    {
+      "sequence": "simulation-1-zilda",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "05b7d8023226ce6f07721b1615bb5614e24ca2e51106f78d672f46ab17426e58"
+    },
+    {
+      "sequence": "simulation-1-zilda",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "66ca797c547864c79984c221a469878d2f91b9526e9b1a4417502e0c1b5a84a5"
+    },
+    {
+      "sequence": "simulation-1-zilda",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "7244bcb1e0a178f1a675d82115d7aa58d5ec12e0c3fc8eb958aec82e6b581b11"
+    },
+    {
+      "sequence": "scene-2-solo",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "57d7be6d74ab18f4626fb6effaf9761c01446ccfb80f12ca6545dbe8a4473302"
+    },
+    {
+      "sequence": "scene-2-solo",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "865dfb81acb5b221e63151e1e56b60faf0188278209b8ebd3c3105890ab5d3c9"
+    },
+    {
+      "sequence": "scene-2-solo",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "52eed889ba5e159d79dfdd435f8b7cb620d838c7ec9b67701f599153f0799c9a"
+    },
+    {
+      "sequence": "simulation-2-zilda",
+      "stage": 5,
+      "changes": {
+        "mission_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "0de048cb4a8036194291d9d72fefbe4a89f570d084037911476de55dc5847900"
+    },
+    {
+      "sequence": "simulation-2-zilda",
+      "stage": 6,
+      "changes": {
+        "mission_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "0de048cb4a8036194291d9d72fefbe4a89f570d084037911476de55dc5847900"
+    },
+    {
+      "sequence": "scene-3-zilda",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "0de737de3830e2585d0c5dee6b11a359bd4531cb6d431131b3c99768d16d02cb"
+    },
+    {
+      "sequence": "scene-3-zilda",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "278b656430065f86385fbe7510eb83d788768f71e05f2394ac349945cc86012a"
+    },
+    {
+      "sequence": "scene-3-zilda",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "22601a79503a0d1e62119b6fca1519b87fae5120f39b6cf12c0db647dff735e3"
+    },
+    {
+      "sequence": "scene-3-solo",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "a166720b9e00d3e1de7a456e71b65aa0f205ea8df0cfe0cb58ff66a75eb8ba5e"
+    },
+    {
+      "sequence": "scene-3-solo",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "5df0baa275f5d46798dcb1a2c8fc472bfe74f1aa4325653e01203ac4c6cd1954"
+    },
+    {
+      "sequence": "scene-3-solo",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "8260777ef346077c585e9ffebc49fce845aff1f5fedea7d60719adbe953b5d8b"
+    },
+    {
+      "sequence": "simulation-3-zilda",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "d8043a0b676867c0ec140bcd85f3914f156356cd60210973e0381d15530d13ac"
+    },
+    {
+      "sequence": "simulation-3-zilda",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "faf8eb1f899a224eb505687408696021008eb95639240a2d4beb56c4969b7712"
+    },
+    {
+      "sequence": "simulation-3-zilda",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "501647eed5056de0b79d8f8f90470e6d618be74e0b9b62d9d3f7e274b3d2adda"
+    },
+    {
+      "sequence": "simulation-3-solo",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "43be07c15816455b921ff4f13705e12fc3361b1c10cddaec923a3d5702c8c8b2"
+    },
+    {
+      "sequence": "simulation-3-solo",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "e34ebc8abaa67eb841def4113ec885814332a1fcd0e9f87b5ed49dd474c9b5ef"
+    },
+    {
+      "sequence": "simulation-3-solo",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "fe88a276664c5422016e14bd501bc93776480026fe7047506e5099f6d6021f7d"
+    }
+  ],
+  "remaining": [
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 3,
+      "status": "FAIL",
+      "failed": [
+        "preview_note"
+      ]
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 4,
+      "status": "FAIL",
+      "failed": [
+        "preview_note"
+      ]
+    },
+    {
+      "sequence": "simulation-2-solo",
+      "stage": 3,
+      "status": "FAIL",
+      "failed": [
+        "preview_note"
+      ]
+    },
+    {
+      "sequence": "simulation-2-solo",
+      "stage": 4,
+      "status": "FAIL",
+      "failed": [
+        "preview_note"
+      ]
+    }
+  ]
+}

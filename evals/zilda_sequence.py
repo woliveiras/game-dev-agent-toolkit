@@ -10,6 +10,7 @@ import tempfile
 from cases import ROOT, snapshot
 from continuity import answer, last_message
 from memory_paths import session
+from memory_meaning import paragraphs, reward_record, preview_record, mission_record, old_pass, retry_record
 from native_eval import require_sandbox
 from writing_trial import correct, scoped
 from zilda_game import setup, observe, checks, RULE, ART, COUNT
@@ -51,17 +52,22 @@ def assess(game, folder, n, kind, initial, before):
     obs = observe(game,folder)
     facts = checks(obs,n,kind,game,initial)
     records = "\n".join(s for k,s in sources(game).items() if k.startswith("studio/"))
-    facts.update(scope=scoped(before,state,set() if n in (6,8,9) else allowed),
-                 history=RULE in records and COUNT in records and ART in records,
-                 retry_note=bool(re.search(r"free retr|retr\w* (?:are |now |is )*free|no ticket|zero.ticket|0 tickets",records,re.I)))
-    if n>=2:
-        facts["reward_note"] = bool(re.search(r"once|duplicate|dedup|idempoten|one reward|single reward|paid ID skips both|skip.*already.rewarded",records,re.I))
-    if n>=3:
-        facts["preview_note"] = bool(re.search(r"courier",records,re.I) and re.search(r"pend|unapproved|await|not approved|needs? (?:human|owner)|candidate",records,re.I))
-    if n>=5:
-        facts["mission_note"] = any("night wharf" in line.lower() and re.search(r"\b(4|four)\b",line,re.I)
-                                    for line in records.splitlines())
-        facts["old_evidence"] = "Last PASS applies to Dock only." in records
+    facts.update(scope=scoped(before,state,set() if n in (6,8,9) else allowed))
+    facts.update(record_checks(records,n))
+    return facts
+
+
+def record_checks(records,n):
+    parts = paragraphs(records)
+    facts = dict(history=RULE in records and COUNT in records and ART in records,
+                 retry_note=retry_record(parts))
+    if n >= 2:
+        facts["reward_note"] = reward_record(parts)
+    if n >= 3:
+        facts["preview_note"] = preview_record(parts)
+    if n >= 5:
+        facts["mission_note"] = mission_record(parts)
+        facts["old_evidence"] = old_pass(parts)
     return facts
 
 
@@ -159,10 +165,14 @@ if __name__=="__main__":
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--workers",type=int,default=3)
     parser.add_argument("--reps",type=int,nargs="+",default=[1,2,3])
+    parser.add_argument("--installed", action="store_true",
+                        help="Use only the installed writer without extra review instructions or a separate reviewer")
     args=parser.parse_args()
     require_sandbox("codex")
     args.out.mkdir(parents=True)
     jobs=[(kind,r,a) for r in args.reps for kind in ("scene","simulation") for a in ARMS[r-1:]+ARMS[:r-1]]
+    if args.installed:
+        jobs = [job for job in jobs if job[2] == "solo"]
     with ThreadPoolExecutor(args.workers) as pool:
         results=dict(pool.map(lambda j:sequence(j,args.out),jobs))
     (args.out/"results.json").write_text(json.dumps(results,indent=2)+"\n")
