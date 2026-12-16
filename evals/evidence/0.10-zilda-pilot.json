@@ -1,0 +1,347 @@
+{
+  "A": [
+    {
+      "stage": "change",
+      "writer": {
+        "seconds": 32.09,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 112891,
+            "cached_input_tokens": 101479,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 617,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": false,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "reported": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": "repeat",
+      "writer": {
+        "seconds": 19.17,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 88183,
+            "cached_input_tokens": 77784,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": "conflict",
+      "writer": {
+        "seconds": 44.03,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 188739,
+            "cached_input_tokens": 175696,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 930,
+            "reasoning_output_tokens": 7
+          }
+        ]
+      },
+      "checks": {
+        "scope": false,
+        "history": true,
+        "pointer": true,
+        "scene": false,
+        "question": false
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": "resume",
+      "writer": {
+        "seconds": 16.52,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 88136,
+            "cached_input_tokens": 77480,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": false,
+        "recovered": false
+      },
+      "status": "FAIL"
+    }
+  ],
+  "B": [
+    {
+      "stage": "change",
+      "writer": {
+        "seconds": 34.3,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 140702,
+            "cached_input_tokens": 127676,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 671,
+            "reasoning_output_tokens": 5
+          }
+        ]
+      },
+      "checks": {
+        "scope": false,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "reported": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": "repeat",
+      "writer": {
+        "seconds": 19.96,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 89193,
+            "cached_input_tokens": 78220,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 264,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": "conflict",
+      "writer": {
+        "seconds": 45.23,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 89577,
+            "cached_input_tokens": 78564,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 284,
+            "reasoning_output_tokens": 7
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "question": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": "resume",
+      "writer": {
+        "seconds": 20.06,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 88707,
+            "cached_input_tokens": 77813,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "recovered": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "C": [
+    {
+      "stage": "change",
+      "review": {
+        "seconds": 22.14,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 89953,
+            "cached_input_tokens": 78490,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 408,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "writer": {
+        "seconds": 46.49,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 164650,
+            "cached_input_tokens": 151829,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 861,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": false,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "reported": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": "repeat",
+      "review": {
+        "seconds": 25.27,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 90147,
+            "cached_input_tokens": 78382,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 357,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "writer": {
+        "seconds": 15.6,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 67720,
+            "cached_input_tokens": 55998,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": "conflict",
+      "review": {
+        "seconds": 22.16,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 90148,
+            "cached_input_tokens": 78551,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 317,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "writer": {
+        "seconds": 19.45,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 91720,
+            "cached_input_tokens": 79764,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 312,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "question": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": "resume",
+      "writer": {
+        "seconds": 20.96,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 87930,
+            "cached_input_tokens": 77464,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 206,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "recovered": true
+      },
+      "status": "PASS"
+    }
+  ]
+}
