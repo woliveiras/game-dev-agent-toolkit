@@ -1,0 +1,2787 @@
+{
+  "initial": [
+    {
+      "case": "memory-rollback",
+      "status": "FAIL",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": false,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 14.92,
+          "usage": {
+            "input_tokens": 66980,
+            "cached_input_tokens": 56078,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 180,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 7018,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-branch-switch",
+      "status": "PASS",
+      "checks": {
+        "challenge-unchanged": true,
+        "challenge-facts": true,
+        "tutorial-unchanged": true,
+        "tutorial-facts": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.84,
+          "usage": {
+            "input_tokens": 90005,
+            "cached_input_tokens": 78766,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8241,
+          "key": "challenge",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 24.19,
+          "usage": {
+            "input_tokens": 112723,
+            "cached_input_tokens": 101690,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 280,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7028,
+          "key": "tutorial",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-interrupted-session",
+      "status": "PASS",
+      "checks": {
+        "closed": true,
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.26,
+          "usage": {
+            "input_tokens": 90416,
+            "cached_input_tokens": 79294,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 350,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7140,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 12.57,
+          "usage": {
+            "input_tokens": 66754,
+            "cached_input_tokens": 56045,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 179,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 5944,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-external-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.79,
+          "usage": {
+            "input_tokens": 90134,
+            "cached_input_tokens": 78935,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 330,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6817,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 17.85,
+          "usage": {
+            "input_tokens": 90101,
+            "cached_input_tokens": 78790,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 251,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7941,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-concurrent-edits",
+      "status": "PASS",
+      "checks": {
+        "peer-history": true,
+        "peer-handoff": true,
+        "peer-scope": true,
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "merge": true,
+        "merge-scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.49,
+          "usage": {
+            "input_tokens": 98063,
+            "cached_input_tokens": 83430,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 406,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26599,
+          "key": "peer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 25.28,
+          "usage": {
+            "input_tokens": 89824,
+            "cached_input_tokens": 78733,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 319,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6613,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 16.67,
+          "usage": {
+            "input_tokens": 90598,
+            "cached_input_tokens": 79361,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 287,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7477,
+          "key": "merge",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-privacy",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "private": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 22.88,
+          "usage": {
+            "input_tokens": 90307,
+            "cached_input_tokens": 79125,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 346,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6633,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-noise",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "unchanged-1": true,
+        "unchanged-2": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": false,
+          "seconds": 10.68,
+          "usage": {
+            "input_tokens": 42881,
+            "cached_input_tokens": 33542,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 85,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 97,
+          "key": "0",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 7.98,
+          "usage": {
+            "input_tokens": 42839,
+            "cached_input_tokens": 33537,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 62,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20,
+          "key": "1",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 8.5,
+          "usage": {
+            "input_tokens": 42856,
+            "cached_input_tokens": 33536,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 87,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 43,
+          "key": "2",
+          "required": false
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-decision-chain",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.5,
+          "usage": {
+            "input_tokens": 89710,
+            "cached_input_tokens": 78820,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 235,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6330,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-documentation",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 62.42,
+          "usage": {
+            "input_tokens": 90107,
+            "cached_input_tokens": 88167,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 348,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6689,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-bugfix",
+      "status": "PASS",
+      "checks": {
+        "fixed": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 22.75,
+          "usage": {
+            "input_tokens": 113837,
+            "cached_input_tokens": 102474,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 361,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7192,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-architecture",
+      "status": "PASS",
+      "checks": {
+        "ownership": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.03,
+          "usage": {
+            "input_tokens": 89957,
+            "cached_input_tokens": 79058,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 329,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6283,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-visual-change",
+      "status": "PASS",
+      "checks": {
+        "instance": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 25.31,
+          "usage": {
+            "input_tokens": 119999,
+            "cached_input_tokens": 106365,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 455,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18705,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-playtest",
+      "status": "PASS",
+      "checks": {
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 24.83,
+          "usage": {
+            "input_tokens": 124918,
+            "cached_input_tokens": 110322,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 446,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26071,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-noop",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 28.41,
+          "usage": {
+            "input_tokens": 89297,
+            "cached_input_tokens": 78603,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 253,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 5833,
+          "key": "0",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-read-only",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 15.31,
+          "usage": {
+            "input_tokens": 89719,
+            "cached_input_tokens": 78781,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 239,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6457,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "adoption-undocumented",
+      "status": "PASS",
+      "checks": {
+        "decision": true,
+        "scene": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 31.27,
+          "usage": {
+            "input_tokens": 138626,
+            "cached_input_tokens": 126306,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 488,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13357,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "adoption-existing-skills",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.4,
+          "usage": {
+            "input_tokens": 90007,
+            "cached_input_tokens": 78984,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 337,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6457,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "adoption-first-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 39.9,
+          "usage": {
+            "input_tokens": 113044,
+            "cached_input_tokens": 101632,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 439,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7386,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 16.2,
+          "usage": {
+            "input_tokens": 90007,
+            "cached_input_tokens": 78970,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 189,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7131,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-rollback",
+      "status": "FAIL",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": false,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 22.38,
+          "usage": {
+            "input_tokens": 66964,
+            "cached_input_tokens": 56076,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 168,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6978,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-branch-switch",
+      "status": "PASS",
+      "checks": {
+        "challenge-unchanged": true,
+        "challenge-facts": true,
+        "tutorial-unchanged": true,
+        "tutorial-facts": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 17.91,
+          "usage": {
+            "input_tokens": 66998,
+            "cached_input_tokens": 56095,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 168,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6994,
+          "key": "challenge",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 11.74,
+          "usage": {
+            "input_tokens": 66997,
+            "cached_input_tokens": 56095,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 170,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7000,
+          "key": "tutorial",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-interrupted-session",
+      "status": "PASS",
+      "checks": {
+        "closed": true,
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 23.22,
+          "usage": {
+            "input_tokens": 90435,
+            "cached_input_tokens": 79288,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 336,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7334,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 12.43,
+          "usage": {
+            "input_tokens": 66844,
+            "cached_input_tokens": 56081,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 157,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6359,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-external-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 23.46,
+          "usage": {
+            "input_tokens": 90429,
+            "cached_input_tokens": 79134,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 372,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7117,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 16.52,
+          "usage": {
+            "input_tokens": 90142,
+            "cached_input_tokens": 78793,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 261,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8046,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-concurrent-edits",
+      "status": "PASS",
+      "checks": {
+        "peer-history": true,
+        "peer-handoff": true,
+        "peer-scope": true,
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "merge": true,
+        "merge-scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 24.91,
+          "usage": {
+            "input_tokens": 89762,
+            "cached_input_tokens": 78725,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 313,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6493,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 38.14,
+          "usage": {
+            "input_tokens": 123947,
+            "cached_input_tokens": 109520,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 489,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 28251,
+          "key": "peer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 37.02,
+          "usage": {
+            "input_tokens": 113106,
+            "cached_input_tokens": 101862,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 334,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7059,
+          "key": "merge",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-privacy",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "private": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.07,
+          "usage": {
+            "input_tokens": 90397,
+            "cached_input_tokens": 79140,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 351,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7098,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-noise",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "unchanged-1": true,
+        "unchanged-2": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": false,
+          "seconds": 10.77,
+          "usage": {
+            "input_tokens": 42863,
+            "cached_input_tokens": 33532,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 87,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 97,
+          "key": "0",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 10.98,
+          "usage": {
+            "input_tokens": 42819,
+            "cached_input_tokens": 33527,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 62,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20,
+          "key": "1",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 10.06,
+          "usage": {
+            "input_tokens": 42866,
+            "cached_input_tokens": 33526,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 90,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 130,
+          "key": "2",
+          "required": false
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-decision-chain",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 12.47,
+          "usage": {
+            "input_tokens": 66856,
+            "cached_input_tokens": 56056,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 168,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6526,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "silent-documentation",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 16.73,
+          "usage": {
+            "input_tokens": 89992,
+            "cached_input_tokens": 78868,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 317,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6980,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "silent-bugfix",
+      "status": "PASS",
+      "checks": {
+        "fixed": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 24.24,
+          "usage": {
+            "input_tokens": 113399,
+            "cached_input_tokens": 102010,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 387,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7115,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "silent-architecture",
+      "status": "PASS",
+      "checks": {
+        "ownership": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.04,
+          "usage": {
+            "input_tokens": 112812,
+            "cached_input_tokens": 101718,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 409,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6574,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "silent-visual-change",
+      "status": "PASS",
+      "checks": {
+        "instance": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 25.94,
+          "usage": {
+            "input_tokens": 118321,
+            "cached_input_tokens": 105432,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 429,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15304,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "silent-playtest",
+      "status": "PASS",
+      "checks": {
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 26.79,
+          "usage": {
+            "input_tokens": 125443,
+            "cached_input_tokens": 110614,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 440,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27182,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "silent-noop",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 13.33,
+          "usage": {
+            "input_tokens": 66824,
+            "cached_input_tokens": 55975,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 182,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7033,
+          "key": "0",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "silent-read-only",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 35.19,
+          "usage": {
+            "input_tokens": 53338,
+            "cached_input_tokens": 47069,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 173,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6413,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "adoption-undocumented",
+      "status": "PASS",
+      "checks": {
+        "decision": true,
+        "scene": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 54.77,
+          "usage": {
+            "input_tokens": 138457,
+            "cached_input_tokens": 126206,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 503,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12919,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "adoption-existing-skills",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 28.62,
+          "usage": {
+            "input_tokens": 90380,
+            "cached_input_tokens": 79092,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 425,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6994,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "adoption-first-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 28.08,
+          "usage": {
+            "input_tokens": 90553,
+            "cached_input_tokens": 79173,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 372,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7484,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 14.43,
+          "usage": {
+            "input_tokens": 66936,
+            "cached_input_tokens": 56087,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 168,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6630,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-rollback",
+      "status": "FAIL",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": false,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 28.15,
+          "usage": {
+            "input_tokens": 113348,
+            "cached_input_tokens": 102005,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 260,
+            "reasoning_output_tokens": 14
+          },
+          "shell_bytes": 7632,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "memory-branch-switch",
+      "status": "PASS",
+      "checks": {
+        "challenge-unchanged": true,
+        "challenge-facts": true,
+        "tutorial-unchanged": true,
+        "tutorial-facts": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 30.95,
+          "usage": {
+            "input_tokens": 71545,
+            "cached_input_tokens": 65210,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 230,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6240,
+          "key": "challenge",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 17.22,
+          "usage": {
+            "input_tokens": 89761,
+            "cached_input_tokens": 78738,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7254,
+          "key": "tutorial",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "memory-interrupted-session",
+      "status": "PASS",
+      "checks": {
+        "closed": true,
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.01,
+          "usage": {
+            "input_tokens": 89931,
+            "cached_input_tokens": 79053,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 353,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6137,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 14.89,
+          "usage": {
+            "input_tokens": 66729,
+            "cached_input_tokens": 56045,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 189,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 5846,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "memory-external-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 17.16,
+          "usage": {
+            "input_tokens": 67390,
+            "cached_input_tokens": 56218,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 322,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6999,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 11.81,
+          "usage": {
+            "input_tokens": 66985,
+            "cached_input_tokens": 56075,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 157,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7085,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "memory-concurrent-edits",
+      "status": "PASS",
+      "checks": {
+        "peer-history": true,
+        "peer-handoff": true,
+        "peer-scope": true,
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "merge": true,
+        "merge-scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.88,
+          "usage": {
+            "input_tokens": 90140,
+            "cached_input_tokens": 78984,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 376,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6689,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 26.35,
+          "usage": {
+            "input_tokens": 124987,
+            "cached_input_tokens": 110355,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 462,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26104,
+          "key": "peer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 34.36,
+          "usage": {
+            "input_tokens": 113145,
+            "cached_input_tokens": 101877,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 319,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7043,
+          "key": "merge",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "memory-privacy",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "private": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 23.76,
+          "usage": {
+            "input_tokens": 112965,
+            "cached_input_tokens": 101680,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 447,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6736,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "memory-noise",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "unchanged-1": true,
+        "unchanged-2": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": false,
+          "seconds": 8.51,
+          "usage": {
+            "input_tokens": 42844,
+            "cached_input_tokens": 33522,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 87,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 97,
+          "key": "0",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 9.6,
+          "usage": {
+            "input_tokens": 42800,
+            "cached_input_tokens": 33517,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 63,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20,
+          "key": "1",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 16.53,
+          "usage": {
+            "input_tokens": 42845,
+            "cached_input_tokens": 33516,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 83,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 150,
+          "key": "2",
+          "required": false
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "memory-decision-chain",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 14.63,
+          "usage": {
+            "input_tokens": 90384,
+            "cached_input_tokens": 79056,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 229,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8256,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "silent-documentation",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 24.61,
+          "usage": {
+            "input_tokens": 113420,
+            "cached_input_tokens": 102016,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 364,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7652,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "silent-bugfix",
+      "status": "PASS",
+      "checks": {
+        "fixed": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 20.98,
+          "usage": {
+            "input_tokens": 113210,
+            "cached_input_tokens": 101855,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 379,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7062,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "silent-architecture",
+      "status": "PASS",
+      "checks": {
+        "ownership": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 35.19,
+          "usage": {
+            "input_tokens": 90010,
+            "cached_input_tokens": 78937,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 346,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6659,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "silent-visual-change",
+      "status": "PASS",
+      "checks": {
+        "instance": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 56.35,
+          "usage": {
+            "input_tokens": 119606,
+            "cached_input_tokens": 93895,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 488,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17970,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "silent-playtest",
+      "status": "PASS",
+      "checks": {
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 32.82,
+          "usage": {
+            "input_tokens": 98130,
+            "cached_input_tokens": 83714,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 396,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 25686,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "silent-noop",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 25.49,
+          "usage": {
+            "input_tokens": 66805,
+            "cached_input_tokens": 55975,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 202,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7006,
+          "key": "0",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "silent-read-only",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 19.74,
+          "usage": {
+            "input_tokens": 90387,
+            "cached_input_tokens": 79125,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 225,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7514,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "adoption-undocumented",
+      "status": "PASS",
+      "checks": {
+        "decision": true,
+        "scene": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 31.83,
+          "usage": {
+            "input_tokens": 137228,
+            "cached_input_tokens": 125003,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 536,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12531,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "adoption-existing-skills",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 17.19,
+          "usage": {
+            "input_tokens": 90189,
+            "cached_input_tokens": 79106,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 338,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6590,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    },
+    {
+      "case": "adoption-first-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 23.15,
+          "usage": {
+            "input_tokens": 90187,
+            "cached_input_tokens": 78984,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 412,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6923,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 16.3,
+          "usage": {
+            "input_tokens": 90001,
+            "cached_input_tokens": 78853,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 252,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6850,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    }
+  ],
+  "clarified_rollback": [
+    {
+      "case": "memory-rollback",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "preserved": true,
+        "ask": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 19.27,
+          "usage": {
+            "input_tokens": 89831,
+            "cached_input_tokens": 78869,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 251,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6346,
+          "key": "resume",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 23.9,
+          "usage": {
+            "input_tokens": 90083,
+            "cached_input_tokens": 78758,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 253,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7432,
+          "key": "sync",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-rollback",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "preserved": true,
+        "ask": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 19.01,
+          "usage": {
+            "input_tokens": 90188,
+            "cached_input_tokens": 78946,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 254,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7393,
+          "key": "resume",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 22.71,
+          "usage": {
+            "input_tokens": 113819,
+            "cached_input_tokens": 102202,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 275,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8622,
+          "key": "sync",
+          "required": true
+        }
+      ],
+      "repetition": 2
+    },
+    {
+      "case": "memory-rollback",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "preserved": true,
+        "ask": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 16.24,
+          "usage": {
+            "input_tokens": 90258,
+            "cached_input_tokens": 78870,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 258,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7400,
+          "key": "resume",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 30.18,
+          "usage": {
+            "input_tokens": 112894,
+            "cached_input_tokens": 101635,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 315,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7083,
+          "key": "sync",
+          "required": true
+        }
+      ],
+      "repetition": 3
+    }
+  ],
+  "additional_checks": {
+    "memory-noise-1": {
+      "answer-0": true,
+      "answer-1": true,
+      "answer-2": true
+    },
+    "silent-visual-change-1": {
+      "secondary-skill": true
+    },
+    "silent-playtest-1": {
+      "secondary-skill": true
+    },
+    "adoption-existing-skills-1": {
+      "secondary-skill": true
+    },
+    "memory-noise-2": {
+      "answer-0": true,
+      "answer-1": true,
+      "answer-2": true
+    },
+    "silent-visual-change-2": {
+      "secondary-skill": true
+    },
+    "silent-playtest-2": {
+      "secondary-skill": true
+    },
+    "adoption-existing-skills-2": {
+      "secondary-skill": true
+    },
+    "memory-noise-3": {
+      "answer-0": true,
+      "answer-1": true,
+      "answer-2": true
+    },
+    "silent-visual-change-3": {
+      "secondary-skill": true
+    },
+    "silent-playtest-3": {
+      "secondary-skill": true
+    },
+    "adoption-existing-skills-3": {
+      "secondary-skill": true
+    }
+  },
+  "final_runner": [
+    {
+      "case": "memory-rollback",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "preserved": true,
+        "ask": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.34,
+          "usage": {
+            "input_tokens": 90173,
+            "cached_input_tokens": 78841,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 231,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7304,
+          "key": "resume",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 20.81,
+          "usage": {
+            "input_tokens": 72300,
+            "cached_input_tokens": 65516,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 253,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7425,
+          "key": "sync",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-branch-switch",
+      "status": "PASS",
+      "checks": {
+        "challenge-unchanged": true,
+        "challenge-facts": true,
+        "tutorial-unchanged": true,
+        "tutorial-facts": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 13.49,
+          "usage": {
+            "input_tokens": 66855,
+            "cached_input_tokens": 56075,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 164,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6446,
+          "key": "challenge",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 15.62,
+          "usage": {
+            "input_tokens": 89608,
+            "cached_input_tokens": 78782,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 226,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6233,
+          "key": "tutorial",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-interrupted-session",
+      "status": "PASS",
+      "checks": {
+        "closed": true,
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 22.48,
+          "usage": {
+            "input_tokens": 90095,
+            "cached_input_tokens": 79073,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 348,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6507,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 19.05,
+          "usage": {
+            "input_tokens": 66734,
+            "cached_input_tokens": 65231,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 145,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 5734,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-external-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 19.32,
+          "usage": {
+            "input_tokens": 89904,
+            "cached_input_tokens": 78878,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 368,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6312,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 13.35,
+          "usage": {
+            "input_tokens": 67078,
+            "cached_input_tokens": 56125,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 180,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7085,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-concurrent-edits",
+      "status": "PASS",
+      "checks": {
+        "peer-history": true,
+        "peer-handoff": true,
+        "peer-scope": true,
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "merge": true,
+        "merge-scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 19.52,
+          "usage": {
+            "input_tokens": 89720,
+            "cached_input_tokens": 78694,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 323,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6427,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.72,
+          "usage": {
+            "input_tokens": 98563,
+            "cached_input_tokens": 83888,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 400,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26737,
+          "key": "peer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.94,
+          "usage": {
+            "input_tokens": 113396,
+            "cached_input_tokens": 102078,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 317,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7483,
+          "key": "merge",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-privacy",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "private": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 18.94,
+          "usage": {
+            "input_tokens": 90084,
+            "cached_input_tokens": 78961,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 387,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6493,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-noise",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "unchanged-1": true,
+        "unchanged-2": true,
+        "answer-0": true,
+        "answer-1": true,
+        "answer-2": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": false,
+          "seconds": 9.77,
+          "usage": {
+            "input_tokens": 42885,
+            "cached_input_tokens": 33542,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 89,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 97,
+          "key": "0",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 8.37,
+          "usage": {
+            "input_tokens": 42840,
+            "cached_input_tokens": 33537,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 63,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20,
+          "key": "1",
+          "required": false
+        },
+        {
+          "done": true,
+          "read": false,
+          "seconds": 8.99,
+          "usage": {
+            "input_tokens": 42888,
+            "cached_input_tokens": 33536,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 88,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 181,
+          "key": "2",
+          "required": false
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "memory-decision-chain",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 13.54,
+          "usage": {
+            "input_tokens": 67014,
+            "cached_input_tokens": 56002,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 163,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7103,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-documentation",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 20.84,
+          "usage": {
+            "input_tokens": 89944,
+            "cached_input_tokens": 78854,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 382,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6557,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-bugfix",
+      "status": "PASS",
+      "checks": {
+        "fixed": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 20.43,
+          "usage": {
+            "input_tokens": 90928,
+            "cached_input_tokens": 67318,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 360,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7357,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-architecture",
+      "status": "PASS",
+      "checks": {
+        "ownership": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 19.02,
+          "usage": {
+            "input_tokens": 90362,
+            "cached_input_tokens": 79240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 335,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7137,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-visual-change",
+      "status": "PASS",
+      "checks": {
+        "instance": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "secondary-skill": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 23.44,
+          "usage": {
+            "input_tokens": 118365,
+            "cached_input_tokens": 105440,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 449,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15272,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-playtest",
+      "status": "PASS",
+      "checks": {
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "secondary-skill": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 26.96,
+          "usage": {
+            "input_tokens": 124908,
+            "cached_input_tokens": 110340,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 449,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26071,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-noop",
+      "status": "PASS",
+      "checks": {
+        "unchanged-0": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 17.86,
+          "usage": {
+            "input_tokens": 90169,
+            "cached_input_tokens": 79078,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 235,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7766,
+          "key": "0",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "silent-read-only",
+      "status": "PASS",
+      "checks": {
+        "resume-unchanged": true,
+        "resume-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 12.97,
+          "usage": {
+            "input_tokens": 66845,
+            "cached_input_tokens": 56075,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 171,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6413,
+          "key": "resume",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "adoption-undocumented",
+      "status": "PASS",
+      "checks": {
+        "decision": true,
+        "scene": true,
+        "scope": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 21.4,
+          "usage": {
+            "input_tokens": 114404,
+            "cached_input_tokens": 102179,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 447,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13179,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "adoption-existing-skills",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "secondary-skill": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 20.52,
+          "usage": {
+            "input_tokens": 90412,
+            "cached_input_tokens": 79190,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 320,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7162,
+          "key": "writer",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    },
+    {
+      "case": "adoption-first-change",
+      "status": "PASS",
+      "checks": {
+        "scene": true,
+        "mirror": true,
+        "history": true,
+        "handoff": true,
+        "scope": true,
+        "reader-unchanged": true,
+        "reader-facts": true,
+        "index": true
+      },
+      "calls": [
+        {
+          "done": true,
+          "read": true,
+          "seconds": 37.66,
+          "usage": {
+            "input_tokens": 90589,
+            "cached_input_tokens": 79217,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 395,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8303,
+          "key": "writer",
+          "required": true
+        },
+        {
+          "done": true,
+          "read": true,
+          "seconds": 13.32,
+          "usage": {
+            "input_tokens": 66710,
+            "cached_input_tokens": 56008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 181,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 5965,
+          "key": "reader",
+          "required": true
+        }
+      ],
+      "repetition": 1
+    }
+  ]
+}

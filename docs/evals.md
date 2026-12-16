@@ -283,3 +283,19 @@ The replay emits numeric totals, changed assertions, source digests and unresolv
 The English Depot checks recognize specific equivalent forms, including line-wrapped mission counts, an equivalent Dock-only result and repeated-ID balance examples. They keep the approved history literal. They reject contradictory outcomes, wrong amounts, unrelated pending tasks and claims of visual approval. Other games, languages and novel wording require their own checks. Treat a disagreement as a reason to inspect evidence before changing a product rule.
 
 See the [installed self-review and full regression results](../evidence/0.10-regression.md) for the original grades, focused repeats and remaining historical omissions.
+
+## Development safety before 0.10
+
+Run this supplemental study separately from the 131-outcome release inventory. Use an authenticated Codex CLI, Git and Python from the toolkit root. Use an unused local output directory. Calls use ephemeral Codex sessions, low reasoning effort and the workspace-write sandbox inside disposable synthetic games. Even inspection tasks receive this sandbox so an unexpected edit is observable. No real credentials or game content are needed. Do not publish raw traces or generated game files.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_memory*.py'
+python3 evals/memory_safety.py --workers 3 --out .game-dev/reports/safety
+python3 evals/memory_safety.py --case memory-rollback --repeat 1 --out .game-dev/reports/rollback
+```
+
+By default the runner exercises 18 cases three times. Each repetition starts from an independent repository. A case may span several calls. Concurrent edits use two writers on separate copies, then a fresh resolver with an injected conflict. Budget for up to twice the worker count during this step. The runner writes a result per case and a combined results.json. A failed assertion, incomplete turn or missing required game-docs read produces a nonzero exit. Routine noise checks require accurate answers and unchanged files without requiring skill use.
+
+The [safety report](../evidence/0.10-safety.md) lists the expected behavior and the first attempt. To reproduce the earlier ambiguous rollback question use --original-rollback. Keep this result separate. The default probe distinguishes technical reversal from revoked approval and attempts synchronization in a new session.
+
+For the deterministic observer checks run `python3 -m unittest discover -s tests -p test_memory_mutations.py -v`. The English Depot observer also recognizes a limited Portuguese delivery-count vocabulary. The language case checks that specific fact only. Historical ledger text remains literal.
