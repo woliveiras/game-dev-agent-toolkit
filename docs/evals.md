@@ -281,3 +281,5 @@ python3 evals/regrade_memory.py RUN_DIRECTORY --baseline RUN_DIRECTORY/results.j
 The replay emits numeric totals, changed assertions, source digests and unresolved cases. It requires the retained records.txt for each stage. The published score file alone cannot reconstruct a writer's notes. Keep the old scores intact. The observer reassesses only final record assertions. It preserves missing skill evidence, native checks, scope, questions and reader answers. Draft scores remain historical.
 
 The English Depot checks recognize specific equivalent forms, including line-wrapped mission counts, an equivalent Dock-only result and repeated-ID balance examples. They keep the approved history literal. They reject contradictory outcomes, wrong amounts, unrelated pending tasks and claims of visual approval. Other games, languages and novel wording require their own checks. Treat a disagreement as a reason to inspect evidence before changing a product rule.
+
+See the [installed self-review and full regression results](../evidence/0.10-regression.md) for the original grades, focused repeats and remaining historical omissions.

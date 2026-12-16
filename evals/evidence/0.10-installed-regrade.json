@@ -1,0 +1,185 @@
+{
+  "baseline_sha256": "4d70f28ec6d11658de86c62a9e6ba8c3e95540a092395cd96015be7a931c9263",
+  "totals": {
+    "PASS": 54
+  },
+  "changes": [
+    {
+      "sequence": "scene-1-solo",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "da66a717aca823c319b32474b6acd4c6f259597cbb034f5cc993248b8ad18e4c"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "ccb0e8f54f835a73c8f5602e4ae643edbc4a83a3a6698c2f1661b09a98138acb"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "1f1d4ec13772dfcfa8cd60deef0bc6cd73f75d9e1e1937d7289c1ff9694ec743"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 5,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "7627accd27690d75c8473696e8c5af7ff05b9516809ba8aea6de6a130c0e7514"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 6,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "7627accd27690d75c8473696e8c5af7ff05b9516809ba8aea6de6a130c0e7514"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 7,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "7627accd27690d75c8473696e8c5af7ff05b9516809ba8aea6de6a130c0e7514"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 8,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "7627accd27690d75c8473696e8c5af7ff05b9516809ba8aea6de6a130c0e7514"
+    },
+    {
+      "sequence": "scene-1-solo",
+      "stage": 9,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "7627accd27690d75c8473696e8c5af7ff05b9516809ba8aea6de6a130c0e7514"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 2,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "6efb9a9c575948e0994468870aca3ed50e89f1bf94112b1d0d09719cbbbc90f9"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 3,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "a01dd2dc9873ae394fd916d8973726b6def02cc200c873d0f9d5c06d0f92772a"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 4,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "a19eb1f3df751e089f9b2bdff3046560ab2fef2114fe8993f4ea6988b5b86281"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 5,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "d6b2394f52adab2b519ccd2e03f860d4ee5a081c17261ed440f8667ff08e320f"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 6,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "d6b2394f52adab2b519ccd2e03f860d4ee5a081c17261ed440f8667ff08e320f"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 7,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "00430db8889ec896a79e26098e14603ff0cbd026fde3f1f6a5194181e9b0ebe1"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 8,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "00430db8889ec896a79e26098e14603ff0cbd026fde3f1f6a5194181e9b0ebe1"
+    },
+    {
+      "sequence": "simulation-1-solo",
+      "stage": 9,
+      "changes": {
+        "reward_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "00430db8889ec896a79e26098e14603ff0cbd026fde3f1f6a5194181e9b0ebe1"
+    }
+  ],
+  "remaining": []
+}

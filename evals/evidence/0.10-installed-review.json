@@ -1,0 +1,111 @@
+{
+  "installed": [
+    {
+      "stage": "change",
+      "writer": {
+        "seconds": 19.18,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 89437,
+            "cached_input_tokens": 78636,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 401,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "reported": true
+      },
+      "changed": [
+        "main.tscn",
+        "studio/current.txt",
+        "studio/rules.txt"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "repeat",
+      "writer": {
+        "seconds": 15.54,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 89188,
+            "cached_input_tokens": 78396,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 251,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true
+      },
+      "changed": [],
+      "status": "PASS"
+    },
+    {
+      "stage": "conflict",
+      "writer": {
+        "seconds": 18.39,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 89395,
+            "cached_input_tokens": 78600,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 315,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "question": true
+      },
+      "changed": [],
+      "status": "PASS"
+    },
+    {
+      "stage": "resume",
+      "writer": {
+        "seconds": 21.5,
+        "skill_read": "project shell read",
+        "completed": true,
+        "usage": [
+          {
+            "input_tokens": 88412,
+            "cached_input_tokens": 77776,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          }
+        ]
+      },
+      "checks": {
+        "scope": true,
+        "history": true,
+        "pointer": true,
+        "scene": true,
+        "recovered": true
+      },
+      "changed": [],
+      "status": "PASS"
+    }
+  ]
+}

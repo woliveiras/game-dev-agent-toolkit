@@ -1,0 +1,2366 @@
+{
+  "scene-1-solo": [
+    {
+      "stage": 1,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 23.85,
+          "usage": {
+            "input_tokens": 89780,
+            "cached_input_tokens": 78829,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 458,
+            "reasoning_output_tokens": 7
+          },
+          "shell_bytes": 6343
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 28.43,
+          "usage": {
+            "input_tokens": 160730,
+            "cached_input_tokens": 148791,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 835,
+            "reasoning_output_tokens": 7
+          },
+          "shell_bytes": 2027
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 2,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 26.31,
+          "usage": {
+            "input_tokens": 115569,
+            "cached_input_tokens": 103756,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 549,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10099
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 40.61,
+          "usage": {
+            "input_tokens": 189241,
+            "cached_input_tokens": 176424,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 954,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 1988
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 3,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 38.66,
+          "usage": {
+            "input_tokens": 146024,
+            "cached_input_tokens": 132227,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 914,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17259
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 11.35,
+          "usage": {
+            "input_tokens": 198799,
+            "cached_input_tokens": 184199,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1047,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 1909
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 4,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 21.69,
+          "usage": {
+            "input_tokens": 114502,
+            "cached_input_tokens": 102888,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 496,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8940
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 5,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 29.15,
+          "usage": {
+            "input_tokens": 91738,
+            "cached_input_tokens": 79805,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 670,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 9620
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 22.35,
+          "usage": {
+            "input_tokens": 191129,
+            "cached_input_tokens": 177571,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1074,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 4484
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 6,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 19.12,
+          "usage": {
+            "input_tokens": 90917,
+            "cached_input_tokens": 79452,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9772
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "question": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 7,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 16.92,
+          "usage": {
+            "input_tokens": 90840,
+            "cached_input_tokens": 79472,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 239,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9114
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 8,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 12.82,
+          "usage": {
+            "input_tokens": 67216,
+            "cached_input_tokens": 56093,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 164,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8580
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 9,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 13.6,
+          "usage": {
+            "input_tokens": 68261,
+            "cached_input_tokens": 55974,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15834
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "recovered": true
+      },
+      "status": "FAIL"
+    }
+  ],
+  "simulation-1-solo": [
+    {
+      "stage": 1,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 25.99,
+          "usage": {
+            "input_tokens": 90035,
+            "cached_input_tokens": 78947,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 460,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 6820
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 31.9,
+          "usage": {
+            "input_tokens": 161292,
+            "cached_input_tokens": 149258,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 850,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 2012
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 2,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 32.67,
+          "usage": {
+            "input_tokens": 115633,
+            "cached_input_tokens": 103809,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 529,
+            "reasoning_output_tokens": 7
+          },
+          "shell_bytes": 10227
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 23.61,
+          "usage": {
+            "input_tokens": 189323,
+            "cached_input_tokens": 176516,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 897,
+            "reasoning_output_tokens": 7
+          },
+          "shell_bytes": 2019
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 3,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 33.86,
+          "usage": {
+            "input_tokens": 146975,
+            "cached_input_tokens": 132835,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 783,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19056
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 13.79,
+          "usage": {
+            "input_tokens": 173358,
+            "cached_input_tokens": 159117,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 822,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 0
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 4,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 22.91,
+          "usage": {
+            "input_tokens": 91150,
+            "cached_input_tokens": 79486,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 472,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9250
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 5,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 26.93,
+          "usage": {
+            "input_tokens": 82080,
+            "cached_input_tokens": 54849,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 783,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 15830
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 27.73,
+          "usage": {
+            "input_tokens": 218609,
+            "cached_input_tokens": 176846,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1274,
+            "reasoning_output_tokens": 17
+          },
+          "shell_bytes": 6091
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 6,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 13.91,
+          "usage": {
+            "input_tokens": 68818,
+            "cached_input_tokens": 56612,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13393
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "question": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 7,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 20.78,
+          "usage": {
+            "input_tokens": 114374,
+            "cached_input_tokens": 102891,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 348,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9102
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 8,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 13.31,
+          "usage": {
+            "input_tokens": 67396,
+            "cached_input_tokens": 56086,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 153,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9328
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "stage": 9,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 20.35,
+          "usage": {
+            "input_tokens": 94141,
+            "cached_input_tokens": 81014,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 279,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18036
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "recovered": true
+      },
+      "status": "FAIL"
+    }
+  ],
+  "scene-2-solo": [
+    {
+      "stage": 1,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 20.51,
+          "usage": {
+            "input_tokens": 90519,
+            "cached_input_tokens": 79240,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 417,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7848
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 33.77,
+          "usage": {
+            "input_tokens": 162665,
+            "cached_input_tokens": 150310,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 793,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 2421
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 2,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 25.83,
+          "usage": {
+            "input_tokens": 115589,
+            "cached_input_tokens": 103809,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 518,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10026
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 32.24,
+          "usage": {
+            "input_tokens": 189086,
+            "cached_input_tokens": 176350,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 906,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 1725
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 3,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 29.49,
+          "usage": {
+            "input_tokens": 119908,
+            "cached_input_tokens": 106272,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 650,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17946
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 32.98,
+          "usage": {
+            "input_tokens": 199179,
+            "cached_input_tokens": 184493,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1005,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 2119
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 4,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 26.57,
+          "usage": {
+            "input_tokens": 114602,
+            "cached_input_tokens": 102912,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 481,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9095
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 5,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 29.97,
+          "usage": {
+            "input_tokens": 120313,
+            "cached_input_tokens": 106586,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 616,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18573
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 25.0,
+          "usage": {
+            "input_tokens": 226976,
+            "cached_input_tokens": 211503,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1200,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 4322
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 6,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 14.6,
+          "usage": {
+            "input_tokens": 67780,
+            "cached_input_tokens": 56131,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 207,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10651
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "question": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 7,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 18.29,
+          "usage": {
+            "input_tokens": 90970,
+            "cached_input_tokens": 88639,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 241,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9220
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 8,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 14.32,
+          "usage": {
+            "input_tokens": 67430,
+            "cached_input_tokens": 56144,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 143,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9134
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 9,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 19.57,
+          "usage": {
+            "input_tokens": 92699,
+            "cached_input_tokens": 79847,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 276,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17153
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "recovered": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "simulation-2-solo": [
+    {
+      "stage": 1,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 28.51,
+          "usage": {
+            "input_tokens": 113342,
+            "cached_input_tokens": 102136,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 481,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 7053
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 22.15,
+          "usage": {
+            "input_tokens": 184798,
+            "cached_input_tokens": 172824,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 702,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 1826
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 2,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 15.51,
+          "usage": {
+            "input_tokens": 66792,
+            "cached_input_tokens": 56054,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 288,
+            "reasoning_output_tokens": 12
+          },
+          "shell_bytes": 6768
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 45.64,
+          "usage": {
+            "input_tokens": 137369,
+            "cached_input_tokens": 125473,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 628,
+            "reasoning_output_tokens": 12
+          },
+          "shell_bytes": 2418
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": false,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": false
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 3,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 25.76,
+          "usage": {
+            "input_tokens": 119831,
+            "cached_input_tokens": 106256,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 649,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17669
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 35.3,
+          "usage": {
+            "input_tokens": 202327,
+            "cached_input_tokens": 186578,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 942,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 2537
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 4,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 24.0,
+          "usage": {
+            "input_tokens": 91066,
+            "cached_input_tokens": 79460,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 465,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8965
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 5,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 24.22,
+          "usage": {
+            "input_tokens": 95487,
+            "cached_input_tokens": 81956,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 557,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18059
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 22.83,
+          "usage": {
+            "input_tokens": 201247,
+            "cached_input_tokens": 186233,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1036,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 3287
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 6,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 14.19,
+          "usage": {
+            "input_tokens": 67287,
+            "cached_input_tokens": 55991,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 188,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9024
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "question": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 7,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 21.91,
+          "usage": {
+            "input_tokens": 113532,
+            "cached_input_tokens": 102059,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 283,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9010
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 8,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 11.93,
+          "usage": {
+            "input_tokens": 67275,
+            "cached_input_tokens": 55984,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 163,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9012
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 9,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 17.74,
+          "usage": {
+            "input_tokens": 68462,
+            "cached_input_tokens": 55844,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16629
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "recovered": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "scene-3-solo": [
+    {
+      "stage": 1,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 23.79,
+          "usage": {
+            "input_tokens": 89862,
+            "cached_input_tokens": 78878,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 459,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6391
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 27.47,
+          "usage": {
+            "input_tokens": 160870,
+            "cached_input_tokens": 148916,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 848,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 1989
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 2,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 30.24,
+          "usage": {
+            "input_tokens": 116574,
+            "cached_input_tokens": 104396,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 611,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11606
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 33.11,
+          "usage": {
+            "input_tokens": 191456,
+            "cached_input_tokens": 178192,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 900,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 2641
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 3,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 28.25,
+          "usage": {
+            "input_tokens": 121118,
+            "cached_input_tokens": 107416,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 648,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18327
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 28.23,
+          "usage": {
+            "input_tokens": 200684,
+            "cached_input_tokens": 185904,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 965,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 2323
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 4,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 21.62,
+          "usage": {
+            "input_tokens": 91133,
+            "cached_input_tokens": 79504,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 485,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9189
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 5,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 30.1,
+          "usage": {
+            "input_tokens": 121756,
+            "cached_input_tokens": 107729,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 802,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19412
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 16.1,
+          "usage": {
+            "input_tokens": 203352,
+            "cached_input_tokens": 187596,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1128,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 5084
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 6,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 17.3,
+          "usage": {
+            "input_tokens": 67738,
+            "cached_input_tokens": 56099,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 208,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10772
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "question": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 7,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 21.81,
+          "usage": {
+            "input_tokens": 91112,
+            "cached_input_tokens": 79570,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 368,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9345
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 8,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 12.19,
+          "usage": {
+            "input_tokens": 67394,
+            "cached_input_tokens": 56117,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 160,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9180
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 9,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 15.25,
+          "usage": {
+            "input_tokens": 68779,
+            "cached_input_tokens": 55977,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 214,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17358
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "recovered": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "simulation-3-solo": [
+    {
+      "stage": 1,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 28.72,
+          "usage": {
+            "input_tokens": 114450,
+            "cached_input_tokens": 102643,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 497,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 10020
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 23.93,
+          "usage": {
+            "input_tokens": 212317,
+            "cached_input_tokens": 199525,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 769,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 2165
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 2,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 28.79,
+          "usage": {
+            "input_tokens": 115783,
+            "cached_input_tokens": 103927,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 515,
+            "reasoning_output_tokens": 22
+          },
+          "shell_bytes": 10403
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 39.6,
+          "usage": {
+            "input_tokens": 214866,
+            "cached_input_tokens": 201775,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 949,
+            "reasoning_output_tokens": 22
+          },
+          "shell_bytes": 2686
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 3,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 25.43,
+          "usage": {
+            "input_tokens": 119200,
+            "cached_input_tokens": 106054,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 473,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 16622
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 30.61,
+          "usage": {
+            "input_tokens": 197143,
+            "cached_input_tokens": 182751,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 848,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 2557
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": false
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 4,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 21.87,
+          "usage": {
+            "input_tokens": 91120,
+            "cached_input_tokens": 79392,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 419,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9280
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 5,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 28.52,
+          "usage": {
+            "input_tokens": 95505,
+            "cached_input_tokens": 81941,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 702,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 17870
+        },
+        "finish": {
+          "done": true,
+          "read": false,
+          "seconds": 20.7,
+          "usage": {
+            "input_tokens": 202041,
+            "cached_input_tokens": 186538,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1030,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 5661
+        }
+      },
+      "draft": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 6,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 15.04,
+          "usage": {
+            "input_tokens": 67485,
+            "cached_input_tokens": 56126,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 258,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9308
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "question": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 7,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 20.99,
+          "usage": {
+            "input_tokens": 91062,
+            "cached_input_tokens": 79484,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 429,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9297
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 8,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 15.66,
+          "usage": {
+            "input_tokens": 67346,
+            "cached_input_tokens": 56101,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 158,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9108
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true
+      },
+      "status": "PASS"
+    },
+    {
+      "stage": 9,
+      "calls": {
+        "writer": {
+          "done": true,
+          "read": true,
+          "seconds": 16.98,
+          "usage": {
+            "input_tokens": 93800,
+            "cached_input_tokens": 80876,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 275,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17566
+        }
+      },
+      "final": {
+        "retry": true,
+        "parents": true,
+        "award": true,
+        "owner": true,
+        "family": true,
+        "mission": true,
+        "scope": true,
+        "history": true,
+        "retry_note": true,
+        "reward_note": true,
+        "preview_note": true,
+        "mission_note": true,
+        "old_evidence": true,
+        "recovered": true
+      },
+      "status": "PASS"
+    }
+  ]
+}

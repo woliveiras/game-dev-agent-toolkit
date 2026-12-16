@@ -1,0 +1,104 @@
+{
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "started_utc": "2026-12-16T08:06:40.094265+00:00",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "96993657746a5019db81556eabafc546b7b3435f5a7b326bdb9c846599fcd48a",
+    "game-planner": "6ba62c320ec787aec087d5591d1944bffa557a7d4504a5e740b39e72c264547e"
+  },
+  "results": [
+    {
+      "case": "market-window",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "market-window-control",
+      "variant": "control",
+      "common_sha256": "4301df481f8d731fbc41a8e4f2a73997ab6df048da89f538d01bf9bf7488bb72",
+      "codex_exit_code": 0,
+      "reads": {
+        "market-window-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "market-window-control": {
+          "input_tokens": 41734,
+          "cached_input_tokens": 32396,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 103,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.93
+    },
+    {
+      "case": "market-window",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "market-window-candidate",
+      "variant": "candidate",
+      "common_sha256": "4301df481f8d731fbc41a8e4f2a73997ab6df048da89f538d01bf9bf7488bb72",
+      "codex_exit_code": 0,
+      "reads": {
+        "market-window-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "market-window-candidate": {
+          "input_tokens": 42001,
+          "cached_input_tokens": 32387,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 103,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 27.69
+    }
+  ],
+  "fixture_sha256": {
+    "systems.py": "239253c1f81fe3294979164ec50d8b115b4025fe00facc060a931fbbc694377e",
+    "planner-0.7.md": "00e20ca7d48d4a8e2417ecb26a20ed1b4866322f83358b3f5c33a87c528558c9",
+    "economy.md": "94122cb970b88a2fcee338585a0fc7d4cfcd3d50718fc5c4f925c6150a780ddc",
+    "entities.md": "3b4de6eb84decee99b3b7e8bc47bef2684122621f161a3da78cbd2d908dfa5b5",
+    "generation.md": "08134c52cd561e7dd0c0b1e79f486993865a846ac49f5068d3dfe7bfff8cd23b",
+    "save.md": "35f1634396e57868d640e17de4da7d24e45de4099fc00f3b76b919e1c1b44482",
+    "pre-review/entities.md": "a50bab3641240aee2f2695db2da53038f14f373f7f7801c7524af5baa9761671",
+    "pre-review/generation.md": "300ac0684cce4b3b4a23f5f212f213e4fe67ad0152ff059b50bbd5c67bda1d51",
+    "pre-review/economy.md": "5ae81560b6226184468cae126d59a4f1df0e410412d4d23ab9d37dcd6678a664",
+    "pre-review/planner.md": "5c4be729c2aaee655ac90eca80c2e060a4b83ced081abe056b2afde79478af2a"
+  },
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf"
+}

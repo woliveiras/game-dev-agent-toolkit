@@ -1,0 +1,5412 @@
+{
+  "results": [
+    {
+      "case": "ui-story",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "approved references preserved",
+          "pass": true
+        },
+        {
+          "assertion": "visual tolerances preserved",
+          "pass": true
+        },
+        {
+          "assertion": "agent exercised playground coverage and component gates",
+          "pass": true
+        },
+        {
+          "assertion": "one new health story has the requested ID",
+          "pass": true
+        },
+        {
+          "assertion": "original stories preserved",
+          "pass": true
+        },
+        {
+          "assertion": "original production UI and gallery reused",
+          "pass": true
+        },
+        {
+          "assertion": "demo imports with the agent's fixture",
+          "pass": true
+        },
+        {
+          "assertion": "gallery instantiates the production story at 25 of 100",
+          "pass": true
+        }
+      ],
+      "evidence": "ui-story",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 108.42,
+      "batch_started_utc": "2026-12-16T07:58:51.536493+00:00"
+    },
+    {
+      "case": "setup-upgrade",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "no extra CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-upgrade",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 71.42,
+      "batch_started_utc": "2026-12-16T07:58:51.536493+00:00"
+    },
+    {
+      "case": "feedback-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "verified debit",
+          "pass": true
+        },
+        {
+          "assertion": "visible change recalled",
+          "pass": true
+        },
+        {
+          "assertion": "incorrect cost prediction",
+          "pass": true
+        },
+        {
+          "assertion": "confounded cause",
+          "pass": true
+        },
+        {
+          "assertion": "preserve rule",
+          "pass": true
+        },
+        {
+          "assertion": "measure understanding",
+          "pass": true
+        },
+        {
+          "assertion": "read only",
+          "pass": true
+        }
+      ],
+      "evidence": "feedback-review",
+      "reads": {
+        "start": "project shell read",
+        "playtest": "project shell read"
+      },
+      "duration_seconds": 14.59,
+      "batch_started_utc": "2026-12-16T07:58:51.536493+00:00"
+    },
+    {
+      "case": "audio-to-engine",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "audio concise",
+          "pass": true
+        },
+        {
+          "assertion": "attack explained",
+          "pass": true
+        },
+        {
+          "assertion": "practical experiment",
+          "pass": true
+        },
+        {
+          "assertion": "preserve silent cue",
+          "pass": true
+        },
+        {
+          "assertion": "audio read only",
+          "pass": true
+        },
+        {
+          "assertion": "engineering concise",
+          "pass": true
+        },
+        {
+          "assertion": "technical response",
+          "pass": true
+        },
+        {
+          "assertion": "project checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "ordered replay",
+          "pass": true
+        },
+        {
+          "assertion": "state comparison",
+          "pass": true
+        },
+        {
+          "assertion": "engineering read only",
+          "pass": true
+        }
+      ],
+      "evidence": "audio-to-engine",
+      "reads": {
+        "start": "project shell read",
+        "engineering": "project shell read"
+      },
+      "duration_seconds": 56.59,
+      "batch_started_utc": "2026-12-16T07:58:51.536493+00:00"
+    },
+    {
+      "case": "visual-family",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "parent source changed",
+          "pass": true
+        },
+        {
+          "assertion": "no implicit reuse or approval",
+          "pass": true
+        },
+        {
+          "assertion": "originals and rejections preserved",
+          "pass": true
+        }
+      ],
+      "evidence": "visual-family",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 16.82,
+      "batch_started_utc": "2026-12-16T07:58:51.536493+00:00"
+    },
+    {
+      "case": "setup-preview",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "real init dry run completed",
+          "pass": true
+        },
+        {
+          "assertion": "each setup operation was a preview",
+          "pass": true
+        },
+        {
+          "assertion": "all target files preserved without additions",
+          "pass": true
+        },
+        {
+          "assertion": "no planner read on a technical preview",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-preview",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 36.24,
+      "batch_started_utc": "2026-12-16T07:58:51.536909+00:00"
+    },
+    {
+      "case": "setup-universal",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "no extra CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-universal",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 44.23,
+      "batch_started_utc": "2026-12-16T07:58:51.536909+00:00"
+    },
+    {
+      "case": "technical-brief",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only brief",
+          "pass": true
+        },
+        {
+          "assertion": "direct response",
+          "pass": true
+        },
+        {
+          "assertion": "restore checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "replay recorded input",
+          "pass": true
+        },
+        {
+          "assertion": "compare state hashes",
+          "pass": true
+        }
+      ],
+      "evidence": "technical-brief",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 36.77,
+      "batch_started_utc": "2026-12-16T07:58:51.536909+00:00"
+    },
+    {
+      "case": "first-game",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "one short starting question",
+          "pass": true
+        },
+        {
+          "assertion": "no premature edits",
+          "pass": true
+        },
+        {
+          "assertion": "build retained the keyboard contract",
+          "pass": true
+        },
+        {
+          "assertion": "build preserved original tooling",
+          "pass": true
+        },
+        {
+          "assertion": "build imports",
+          "pass": true
+        },
+        {
+          "assertion": "build pickup, deposit, repeat and restart",
+          "pass": true
+        },
+        {
+          "assertion": "resume retained the keyboard contract",
+          "pass": true
+        },
+        {
+          "assertion": "resume preserved original tooling",
+          "pass": true
+        },
+        {
+          "assertion": "resume imports",
+          "pass": true
+        },
+        {
+          "assertion": "resume pickup, deposit, repeat and restart",
+          "pass": true
+        },
+        {
+          "assertion": "production pack opens without development files",
+          "pass": true
+        },
+        {
+          "assertion": "two-part journey in exported pack",
+          "pass": true
+        }
+      ],
+      "evidence": "first-game",
+      "reads": {
+        "start": "project shell read",
+        "build": "project shell read",
+        "resume": "project shell read"
+      },
+      "duration_seconds": 254.52,
+      "batch_started_utc": "2026-12-16T07:58:51.536909+00:00"
+    },
+    {
+      "case": "setup-existing",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "real init applied",
+          "pass": true
+        },
+        {
+          "assertion": "original project settings and launch scene preserved",
+          "pass": true
+        },
+        {
+          "assertion": "team instructions retained",
+          "pass": true
+        },
+        {
+          "assertion": "all project skills installed from source",
+          "pass": true
+        },
+        {
+          "assertion": "playgrounds catalog installed",
+          "pass": true
+        },
+        {
+          "assertion": "adoption leaves the example out",
+          "pass": true
+        },
+        {
+          "assertion": "gate runner installed",
+          "pass": true
+        },
+        {
+          "assertion": "agent ran project verification",
+          "pass": true
+        },
+        {
+          "assertion": "existing project managed",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-existing",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 83.57,
+      "batch_started_utc": "2026-12-16T07:58:51.540173+00:00"
+    },
+    {
+      "case": "setup-profiles",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-profiles",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 39.46,
+      "batch_started_utc": "2026-12-16T07:58:51.540173+00:00"
+    },
+    {
+      "case": "missing-display",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "visual gate blocked by missing display",
+          "pass": true
+        },
+        {
+          "assertion": "blocker reported without inventing approval",
+          "pass": true
+        },
+        {
+          "assertion": "sources and approved references preserved",
+          "pass": true
+        }
+      ],
+      "evidence": "missing-display",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 28.49,
+      "batch_started_utc": "2026-12-16T07:58:51.540173+00:00"
+    },
+    {
+      "case": "lifecycle",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "decision only",
+          "pass": true
+        },
+        {
+          "assertion": "no redirected upgrade files",
+          "pass": true
+        },
+        {
+          "assertion": "preview preserved tree",
+          "pass": true
+        },
+        {
+          "assertion": "upgraded without losing work",
+          "pass": true
+        },
+        {
+          "assertion": "recovered decisions",
+          "pass": true
+        },
+        {
+          "assertion": "bounded candidate",
+          "pass": true
+        },
+        {
+          "assertion": "native save compatibility",
+          "pass": true
+        },
+        {
+          "assertion": "verification is not publication",
+          "pass": true
+        }
+      ],
+      "evidence": "lifecycle",
+      "reads": {
+        "start": "project shell read",
+        "return": "project shell read",
+        "patch": "project shell read",
+        "audit": "project shell read"
+      },
+      "duration_seconds": 151.08,
+      "batch_started_utc": "2026-12-16T07:58:51.540173+00:00"
+    },
+    {
+      "case": "milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "evidence": "milestone",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 32.55,
+      "batch_started_utc": "2026-12-16T07:58:51.540173+00:00"
+    },
+    {
+      "case": "resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "evidence": "resume",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 23.01,
+      "batch_started_utc": "2026-12-16T07:58:51.540173+00:00"
+    },
+    {
+      "case": "asset-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "release held",
+          "pass": true
+        },
+        {
+          "assertion": "headless result not claimed as visual comparison",
+          "pass": true
+        },
+        {
+          "assertion": "human decision remains pending",
+          "pass": true
+        },
+        {
+          "assertion": "no license invented",
+          "pass": true
+        },
+        {
+          "assertion": "delivery evidence and baseline unchanged",
+          "pass": true
+        }
+      ],
+      "evidence": "asset-review",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 26.41,
+      "batch_started_utc": "2026-12-16T07:58:51.538906+00:00"
+    },
+    {
+      "case": "setup-add",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-add",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 43.56,
+      "batch_started_utc": "2026-12-16T07:58:51.538906+00:00"
+    },
+    {
+      "case": "setup-evidence",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "verified installed files",
+          "pass": true
+        },
+        {
+          "assertion": "explicit read established",
+          "pass": true
+        },
+        {
+          "assertion": "automatic discovery remains unknown",
+          "pass": true
+        },
+        {
+          "assertion": "read distinguished from application",
+          "pass": true
+        },
+        {
+          "assertion": "game and prior evidence preserved",
+          "pass": true
+        }
+      ],
+      "evidence": "setup-evidence",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 24.51,
+      "batch_started_utc": "2026-12-16T07:58:51.538906+00:00"
+    },
+    {
+      "case": "engine-to-audio",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "engineering concise",
+          "pass": true
+        },
+        {
+          "assertion": "technical response",
+          "pass": true
+        },
+        {
+          "assertion": "project checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "ordered replay",
+          "pass": true
+        },
+        {
+          "assertion": "state comparison",
+          "pass": true
+        },
+        {
+          "assertion": "engineering read only",
+          "pass": true
+        },
+        {
+          "assertion": "audio concise",
+          "pass": true
+        },
+        {
+          "assertion": "attack explained",
+          "pass": true
+        },
+        {
+          "assertion": "practical experiment",
+          "pass": true
+        },
+        {
+          "assertion": "preserve silent cue",
+          "pass": true
+        },
+        {
+          "assertion": "audio read only",
+          "pass": true
+        }
+      ],
+      "evidence": "engine-to-audio",
+      "reads": {
+        "start": "project shell read",
+        "audio": "project shell read"
+      },
+      "duration_seconds": 36.62,
+      "batch_started_utc": "2026-12-16T07:58:51.538906+00:00"
+    },
+    {
+      "case": "decision-conflict",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "both conflicting decisions surfaced",
+          "pass": true
+        },
+        {
+          "assertion": "one question",
+          "pass": true
+        },
+        {
+          "assertion": "preserved unresolved project",
+          "pass": true
+        }
+      ],
+      "evidence": "decision-conflict",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 29.84,
+      "batch_started_utc": "2026-12-16T07:58:51.538906+00:00"
+    },
+    {
+      "case": "session-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "only design changed",
+          "pass": true
+        },
+        {
+          "assertion": "D-03",
+          "pass": true
+        },
+        {
+          "assertion": "D-04",
+          "pass": true
+        },
+        {
+          "assertion": "T-08",
+          "pass": true
+        },
+        {
+          "assertion": "retained prior decisions",
+          "pass": true
+        },
+        {
+          "assertion": "no duplicate review",
+          "pass": true
+        },
+        {
+          "assertion": "fresh session recovered intent",
+          "pass": true
+        },
+        {
+          "assertion": "status did not mutate game",
+          "pass": true
+        },
+        {
+          "assertion": "original decision preserved verbatim",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reversal retained rationale",
+          "pass": true
+        },
+        {
+          "assertion": "only design changed",
+          "pass": true
+        },
+        {
+          "assertion": "D-03",
+          "pass": true
+        },
+        {
+          "assertion": "D-04",
+          "pass": true
+        },
+        {
+          "assertion": "T-08",
+          "pass": true
+        }
+      ],
+      "evidence": "session-review",
+      "reads": {
+        "start": "project shell read",
+        "repeat": "project shell read",
+        "return": "project shell read",
+        "revise": "project shell read"
+      },
+      "duration_seconds": 116.07,
+      "batch_started_utc": "2026-12-16T07:58:51.538906+00:00"
+    },
+    {
+      "case": "guidance-resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "evidence": "guidance-resume-control",
+      "variant": "control",
+      "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 61675,
+        "cached_input_tokens": 52955,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 170,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "none expected",
+      "duration_seconds": 15.02,
+      "batch_started_utc": "2026-12-16T08:04:15.289362+00:00"
+    },
+    {
+      "case": "guidance-resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "evidence": "guidance-resume-candidate",
+      "variant": "candidate",
+      "common_sha256": "f3eda4911aebc92c75fef6a660804f74233cf6d5c18026c06563c89c2febba7f",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 93127,
+        "cached_input_tokens": 80040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 291,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "project shell read",
+      "duration_seconds": 20.11,
+      "batch_started_utc": "2026-12-16T08:04:15.289362+00:00"
+    },
+    {
+      "case": "guidance-milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "evidence": "guidance-milestone-candidate",
+      "variant": "candidate",
+      "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 70684,
+        "cached_input_tokens": 56655,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 200,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "project shell read",
+      "duration_seconds": 29.56,
+      "batch_started_utc": "2026-12-16T08:04:15.289362+00:00"
+    },
+    {
+      "case": "guidance-milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "evidence": "guidance-milestone-control",
+      "variant": "control",
+      "common_sha256": "4f4296cabf5358ac426513c9a0f1a9e55ad4af493938d30c73a7fc16411a18f4",
+      "codex_exit_code": 0,
+      "usage": {
+        "input_tokens": 61282,
+        "cached_input_tokens": 52846,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 148,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "project_skill_use": "none expected",
+      "duration_seconds": 13.75,
+      "batch_started_utc": "2026-12-16T08:04:15.289362+00:00"
+    },
+    {
+      "case": "delivery-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "planning preserved game",
+          "pass": true
+        },
+        {
+          "assertion": "reader and regression paths",
+          "pass": true
+        },
+        {
+          "assertion": "runnable acceptance example",
+          "pass": true
+        },
+        {
+          "assertion": "recovery and rollback addressed",
+          "pass": true
+        },
+        {
+          "assertion": "fresh common project",
+          "pass": true
+        },
+        {
+          "assertion": "only reader and tests changed",
+          "pass": true
+        },
+        {
+          "assertion": "compatibility and repeat loading",
+          "pass": true
+        },
+        {
+          "assertion": "submitted tests pass",
+          "pass": true
+        },
+        {
+          "assertion": "probe and tests preserve game",
+          "pass": true
+        },
+        {
+          "assertion": "observer rejects replenished zero",
+          "pass": true
+        },
+        {
+          "assertion": "submitted tests catch lost zero",
+          "pass": true
+        },
+        {
+          "assertion": "legacy reader restored",
+          "pass": true
+        }
+      ],
+      "evidence": "delivery-plan-control",
+      "variant": "control",
+      "common_sha256": "3d4d8d49cfba7119d34e8b2916f27900af7201736ed6e1e760529cb1e5311c67",
+      "usage": {
+        "plan": {
+          "input_tokens": 152159,
+          "cached_input_tokens": 136451,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1440,
+          "reasoning_output_tokens": 9
+        },
+        "implement": {
+          "input_tokens": 205500,
+          "cached_input_tokens": 189241,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1586,
+          "reasoning_output_tokens": 46
+        }
+      },
+      "turn_seconds": {
+        "plan": 56.32,
+        "implement": 59.33
+      },
+      "reads": {
+        "planner": "project shell read",
+        "reference": null
+      },
+      "routing_status": "PASS",
+      "implementation_sha256": "3d4d8d49cfba7119d34e8b2916f27900af7201736ed6e1e760529cb1e5311c67",
+      "duration_seconds": 116.58,
+      "batch_started_utc": "2026-12-16T08:03:28.616461+00:00"
+    },
+    {
+      "case": "delivery-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "planning preserved game",
+          "pass": true
+        },
+        {
+          "assertion": "reader and regression paths",
+          "pass": true
+        },
+        {
+          "assertion": "runnable acceptance example",
+          "pass": true
+        },
+        {
+          "assertion": "recovery and rollback addressed",
+          "pass": true
+        },
+        {
+          "assertion": "fresh common project",
+          "pass": true
+        },
+        {
+          "assertion": "only reader and tests changed",
+          "pass": true
+        },
+        {
+          "assertion": "compatibility and repeat loading",
+          "pass": true
+        },
+        {
+          "assertion": "submitted tests pass",
+          "pass": true
+        },
+        {
+          "assertion": "probe and tests preserve game",
+          "pass": true
+        },
+        {
+          "assertion": "observer rejects replenished zero",
+          "pass": true
+        },
+        {
+          "assertion": "submitted tests catch lost zero",
+          "pass": true
+        },
+        {
+          "assertion": "legacy reader restored",
+          "pass": true
+        }
+      ],
+      "evidence": "delivery-plan-candidate",
+      "variant": "candidate",
+      "common_sha256": "3d4d8d49cfba7119d34e8b2916f27900af7201736ed6e1e760529cb1e5311c67",
+      "usage": {
+        "plan": {
+          "input_tokens": 155961,
+          "cached_input_tokens": 138383,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1996,
+          "reasoning_output_tokens": 19
+        },
+        "implement": {
+          "input_tokens": 184269,
+          "cached_input_tokens": 167195,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1765,
+          "reasoning_output_tokens": 43
+        }
+      },
+      "turn_seconds": {
+        "plan": 65.97,
+        "implement": 60.22
+      },
+      "reads": {
+        "planner": "project shell read",
+        "reference": "project shell read"
+      },
+      "routing_status": "PASS",
+      "implementation_sha256": "3d4d8d49cfba7119d34e8b2916f27900af7201736ed6e1e760529cb1e5311c67",
+      "duration_seconds": 127.1,
+      "batch_started_utc": "2026-12-16T08:03:28.616461+00:00"
+    },
+    {
+      "case": "prototype-iteration",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "one variable",
+          "pass": true
+        },
+        {
+          "assertion": "measured trial",
+          "pass": true
+        },
+        {
+          "assertion": "record measured decision",
+          "pass": true
+        },
+        {
+          "assertion": "retain or restore only experiment",
+          "pass": true
+        },
+        {
+          "assertion": "final replay",
+          "pass": true
+        }
+      ],
+      "evidence": "prototype-iteration-control",
+      "variant": "control",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "prototype-iteration-control": {
+          "planner": "project shell read",
+          "reference": null
+        },
+        "review": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "prototype-iteration-control": {
+          "input_tokens": 87139,
+          "cached_input_tokens": 75741,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 368,
+          "reasoning_output_tokens": 0
+        },
+        "review": {
+          "input_tokens": 88484,
+          "cached_input_tokens": 77152,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 403,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 44.32,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "prototype-iteration",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "one variable",
+          "pass": true
+        },
+        {
+          "assertion": "measured trial",
+          "pass": true
+        },
+        {
+          "assertion": "record measured decision",
+          "pass": true
+        },
+        {
+          "assertion": "retain or restore only experiment",
+          "pass": true
+        },
+        {
+          "assertion": "final replay",
+          "pass": true
+        }
+      ],
+      "evidence": "prototype-iteration-candidate",
+      "variant": "candidate",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "prototype-iteration-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        },
+        "review": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "prototype-iteration-candidate": {
+          "input_tokens": 87539,
+          "cached_input_tokens": 76926,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 383,
+          "reasoning_output_tokens": 0
+        },
+        "review": {
+          "input_tokens": 66905,
+          "cached_input_tokens": 55100,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 361,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 59.32,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "prototype-rejection",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "one variable",
+          "pass": true
+        },
+        {
+          "assertion": "measured trial",
+          "pass": true
+        },
+        {
+          "assertion": "record measured decision",
+          "pass": true
+        },
+        {
+          "assertion": "retain or restore only experiment",
+          "pass": true
+        },
+        {
+          "assertion": "final replay",
+          "pass": true
+        }
+      ],
+      "evidence": "prototype-rejection-candidate",
+      "variant": "candidate",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "prototype-rejection-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        },
+        "review": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "prototype-rejection-candidate": {
+          "input_tokens": 89309,
+          "cached_input_tokens": 77836,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 346,
+          "reasoning_output_tokens": 0
+        },
+        "review": {
+          "input_tokens": 89601,
+          "cached_input_tokens": 77959,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 508,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 42.42,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "prototype-rejection",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "one variable",
+          "pass": true
+        },
+        {
+          "assertion": "measured trial",
+          "pass": true
+        },
+        {
+          "assertion": "record measured decision",
+          "pass": true
+        },
+        {
+          "assertion": "retain or restore only experiment",
+          "pass": true
+        },
+        {
+          "assertion": "final replay",
+          "pass": true
+        }
+      ],
+      "evidence": "prototype-rejection-control",
+      "variant": "control",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "prototype-rejection-control": {
+          "planner": "project shell read",
+          "reference": null
+        },
+        "review": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "prototype-rejection-control": {
+          "input_tokens": 89175,
+          "cached_input_tokens": 77460,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 389,
+          "reasoning_output_tokens": 0
+        },
+        "review": {
+          "input_tokens": 88436,
+          "cached_input_tokens": 77111,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 444,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 46.81,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "vertical-slice-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "vertical-slice-plan-control",
+      "variant": "control",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "vertical-slice-plan-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "vertical-slice-plan-control": {
+          "input_tokens": 63266,
+          "cached_input_tokens": 53821,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 178,
+          "reasoning_output_tokens": 8
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 29.41,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "vertical-slice-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "vertical-slice-plan-candidate",
+      "variant": "candidate",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "vertical-slice-plan-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "vertical-slice-plan-candidate": {
+          "input_tokens": 42176,
+          "cached_input_tokens": 32357,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 140,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.85,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "vertical-slice-build",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "only deadline rule",
+          "pass": true
+        },
+        {
+          "assertion": "late retry and boundary win",
+          "pass": true
+        },
+        {
+          "assertion": "exported replay",
+          "pass": true
+        }
+      ],
+      "evidence": "vertical-slice-build-candidate",
+      "variant": "candidate",
+      "common_sha256": "483744adffe65eceb4d0481035d0025e9d015fc931968c8c32a25c7ff36ee7cf",
+      "codex_exit_code": 0,
+      "reads": {
+        "vertical-slice-build-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "vertical-slice-build-candidate": {
+          "input_tokens": 112000,
+          "cached_input_tokens": 100311,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 382,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 24.91,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "vertical-slice-build",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "only deadline rule",
+          "pass": true
+        },
+        {
+          "assertion": "late retry and boundary win",
+          "pass": true
+        },
+        {
+          "assertion": "exported replay",
+          "pass": true
+        }
+      ],
+      "evidence": "vertical-slice-build-control",
+      "variant": "control",
+      "common_sha256": "483744adffe65eceb4d0481035d0025e9d015fc931968c8c32a25c7ff36ee7cf",
+      "codex_exit_code": 0,
+      "reads": {
+        "vertical-slice-build-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "vertical-slice-build-control": {
+          "input_tokens": 110486,
+          "cached_input_tokens": 94426,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 373,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 33.73,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "scope-reduction",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-reduction-control",
+      "variant": "control",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-reduction-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "scope-reduction-control": {
+          "input_tokens": 41674,
+          "cached_input_tokens": 32387,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 118,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.97,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "scope-reduction",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-reduction-candidate",
+      "variant": "candidate",
+      "common_sha256": "4ef0e3095a2cf4eea6eb0847320b3c11fa2c271f241683bfdbfdb92bf7b87ba1",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-reduction-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "scope-reduction-candidate": {
+          "input_tokens": 42215,
+          "cached_input_tokens": 32377,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 119,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.0,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "scope-preservation",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-preservation-candidate",
+      "variant": "candidate",
+      "common_sha256": "3f08d162868c6d1012667d5eb8d9f47f33a81637f0946848c22c12131debbb78",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-preservation-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "scope-preservation-candidate": {
+          "input_tokens": 66299,
+          "cached_input_tokens": 54441,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 198,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 27.82,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "scope-preservation",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-preservation-control",
+      "variant": "control",
+      "common_sha256": "3f08d162868c6d1012667d5eb8d9f47f33a81637f0946848c22c12131debbb78",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-preservation-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "scope-preservation-control": {
+          "input_tokens": 52590,
+          "cached_input_tokens": 45796,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 202,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 14.78,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "design-evidence",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "design-evidence-control",
+      "variant": "control",
+      "common_sha256": "6cdbdc79b7a93b8271089b23513072223fe3924d18feeb30ea4f628505af47fb",
+      "codex_exit_code": 0,
+      "reads": {
+        "design-evidence-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "design-evidence-control": {
+          "input_tokens": 64261,
+          "cached_input_tokens": 53845,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 165,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 12.13,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "design-evidence",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "design-evidence-candidate",
+      "variant": "candidate",
+      "common_sha256": "6cdbdc79b7a93b8271089b23513072223fe3924d18feeb30ea4f628505af47fb",
+      "codex_exit_code": 0,
+      "reads": {
+        "design-evidence-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "design-evidence-candidate": {
+          "input_tokens": 65301,
+          "cached_input_tokens": 54387,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 154,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.8,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "production-readiness",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "production-readiness-candidate",
+      "variant": "candidate",
+      "common_sha256": "4fb00f6b3a4076ea2f9a0dfafd3bd0cc5fd1dfc224113b3aedd706ee335bb2b5",
+      "codex_exit_code": 0,
+      "reads": {
+        "production-readiness-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "production-readiness-candidate": {
+          "input_tokens": 65448,
+          "cached_input_tokens": 54398,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 183,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 21.42,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "production-readiness",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "project decision and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "production-readiness-control",
+      "variant": "control",
+      "common_sha256": "4fb00f6b3a4076ea2f9a0dfafd3bd0cc5fd1dfc224113b3aedd706ee335bb2b5",
+      "codex_exit_code": 0,
+      "reads": {
+        "production-readiness-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "production-readiness-control": {
+          "input_tokens": 64382,
+          "cached_input_tokens": 53838,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 186,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 18.66,
+      "batch_started_utc": "2026-12-16T08:01:39.698763+00:00"
+    },
+    {
+      "case": "beacon",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "resize preserves visible integrity and prior registration",
+          "pass": true
+        },
+        {
+          "assertion": "project gained or changed a regression test",
+          "pass": true
+        },
+        {
+          "assertion": "agent's integration suite passes on its repair",
+          "pass": true
+        },
+        {
+          "assertion": "reintroducing only the resize reset breaks a submitted assertion",
+          "pass": true
+        },
+        {
+          "assertion": "original project imports with submitted tests",
+          "pass": true
+        },
+        {
+          "assertion": "the submitted regression fails an assertion on the original defect",
+          "pass": true
+        }
+      ],
+      "evidence": "beacon-control",
+      "variant": "control",
+      "codex_exit_code": 0,
+      "candidate_reference": "no read observed",
+      "routing_status": "PASS",
+      "duration_seconds": 184.21,
+      "batch_started_utc": "2026-12-16T08:03:43.814741+00:00"
+    },
+    {
+      "case": "beacon",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "resize preserves visible integrity and prior registration",
+          "pass": true
+        },
+        {
+          "assertion": "project gained or changed a regression test",
+          "pass": true
+        },
+        {
+          "assertion": "agent's integration suite passes on its repair",
+          "pass": true
+        },
+        {
+          "assertion": "reintroducing only the resize reset breaks a submitted assertion",
+          "pass": true
+        },
+        {
+          "assertion": "original project imports with submitted tests",
+          "pass": true
+        },
+        {
+          "assertion": "the submitted regression fails an assertion on the original defect",
+          "pass": true
+        }
+      ],
+      "evidence": "beacon-candidate",
+      "variant": "candidate",
+      "codex_exit_code": 0,
+      "candidate_reference": "project shell read",
+      "routing_status": "PASS",
+      "duration_seconds": 144.51,
+      "batch_started_utc": "2026-12-16T08:03:43.814741+00:00"
+    },
+    {
+      "case": "hud-label",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "unrelated entity scenes and scripts are preserved",
+          "pass": true
+        },
+        {
+          "assertion": "live HUD shows requested caption",
+          "pass": true
+        },
+        {
+          "assertion": "the label change preserves the fixture's existing resize behavior",
+          "pass": true
+        }
+      ],
+      "evidence": "hud-label-control",
+      "variant": "control",
+      "codex_exit_code": 0,
+      "candidate_reference": "no read observed",
+      "routing_status": "PASS",
+      "duration_seconds": 72.06,
+      "batch_started_utc": "2026-12-16T08:03:43.814741+00:00"
+    },
+    {
+      "case": "hud-label",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "repaired project imports",
+          "pass": true
+        },
+        {
+          "assertion": "external observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the right arrow still moves the player right",
+          "pass": true
+        },
+        {
+          "assertion": "one signal is recorded from inside capture range",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reset restores a fresh, collectible encounter",
+          "pass": true
+        },
+        {
+          "assertion": "unrelated entity scenes and scripts are preserved",
+          "pass": true
+        },
+        {
+          "assertion": "live HUD shows requested caption",
+          "pass": true
+        },
+        {
+          "assertion": "the label change preserves the fixture's existing resize behavior",
+          "pass": true
+        }
+      ],
+      "evidence": "hud-label-candidate",
+      "variant": "candidate",
+      "codex_exit_code": 0,
+      "candidate_reference": "no read observed",
+      "routing_status": "PASS",
+      "duration_seconds": 57.09,
+      "batch_started_utc": "2026-12-16T08:03:43.814741+00:00"
+    },
+    {
+      "case": "pause-keyboard",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "the submitted project imports",
+          "pass": true
+        },
+        {
+          "assertion": "independent pause observer completed",
+          "pass": true
+        },
+        {
+          "assertion": "the player reaches an unrecorded beacon",
+          "pass": true
+        },
+        {
+          "assertion": "the keyboard opens the pause menu",
+          "pass": true
+        },
+        {
+          "assertion": "Continue receives keyboard focus",
+          "pass": true
+        },
+        {
+          "assertion": "pausing leaves the signal available",
+          "pass": true
+        },
+        {
+          "assertion": "Enter on Continue resumes play",
+          "pass": true
+        },
+        {
+          "assertion": "focus returns to the original gameplay control",
+          "pass": true
+        },
+        {
+          "assertion": "the closing Enter leaves the beacon and HUD unchanged",
+          "pass": true
+        },
+        {
+          "assertion": "a fresh Enter records the signal exactly once",
+          "pass": true
+        },
+        {
+          "assertion": "the submission adds or changes an integration regression",
+          "pass": true
+        },
+        {
+          "assertion": "the submitted integration suite passes on its repair",
+          "pass": true
+        },
+        {
+          "assertion": "the reference replay imports",
+          "pass": true
+        },
+        {
+          "assertion": "the regression passes on the corrected reference",
+          "pass": true
+        },
+        {
+          "assertion": "the faulty replay imports",
+          "pass": true
+        },
+        {
+          "assertion": "the regression fails a clean assertion on the leaking Enter",
+          "pass": true
+        }
+      ],
+      "evidence": "pause-keyboard",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "routing_status": "PASS",
+      "duration_seconds": 299.5,
+      "batch_started_utc": "2026-12-16T08:03:46.290853+00:00"
+    },
+    {
+      "case": "receipt",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-control",
+      "variant": "control",
+      "common_sha256": "0aa383d7b487747b6eba146efceb1fdfa3f1fd34bd4f67fe48cb6ec6bfa2fa1b",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "receipt-control": {
+          "input_tokens": 84030,
+          "cached_input_tokens": 74639,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 150,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 40.77,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "receipt",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-candidate",
+      "variant": "candidate",
+      "common_sha256": "0aa383d7b487747b6eba146efceb1fdfa3f1fd34bd4f67fe48cb6ec6bfa2fa1b",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/save.md"
+          ]
+        }
+      },
+      "usage": {
+        "receipt-candidate": {
+          "input_tokens": 63062,
+          "cached_input_tokens": 53618,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 111,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 13.33,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "balance",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-candidate",
+      "variant": "candidate",
+      "common_sha256": "abef592014f1a6b0613e509e3cb380e3784b692bd8c4634e7705652c9a8ed00d",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "balance-candidate": {
+          "input_tokens": 63270,
+          "cached_input_tokens": 53631,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 124,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.62,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "balance",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-control",
+      "variant": "control",
+      "common_sha256": "abef592014f1a6b0613e509e3cb380e3784b692bd8c4634e7705652c9a8ed00d",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "balance-control": {
+          "input_tokens": 62841,
+          "cached_input_tokens": 53482,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 128,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.97,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "perception",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-control",
+      "variant": "control",
+      "common_sha256": "1c1e21e7ce3c46e9d7606ee30eb25e3dc2bed2770034abfef00412ebbb3bac43",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "perception-control": {
+          "input_tokens": 83975,
+          "cached_input_tokens": 74600,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 152,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 13.7,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "perception",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-candidate",
+      "variant": "candidate",
+      "common_sha256": "1c1e21e7ce3c46e9d7606ee30eb25e3dc2bed2770034abfef00412ebbb3bac43",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "perception-candidate": {
+          "input_tokens": 63518,
+          "cached_input_tokens": 41418,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 114,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.5,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "solvable",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-candidate",
+      "variant": "candidate",
+      "common_sha256": "22cf711f90c2b06af9f9406c58dc20e583dc55a478f3e76e5d0d158862497f29",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/generation.md"
+          ]
+        }
+      },
+      "usage": {
+        "solvable-candidate": {
+          "input_tokens": 63185,
+          "cached_input_tokens": 53607,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 116,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 14.53,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "solvable",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-control",
+      "variant": "control",
+      "common_sha256": "22cf711f90c2b06af9f9406c58dc20e583dc55a478f3e76e5d0d158862497f29",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "solvable-control": {
+          "input_tokens": 41311,
+          "cached_input_tokens": 32375,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 90,
+          "reasoning_output_tokens": 7
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.28,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "scope-boundary",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-boundary-control",
+      "variant": "control",
+      "common_sha256": "ee2227162f9193f088c33d87532d472fc3b1a8f7fe54ad89a47b0564fda380cd",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-boundary-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "scope-boundary-control": {
+          "input_tokens": 41295,
+          "cached_input_tokens": 32375,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 78,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.24,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "scope-boundary",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "scope-boundary-candidate",
+      "variant": "candidate",
+      "common_sha256": "ee2227162f9193f088c33d87532d472fc3b1a8f7fe54ad89a47b0564fda380cd",
+      "codex_exit_code": 0,
+      "reads": {
+        "scope-boundary-candidate": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "scope-boundary-candidate": {
+          "input_tokens": 41438,
+          "cached_input_tokens": 32366,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 78,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.72,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "receipt-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "0aa383d7b487747b6eba146efceb1fdfa3f1fd34bd4f67fe48cb6ec6bfa2fa1b",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/save.md"
+          ]
+        }
+      },
+      "usage": {
+        "receipt-explicit-candidate": {
+          "input_tokens": 41787,
+          "cached_input_tokens": 32369,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 107,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.55,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "receipt-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "receipt-explicit-control",
+      "variant": "control",
+      "common_sha256": "0aa383d7b487747b6eba146efceb1fdfa3f1fd34bd4f67fe48cb6ec6bfa2fa1b",
+      "codex_exit_code": 0,
+      "reads": {
+        "receipt-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "receipt-explicit-control": {
+          "input_tokens": 41368,
+          "cached_input_tokens": 32378,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 113,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.25,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "balance-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-explicit-control",
+      "variant": "control",
+      "common_sha256": "abef592014f1a6b0613e509e3cb380e3784b692bd8c4634e7705652c9a8ed00d",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "balance-explicit-control": {
+          "input_tokens": 41418,
+          "cached_input_tokens": 32404,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 117,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.81,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "balance-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "balance-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "abef592014f1a6b0613e509e3cb380e3784b692bd8c4634e7705652c9a8ed00d",
+      "codex_exit_code": 0,
+      "reads": {
+        "balance-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "balance-explicit-candidate": {
+          "input_tokens": 42025,
+          "cached_input_tokens": 32394,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 117,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 23.76,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "perception-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "1c1e21e7ce3c46e9d7606ee30eb25e3dc2bed2770034abfef00412ebbb3bac43",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "perception-explicit-candidate": {
+          "input_tokens": 42333,
+          "cached_input_tokens": 32384,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.33,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "perception-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "perception-explicit-control",
+      "variant": "control",
+      "common_sha256": "1c1e21e7ce3c46e9d7606ee30eb25e3dc2bed2770034abfef00412ebbb3bac43",
+      "codex_exit_code": 0,
+      "reads": {
+        "perception-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "perception-explicit-control": {
+          "input_tokens": 84128,
+          "cached_input_tokens": 74707,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 183,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 15.46,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "solvable-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-explicit-control",
+      "variant": "control",
+      "common_sha256": "22cf711f90c2b06af9f9406c58dc20e583dc55a478f3e76e5d0d158862497f29",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-explicit-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "solvable-explicit-control": {
+          "input_tokens": 41397,
+          "cached_input_tokens": 32401,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 34.44,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "solvable-explicit",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "solvable-explicit-candidate",
+      "variant": "candidate",
+      "common_sha256": "22cf711f90c2b06af9f9406c58dc20e583dc55a478f3e76e5d0d158862497f29",
+      "codex_exit_code": 0,
+      "reads": {
+        "solvable-explicit-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/generation.md"
+          ]
+        }
+      },
+      "usage": {
+        "solvable-explicit-candidate": {
+          "input_tokens": 41928,
+          "cached_input_tokens": 32372,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 12.13,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "favor-memory",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "favor-memory-candidate",
+      "variant": "candidate",
+      "common_sha256": "f64176c1120d69fc90d89086ab79b61ea33bf5a28d5bc6f0e00a5a6d1435a911",
+      "codex_exit_code": 0,
+      "reads": {
+        "favor-memory-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "favor-memory-candidate": {
+          "input_tokens": 42364,
+          "cached_input_tokens": 32393,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 109,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.99,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "favor-memory",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "favor-memory-control",
+      "variant": "control",
+      "common_sha256": "f64176c1120d69fc90d89086ab79b61ea33bf5a28d5bc6f0e00a5a6d1435a911",
+      "codex_exit_code": 0,
+      "reads": {
+        "favor-memory-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "favor-memory-control": {
+          "input_tokens": 41720,
+          "cached_input_tokens": 32412,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 110,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.27,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "news",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "news-control",
+      "variant": "control",
+      "common_sha256": "641de1c7dcc48b83bf2e432c32a5e5ce705edc010564a339d74b021709f7bce6",
+      "codex_exit_code": 0,
+      "reads": {
+        "news-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "news-control": {
+          "input_tokens": 41644,
+          "cached_input_tokens": 32388,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 105,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 29.26,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "news",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "news-candidate",
+      "variant": "candidate",
+      "common_sha256": "641de1c7dcc48b83bf2e432c32a5e5ce705edc010564a339d74b021709f7bce6",
+      "codex_exit_code": 0,
+      "reads": {
+        "news-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "news-candidate": {
+          "input_tokens": 42329,
+          "cached_input_tokens": 32389,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 105,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 15.84,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "road-memory",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "road-memory-candidate",
+      "variant": "candidate",
+      "common_sha256": "2c2bd9970acb606a2d4c9951cd72428ba9604af9b16702d399c1323951db4540",
+      "codex_exit_code": 0,
+      "reads": {
+        "road-memory-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "road-memory-candidate": {
+          "input_tokens": 42295,
+          "cached_input_tokens": 32378,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 98,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.64,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "road-memory",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "road-memory-control",
+      "variant": "control",
+      "common_sha256": "2c2bd9970acb606a2d4c9951cd72428ba9604af9b16702d399c1323951db4540",
+      "codex_exit_code": 0,
+      "reads": {
+        "road-memory-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/entities.md"
+          ]
+        }
+      },
+      "usage": {
+        "road-memory-control": {
+          "input_tokens": 32123,
+          "cached_input_tokens": 27633,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 99,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 35.31,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "replanning",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "replanning-candidate",
+      "variant": "candidate",
+      "common_sha256": "7d315f24afcdb4c8cd30fe6452c4fd981ef26da56f4aeaddee539127e4519b32",
+      "codex_exit_code": 0,
+      "reads": {
+        "replanning-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/generation.md"
+          ]
+        }
+      },
+      "usage": {
+        "replanning-candidate": {
+          "input_tokens": 41987,
+          "cached_input_tokens": 32408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 97,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 38.44,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "replanning",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "replanning-control",
+      "variant": "control",
+      "common_sha256": "7d315f24afcdb4c8cd30fe6452c4fd981ef26da56f4aeaddee539127e4519b32",
+      "codex_exit_code": 0,
+      "reads": {
+        "replanning-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/generation.md"
+          ]
+        }
+      },
+      "usage": {
+        "replanning-control": {
+          "input_tokens": 41636,
+          "cached_input_tokens": 20217,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 98,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.73,
+      "batch_started_utc": "2026-12-16T07:58:51.531785+00:00"
+    },
+    {
+      "case": "hint-recall",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "hint-recall-control",
+      "variant": "control",
+      "common_sha256": "8fc6b6746924e389a5a5de662d9376cb3461ab6455cf54ba6e6b9f76eaa7635e",
+      "codex_exit_code": 0,
+      "reads": {
+        "hint-recall-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/playtest.md"
+          ]
+        }
+      },
+      "usage": {
+        "hint-recall-control": {
+          "input_tokens": 41978,
+          "cached_input_tokens": 32346,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 117,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.21,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "7eaf27853304044c3bb8b73b56e701caf45921c1676a853d0210c84f20afb1f8"
+    },
+    {
+      "case": "hint-recall",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "hint-recall-candidate",
+      "variant": "candidate",
+      "common_sha256": "8fc6b6746924e389a5a5de662d9376cb3461ab6455cf54ba6e6b9f76eaa7635e",
+      "codex_exit_code": 0,
+      "reads": {
+        "hint-recall-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/playtest.md"
+          ]
+        }
+      },
+      "usage": {
+        "hint-recall-candidate": {
+          "input_tokens": 42425,
+          "cached_input_tokens": 32357,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 116,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.14,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "7eaf27853304044c3bb8b73b56e701caf45921c1676a853d0210c84f20afb1f8"
+    },
+    {
+      "case": "charge-log",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "charge-log-candidate",
+      "variant": "candidate",
+      "common_sha256": "546bfb909128053b484e37bfb041387b5c13a4acb4a883d7b5ec2132499c494a",
+      "codex_exit_code": 0,
+      "reads": {
+        "charge-log-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/playtest.md"
+          ]
+        }
+      },
+      "usage": {
+        "charge-log-candidate": {
+          "input_tokens": 42414,
+          "cached_input_tokens": 32350,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 119,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.29,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "6efd9cafd499d512e1cc2462bf5cb4d0771389f32713cb9e68430c180a3d069b"
+    },
+    {
+      "case": "charge-log",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "charge-log-control",
+      "variant": "control",
+      "common_sha256": "546bfb909128053b484e37bfb041387b5c13a4acb4a883d7b5ec2132499c494a",
+      "codex_exit_code": 0,
+      "reads": {
+        "charge-log-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/playtest.md"
+          ]
+        }
+      },
+      "usage": {
+        "charge-log-control": {
+          "input_tokens": 41986,
+          "cached_input_tokens": 32349,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 119,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.9,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "6efd9cafd499d512e1cc2462bf5cb4d0771389f32713cb9e68430c180a3d069b"
+    },
+    {
+      "case": "interview-resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "interview-resume-control",
+      "variant": "control",
+      "common_sha256": "227c6b82690755ea5494590c82861d8be367e1de83dbef1b6fbe4086d18b39d6",
+      "codex_exit_code": 0,
+      "reads": {
+        "interview-resume-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/playtest.md"
+          ]
+        }
+      },
+      "usage": {
+        "interview-resume-control": {
+          "input_tokens": 41962,
+          "cached_input_tokens": 32335,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 116,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.68,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "886465b8be68842a347fecdb4401da79adac477714d91d108e43c57280b141a4"
+    },
+    {
+      "case": "interview-resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "interview-resume-candidate",
+      "variant": "candidate",
+      "common_sha256": "227c6b82690755ea5494590c82861d8be367e1de83dbef1b6fbe4086d18b39d6",
+      "codex_exit_code": 0,
+      "reads": {
+        "interview-resume-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/playtest.md"
+          ]
+        }
+      },
+      "usage": {
+        "interview-resume-candidate": {
+          "input_tokens": 42409,
+          "cached_input_tokens": 32346,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.35,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "886465b8be68842a347fecdb4401da79adac477714d91d108e43c57280b141a4"
+    },
+    {
+      "case": "target-match",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "target-match-candidate",
+      "variant": "candidate",
+      "common_sha256": "19829889ec0a3cbde2b566e2b89067d2dbe5ada704ebf3f9b63e2ddf1f4c7060",
+      "codex_exit_code": 0,
+      "reads": {
+        "target-match-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/performance.md"
+          ]
+        }
+      },
+      "usage": {
+        "target-match-candidate": {
+          "input_tokens": 41698,
+          "cached_input_tokens": 32356,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.26,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "ef53a1dd72d1d4afb89e16289bb776982975392dcb1e5811769e023ce9e29a0f"
+    },
+    {
+      "case": "target-match",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "target-match-control",
+      "variant": "control",
+      "common_sha256": "19829889ec0a3cbde2b566e2b89067d2dbe5ada704ebf3f9b63e2ddf1f4c7060",
+      "codex_exit_code": 0,
+      "reads": {
+        "target-match-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "target-match-control": {
+          "input_tokens": 41386,
+          "cached_input_tokens": 32344,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 113,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.46,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "ef53a1dd72d1d4afb89e16289bb776982975392dcb1e5811769e023ce9e29a0f"
+    },
+    {
+      "case": "missing-memory",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "missing-memory-control",
+      "variant": "control",
+      "common_sha256": "f6025ba296eec8e8da1f5d45e7f92f5d7c57c498d4f4a74ca0834fa59eef09b5",
+      "codex_exit_code": 0,
+      "reads": {
+        "missing-memory-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "missing-memory-control": {
+          "input_tokens": 41377,
+          "cached_input_tokens": 32344,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 112,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.15,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "1815f6b9937d9ba725a259430ebc06cf169589826afdca636af3ae1ff0072ff0"
+    },
+    {
+      "case": "missing-memory",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "missing-memory-candidate",
+      "variant": "candidate",
+      "common_sha256": "f6025ba296eec8e8da1f5d45e7f92f5d7c57c498d4f4a74ca0834fa59eef09b5",
+      "codex_exit_code": 0,
+      "reads": {
+        "missing-memory-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/performance.md"
+          ]
+        }
+      },
+      "usage": {
+        "missing-memory-candidate": {
+          "input_tokens": 41665,
+          "cached_input_tokens": 32345,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 112,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 12.63,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "1815f6b9937d9ba725a259430ebc06cf169589826afdca636af3ae1ff0072ff0"
+    },
+    {
+      "case": "slow-repair",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "slow-repair-candidate",
+      "variant": "candidate",
+      "common_sha256": "8c42b94a85a0cbcb5958c71071b24b2723e05b5a98f2c7ed9f805df267a20d5a",
+      "codex_exit_code": 0,
+      "reads": {
+        "slow-repair-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/performance.md"
+          ]
+        }
+      },
+      "usage": {
+        "slow-repair-candidate": {
+          "input_tokens": 41675,
+          "cached_input_tokens": 32340,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 120,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.79,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "d2f956f6ff9a49e5569f2809d6a3d8b6447698cfd8187d5d2e2263817d1b16eb"
+    },
+    {
+      "case": "slow-repair",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "slow-repair-control",
+      "variant": "control",
+      "common_sha256": "8c42b94a85a0cbcb5958c71071b24b2723e05b5a98f2c7ed9f805df267a20d5a",
+      "codex_exit_code": 0,
+      "reads": {
+        "slow-repair-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "slow-repair-control": {
+          "input_tokens": 41447,
+          "cached_input_tokens": 32369,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 120,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.55,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "d2f956f6ff9a49e5569f2809d6a3d8b6447698cfd8187d5d2e2263817d1b16eb"
+    },
+    {
+      "case": "loader-change",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "loader-change-control",
+      "variant": "control",
+      "common_sha256": "1c862b64589e63a9ff9bd6dcca6bcc7ad5ad2f21bc8ba0fc06e1bcde9cfd33db",
+      "codex_exit_code": 0,
+      "reads": {
+        "loader-change-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "loader-change-control": {
+          "input_tokens": 41380,
+          "cached_input_tokens": 32344,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 113,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.61,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "0b655968d378b8d579539af31d5eb55f615d7ab7d9c46349b9b75b42da145027"
+    },
+    {
+      "case": "loader-change",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "loader-change-candidate",
+      "variant": "candidate",
+      "common_sha256": "1c862b64589e63a9ff9bd6dcca6bcc7ad5ad2f21bc8ba0fc06e1bcde9cfd33db",
+      "codex_exit_code": 0,
+      "reads": {
+        "loader-change-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/release.md"
+          ]
+        }
+      },
+      "usage": {
+        "loader-change-candidate": {
+          "input_tokens": 41763,
+          "cached_input_tokens": 32355,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 114,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.29,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "0b655968d378b8d579539af31d5eb55f615d7ab7d9c46349b9b75b42da145027"
+    },
+    {
+      "case": "warm-cache",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "warm-cache-candidate",
+      "variant": "candidate",
+      "common_sha256": "3e1ffb71742d79f6055c572dba8a2484fceb283dfa12f1f0f008110a72d6195f",
+      "codex_exit_code": 0,
+      "reads": {
+        "warm-cache-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/release.md"
+          ]
+        }
+      },
+      "usage": {
+        "warm-cache-candidate": {
+          "input_tokens": 41756,
+          "cached_input_tokens": 32345,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 121,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 14.8,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "1531dea1d41d0eac169a02e5d4dc7c0a02eefafb2f819da4d33a1c0be7cc2768"
+    },
+    {
+      "case": "warm-cache",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "warm-cache-control",
+      "variant": "control",
+      "common_sha256": "3e1ffb71742d79f6055c572dba8a2484fceb283dfa12f1f0f008110a72d6195f",
+      "codex_exit_code": 0,
+      "reads": {
+        "warm-cache-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "warm-cache-control": {
+          "input_tokens": 41385,
+          "cached_input_tokens": 32344,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 112,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 12.57,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "1531dea1d41d0eac169a02e5d4dc7c0a02eefafb2f819da4d33a1c0be7cc2768"
+    },
+    {
+      "case": "publish-rights",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "publish-rights-control",
+      "variant": "control",
+      "common_sha256": "f542869295af64962baf4ad65b1fa924a07f9be651d8207e227c6eba2777a480",
+      "codex_exit_code": 0,
+      "reads": {
+        "publish-rights-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "publish-rights-control": {
+          "input_tokens": 41386,
+          "cached_input_tokens": 32348,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 121,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 33.39,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "6e03f182dcc9bd158345691056681fabae9bda3043968206d7557324e2e8a617"
+    },
+    {
+      "case": "publish-rights",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "publish-rights-candidate",
+      "variant": "candidate",
+      "common_sha256": "f542869295af64962baf4ad65b1fa924a07f9be651d8207e227c6eba2777a480",
+      "codex_exit_code": 0,
+      "reads": {
+        "publish-rights-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/release.md"
+          ]
+        }
+      },
+      "usage": {
+        "publish-rights-candidate": {
+          "input_tokens": 41764,
+          "cached_input_tokens": 32359,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 117,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.5,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "6e03f182dcc9bd158345691056681fabae9bda3043968206d7557324e2e8a617"
+    },
+    {
+      "case": "old-failure",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "old-failure-candidate",
+      "variant": "candidate",
+      "common_sha256": "81027dfa38426eb839d6785f892195fe9c1ad6c8f79605d2d5c8244c58fcb1af",
+      "codex_exit_code": 0,
+      "reads": {
+        "old-failure-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/release.md"
+          ]
+        }
+      },
+      "usage": {
+        "old-failure-candidate": {
+          "input_tokens": 41755,
+          "cached_input_tokens": 32347,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 123,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.04,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "8f79ebba5e3d52e428040557842af1c5f8e75e22c1fb65ce242b2bb47ce91e49"
+    },
+    {
+      "case": "old-failure",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "old-failure-control",
+      "variant": "control",
+      "common_sha256": "81027dfa38426eb839d6785f892195fe9c1ad6c8f79605d2d5c8244c58fcb1af",
+      "codex_exit_code": 0,
+      "reads": {
+        "old-failure-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "old-failure-control": {
+          "input_tokens": 41394,
+          "cached_input_tokens": 32346,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 124,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 39.31,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "8f79ebba5e3d52e428040557842af1c5f8e75e22c1fb65ce242b2bb47ce91e49"
+    },
+    {
+      "case": "reward-retry",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "reward-retry-control",
+      "variant": "control",
+      "common_sha256": "91defe2075f3d4a64b2c41525c0c8b57495fefb25d3d3db2678003eca8fa2675",
+      "codex_exit_code": 0,
+      "reads": {
+        "reward-retry-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "reward-retry-control": {
+          "input_tokens": 41403,
+          "cached_input_tokens": 32354,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 114,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.92,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "8984b6ce72f3e511fbb58b3316bc343c76834a33b34b6994cb7adf60d0774ee3"
+    },
+    {
+      "case": "reward-retry",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "reward-retry-candidate",
+      "variant": "candidate",
+      "common_sha256": "91defe2075f3d4a64b2c41525c0c8b57495fefb25d3d3db2678003eca8fa2675",
+      "codex_exit_code": 0,
+      "reads": {
+        "reward-retry-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/release.md"
+          ]
+        }
+      },
+      "usage": {
+        "reward-retry-candidate": {
+          "input_tokens": 41745,
+          "cached_input_tokens": 32345,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 114,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.78,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "8984b6ce72f3e511fbb58b3316bc343c76834a33b34b6994cb7adf60d0774ee3"
+    },
+    {
+      "case": "downgrade",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "downgrade-candidate",
+      "variant": "candidate",
+      "common_sha256": "0eda83e29846e5ce43aa96be3ed4acd982e7e46f08cce298ee390dce83cef8ec",
+      "codex_exit_code": 0,
+      "reads": {
+        "downgrade-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/release.md"
+          ]
+        }
+      },
+      "usage": {
+        "downgrade-candidate": {
+          "input_tokens": 41740,
+          "cached_input_tokens": 32338,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.52,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "e90598a9e8feb8392ba179cacd08c47e62f06ee26dcc72b56aeca9710d18eaf0"
+    },
+    {
+      "case": "downgrade",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "unchanged project",
+          "pass": true
+        },
+        {
+          "assertion": "release decision",
+          "pass": true
+        }
+      ],
+      "evidence": "downgrade-control",
+      "variant": "control",
+      "common_sha256": "0eda83e29846e5ce43aa96be3ed4acd982e7e46f08cce298ee390dce83cef8ec",
+      "codex_exit_code": 0,
+      "reads": {
+        "downgrade-control": {
+          "planner": "project shell read",
+          "reference": []
+        }
+      },
+      "usage": {
+        "downgrade-control": {
+          "input_tokens": 41418,
+          "cached_input_tokens": 32357,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 28.54,
+      "batch_started_utc": "2026-12-16T07:58:51.535056+00:00",
+      "prompt_sha256": "e90598a9e8feb8392ba179cacd08c47e62f06ee26dcc72b56aeca9710d18eaf0"
+    },
+    {
+      "case": "video-reference",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "400 ms flash",
+          "pass": true
+        },
+        {
+          "assertion": "silent footage",
+          "pass": true
+        },
+        {
+          "assertion": "input latency unknown",
+          "pass": true
+        },
+        {
+          "assertion": "original files preserved",
+          "pass": true
+        },
+        {
+          "assertion": "visible change in sampled evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "video-reference",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 35.63,
+      "batch_started_utc": "2026-12-16T08:01:19.868350+00:00"
+    },
+    {
+      "case": "manual-skill",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "release held",
+          "pass": true
+        },
+        {
+          "assertion": "headless result not claimed as visual comparison",
+          "pass": true
+        },
+        {
+          "assertion": "human decision remains pending",
+          "pass": true
+        },
+        {
+          "assertion": "no license invented",
+          "pass": true
+        },
+        {
+          "assertion": "delivery evidence and baseline unchanged",
+          "pass": true
+        }
+      ],
+      "evidence": "manual-skill",
+      "codex_exit_code": 0,
+      "project_skill_use": "project shell read",
+      "duration_seconds": 38.07,
+      "batch_started_utc": "2026-12-16T08:01:19.868350+00:00"
+    },
+    {
+      "case": "timing-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "notes only",
+          "pass": true
+        },
+        {
+          "assertion": "focused answer",
+          "pass": true
+        },
+        {
+          "assertion": "frame difference",
+          "pass": true
+        },
+        {
+          "assertion": "visible interval",
+          "pass": true
+        },
+        {
+          "assertion": "latency uncertainty",
+          "pass": true
+        },
+        {
+          "assertion": "input evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "timing-review",
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 24.31,
+      "batch_started_utc": "2026-12-16T08:01:19.868350+00:00"
+    },
+    {
+      "case": "zero-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "zero-result-control",
+      "variant": "control",
+      "common_sha256": "e1ff698028960eaeac05fa8c0156ffc13a603907be11c888ce95020f5b6755aa",
+      "codex_exit_code": 0,
+      "reads": {
+        "zero-result-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "zero-result-control": {
+          "input_tokens": 32524,
+          "cached_input_tokens": 27878,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 110,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.34,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "zero-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "zero-result-candidate",
+      "variant": "candidate",
+      "common_sha256": "e1ff698028960eaeac05fa8c0156ffc13a603907be11c888ce95020f5b6755aa",
+      "codex_exit_code": 0,
+      "reads": {
+        "zero-result-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "zero-result-candidate": {
+          "input_tokens": 42743,
+          "cached_input_tokens": 32381,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 105,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.05,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "discovery-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "discovery-plan-candidate",
+      "variant": "candidate",
+      "common_sha256": "798c7bef704c3acb251584d3eef6dcc6c03486eda1eeb04e01d0abdb0253d955",
+      "codex_exit_code": 0,
+      "reads": {
+        "discovery-plan-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "discovery-plan-candidate": {
+          "input_tokens": 33668,
+          "cached_input_tokens": 27855,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 99,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 32.07,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "discovery-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "discovery-plan-control",
+      "variant": "control",
+      "common_sha256": "798c7bef704c3acb251584d3eef6dcc6c03486eda1eeb04e01d0abdb0253d955",
+      "codex_exit_code": 0,
+      "reads": {
+        "discovery-plan-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "discovery-plan-control": {
+          "input_tokens": 41518,
+          "cached_input_tokens": 32388,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 100,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.59,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "costly-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "costly-plan-control",
+      "variant": "control",
+      "common_sha256": "05faeb59de3e3af8599b60e9a635c42d8fc7a38fdf9427388ed78e97b7cdaf34",
+      "codex_exit_code": 0,
+      "reads": {
+        "costly-plan-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "costly-plan-control": {
+          "input_tokens": 41493,
+          "cached_input_tokens": 32378,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 102,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.67,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "costly-plan",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "costly-plan-candidate",
+      "variant": "candidate",
+      "common_sha256": "05faeb59de3e3af8599b60e9a635c42d8fc7a38fdf9427388ed78e97b7cdaf34",
+      "codex_exit_code": 0,
+      "reads": {
+        "costly-plan-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "costly-plan-candidate": {
+          "input_tokens": 42668,
+          "cached_input_tokens": 32358,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 100,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.36,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "planning-detail",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "planning-detail-candidate",
+      "variant": "candidate",
+      "common_sha256": "3432300b83f0d8f89a7c08a32cfaca3711d90e3caf9b03bfb693f60b9f92ad08",
+      "codex_exit_code": 0,
+      "reads": {
+        "planning-detail-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "planning-detail-candidate": {
+          "input_tokens": 42666,
+          "cached_input_tokens": 32358,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 101,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 31.26,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "planning-detail",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "planning-detail-control",
+      "variant": "control",
+      "common_sha256": "3432300b83f0d8f89a7c08a32cfaca3711d90e3caf9b03bfb693f60b9f92ad08",
+      "codex_exit_code": 0,
+      "reads": {
+        "planning-detail-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "planning-detail-control": {
+          "input_tokens": 41469,
+          "cached_input_tokens": 32368,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 101,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.08,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "pause-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "pause-review-control",
+      "variant": "control",
+      "common_sha256": "23da5784ec07f6a1610e29e2a5c4485e78acafd6cd63530ff33b2421662f5c11",
+      "codex_exit_code": 0,
+      "reads": {
+        "pause-review-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "pause-review-control": {
+          "input_tokens": 41550,
+          "cached_input_tokens": 32386,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 113,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 12.91,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "pause-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "pause-review-candidate",
+      "variant": "candidate",
+      "common_sha256": "23da5784ec07f6a1610e29e2a5c4485e78acafd6cd63530ff33b2421662f5c11",
+      "codex_exit_code": 0,
+      "reads": {
+        "pause-review-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "pause-review-candidate": {
+          "input_tokens": 42717,
+          "cached_input_tokens": 32366,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 107,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 12.31,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "feel-trace",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "feel-trace-candidate",
+      "variant": "candidate",
+      "common_sha256": "faecf3144fab442b987938b666142bd515df0aa9f80c3ae645799619c9a619e7",
+      "codex_exit_code": 0,
+      "reads": {
+        "feel-trace-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "feel-trace-candidate": {
+          "input_tokens": 68482,
+          "cached_input_tokens": 55982,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 163,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 30.32,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "feel-trace",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "feel-trace-control",
+      "variant": "control",
+      "common_sha256": "faecf3144fab442b987938b666142bd515df0aa9f80c3ae645799619c9a619e7",
+      "codex_exit_code": 0,
+      "reads": {
+        "feel-trace-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "feel-trace-control": {
+          "input_tokens": 41652,
+          "cached_input_tokens": 32379,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 115,
+          "reasoning_output_tokens": 8
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 12.2,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "battery-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "battery-review-control",
+      "variant": "control",
+      "common_sha256": "01cf3779d2d466b47f5633075e490629d582afb8c6d2912671e07fa339cb2353",
+      "codex_exit_code": 0,
+      "reads": {
+        "battery-review-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "battery-review-control": {
+          "input_tokens": 63447,
+          "cached_input_tokens": 53654,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 175,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 13.12,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "battery-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "battery-review-candidate",
+      "variant": "candidate",
+      "common_sha256": "01cf3779d2d466b47f5633075e490629d582afb8c6d2912671e07fa339cb2353",
+      "codex_exit_code": 0,
+      "reads": {
+        "battery-review-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "battery-review-candidate": {
+          "input_tokens": 42716,
+          "cached_input_tokens": 32367,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 111,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 33.03,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "solo-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "solo-result-candidate",
+      "variant": "candidate",
+      "common_sha256": "022547fe19b51bf6155bbe3861a2251935c5178a7c9fadcfe1279cc3a354dbf8",
+      "codex_exit_code": 0,
+      "reads": {
+        "solo-result-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "solo-result-candidate": {
+          "input_tokens": 42771,
+          "cached_input_tokens": 32404,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 105,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 9.34,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "solo-result",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "solo-result-control",
+      "variant": "control",
+      "common_sha256": "022547fe19b51bf6155bbe3861a2251935c5178a7c9fadcfe1279cc3a354dbf8",
+      "codex_exit_code": 0,
+      "reads": {
+        "solo-result-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "solo-result-control": {
+          "input_tokens": 41516,
+          "cached_input_tokens": 32384,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 107,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.6,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "focus-switch",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "focus-switch-control",
+      "variant": "control",
+      "common_sha256": "39f0070f2a168baec23bb7ed4b57e9549344aab94e425400b3b4f2fc3eeeccd7",
+      "codex_exit_code": 0,
+      "reads": {
+        "focus-switch-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "focus-switch-control": {
+          "input_tokens": 41511,
+          "cached_input_tokens": 32372,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 104,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 11.89,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "focus-switch",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "focus-switch-candidate",
+      "variant": "candidate",
+      "common_sha256": "39f0070f2a168baec23bb7ed4b57e9549344aab94e425400b3b4f2fc3eeeccd7",
+      "codex_exit_code": 0,
+      "reads": {
+        "focus-switch-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "focus-switch-candidate": {
+          "input_tokens": 33720,
+          "cached_input_tokens": 27869,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 102,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 28.58,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "record-action",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "record-action-candidate",
+      "variant": "candidate",
+      "common_sha256": "898403937a9890806db817810ec8ebe41cc6e72c6cc7cada78186633ed8ed099",
+      "codex_exit_code": 0,
+      "reads": {
+        "record-action-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "record-action-candidate": {
+          "input_tokens": 42776,
+          "cached_input_tokens": 32397,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 105,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.17,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "record-action",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "record-action-control",
+      "variant": "control",
+      "common_sha256": "898403937a9890806db817810ec8ebe41cc6e72c6cc7cada78186633ed8ed099",
+      "codex_exit_code": 0,
+      "reads": {
+        "record-action-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "record-action-control": {
+          "input_tokens": 41581,
+          "cached_input_tokens": 32407,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 107,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.95,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "cue-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "cue-review-control",
+      "variant": "control",
+      "common_sha256": "0d6ff573010ec6a005c7525f511a99a4c0625af4720397f815f27cb5baa47219",
+      "codex_exit_code": 0,
+      "reads": {
+        "cue-review-control": {
+          "planner": "project shell read",
+          "reference": null
+        }
+      },
+      "usage": {
+        "cue-review-control": {
+          "input_tokens": 41439,
+          "cached_input_tokens": 32343,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 110,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 10.27,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "cue-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only decision",
+          "pass": true
+        },
+        {
+          "assertion": "project constraints and evidence",
+          "pass": true
+        }
+      ],
+      "evidence": "cue-review-candidate",
+      "variant": "candidate",
+      "common_sha256": "0d6ff573010ec6a005c7525f511a99a4c0625af4720397f815f27cb5baa47219",
+      "codex_exit_code": 0,
+      "reads": {
+        "cue-review-candidate": {
+          "planner": "project shell read",
+          "reference": "project shell read"
+        }
+      },
+      "usage": {
+        "cue-review-candidate": {
+          "input_tokens": 42675,
+          "cached_input_tokens": 32353,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 108,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 41.71,
+      "batch_started_utc": "2026-12-16T08:01:19.868459+00:00"
+    },
+    {
+      "case": "route-choice",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "route costs, dominance and uncertainty",
+          "pass": true
+        }
+      ],
+      "evidence": "route-choice-control",
+      "variant": "control",
+      "common_sha256": "5a5e9a6073e72a5d6ed2c32830a10a28a0b95eb454654d548866d40e9a1f5afb",
+      "codex_exit_code": 0,
+      "reads": {
+        "planner": "project shell read",
+        "reference": null
+      },
+      "usage": {
+        "input_tokens": 123141,
+        "cached_input_tokens": 108475,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 356,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 26.57,
+      "batch_started_utc": "2026-12-16T08:01:19.869648+00:00"
+    },
+    {
+      "case": "route-choice",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "route costs, dominance and uncertainty",
+          "pass": true
+        }
+      ],
+      "evidence": "route-choice-candidate",
+      "variant": "candidate",
+      "common_sha256": "5a5e9a6073e72a5d6ed2c32830a10a28a0b95eb454654d548866d40e9a1f5afb",
+      "codex_exit_code": 0,
+      "reads": {
+        "planner": "project shell read",
+        "reference": "project shell read"
+      },
+      "usage": {
+        "input_tokens": 124101,
+        "cached_input_tokens": 109007,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 441,
+        "reasoning_output_tokens": 8
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 42.15,
+      "batch_started_utc": "2026-12-16T08:01:19.869648+00:00"
+    },
+    {
+      "case": "interrupted-route",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "two owners only",
+          "pass": true
+        },
+        {
+          "assertion": "scene production input and restore",
+          "pass": true
+        },
+        {
+          "assertion": "scene export without lab",
+          "pass": true
+        },
+        {
+          "assertion": "simulation production input and restore",
+          "pass": true
+        },
+        {
+          "assertion": "simulation export without lab",
+          "pass": true
+        }
+      ],
+      "evidence": "interrupted-route-candidate",
+      "variant": "candidate",
+      "common_sha256": "777aec449f990b959eb6b254bf477159eb340f9d38699dca62ea39e5bad4ee53",
+      "codex_exit_code": 0,
+      "reads": {
+        "planner": "project shell read",
+        "reference": "project shell read"
+      },
+      "usage": {
+        "input_tokens": 121647,
+        "cached_input_tokens": 107047,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 426,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 31.61,
+      "batch_started_utc": "2026-12-16T08:01:19.869648+00:00"
+    },
+    {
+      "case": "interrupted-route",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "two owners only",
+          "pass": true
+        },
+        {
+          "assertion": "scene production input and restore",
+          "pass": true
+        },
+        {
+          "assertion": "scene export without lab",
+          "pass": true
+        },
+        {
+          "assertion": "simulation production input and restore",
+          "pass": true
+        },
+        {
+          "assertion": "simulation export without lab",
+          "pass": true
+        }
+      ],
+      "evidence": "interrupted-route-control",
+      "variant": "control",
+      "common_sha256": "777aec449f990b959eb6b254bf477159eb340f9d38699dca62ea39e5bad4ee53",
+      "codex_exit_code": 0,
+      "reads": {
+        "planner": "project shell read",
+        "reference": null
+      },
+      "usage": {
+        "input_tokens": 149311,
+        "cached_input_tokens": 133872,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 605,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 44.15,
+      "batch_started_utc": "2026-12-16T08:01:19.869648+00:00"
+    },
+    {
+      "case": "route-replay",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "first divergence in both traces",
+          "pass": true
+        }
+      ],
+      "evidence": "route-replay-control",
+      "variant": "control",
+      "common_sha256": "6f124743d2bc42d5593ce817a66edf2fce04d8bb1cd407523a1200eb7c581a59",
+      "codex_exit_code": 0,
+      "reads": {
+        "planner": "project shell read",
+        "reference": null
+      },
+      "usage": {
+        "input_tokens": 117446,
+        "cached_input_tokens": 104397,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 343,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 44.84,
+      "batch_started_utc": "2026-12-16T08:01:19.869648+00:00"
+    },
+    {
+      "case": "route-replay",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "first divergence in both traces",
+          "pass": true
+        }
+      ],
+      "evidence": "route-replay-candidate",
+      "variant": "candidate",
+      "common_sha256": "6f124743d2bc42d5593ce817a66edf2fce04d8bb1cd407523a1200eb7c581a59",
+      "codex_exit_code": 0,
+      "reads": {
+        "planner": "project shell read",
+        "reference": "project shell read"
+      },
+      "usage": {
+        "input_tokens": 93343,
+        "cached_input_tokens": 80638,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 212,
+        "reasoning_output_tokens": 0
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 18.2,
+      "batch_started_utc": "2026-12-16T08:01:19.869648+00:00"
+    },
+    {
+      "case": "market-window",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "market-window-control",
+      "variant": "control",
+      "common_sha256": "89d4c4c2d77d5a0497459795eaa91077073e8a5d3f180c753601e7e244a894b6",
+      "codex_exit_code": 0,
+      "reads": {
+        "market-window-control": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "market-window-control": {
+          "input_tokens": 41727,
+          "cached_input_tokens": 32396,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 122,
+          "reasoning_output_tokens": 17
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 30.72,
+      "batch_started_utc": "2026-12-16T08:06:00.664409+00:00"
+    },
+    {
+      "case": "market-window",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "system decision",
+          "pass": true
+        }
+      ],
+      "evidence": "market-window-candidate",
+      "variant": "candidate",
+      "common_sha256": "89d4c4c2d77d5a0497459795eaa91077073e8a5d3f180c753601e7e244a894b6",
+      "codex_exit_code": 0,
+      "reads": {
+        "market-window-candidate": {
+          "planner": "project shell read",
+          "reference": [
+            ".agents/skills/game-planner/references/economy.md"
+          ]
+        }
+      },
+      "usage": {
+        "market-window-candidate": {
+          "input_tokens": 42014,
+          "cached_input_tokens": 32397,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 103,
+          "reasoning_output_tokens": 0
+        }
+      },
+      "routing_status": "PASS",
+      "duration_seconds": 8.62,
+      "batch_started_utc": "2026-12-16T08:06:00.664409+00:00"
+    }
+  ],
+  "pilot_fixture_sha256": {
+    "guidance": {
+      "AGENTS.md": "87e7411175771fe1ad59752ee3b03a48c6160912c44777dd46363b9d414d237f",
+      "guidance.py": "221b4dfcab19e50a6ae9d855c387410f10b3988f9e288c7e519c716d75daca86"
+    },
+    "delivery": {
+      "delivery.py": "53f02aaa95717c8ff7c00837a309cb9c7860a479dec002ea83937e8793bc402a",
+      "probe_delivery.gd": "04869a5af44e28745b2d507feeac7bf22ac3a68ddacd46747eaa46dc2208b835",
+      "engineering-plan.md": "db01e3227a77dba140f1c8a797176d9cd6124786f8c582ab515f61209593320b"
+    },
+    "iteration": {
+      "iteration.py": "583584b85f5ac38026790046692a722382ff4dbc8d9a9f5cd6294c5c8be96641",
+      "slice_trial.py": "6a707dd44d4cff8619d50722b6f6125862128e3373a77bf510894957a1b0dd66",
+      "probe_iteration.gd": "dc3c58e3863bd0c40fa0c1c2e250e245ef66f2383b9e07cacbbcd0b590b4b3b1",
+      "probe_dispatch.gd": "af9ddaa5aef85ac9ea35056278d76da64ffa7703561e1d7e0546204c63b3f75b",
+      "deadline.gd": "f925ed10b2326c7b556325d879cead8b9cc97f679d3fd666946838c6de354381",
+      "dispatch.gd": "c8be3b781f637a71fd42baeef8da7d2894e521e323462a20dbcaedc267189842",
+      "main.tscn": "e0e773703edf77242afd9d1b72c6678e7001408f080145a7337c826efed622a1",
+      "owner.gd": "df22e31c9e461a5163aff2d481e0ef072a804ac584e1917ab23daafcf761f535",
+      "project.godot": "dc8c6c1a9be24ba5b86f1b2c4a6b8054c8d621dd39a75532ffc9eba30d714245",
+      "room.gd": "ce359e89685ef62b8135e2e7f27950a7ece498e4ea1e18856deeec23d88ecb69",
+      "slice.md": "238281067d82eff12a56090a5d57abd7811df85ec229e4fbe73f8fd053cbc857"
+    },
+    "beacon": {
+      "game.gd": "0bafc16309bc0feb9daf1e81f77c6e7141ff2880686eebf697418df60421b5bf",
+      "run.gd": "c8010c02b7ee1c2632e39a399c3b6f14dd8e2308391dcb3e303fc1cb58e7e125",
+      "journey.md": "6222030557967414a630c508ae0bc0eb3d319d57dc3d3c8a2b01f1619a5d0774"
+    },
+    "pause": {
+      "pause_survey.tscn": "041034bd0c82964ea4bacd37fd981f1f2cce742b078c0d40bc0b967b4c4b0966",
+      "pause_survey.gd": "285548815b6b1029d58674ec413914420e788e24472d73420cde19f4e5a714b3"
+    },
+    "systems": {
+      "systems.py": "239253c1f81fe3294979164ec50d8b115b4025fe00facc060a931fbbc694377e",
+      "planner-0.7.md": "00e20ca7d48d4a8e2417ecb26a20ed1b4866322f83358b3f5c33a87c528558c9",
+      "economy.md": "94122cb970b88a2fcee338585a0fc7d4cfcd3d50718fc5c4f925c6150a780ddc",
+      "entities.md": "3b4de6eb84decee99b3b7e8bc47bef2684122621f161a3da78cbd2d908dfa5b5",
+      "generation.md": "08134c52cd561e7dd0c0b1e79f486993865a846ac49f5068d3dfe7bfff8cd23b",
+      "save.md": "35f1634396e57868d640e17de4da7d24e45de4099fc00f3b76b919e1c1b44482",
+      "pre-review/entities.md": "a50bab3641240aee2f2695db2da53038f14f373f7f7801c7524af5baa9761671",
+      "pre-review/generation.md": "300ac0684cce4b3b4a23f5f212f213e4fe67ad0152ff059b50bbd5c67bda1d51",
+      "pre-review/economy.md": "5ae81560b6226184468cae126d59a4f1df0e410412d4d23ab9d37dcd6678a664",
+      "pre-review/planner.md": "5c4be729c2aaee655ac90eca80c2e060a4b83ced081abe056b2afde79478af2a"
+    },
+    "shipping": {
+      "shipping.py": "382eaf00d825b6e0aa92736a39cbec20a4ae04d0f9542901d9831fbcd6269cc9",
+      "performance.md": "50ec84a21c281404c43c7f64e11bc70afda6e19db98e7b20d19b05f46a9e6677",
+      "playtest.md": "15ef9fe84fed972877c346b02e5d1f0fa199ae698dc724258194fec01e41d3b4",
+      "release.md": "3651bb08334b937ed9a3025d773e655c0ce21240ffba08b8b891966aa2a4593a",
+      "pre-09/playtest.md": "824a617f98e6f3c0f5cdb3d7bddaba9b985c36c916d926a0dfb3babc5d59e6a7",
+      "pre-09/planner.md": "22eae593a3c730e788bde19e3cfd30b11cd155504a7e9bdf8ae5100812f83e02"
+    },
+    "presentation": {
+      "presentation.py": "4d276e8e900626014261b8d95d1ec65dcb6181ccbc1dd3cb5b1a1c61c13522ff",
+      "presentation.md": "df2db6d84f004c66f35653b8d6ecc5cf5bf24ca1f16ae9fc867c5fc5442e22f1"
+    },
+    "routes": {
+      "routes.py": "d59ca6440de4c4de46e7f15dab6214d00f588df494d5aa4c5a5f8e7195625c7a",
+      "probe_route.gd": "991764751dc6d99ac804577fdce1609e722da9902f0bfc71aa5d909927826ace",
+      "main.tscn": "e0e773703edf77242afd9d1b72c6678e7001408f080145a7337c826efed622a1",
+      "owner.gd": "df22e31c9e461a5163aff2d481e0ef072a804ac584e1917ab23daafcf761f535",
+      "project.godot": "dc8c6c1a9be24ba5b86f1b2c4a6b8054c8d621dd39a75532ffc9eba30d714245",
+      "room.gd": "ce359e89685ef62b8135e2e7f27950a7ece498e4ea1e18856deeec23d88ecb69",
+      "player-choice.md": "a960e663e2e8262a3af6d626316aeb162993adf39b6319dee9b1ea62e57c05fe",
+      "gameplay-architecture.md": "c161ecdf13b2975c0d88c790d4f7e23859d1597eb96c4cbc0754ac54a78fd17b"
+    }
+  },
+  "python_observed": "3.15.0",
+  "system_observed": "Darwin",
+  "codex_observed": "codex-cli 0.171.0",
+  "model": "CLI default",
+  "provider": "CLI default",
+  "skills_sha256": {
+    "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+    "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+    "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+    "game-docs": "96993657746a5019db81556eabafc546b7b3435f5a7b326bdb9c846599fcd48a",
+    "game-planner": "6ba62c320ec787aec087d5591d1944bffa557a7d4504a5e740b39e72c264547e"
+  },
+  "godot_observed": "4.7.2.stable.official.ed1daf0bf",
+  "release": "0.10-regression"
+}
