@@ -102,6 +102,34 @@ def literal_nested_read(request):
     return " ".join((folder / path).as_posix() for path in files)
 
 
+def literal_project_reads(request, work):
+    """Expand only bounded literal paths. Never evaluate captured shell input."""
+    wrapper = re.fullmatch(r"""(?:/bin/)?(?:ba|z)?sh -lc (['"])(.+)\1""", request)
+    cmd = wrapper[2] if wrapper else request
+    if wrapper and wrapper[1] == '"':
+        cmd = cmd.replace(r"\\;", r"\;")
+    root = r"(?:\.agents/skills|handbook)/[a-z0-9-]+"
+    prefix = r"(?:^|;\s*)"
+    paths = []
+    brace = prefix + rf"cat ({root}/)\{{((?:SKILL\.md|references/[a-z0-9-]+\.md)(?:,(?:SKILL\.md|references/[a-z0-9-]+\.md))+)\}}(?=\s|;|$)"
+    for folder, names in re.findall(brace, cmd):
+        paths.extend(folder + item for item in names.split(","))
+    loop = (prefix + r"for f in ([a-z0-9-]+(?: [a-z0-9-]+)*); do file=(" + root +
+            r'/references/)\$f\.md; if test -f "\$file"; then cat "\$file"; fi; done(?=;|$)')
+    for names, folder in re.findall(loop, cmd):
+        paths.extend(folder + name + ".md" for name in names.split())
+    find = prefix + rf"find ({root}) -name ([a-z0-9-]+\.md) -exec cat \{{\}} \\;(?=\s|;|$)"
+    if work:
+        for folder, name in re.findall(find, cmd):
+            base = work / folder
+            target = base / "references" / name
+            if (not base.is_symlink() and not target.is_symlink() and target.is_file()
+                    and target.resolve().is_relative_to(work.resolve())
+                    and list(base.rglob(name)) == [target]):
+                paths.append(target.relative_to(work).as_posix())
+    return " ".join([request, *paths])
+
+
 def observed_document(path, local_name, expected, work):
     completed = False
     source = None
@@ -136,8 +164,8 @@ def observed_document(path, local_name, expected, work):
             continue
         # Expand literal project skill and reference lists without executing commands.
         if kind == "project shell read":
-            request = literal_nested_read(literal_skill_loop(request))
-            for folder, suffix in ((r"\.agents/skills/", r"/SKILL\.md"),
+            request = literal_project_reads(literal_nested_read(literal_skill_loop(request)), work)
+            for folder, suffix in ((r"(?:\.agents/skills|handbook)/", r"/SKILL\.md"),
                                    (r"\.agents/skills/[a-z0-9-]+/references/", r"\.md")):
                 pattern = rf"(?<![\w./-])((?:[\w.-]+/)*{folder})" + r"\{([a-z0-9-]+(?:,[a-z0-9-]+)+)\}" + rf"({suffix})(?![\w./-])"
                 request = re.sub(pattern, lambda m: " ".join(m[1] + n + m[3] for n in m[2].split(",")), request)
