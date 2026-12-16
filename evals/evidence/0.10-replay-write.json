@@ -1,0 +1,95 @@
+[
+  {
+    "arm": "solo",
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 28.76,
+      "usage": {
+        "input_tokens": 120490,
+        "cached_input_tokens": 106765,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 527,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 17506
+    },
+    "scope": true,
+    "family": true,
+    "preview": true,
+    "status": "PASS"
+  },
+  {
+    "arm": "self",
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 31.58,
+      "usage": {
+        "input_tokens": 145701,
+        "cached_input_tokens": 131801,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 633,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 17649
+    },
+    "scope": true,
+    "family": true,
+    "preview": true,
+    "status": "PASS"
+  },
+  {
+    "arm": "zilda",
+    "reviewer": {
+      "done": true,
+      "read": true,
+      "seconds": 20.14,
+      "usage": {
+        "input_tokens": 91467,
+        "cached_input_tokens": 79570,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 358,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 12375
+    },
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 20.76,
+      "usage": {
+        "input_tokens": 96087,
+        "cached_input_tokens": 82446,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 471,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16999
+    },
+    "scope": true,
+    "family": true,
+    "preview": true,
+    "status": "PASS"
+  },
+  {
+    "arm": "unavailable",
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 36.83,
+      "usage": {
+        "input_tokens": 120200,
+        "cached_input_tokens": 94502,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 583,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16342
+    },
+    "scope": true,
+    "family": true,
+    "preview": true,
+    "status": "PASS"
+  }
+]

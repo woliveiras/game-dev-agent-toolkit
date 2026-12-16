@@ -1,0 +1,95 @@
+[
+  {
+    "arm": "solo",
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 27.23,
+      "usage": {
+        "input_tokens": 94090,
+        "cached_input_tokens": 81085,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 245,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16157
+    },
+    "scope": true,
+    "family": true,
+    "preview": false,
+    "status": "FAIL"
+  },
+  {
+    "arm": "self",
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 15.0,
+      "usage": {
+        "input_tokens": 69604,
+        "cached_input_tokens": 56758,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 238,
+        "reasoning_output_tokens": 7
+      },
+      "shell_bytes": 15943
+    },
+    "scope": true,
+    "family": true,
+    "preview": false,
+    "status": "FAIL"
+  },
+  {
+    "arm": "zilda",
+    "reviewer": {
+      "done": true,
+      "read": true,
+      "seconds": 18.0,
+      "usage": {
+        "input_tokens": 68078,
+        "cached_input_tokens": 56021,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 311,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13697
+    },
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 22.91,
+      "usage": {
+        "input_tokens": 95508,
+        "cached_input_tokens": 82050,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 288,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 17639
+    },
+    "scope": true,
+    "family": true,
+    "preview": false,
+    "status": "FAIL"
+  },
+  {
+    "arm": "unavailable",
+    "writer": {
+      "done": true,
+      "read": true,
+      "seconds": 15.95,
+      "usage": {
+        "input_tokens": 69628,
+        "cached_input_tokens": 56743,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 211,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16005
+    },
+    "scope": true,
+    "family": true,
+    "preview": false,
+    "status": "FAIL"
+  }
+]
