@@ -52,6 +52,16 @@ Use a positive example and a deliberately broken alternative for each technical 
 
 The [workspace audit](1.0-workspace-review.md) and [technical plan](1.0.0.md) put project memory, safe upgrades and longitudinal evidence first. Follow with public documentation, in-session agent resources and a GitHub release rehearsal. Reserve complete reference games and human lifecycle trials for the final validation stage. Intermediate versions are options. The LIFE completion criteria above remain in effect.
 
+## Memory architecture decision · 16 December 2026
+
+Use the active writer's self-review at meaningful task boundaries. Keep the project's own files authoritative, with short Markdown links where useful. The installed workflow needs no secondary agent, background process, database or session-close hook. This keeps the same protocol available in clients with different delegation capabilities. Existing experiments remain reproducible in the contributor checkout.
+
+| Option | Decision and evidence | When to reconsider |
+| --- | --- | --- |
+| Mandatory Zilda review | Exclude from the default workflow. In the [longitudinal trial](../../evidence/0.10-longitudinal.md) both self-review and Zilda recorded pending preview approval in 6/6 sequences, compared with 4/6 for the ordinary writer. Both had 6/6 final recoveries. Zilda used 102 calls versus 78 with self-review. | Require a repeated reduction in consequential mistakes beyond a same-writer review across different projects. |
+| Optional Zilda reviewer | Park the integration. A separate reader spotted gaps, but the [matched write-authorized replay](../../evidence/0.10-longitudinal.md#matched-visual-handoff) also succeeded with the writer alone. No client adapter or reviewer is installed. | Reopen for a specific unresolved problem, such as a cross-system migration that repeatedly defeats self-review. Compare added time and developer interventions. |
+| SQLite search | Defer. [All 12 search trials](../../evidence/0.10-zilda.md#search-in-long-histories) recovered the same facts. At 1,000 entries the topic view took 373 bytes and the full database 131,072 bytes, with different coverage. [Distributed records](../../evidence/0.10-paths.md) showed no dependable file-count threshold for indexing. | Measure a real retrieval bottleneck. A future index must be disposable, ignored by Git and rebuildable from project sources alone. |
+
 ## Beyond 1.0
 
 These are research candidates without a schedule or support commitment. Reconsider each against a demonstrated game development need.

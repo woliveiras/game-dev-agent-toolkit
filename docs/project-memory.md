@@ -24,6 +24,20 @@ Before editing, compare the affected decision and implementation. An approved fo
 
 Before finishing an authorized change, reconcile the affected record and pointer. Preserve earlier decisions, unapproved ideas and test results tied to older revisions. Mark checks needing a rerun. Report the changed records and reason. A repeat with no new facts should produce no diff. For read-only work, restricted edits or previews, report gaps without writing outside the request.
 
+### What the writer checks before finishing
+
+The active agent reviews its draft before the final reply. It compares the requested outcome with the diff, affected systems and saved data, then checks decisions, links, tests and approvals. It inspects the final diff for unrelated edits, duplicate notes and claims that exceed the evidence. The [architecture decision](planning/roadmap.md#memory-architecture-decision--16-december-2026) records why the toolkit uses this approach.
+
+For example, adding a courier preview from an approved family should leave a link to the parent and an explicit pending review of the new instance. A scene check can confirm the source and scale. The owner still decides whether the result looks right.
+
+Distinguish permission to edit from the verification method in your request.
+
+> Finish the courier preview within the project's normal write scope. Verify by inspecting the files because Godot is unavailable. Leave visual approval to me.
+
+> Audit the courier preview without changing any files. Report gaps and the next check.
+
+The first allows the writer to maintain affected records. The second keeps the full project unchanged. Neither requires a command to start a second agent.
+
 ## Reusable requests for an agent conversation
 
 Use these as messages in the agent session. The agent can respond in your language. No shell command or additional plugin is required.

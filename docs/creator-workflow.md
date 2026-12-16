@@ -72,7 +72,7 @@ Follow the [family record](../skills/game-asset-development/references/visual-me
 
 > Read the active spec, decisions and relevant changes since our last verified build. Identify outdated evidence, unresolved decisions and the next dependency. Leave files unchanged.
 
-For an authorized update, ask [game-docs](../skills/game-docs/SKILL.md) to record the decision, reason, affected checks and remaining work. Follow existing design documents. A new game can start with one `docs/game-design.md`. Commit it with the game. The active agent reviews the session while it has context. Closing a window does not trigger a background review.
+During an authorized update, the writer uses [game-docs](../skills/game-docs/SKILL.md) to review its draft and record the decision, reason, affected checks and remaining work without a separate documentation request. Follow existing design documents. A new game can start with one `docs/game-design.md`. Commit it with the game. The active agent reviews the session while it has context. Closing a window does not trigger a background review.
 
 ## Review a build
 

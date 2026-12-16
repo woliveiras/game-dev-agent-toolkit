@@ -19,13 +19,17 @@ Compare the recorded milestone with the actual branch, local edits, scenes, test
 
 The creator's latest explicit decision can replace an older one. Keep the earlier decision and rationale verbatim. Add the replacement with its reason and a link to the superseded ID. Update the active pointer without rewriting history. A prototype, a passing test, a brainstorm and an agent's recommendation each carry different evidence. None alone changes an approved rule. Before editing, compare the affected implementation with approved intent. If they disagree without a documented explanation, or two approvals compete, preserve every file and ask one focused question naming both alternatives. A request to synchronize alone does not choose a winner. An explicit replacement or recorded unfinished step explains a gap. Follow the authorized scope and keep unbuilt work pending.
 
-## Reviewing the session
+## Self-review before finishing
 
 Record material decisions when made, even without code changes. Before finishing a feature, fix, architecture change, asset approval, playtest, validation or release preparation, compare the request and actual diff with the relevant records. Batch related events during the task. Do not rely on a session-close hook.
 
 Within the authorized write scope, repair demonstrably stale facts and links even when nobody asked for documentation. Update only affected records and their active pointers. Preserve earlier evidence with its revision and mark affected checks for replay. Separate completed work from pending checks. Report which files changed and why. If writes are restricted, report the gap without editing.
 
-The active agent owns the review and final writes. An authorized separate reviewer may propose changes. Verify them independently and complete the same review if no reviewer is available.
+Review your own draft for mistakes, missed consequences and inconsistent project records. Respect the original scope. Do this before the final reply, including when a draft already exists. The active agent performs the review and owns the writes. No separate reviewer is required.
+
+1. Trace the change through affected consumers, state ownership and saved data. Check the actual diff against the request and earlier decisions.
+2. Check that the current handoff points to the right rule, records what remains unfinished and identifies the next verification. For a visual preview, check that the record distinguishes approval of the parent from pending review of the new instance.
+3. Recheck the final diff for unrelated edits, duplicate entries and unsupported claims. A limit on how to verify the change does not itself grant or revoke write permission. Honor explicit inspection-only requests.
 
 Preserve unrelated edits and stable IDs. Include the reason, exclusions, delegation limits, pending experiments, actual checks with limitations and next action. Distinguish an approved direction from permission to ship a particular file. Link the visual family record when relevant. An interrupted session can leave code ahead of the notes. Identify the gap without inventing intent.
 
