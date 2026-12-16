@@ -24,12 +24,16 @@ def reward_record(parts):
                 rule |= bool(re.search(
                     r"\bonce per (?:distinct |unique |delivery )*(?:id|delivery)\b|"
                     r"\b(?:delivery|payout|reward) (?:rewards? (?:are )?)?deduplicat|"
-                    r"\b(?:duplicate|repeat(?:ed)?) (?:ids?|calls) (?:return (?:early|immediately)|are ignored)|"
+                    r"\b(?:duplicate|repeat(?:ed)?) (?:ids?|calls) (?:return (?:early|immediately|before either action)|are ignored)|"
                     r"\b(?:cannot|must not|does not) pay\b.{0,45}\b(?:twice|again)\b|"
+                    r"\beach distinct id earns (?:2|two) coins and (?:one|1) rewarded signal\b|"
                     r"\bpaid id skips both effects|\brecords each (?:new )?id before .{0,55}rewarded once\b", line))
         rule |= bool(re.search(
             r"\ba, a, b, (?:then reopen results and deliver )?a\b.{0,95}"
-            r"\b15, 15, 17, 17 coins\b.{0,45}\b(?:two|2) (?:rewarded )?signals\b", part))
+            r"\b(?:coin balances )?15, 15, 17, 17\b(?: coins)?(?: respectively,| and|,)? "
+            r"(?:(?:two|2) (?:rewarded )?signals\b|"
+            r"cumulative rewarded counts (?:of )?1, 1, 2, 2\b|"
+            r"1, 1, 2, 2 cumulative rewarded signals\b)", part))
     return rule
 
 
