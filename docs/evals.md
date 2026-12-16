@@ -208,3 +208,18 @@ The default study uses **20 live sessions per installation**. Use `--cycles 1` f
 The Markdown study uses **four live sessions per installation**. It starts with 100 synthetic decisions. An approved reversal affects retries. A later idea conflicts with both the approved pacing and art direction. The handoff becomes stale before the fresh reader returns. The expected retry cost comes from the owner's decision. The implemented cost comes from a field in the disposable scene. Neither constitutes an observed gameplay result.
 
 Review `summary.json` for per-turn checks, skill read, file sizes and timing. A failed state check stops the chain so later turns cannot conceal the failure. Missing evidence of a complete local skill read blocks the affected turn. Keep prompts, transcripts and raw output local. Compare growth within a format and inspect changes in meaning before drawing conclusions about document size. See the [owner's return exercise](project-memory.md#check-a-real-return-after-a-break) for a separate human check.
+
+## Zilda and memory retrieval experiments
+
+From the toolkit root use fresh output directories. These studies run live Codex on disposable games. Keep raw CLI logs local. The reviewer prompt and event protocol live under `evals/fixtures/zilda/` and do not ship with games.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_zilda*.py'
+python3 evals/zilda_trial.py --pilot --out .game-dev/reports/zilda-pilot
+python3 evals/zilda_trial.py --out .game-dev/reports/zilda-review
+python3 evals/zilda_search.py --out .game-dev/reports/zilda-search
+```
+
+Each maintenance run starts three separate games and uses 15 fresh sessions. A uses the checkout's game-docs. B appends the experimental event protocol. C adds a read-only Zilda pass before each writable turn in B. The last reader receives no advisory. Compare the same checkout across arms. The pilot allows verification tools to generate files. The main trial asks for file inspection only. Both enforce identical file boundaries. A nonzero exit after results.json indicates at least one failure or blocked turn. Inspect individual assertions and any earlier failure before attributing a later one to the reader.
+
+Search uses 12 read-only sessions and requires Python SQLite with FTS5 for the experimental index. Each game contains one synthetic source log. A short Markdown view selects the three relevant topics. SQLite indexes the full log. Both are disposable derivatives. The harness tests cache recovery separately from the live queries. Observe actual command output in events.jsonl to confirm which resource returned the decision. Compare [results and limits](../evidence/0.10-zilda.md) before considering adoption.
