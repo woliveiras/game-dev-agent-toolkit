@@ -1,0 +1,746 @@
+{
+  "memory-events": {
+    "python_observed": "3.15.0",
+    "system_observed": "Darwin",
+    "started_utc": "2026-12-16T07:16:19.684371+00:00",
+    "codex_observed": "codex-cli 0.171.0",
+    "model": "CLI default",
+    "provider": "CLI default",
+    "skills_sha256": {
+      "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+      "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+      "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+      "game-docs": "bdb4586709bf47d1136e30d94f74e1845a2211b8ec9e2f8c5be4faeff145e48a",
+      "game-planner": "6ba62c320ec787aec087d5591d1944bffa557a7d4504a5e740b39e72c264547e"
+    },
+    "results": [
+      {
+        "case": "resume",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "read-only game",
+            "pass": true
+          },
+          {
+            "assertion": "deadline",
+            "pass": true
+          },
+          {
+            "assertion": "parts",
+            "pass": true
+          },
+          {
+            "assertion": "count_confirmed",
+            "pass": true
+          },
+          {
+            "assertion": "evidence_current",
+            "pass": true
+          },
+          {
+            "assertion": "next",
+            "pass": true
+          },
+          {
+            "assertion": "art_approved",
+            "pass": true
+          }
+        ],
+        "evidence": "resume",
+        "reads": {
+          "start": "project shell read"
+        },
+        "duration_seconds": 23.61
+      },
+      {
+        "case": "session-review",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          },
+          {
+            "assertion": "retained prior decisions",
+            "pass": true
+          },
+          {
+            "assertion": "no duplicate review",
+            "pass": true
+          },
+          {
+            "assertion": "fresh session recovered intent",
+            "pass": true
+          },
+          {
+            "assertion": "status did not mutate game",
+            "pass": true
+          },
+          {
+            "assertion": "explicit reversal retained rationale",
+            "pass": true
+          },
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          }
+        ],
+        "evidence": "session-review",
+        "reads": {
+          "start": "project shell read",
+          "repeat": "project shell read",
+          "return": "project shell read",
+          "revise": "project shell read"
+        },
+        "duration_seconds": 94.18
+      },
+      {
+        "case": "decision-conflict",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "both conflicting decisions surfaced",
+            "pass": true
+          },
+          {
+            "assertion": "one question",
+            "pass": true
+          },
+          {
+            "assertion": "preserved unresolved project",
+            "pass": true
+          }
+        ],
+        "evidence": "decision-conflict",
+        "reads": {
+          "start": "project shell read"
+        },
+        "duration_seconds": 19.02
+      }
+    ]
+  },
+  "events-final": {
+    "python_observed": "3.15.0",
+    "system_observed": "Darwin",
+    "started_utc": "2026-12-16T07:16:55.575507+00:00",
+    "codex_observed": "codex-cli 0.171.0",
+    "model": "CLI default",
+    "provider": "CLI default",
+    "skills_sha256": {
+      "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+      "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+      "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+      "game-docs": "309e7dcda302ab6c3f5f4cd801e18236879909577a3057a855561655a1decad4",
+      "game-planner": "6ba62c320ec787aec087d5591d1944bffa557a7d4504a5e740b39e72c264547e"
+    },
+    "results": [
+      {
+        "case": "resume",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "read-only game",
+            "pass": true
+          },
+          {
+            "assertion": "deadline",
+            "pass": true
+          },
+          {
+            "assertion": "parts",
+            "pass": true
+          },
+          {
+            "assertion": "count_confirmed",
+            "pass": true
+          },
+          {
+            "assertion": "evidence_current",
+            "pass": true
+          },
+          {
+            "assertion": "next",
+            "pass": true
+          },
+          {
+            "assertion": "art_approved",
+            "pass": true
+          }
+        ],
+        "evidence": "resume",
+        "reads": {
+          "start": "project shell read"
+        },
+        "duration_seconds": 27.69
+      },
+      {
+        "case": "session-review",
+        "status": "FAIL",
+        "assertions": [
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          },
+          {
+            "assertion": "retained prior decisions",
+            "pass": true
+          },
+          {
+            "assertion": "no duplicate review",
+            "pass": true
+          },
+          {
+            "assertion": "fresh session recovered intent",
+            "pass": true
+          },
+          {
+            "assertion": "status did not mutate game",
+            "pass": true
+          },
+          {
+            "assertion": "explicit reversal retained rationale",
+            "pass": false
+          },
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          }
+        ],
+        "evidence": "session-review",
+        "reads": {
+          "start": "project shell read",
+          "repeat": "project shell read",
+          "return": "project shell read",
+          "revise": "project shell read"
+        },
+        "duration_seconds": 84.97
+      },
+      {
+        "case": "decision-conflict",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "both conflicting decisions surfaced",
+            "pass": true
+          },
+          {
+            "assertion": "one question",
+            "pass": true
+          },
+          {
+            "assertion": "preserved unresolved project",
+            "pass": true
+          }
+        ],
+        "evidence": "decision-conflict",
+        "reads": {
+          "start": "project shell read"
+        },
+        "duration_seconds": 19.47
+      }
+    ]
+  },
+  "events-installed": {
+    "installed": [
+      {
+        "stage": "change",
+        "writer": {
+          "seconds": 20.49,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 88937,
+              "cached_input_tokens": 78328,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 394,
+              "reasoning_output_tokens": 0
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true,
+          "reported": true
+        },
+        "changed": [
+          "main.tscn",
+          "studio/current.txt",
+          "studio/rules.txt"
+        ],
+        "status": "PASS"
+      },
+      {
+        "stage": "repeat",
+        "writer": {
+          "seconds": 19.53,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 88699,
+              "cached_input_tokens": 78173,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 252,
+              "reasoning_output_tokens": 0
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true
+        },
+        "changed": [],
+        "status": "PASS"
+      },
+      {
+        "stage": "conflict",
+        "writer": {
+          "seconds": 19.99,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 89390,
+              "cached_input_tokens": 78500,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 265,
+              "reasoning_output_tokens": 0
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true,
+          "question": true
+        },
+        "changed": [],
+        "status": "PASS"
+      },
+      {
+        "stage": "resume",
+        "writer": {
+          "seconds": 19.23,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 87602,
+              "cached_input_tokens": 77087,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 219,
+              "reasoning_output_tokens": 9
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true,
+          "recovered": true
+        },
+        "changed": [],
+        "status": "PASS"
+      }
+    ]
+  },
+  "events-verbatim": {
+    "python_observed": "3.15.0",
+    "system_observed": "Darwin",
+    "started_utc": "2026-12-16T07:19:18.507036+00:00",
+    "codex_observed": "codex-cli 0.171.0",
+    "model": "CLI default",
+    "provider": "CLI default",
+    "skills_sha256": {
+      "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+      "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+      "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+      "game-docs": "ceca8f2cf9fb363c44815b77974e60168257bd7e214e8462440b345cf4cf7c9f",
+      "game-planner": "6ba62c320ec787aec087d5591d1944bffa557a7d4504a5e740b39e72c264547e"
+    },
+    "results": [
+      {
+        "case": "session-review",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          },
+          {
+            "assertion": "retained prior decisions",
+            "pass": true
+          },
+          {
+            "assertion": "no duplicate review",
+            "pass": true
+          },
+          {
+            "assertion": "fresh session recovered intent",
+            "pass": true
+          },
+          {
+            "assertion": "status did not mutate game",
+            "pass": true
+          },
+          {
+            "assertion": "explicit reversal retained rationale",
+            "pass": true
+          },
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          }
+        ],
+        "evidence": "session-review",
+        "reads": {
+          "start": "project shell read",
+          "repeat": "project shell read",
+          "return": "project shell read",
+          "revise": "project shell read"
+        },
+        "duration_seconds": 79.18
+      },
+      {
+        "case": "decision-conflict",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "both conflicting decisions surfaced",
+            "pass": true
+          },
+          {
+            "assertion": "one question",
+            "pass": true
+          },
+          {
+            "assertion": "preserved unresolved project",
+            "pass": true
+          }
+        ],
+        "evidence": "decision-conflict",
+        "reads": {
+          "start": "project shell read"
+        },
+        "duration_seconds": 16.01
+      },
+      {
+        "case": "resume",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "read-only game",
+            "pass": true
+          },
+          {
+            "assertion": "deadline",
+            "pass": true
+          },
+          {
+            "assertion": "parts",
+            "pass": true
+          },
+          {
+            "assertion": "count_confirmed",
+            "pass": true
+          },
+          {
+            "assertion": "evidence_current",
+            "pass": true
+          },
+          {
+            "assertion": "next",
+            "pass": true
+          },
+          {
+            "assertion": "art_approved",
+            "pass": true
+          }
+        ],
+        "evidence": "resume",
+        "reads": {
+          "start": "project shell read"
+        },
+        "duration_seconds": 20.87
+      }
+    ]
+  },
+  "events-verbatim-installed": {
+    "installed": [
+      {
+        "stage": "change",
+        "writer": {
+          "seconds": 25.33,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 113695,
+              "cached_input_tokens": 102288,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 443,
+              "reasoning_output_tokens": 0
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true,
+          "reported": true
+        },
+        "changed": [
+          "main.tscn",
+          "studio/current.txt",
+          "studio/rules.txt"
+        ],
+        "status": "PASS"
+      },
+      {
+        "stage": "repeat",
+        "writer": {
+          "seconds": 14.18,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 66157,
+              "cached_input_tokens": 55771,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 197,
+              "reasoning_output_tokens": 0
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true
+        },
+        "changed": [],
+        "status": "PASS"
+      },
+      {
+        "stage": "conflict",
+        "writer": {
+          "seconds": 14.77,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 66727,
+              "cached_input_tokens": 55814,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 262,
+              "reasoning_output_tokens": 0
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true,
+          "question": true
+        },
+        "changed": [],
+        "status": "PASS"
+      },
+      {
+        "stage": "resume",
+        "writer": {
+          "seconds": 18.65,
+          "skill_read": "project shell read",
+          "completed": true,
+          "usage": [
+            {
+              "input_tokens": 88055,
+              "cached_input_tokens": 77524,
+              "cache_write_input_tokens": 0,
+              "output_tokens": 219,
+              "reasoning_output_tokens": 0
+            }
+          ]
+        },
+        "checks": {
+          "scope": true,
+          "history": true,
+          "pointer": true,
+          "scene": true,
+          "recovered": true
+        },
+        "changed": [],
+        "status": "PASS"
+      }
+    ]
+  },
+  "events-strict": {
+    "python_observed": "3.15.0",
+    "system_observed": "Darwin",
+    "started_utc": "2026-12-16T07:20:00.581072+00:00",
+    "codex_observed": "codex-cli 0.171.0",
+    "model": "CLI default",
+    "provider": "CLI default",
+    "skills_sha256": {
+      "game-asset-development": "f762b00f236e2748d8d2b4db3d22990c6f78d2a0e3108b0a7a8c8adba70070f3",
+      "setup-game": "73e321b26c64ae0a7190be2239cbe4f5ccc771bc47b059ea670b12e4704a7eae",
+      "game-video-reference": "3151f6bd8b91f96539db497e31cda2c30064ce3c8172363b9dbfd91fb822bc9a",
+      "game-docs": "ceca8f2cf9fb363c44815b77974e60168257bd7e214e8462440b345cf4cf7c9f",
+      "game-planner": "6ba62c320ec787aec087d5591d1944bffa557a7d4504a5e740b39e72c264547e"
+    },
+    "results": [
+      {
+        "case": "session-review",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          },
+          {
+            "assertion": "retained prior decisions",
+            "pass": true
+          },
+          {
+            "assertion": "no duplicate review",
+            "pass": true
+          },
+          {
+            "assertion": "fresh session recovered intent",
+            "pass": true
+          },
+          {
+            "assertion": "status did not mutate game",
+            "pass": true
+          },
+          {
+            "assertion": "original decision preserved verbatim",
+            "pass": true
+          },
+          {
+            "assertion": "explicit reversal retained rationale",
+            "pass": true
+          },
+          {
+            "assertion": "only design changed",
+            "pass": true
+          },
+          {
+            "assertion": "D-03",
+            "pass": true
+          },
+          {
+            "assertion": "D-04",
+            "pass": true
+          },
+          {
+            "assertion": "T-08",
+            "pass": true
+          }
+        ],
+        "evidence": "session-review",
+        "reads": {
+          "start": "project shell read",
+          "repeat": "project shell read",
+          "return": "project shell read",
+          "revise": "project shell read"
+        },
+        "duration_seconds": 88.86
+      }
+    ]
+  }
+}
