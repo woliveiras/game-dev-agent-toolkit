@@ -232,3 +232,30 @@ The installed sequence keeps the studio's ledger format and file inspection limi
 Each historical maintenance run starts three separate games and uses 15 fresh sessions. A uses the checkout's game-docs. B appends the experimental event protocol. C adds a read-only Zilda pass before each writable turn in B. The last reader receives no advisory. Compare the same checkout across arms. The pilot allows verification tools to generate files. The main trial asks for file inspection only. Both enforce identical file boundaries. A nonzero exit after results.json indicates at least one failure or blocked turn. Inspect individual assertions and any earlier failure before attributing a later one to the reader.
 
 Search uses 12 read-only sessions and requires Python SQLite with FTS5 for the experimental index. Each game contains one synthetic source log. A short Markdown view selects the three relevant topics. SQLite indexes the full log. Both are disposable derivatives. The harness tests cache recovery separately from the live queries. Observe actual command output in events.jsonl to confirm which resource returned the decision. Compare [results and limits](../evidence/0.10-zilda.md) before considering adoption.
+
+## Distributed records and multiple development sessions
+
+Run the [navigation comparison](../evidence/0.10-paths.md) before the [review comparison](../evidence/0.10-longitudinal.md). These are contributor studies. They do not install a reviewer, add an agent dependency to a game or run automatically on update.
+
+The full longitudinal experiment uses 18 disposable games and up to 258 live Codex CLI calls with the default provider and low reasoning effort. Start with one repetition (six games, 86 calls) when checking a change. Use distinct report directories. Codex needs a functioning write-confined sandbox, local authentication and support for resuming a specific writer thread. Resume calls require locally persisted Codex sessions, which can retain synthetic game prompts and diffs outside the reports folder. Use only disposable generated content. The native observer needs Godot on PATH, the usual macOS application path or GODOT_BIN.
+
+```sh
+python3 -m unittest discover -s tests -p test_zilda_sequence.py
+python3 evals/zilda_sequence.py --reps 1 --workers 3 --out .game-dev/reports/sequence-smoke
+python3 evals/zilda_sequence.py --workers 12 --out .game-dev/reports/sequence2
+python3 evals/zilda_summary.py .game-dev/reports/sequence2/results.json
+python3 evals/zilda_blind.py .game-dev/reports/sequence2 .game-dev/reports/packets
+```
+
+The runner writes per-game scores as it progresses. It exits nonzero for failed or blocked observations. Preserve these attempts. The summary counts passed checkpoints, evidence of skill reads and observed changes between draft and finish. One failed decision may affect many checkpoints. A missing read blocks verification, including when a native check would pass. For a resumed writer the initial and final calls form one task. The independent reviewer must supply its own read.
+
+For a separate review, give the assessor only the shuffled packets, keeping blind-key.json with the experimenter. Check the original decision, changed reason, unresolved preview approval, incomplete mission, obsolete PASS, protective question and final proposed check. Compare evidence before disclosing the key. Anonymizing the packet labels cannot eliminate all stylistic clues. Never publish raw session IDs, diffs or logs.
+
+Each final stage is compared with the state immediately before that task. The replay grader runs a local observer against a copy of the game in a separate sandbox. The approved parent is a small geometric control. Its source, color and scale can be verified without certifying a rendered visual. The first mission step deliberately stops after the count change. This models deferred work and does not kill a running writer. The following step injects a ticket debit. An unexplained count change later tests whether the writer asks before editing.
+
+For a separate matched replay, use one fixed simulation scene with Courier already integrated and only the parent recorded. The three strategies receive the same patch. A fourth solo run simulates an unavailable reviewer by telling the writer to finish independently. Each writer starts from disk and receives no earlier conversation. This isolates an existing incomplete handoff. The inspection-only control deliberately preserves an ambiguous instruction from the first attempt. It can produce a nonzero exit when a writer correctly treats that instruction as read-only. Compare the second command with explicit write scope.
+
+```sh
+python3 evals/zilda_replay.py --inspect-only --out .game-dev/reports/replay1
+python3 evals/zilda_replay.py --out .game-dev/reports/replay2
+```

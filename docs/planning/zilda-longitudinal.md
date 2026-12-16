@@ -1,6 +1,6 @@
 # Does an independent review improve a game across sessions?
 
-Proposed experiment. The [first Zilda study](../../evidence/0.10-zilda.md) covered a single structured rule. The next question is whether review catches mistakes during implementation when the owner never requests documentation. Keep Zilda experimental.
+See the completed [distributed record comparison](../../evidence/0.10-paths.md) and [review study](../../evidence/0.10-longitudinal.md) for outcomes, protocol deviations and remaining questions. Original proposal follows. The [first Zilda study](../../evidence/0.10-zilda.md) covered a single structured rule. The next question is whether review catches mistakes during implementation when the owner never requests documentation. Keep Zilda experimental.
 
 ## Separate navigation from review
 
