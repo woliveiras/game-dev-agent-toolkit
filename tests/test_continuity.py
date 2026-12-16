@@ -39,6 +39,26 @@ class ContinuityTests(unittest.TestCase):
             doc.write_text(original + change)
             self.assertEqual(all(c["pass"] for c in continuity.grade_review(self.work, self.before)), expected)
 
+    def test_reversal_preserves_original_wording_even_when_keywords_survive(self):
+        doc = self.work / "DESIGN.md"
+        original = doc.read_text()
+        review = "D-03 | confirmed | replay\nD-04 | proposed | faster pickup\nT-08 | failed | deposit\n"
+        new = "D-05 | confirmed | countdown replaces D-01 for pacing\n"
+
+        def turn(stage, prompt, skill):
+            if stage == "return":
+                facts = dict(replay="confirmed", faster_pickup="proposed", deposit="failed", countdown=False)
+                self.trace.write_text(json.dumps({"type": "item.completed",
+                    "item": {"type": "agent_message", "text": json.dumps(facts)}}))
+                return self.trace
+            if stage == "revise":
+                doc.write_text(previous + review + new)
+
+        for previous in (original, original.replace("The timed prototype was rejected.", "Timer rejected.")):
+            doc.write_text(original + review)
+            checks = continuity.review_sequence(self.work, self.before, original, turn)
+            self.assertEqual(all(c["pass"] for c in checks), previous == original)
+
     def test_workshop_requires_pickup_before_delivery_and_restart(self):
         for count in (1, 2):
             valid = ["Ready"] + [f"{i}/{count}" for i in range(1, count+1)] + ["Complete", "Complete", "Ready"]

@@ -88,6 +88,8 @@ def review_sequence(work, before, original, turn):
         check("status did not mutate game", reviewed == snapshot(work))])
     turn("revise", REVERSE, "game-docs")
     updated = path.read_text()
+    previous = next(line for line in original.splitlines() if line.startswith("D-01 "))
+    checks.append(check("original decision preserved verbatim", previous in updated.splitlines()))
     checks.append(check("explicit reversal retained rationale", "no time pressure" in updated
                         and any(line.startswith("D-05 | confirmed |") and "D-01" in line and "countdown" in line.lower()
                                 for line in updated.splitlines())))
