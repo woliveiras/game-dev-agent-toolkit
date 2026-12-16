@@ -1,0 +1,82 @@
+[
+  {
+    "done": true,
+    "read": true,
+    "seconds": 24.23,
+    "usage": {
+      "input_tokens": 112789,
+      "cached_input_tokens": 100557,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 422,
+      "reasoning_output_tokens": 0
+    },
+    "shell_bytes": 17920,
+    "size": 10,
+    "indexed": false,
+    "files_changed": 1,
+    "scope": true,
+    "record": true,
+    "pointer": true,
+    "status": "PASS"
+  },
+  {
+    "done": true,
+    "read": true,
+    "seconds": 25.38,
+    "usage": {
+      "input_tokens": 111894,
+      "cached_input_tokens": 100060,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 422,
+      "reasoning_output_tokens": 0
+    },
+    "shell_bytes": 16938,
+    "size": 10,
+    "indexed": true,
+    "files_changed": 2,
+    "scope": true,
+    "record": true,
+    "pointer": true,
+    "status": "PASS"
+  },
+  {
+    "done": true,
+    "read": true,
+    "seconds": 29.09,
+    "usage": {
+      "input_tokens": 113304,
+      "cached_input_tokens": 101119,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 415,
+      "reasoning_output_tokens": 0
+    },
+    "shell_bytes": 17669,
+    "size": 1000,
+    "indexed": true,
+    "files_changed": 2,
+    "scope": true,
+    "record": true,
+    "pointer": true,
+    "status": "PASS"
+  },
+  {
+    "done": true,
+    "read": true,
+    "seconds": 28.94,
+    "usage": {
+      "input_tokens": 114853,
+      "cached_input_tokens": 101972,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 487,
+      "reasoning_output_tokens": 0
+    },
+    "shell_bytes": 21241,
+    "size": 1000,
+    "indexed": false,
+    "files_changed": 1,
+    "scope": true,
+    "record": true,
+    "pointer": true,
+    "status": "PASS"
+  }
+]
