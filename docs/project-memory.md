@@ -16,6 +16,14 @@ Check the proposed instruction changes, the game’s custom tools and any name c
 
 Adjust those paths for the game. If the agent can only access the Godot directory, open the enclosing repository or supply the relevant records explicitly. Keep unrelated repositories outside the session.
 
+## Review during development
+
+The installed instructions direct the active agent to check affected records as part of ordinary work. No separate reviewer, background service or closing command is required. The client must load and follow the instructions. Existing games receive these changes through [setup-game update](getting-started.md#adopt-or-upgrade-a-game).
+
+Before editing, compare the affected decision and implementation. An approved four-delivery rule and a scene with five deliveries call for a question if nothing explains the difference. Preserve both until the owner answers. An explicit request to replace the rule or an open task describing the unfinished migration provides context to proceed within scope.
+
+Before finishing an authorized change, reconcile the affected record and pointer. Preserve earlier decisions, unapproved ideas and test results tied to older revisions. Mark checks needing a rerun. Report the changed records and reason. A repeat with no new facts should produce no diff. For read-only work, restricted edits or previews, report gaps without writing outside the request.
+
 ## Reusable requests for an agent conversation
 
 Use these as messages in the agent session. The agent can respond in your language. No shell command or additional plugin is required.
@@ -63,6 +71,10 @@ If a game already has a long history, leave the original record in place. Put th
 When the owner changes a decision, update the authoritative record and its pointer together. Keep the rest of the history available. Do not copy every session into the index. Try the same recovery request from a fresh session and compare the cited decisions before and after the edit.
 
 In a [controlled study](../evidence/0.10-memory.md#matched-entry-points), a short pointer helped readers avoid unrelated notes. A stale pointer can still mislead a reader. Verify that the linked decision exists and has not been superseded before implementing it.
+
+For many files, group links by the question a developer needs to answer. A campaign entry can link its active design decision, scene owner and last test. A visual entry can link the approved family and review. Let each area maintain its own short entry once the top-level list becomes difficult to scan. Check for later replacements and broken links. Keep existing paths and search the original records when a pointer looks stale.
+
+File count alone is a poor trigger. Add a link when repeated searches return conflicting versions or require opening unrelated files. The [single-log comparison](../evidence/0.10-zilda.md#search-in-long-histories) did not measure scattered records.
 
 ## Maintain a decision over several sessions
 

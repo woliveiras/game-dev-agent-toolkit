@@ -14,7 +14,7 @@ For game concepts, feature planning, engineering handoffs, replay test plans, pl
 
 ## Continuing work
 
-Read [game-docs](.agents/skills/game-docs/SKILL.md) when returning to the game, recording a decision, reconciling changes or preparing a handoff. Follow the existing design entry point or look for `docs/game-design.md`. Record material decisions as they happen and review the session at a meaningful task boundary. Leave read-only requests and previews unchanged. Respect local work and distinguish confirmed intent from experiments and verified behavior.
+Read [game-docs](.agents/skills/game-docs/SKILL.md) when resuming, making a durable decision, changing game behavior or architecture, approving assets, reviewing playtests or validation, or preparing a handoff or release. Check intent before editing. Ask before any edit if implementation conflicts with approval without explanation. Within scope, reconcile affected records before finishing and report changes even without a documentation request. Preserve local work. Leave read-only requests, previews and audits unchanged.
 
 ## Production and playgrounds
 

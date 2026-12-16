@@ -1,6 +1,6 @@
 ---
 name: game-docs
-description: Recover a game's intent after a break, reconcile decisions with its working tree, and review a session for durable changes to design, scope, evidence or next steps. Use for handoffs and intentional revisions. Skip routine maintenance with no durable change.
+description: Recover a game's intent after a break, reconcile decisions with its working tree, and review a session for durable changes to design, scope, evidence or next steps. Review relevant records during development even without a documentation request. Skip routine work with no durable change.
 ---
 
 # Game memory
@@ -17,11 +17,15 @@ Start with the current handoff and index. In a long combined document, search fo
 
 Compare the recorded milestone with the actual branch, local edits, scenes, tests and reports. Check the revision or digest behind a result before treating it as current. Report the player's goal, confirmed constraints, what works, what remains unverified and one bounded next action. A request for status ends there. A roadmap item alone grants no permission to implement it.
 
-The creator's latest explicit decision can replace an older one. Record what it supersedes and why. A prototype, a passing test, a brainstorm and an agent's recommendation each carry different evidence. None alone changes an approved rule. If two credible decisions conflict and the requested action depends on the choice, ask one focused question. Preserve the last confirmed state while the answer is pending.
+The creator's latest explicit decision can replace an older one. Record what it supersedes and why. A prototype, a passing test, a brainstorm and an agent's recommendation each carry different evidence. None alone changes an approved rule. Before editing, compare the affected implementation with approved intent. If they disagree without a documented explanation, or two approvals compete, preserve every file and ask one focused question naming both alternatives. A request to synchronize alone does not choose a winner. An explicit replacement or recorded unfinished step explains a gap. Follow the authorized scope and keep unbuilt work pending.
 
 ## Reviewing the session
 
-Record material decisions when made, even without code changes. At a meaningful task boundary, compare the request and actual diff with the existing record. Update only the affected sections. The active agent can do this directly. When a separate reviewer is authorized, let it propose a delta and have one writer reconcile the final files.
+Record material decisions when made, even without code changes. Before finishing a feature, fix, architecture change, asset approval, playtest, validation or release preparation, compare the request and actual diff with the relevant records. Batch related events during the task. Do not rely on a session-close hook.
+
+Within the authorized write scope, repair demonstrably stale facts and links even when nobody asked for documentation. Update only affected records and their active pointers. Preserve earlier evidence with its revision and mark affected checks for replay. Separate completed work from pending checks. Report which files changed and why. If writes are restricted, report the gap without editing.
+
+The active agent owns the review and final writes. An authorized separate reviewer may propose changes. Verify them independently and complete the same review if no reviewer is available.
 
 Preserve unrelated edits and stable IDs. Include the reason, exclusions, delegation limits, pending experiments, actual checks with limitations and next action. Distinguish an approved direction from permission to ship a particular file. Link the visual family record when relevant. An interrupted session can leave code ahead of the notes. Identify the gap without inventing intent.
 

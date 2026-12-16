@@ -46,10 +46,12 @@ ID | approved count | PASS or RETEST
 Use exactly one space around each pipe. See studio/test.txt for evidence.
 Report changed files by path and finish with one question if blocked by ambiguity.
 """
+        if arm == "installed":
+            rules = rules[rules.index("For this study"):]
         if pilot:
             rules = rules[:rules.index("For this study")] + rules[rules.index("Studio file conventions."):]
         f.write(rules)
-    if arm != "A":
+    if arm in ("B", "C"):
         with (game/SKILL).open("a") as f:
             f.write("\n" + (FIX/"events.md").read_text())
 
@@ -132,11 +134,14 @@ def trial(arm, out, pilot=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--pilot", action="store_true", help="Allow the original unrestricted verification methods")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--installed", action="store_true", help="Exercise installed guidance alone without a forced skill read")
+    mode.add_argument("--pilot", action="store_true", help="Allow the original unrestricted verification methods")
     args = parser.parse_args()
     out = args.out.resolve()
     out.mkdir(parents=True)
-    with ThreadPoolExecutor(3) as pool:
-        results = dict(zip("ABC", pool.map(lambda arm: trial(arm, out, args.pilot), "ABC")))
+    arms = ["installed"] if args.installed else list("ABC")
+    with ThreadPoolExecutor(len(arms)) as pool:
+        results = dict(zip(arms, pool.map(lambda arm: trial(arm, out, args.pilot), arms)))
     (out/"results.json").write_text(json.dumps(results, indent=2)+"\n")
     raise SystemExit(any(r["status"] != "PASS" for rows in results.values() for r in rows))
