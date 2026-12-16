@@ -1,0 +1,286 @@
+{
+  "controls": {
+    "markdown": {
+      "initial": true,
+      "reject_corrupt": true,
+      "repair": true,
+      "reject_other_branch": true,
+      "branch_rebuild": true,
+      "moved_and_deleted_cache": true
+    },
+    "sqlite": {
+      "initial": true,
+      "reject_corrupt": true,
+      "repair": true,
+      "reject_other_branch": true,
+      "branch_rebuild": true,
+      "moved_and_deleted_cache": true
+    }
+  },
+  "trials": [
+    {
+      "size": 10,
+      "arm": "plain",
+      "index_bytes": 0,
+      "build_ms": 0,
+      "seconds": 27.1,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 114129,
+          "cached_input_tokens": 101917,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 343,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13535,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 10,
+      "arm": "markdown",
+      "index_bytes": 361,
+      "build_ms": 0.293,
+      "seconds": 27.29,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 114290,
+          "cached_input_tokens": 101967,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 361,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13813,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 10,
+      "arm": "sqlite",
+      "index_bytes": 28672,
+      "build_ms": 1.47,
+      "seconds": 29.53,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 115690,
+          "cached_input_tokens": 103365,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 361,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13925,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 100,
+      "arm": "plain",
+      "index_bytes": 0,
+      "build_ms": 0,
+      "seconds": 24.61,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 114053,
+          "cached_input_tokens": 101896,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 380,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13265,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 100,
+      "arm": "markdown",
+      "index_bytes": 367,
+      "build_ms": 0.338,
+      "seconds": 22.26,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 89826,
+          "cached_input_tokens": 77720,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 306,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13403,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 100,
+      "arm": "sqlite",
+      "index_bytes": 36864,
+      "build_ms": 1.276,
+      "seconds": 29.03,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 114968,
+          "cached_input_tokens": 102375,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 363,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 14809,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 500,
+      "arm": "plain",
+      "index_bytes": 0,
+      "build_ms": 0,
+      "seconds": 20.45,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 91125,
+          "cached_input_tokens": 79040,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 309,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13410,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 500,
+      "arm": "markdown",
+      "index_bytes": 372,
+      "build_ms": 0.201,
+      "seconds": 25.51,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 114246,
+          "cached_input_tokens": 101972,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 356,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13723,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 500,
+      "arm": "sqlite",
+      "index_bytes": 90112,
+      "build_ms": 1.594,
+      "seconds": 21.63,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 91186,
+          "cached_input_tokens": 79063,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 331,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13478,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 1000,
+      "arm": "plain",
+      "index_bytes": 0,
+      "build_ms": 0,
+      "seconds": 27.38,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 114128,
+          "cached_input_tokens": 101914,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 385,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13495,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 1000,
+      "arm": "markdown",
+      "index_bytes": 373,
+      "build_ms": 0.298,
+      "seconds": 23.86,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 114183,
+          "cached_input_tokens": 101950,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 339,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13570,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    },
+    {
+      "size": 1000,
+      "arm": "sqlite",
+      "index_bytes": 131072,
+      "build_ms": 2.612,
+      "seconds": 29.72,
+      "skill_read": "project shell read",
+      "completed": true,
+      "usage": [
+        {
+          "input_tokens": 112825,
+          "cached_input_tokens": 100616,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 376,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "shell_bytes": 13479,
+      "unchanged": true,
+      "facts": true,
+      "status": "PASS"
+    }
+  ]
+}
