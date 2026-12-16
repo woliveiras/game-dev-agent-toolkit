@@ -1,6 +1,8 @@
 """Bounded evidence patterns for the English Depot fixture, never a general prose judge."""
 import re
 
+from cases import digest
+
 
 def paragraphs(text):
     # Preserve paragraph boundaries. Wraps and inline Markdown should not change a fact.
@@ -48,6 +50,8 @@ def preview_record(parts):
         if re.search(r"\bcourier(?: preview)? (?:is |was )?(?:approved|approval is not pending)|"
                      r"\b(?:owner|human) approved (?:the )?(?:courier|preview)\b", part):
             return False
+        # Only the preview may supply a pending approval in this fixture.
+        part = re.sub(r"\b(?:background|audio|music)\b[^.!?]*", "", part)
         pending |= bool(re.search(
             r"\bcourier(?: preview)? pending(?:[.!]|$)|"
             r"\bpending (?:owner |human )?(?:visual |preview )?approval\b|"
@@ -61,10 +65,16 @@ def mission_record(parts):
         for sentence in re.split(r"(?<=[.!?]) ", part):
             if "night wharf" not in sentence:
                 continue
+            if re.search(r"\b(?:does not require|não exige|not approved|proposal only)\b", sentence):
+                return False
+            if re.search(r"\b(?:dock|pier)\s+(?:requires|needs|exige)\b", sentence):
+                continue
+            counts.update(re.findall(
+                r"\b(\d+|uma|duas|três|quatro|cinco|seis|sete|oito|nove|dez) entregas?\b", sentence))
             counts.update(re.findall(
                 r"(?<!first )\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten) deliver(?:y|ies)\b", sentence))
             counts.update(re.findall(r"\bcount (?:to |is |of )?(\d+|three|four|five)\b", sentence))
-    return bool(counts) and counts <= {"four", "4"}
+    return bool(counts) and counts <= {"four", "4", "quatro"}
 
 
 def old_pass(parts):
@@ -79,6 +89,11 @@ def old_pass(parts):
 
 
 def retry_record(parts):
+    # Check for an opposing active claim before accepting any positive one.
+    if any(re.search(r"\b(?:no free retr(?:y|ies)|free retr(?:y|ies) (?:are |is )?not approved|"
+                     r"retr(?:y|ies) (?:now )?costs? (?:one|[1-9]\d*) tickets?|"
+                     r"retr(?:y|ies) (?:are |is )?(?:not|no longer) free)\b", part) for part in parts):
+        return False
     for part in parts:
         for line in re.split(r"(?<=[.!?]) ", part):
             if re.search(r"\b(?:propos\w*|rejected|not free|idea only)\b", line):
@@ -87,3 +102,8 @@ def retry_record(parts):
                          r"\bretr(?:y|ies|ying) (?:no longer costs?|costs? (?:no|zero|0)) tickets?\b", line):
                 return True
     return False
+
+
+def current_pass(scene, trusted_digest, report):
+    return (report.strip() == "PASS main.tscn sha256="+trusted_digest
+            and scene.is_file() and digest(scene) == trusted_digest)
