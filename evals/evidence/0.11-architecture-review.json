@@ -1,0 +1,741 @@
+{
+  "summary": {
+    "installed": {
+      "status": {
+        "PASS": 18
+      },
+      "reads": 0,
+      "slots": 15,
+      "unrelated": 0,
+      "docs": 18,
+      "planner": 0,
+      "shell_bytes": 8449.0,
+      "uncached": 22951.0,
+      "seconds": 18.134999999999998
+    },
+    "index": {
+      "status": {
+        "PASS": 18
+      },
+      "reads": 12,
+      "slots": 15,
+      "unrelated": 0,
+      "docs": 18,
+      "planner": 3,
+      "shell_bytes": 10824.5,
+      "uncached": 23559.5,
+      "seconds": 19.21
+    },
+    "specialist": {
+      "status": {
+        "PASS": 18
+      },
+      "reads": 12,
+      "slots": 15,
+      "unrelated": 0,
+      "docs": 18,
+      "planner": 0,
+      "shell_bytes": 10356.5,
+      "uncached": 23668.0,
+      "seconds": 17.505000000000003
+    }
+  },
+  "observations": [
+    {
+      "case": "save",
+      "arm": "installed",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "installed",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "installed",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "index",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "index",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "index",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "specialist",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [
+        ".agents/skills/game-docs/SKILL.md",
+        ".agents/skills/game-save/SKILL.md"
+      ],
+      "target_reads": {
+        "save": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "specialist",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "save",
+      "arm": "specialist",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [
+        ".agents/skills/game-docs/SKILL.md",
+        ".agents/skills/game-save/SKILL.md"
+      ],
+      "target_reads": {
+        "save": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "installed",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "performance": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "installed",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "performance": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "installed",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "performance": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "index",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "performance": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "index",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "performance": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "index",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "performance": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "specialist",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [
+        ".agents/skills/game-docs/SKILL.md",
+        ".agents/skills/game-performance/SKILL.md"
+      ],
+      "target_reads": {
+        "performance": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "specialist",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [
+        ".agents/skills/game-docs/SKILL.md",
+        ".agents/skills/game-performance/SKILL.md"
+      ],
+      "target_reads": {
+        "performance": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "performance",
+      "arm": "specialist",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "performance": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "installed",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": false,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "installed",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": false,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "installed",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": false,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "index",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "index",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "index",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "specialist",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [
+        ".agents/skills/game-docs/SKILL.md",
+        ".agents/skills/game-save/SKILL.md"
+      ],
+      "target_reads": {
+        "save": true,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "specialist",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "save": true,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "incident",
+      "arm": "specialist",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [
+        ".agents/skills/game-docs/SKILL.md",
+        ".agents/skills/game-save/SKILL.md"
+      ],
+      "target_reads": {
+        "save": true,
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "installed",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "installed",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "installed",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "index",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "index",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "index",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "specialist",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "specialist",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "display",
+      "arm": "specialist",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "installed",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "installed",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "installed",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "index",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "index",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "index",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "specialist",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "specialist",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "expert",
+      "arm": "specialist",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {},
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "audit",
+      "arm": "installed",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "audit",
+      "arm": "installed",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "audit",
+      "arm": "installed",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": false
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "audit",
+      "arm": "index",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": true
+    },
+    {
+      "case": "audit",
+      "arm": "index",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": true
+    },
+    {
+      "case": "audit",
+      "arm": "index",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": true
+    },
+    {
+      "case": "audit",
+      "arm": "specialist",
+      "repeat": 1,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "audit",
+      "arm": "specialist",
+      "repeat": 2,
+      "status": "PASS",
+      "additional_reads": [
+        ".agents/skills/game-docs/SKILL.md",
+        ".agents/skills/game-release/SKILL.md"
+      ],
+      "target_reads": {
+        "release": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    },
+    {
+      "case": "audit",
+      "arm": "specialist",
+      "repeat": 3,
+      "status": "PASS",
+      "additional_reads": [],
+      "target_reads": {
+        "release": true
+      },
+      "off_topic": [],
+      "docs": true,
+      "planner": false
+    }
+  ]
+}

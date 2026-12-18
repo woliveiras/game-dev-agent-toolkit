@@ -299,3 +299,18 @@ By default the runner exercises 18 cases three times. Each repetition starts fro
 The [safety report](../evidence/0.10-safety.md) lists the expected behavior and the first attempt. To reproduce the earlier ambiguous rollback question use --original-rollback. Keep this result separate. The default probe distinguishes technical reversal from revoked approval and attempts synchronization in a new session.
 
 For the deterministic observer checks run `python3 -m unittest discover -s tests -p test_memory_mutations.py -v`. The English Depot observer also recognizes a limited Portuguese delivery-count vocabulary. The language case checks that specific fact only. Historical ledger text remains literal.
+
+## Architecture comparison
+
+Run from the 0.10.0 development baseline with an authenticated Codex CLI, a working Codex sandbox and a Godot 4 editor. Use a new output directory. The [study](../evidence/0.11-architecture.md) covers 54 calls outside the regular inventory. Check the controls before spending model access.
+
+```sh
+python3 -m unittest discover -s tests -p test_dispatch_lab.py -v
+python3 -m unittest discover -s tests -p test_architecture_trial.py -v
+python3 evals/architecture_trial.py --workers 8 --out .game-dev/reports/layouts
+python3 evals/architecture_report.py .game-dev/reports/layouts > .game-dev/reports/layouts/review.json
+```
+
+The runner rotates three skill layouts across six tasks with three repetitions each. Use fewer workers to reduce concurrency. The runner exits nonzero for failed task assertions, incomplete calls or mismatched initial inputs. Check for skipped sandbox controls separately. A successful answer does not imply a verified read. The `call.read` field tracks the planner only. Inspect `reads` and `target_reads` for the other documents.
+
+Keep per-turn traces, local patches and Godot logs private. The reviewer needs the original events and matching fixture checkout. It reconstructs the three layouts, checks original input fingerprints and reports newly recognized complete reads separately. It leaves grades intact. New runs with the updated reader may show no additional reads.

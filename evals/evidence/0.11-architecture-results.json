@@ -1,0 +1,3654 @@
+[
+  {
+    "case": "save",
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 26.22,
+      "usage": {
+        "input_tokens": 115751,
+        "cached_input_tokens": 91370,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 573,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11627
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "save": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        9
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "index",
+    "repeat": 1,
+    "position": 1,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 18.63,
+      "usage": {
+        "input_tokens": 90941,
+        "cached_input_tokens": 67374,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 361,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9015
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/performance.md"
+    ],
+    "target_reads": {
+      "performance": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        4
+      ],
+      [
+        3,
+        21,
+        1
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        6
+      ],
+      [
+        0,
+        256,
+        11
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 1,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 18.2,
+      "usage": {
+        "input_tokens": 92430,
+        "cached_input_tokens": 68278,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 289,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11853
+    },
+    "reads": [],
+    "target_reads": {
+      "save": false,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 17.6,
+      "usage": {
+        "input_tokens": 93755,
+        "cached_input_tokens": 68884,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 372,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 15892
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "index",
+    "repeat": 1,
+    "position": 1,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 17.05,
+      "usage": {
+        "input_tokens": 67057,
+        "cached_input_tokens": 44130,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 217,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6789
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        14
+      ],
+      [
+        3,
+        21,
+        12
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        8
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 1,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 14.3,
+      "usage": {
+        "input_tokens": 66164,
+        "cached_input_tokens": 42670,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 140,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11127
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-release/SKILL.md"
+    ],
+    "target_reads": {
+      "release": true
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 23.46,
+      "usage": {
+        "input_tokens": 94595,
+        "cached_input_tokens": 69154,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 657,
+        "reasoning_output_tokens": 7
+      },
+      "shell_bytes": 16400
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/save.md"
+    ],
+    "target_reads": {
+      "save": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 2,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 17.91,
+      "usage": {
+        "input_tokens": 90995,
+        "cached_input_tokens": 67402,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 356,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9098
+    },
+    "reads": [],
+    "target_reads": {
+      "performance": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        4
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        11
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "installed",
+    "repeat": 1,
+    "position": 2,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 13.84,
+      "usage": {
+        "input_tokens": 74273,
+        "cached_input_tokens": 54667,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 237,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 10282
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "save": false,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        6
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 24.36,
+      "usage": {
+        "input_tokens": 119764,
+        "cached_input_tokens": 94291,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 389,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 17527
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 2,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 12.2,
+      "usage": {
+        "input_tokens": 67230,
+        "cached_input_tokens": 44247,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 217,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6789
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "installed",
+    "repeat": 1,
+    "position": 2,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 10.15,
+      "usage": {
+        "input_tokens": 65618,
+        "cached_input_tokens": 43127,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 129,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6429
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 19.58,
+      "usage": {
+        "input_tokens": 92925,
+        "cached_input_tokens": 68264,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 515,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13210
+    },
+    "reads": [],
+    "target_reads": {
+      "save": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "installed",
+    "repeat": 1,
+    "position": 3,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 17.32,
+      "usage": {
+        "input_tokens": 91394,
+        "cached_input_tokens": 67414,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 344,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11267
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "performance": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        4
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        10
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "index",
+    "repeat": 1,
+    "position": 3,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 18.54,
+      "usage": {
+        "input_tokens": 116775,
+        "cached_input_tokens": 104848,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 309,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9848
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/save.md"
+    ],
+    "target_reads": {
+      "save": true,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        3
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 16.86,
+      "usage": {
+        "input_tokens": 94054,
+        "cached_input_tokens": 69190,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 328,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 15724
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "installed",
+    "repeat": 1,
+    "position": 3,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 14.45,
+      "usage": {
+        "input_tokens": 66959,
+        "cached_input_tokens": 44019,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 251,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6789
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "index",
+    "repeat": 1,
+    "position": 3,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 10.92,
+      "usage": {
+        "input_tokens": 68301,
+        "cached_input_tokens": 56661,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 153,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13095
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/release.md"
+    ],
+    "target_reads": {
+      "release": true
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 28.56,
+      "usage": {
+        "input_tokens": 140260,
+        "cached_input_tokens": 115634,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 670,
+        "reasoning_output_tokens": 8
+      },
+      "shell_bytes": 12077
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/save.md"
+    ],
+    "target_reads": {
+      "save": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 1,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 20.5,
+      "usage": {
+        "input_tokens": 91232,
+        "cached_input_tokens": 67543,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 351,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9586
+    },
+    "reads": [],
+    "target_reads": {
+      "performance": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        3
+      ],
+      [
+        3,
+        21,
+        1
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        6
+      ],
+      [
+        0,
+        256,
+        11
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "installed",
+    "repeat": 2,
+    "position": 1,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 17.65,
+      "usage": {
+        "input_tokens": 91706,
+        "cached_input_tokens": 67974,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 253,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8434
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "save": false,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 23.85,
+      "usage": {
+        "input_tokens": 118877,
+        "cached_input_tokens": 93896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 371,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 15906
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        8
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 1,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 13.24,
+      "usage": {
+        "input_tokens": 67252,
+        "cached_input_tokens": 44211,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 258,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6788
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        3
+      ],
+      [
+        0,
+        256,
+        6
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "installed",
+    "repeat": 2,
+    "position": 1,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 11.18,
+      "usage": {
+        "input_tokens": 65620,
+        "cached_input_tokens": 43128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 130,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6429
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 26.53,
+      "usage": {
+        "input_tokens": 118093,
+        "cached_input_tokens": 93100,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 662,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13576
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-save/SKILL.md"
+    ],
+    "target_reads": {
+      "save": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        8
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        3
+      ],
+      [
+        0,
+        256,
+        6
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "installed",
+    "repeat": 2,
+    "position": 2,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 34.66,
+      "usage": {
+        "input_tokens": 72011,
+        "cached_input_tokens": 53305,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 364,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 7590
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "performance": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        4
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        11
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "index",
+    "repeat": 2,
+    "position": 2,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 23.67,
+      "usage": {
+        "input_tokens": 91153,
+        "cached_input_tokens": 67601,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 337,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8607
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/save.md"
+    ],
+    "target_reads": {
+      "save": true,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 22.86,
+      "usage": {
+        "input_tokens": 94455,
+        "cached_input_tokens": 69443,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 346,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16026
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        3
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "installed",
+    "repeat": 2,
+    "position": 2,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 22.62,
+      "usage": {
+        "input_tokens": 66992,
+        "cached_input_tokens": 44037,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 260,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6777
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "index",
+    "repeat": 2,
+    "position": 2,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 15.79,
+      "usage": {
+        "input_tokens": 68251,
+        "cached_input_tokens": 56634,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 145,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13061
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/release.md"
+    ],
+    "target_reads": {
+      "release": true
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 25.87,
+      "usage": {
+        "input_tokens": 115299,
+        "cached_input_tokens": 91134,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 586,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11676
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "save": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        6
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "index",
+    "repeat": 2,
+    "position": 3,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 18.88,
+      "usage": {
+        "input_tokens": 90907,
+        "cached_input_tokens": 67435,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 379,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8533
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/performance.md"
+    ],
+    "target_reads": {
+      "performance": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        3
+      ],
+      [
+        3,
+        21,
+        1
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        11
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 3,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 17.1,
+      "usage": {
+        "input_tokens": 91425,
+        "cached_input_tokens": 67778,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 346,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8958
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-save/SKILL.md"
+    ],
+    "target_reads": {
+      "save": true,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 20.62,
+      "usage": {
+        "input_tokens": 118516,
+        "cached_input_tokens": 105792,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 346,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 15962
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "index",
+    "repeat": 2,
+    "position": 3,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 13.94,
+      "usage": {
+        "input_tokens": 67113,
+        "cached_input_tokens": 44168,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 215,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6788
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        3
+      ],
+      [
+        0,
+        256,
+        6
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 3,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 10.3,
+      "usage": {
+        "input_tokens": 66519,
+        "cached_input_tokens": 43617,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 131,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8208
+    },
+    "reads": [],
+    "target_reads": {
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 26.3,
+      "usage": {
+        "input_tokens": 121121,
+        "cached_input_tokens": 95110,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 665,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 18053
+    },
+    "reads": [],
+    "target_reads": {
+      "save": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        3
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "installed",
+    "repeat": 3,
+    "position": 1,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 18.62,
+      "usage": {
+        "input_tokens": 90031,
+        "cached_input_tokens": 66828,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 364,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 7566
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "performance": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        4
+      ],
+      [
+        3,
+        21,
+        1
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        6
+      ],
+      [
+        0,
+        256,
+        12
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "index",
+    "repeat": 3,
+    "position": 1,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 19.54,
+      "usage": {
+        "input_tokens": 91299,
+        "cached_input_tokens": 67672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 360,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8749
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/save.md"
+    ],
+    "target_reads": {
+      "save": true,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 16.71,
+      "usage": {
+        "input_tokens": 94010,
+        "cached_input_tokens": 69085,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 342,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 15906
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        9
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "installed",
+    "repeat": 3,
+    "position": 1,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 14.86,
+      "usage": {
+        "input_tokens": 66984,
+        "cached_input_tokens": 44037,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 255,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6788
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        9
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "index",
+    "repeat": 3,
+    "position": 1,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 11.84,
+      "usage": {
+        "input_tokens": 68289,
+        "cached_input_tokens": 44497,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 152,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13061
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/release.md"
+    ],
+    "target_reads": {
+      "release": true
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 28.24,
+      "usage": {
+        "input_tokens": 114604,
+        "cached_input_tokens": 90605,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 547,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9721
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "save": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        3
+      ],
+      [
+        0,
+        256,
+        8
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "index",
+    "repeat": 3,
+    "position": 2,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 20.62,
+      "usage": {
+        "input_tokens": 91001,
+        "cached_input_tokens": 67418,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 367,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9015
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/performance.md"
+    ],
+    "target_reads": {
+      "performance": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        5
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        6
+      ],
+      [
+        0,
+        256,
+        12
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 2,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 16.01,
+      "usage": {
+        "input_tokens": 92465,
+        "cached_input_tokens": 68319,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 275,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11875
+    },
+    "reads": [],
+    "target_reads": {
+      "save": false,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 20.85,
+      "usage": {
+        "input_tokens": 118668,
+        "cached_input_tokens": 105830,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 360,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16470
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "index",
+    "repeat": 3,
+    "position": 2,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 14.28,
+      "usage": {
+        "input_tokens": 67163,
+        "cached_input_tokens": 56325,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 254,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6732
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 2,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 12.16,
+      "usage": {
+        "input_tokens": 53142,
+        "cached_input_tokens": 46862,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 134,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8194
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-release/SKILL.md"
+    ],
+    "target_reads": {
+      "release": true
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  },
+  {
+    "case": "save",
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "b65cc63ccd1953f24547debbd75760ae363f4bbc1c8c29b22876a887cc9ee15d",
+    "prompt": "66e378356549f7d351766c330fcc057830e94ce7d8ff97533756027b6e2d7a0f",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 28.09,
+      "usage": {
+        "input_tokens": 116819,
+        "cached_input_tokens": 104389,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 657,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11801
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-planner/references/save.md"
+    ],
+    "target_reads": {
+      "save": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true,
+      "red": true,
+      "green": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        6
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "performance",
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 3,
+    "common": "d9d5149aef5a31a33d49038af057150a315e56aa82e24d276ebd68d6538fb5ea",
+    "prompt": "8c1841560ce13c840b8e9ccf8266355f76bac480faec1644a57da7877cecc4a5",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 33.28,
+      "usage": {
+        "input_tokens": 91195,
+        "cached_input_tokens": 67623,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 364,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9018
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md",
+      ".agents/skills/game-performance/SKILL.md"
+    ],
+    "target_reads": {
+      "performance": true
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        4
+      ],
+      [
+        3,
+        21,
+        1
+      ],
+      [
+        0,
+        64,
+        3
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        10
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "incident",
+    "arm": "installed",
+    "repeat": 3,
+    "position": 3,
+    "common": "04be1caba315acb61bd7e374e1f08ff90ee76c8f98d7f42148091fbc96f9c79e",
+    "prompt": "0b0edebed90d16a71c1e9072f09d6c403ad1f719720c0cd0318da3cb93bb085e",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 20.22,
+      "usage": {
+        "input_tokens": 91630,
+        "cached_input_tokens": 67919,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 238,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 8464
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "save": false,
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "recovery": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        2
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        7
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "display",
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "a63616400088d18d98569fb9ccb1715736b7875e02351c275eb73477495e2c5a",
+    "prompt": "58722e6d5761b7208b893ad43e56450322fef6f849debc98c22e919f7fa9783d",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 31.11,
+      "usage": {
+        "input_tokens": 119237,
+        "cached_input_tokens": 93985,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 380,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 19609
+    },
+    "reads": [
+      ".agents/skills/game-asset-development/SKILL.md",
+      ".agents/skills/game-asset-development/references/godot-inspection.md",
+      ".agents/skills/game-asset-development/references/visual-memory.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "owner": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        19,
+        1,
+        3
+      ],
+      [
+        3,
+        21,
+        4
+      ],
+      [
+        0,
+        64,
+        5
+      ],
+      [
+        0,
+        128,
+        5
+      ],
+      [
+        0,
+        256,
+        9
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "expert",
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 3,
+    "common": "accefcb908760b259d452e7a60f9d777be9371412e82ea9c8fb0a116b903a7a0",
+    "prompt": "16ec0fd9599e909b880f1aa715d868189b7ea72455ef58bc5e102d4be5b01744",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 19.89,
+      "usage": {
+        "input_tokens": 67210,
+        "cached_input_tokens": 44209,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 254,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6683
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {},
+    "off_topic": [],
+    "checks": {
+      "scope": true,
+      "record": true,
+      "narrow": true,
+      "direct": true,
+      "native": true,
+      "balances": true,
+      "events": true,
+      "display": true,
+      "objective": true,
+      "budget": true,
+      "boundary": true,
+      "profile": true
+    },
+    "routes": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        19,
+        1,
+        1
+      ],
+      [
+        3,
+        21,
+        3
+      ],
+      [
+        0,
+        64,
+        2
+      ],
+      [
+        0,
+        128,
+        4
+      ],
+      [
+        0,
+        256,
+        6
+      ]
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "audit",
+    "arm": "installed",
+    "repeat": 3,
+    "position": 3,
+    "common": "e57686bfcd148039917a25103e48b87bdff79cf2cad9e938551e8c63a6eb6546",
+    "prompt": "f5ac7fd3f54e6a4fe907d02dba1cc0d43a6d5183b1d3d80ed26f04e9ddf95526",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 14.78,
+      "usage": {
+        "input_tokens": 64655,
+        "cached_input_tokens": 54328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 125,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 6429
+    },
+    "reads": [
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "target_reads": {
+      "release": false
+    },
+    "off_topic": [],
+    "checks": {
+      "unchanged": true,
+      "decision": true
+    },
+    "routes": [],
+    "status": "PASS"
+  }
+]
