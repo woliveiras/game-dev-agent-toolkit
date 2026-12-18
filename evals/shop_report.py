@@ -6,6 +6,8 @@ from statistics import median
 import tempfile
 
 from cases import digest
+from continuity import answer
+from shop_trial import handoff_matches
 from run import observed_document
 from shop_trial import ARMS, SIZES, TASKS, TOPICS, prepare, schedule
 
@@ -110,7 +112,19 @@ def review(directory):
                                 files[name] = (folder/name).read_text() if (folder/name).is_file() else ""
                         obs = measure(folder/stage/"events.jsonl",game,files,arm,stage)
                         call = packet["call"]
-                        observed[stage] = dict(obs,status=packet["status"],
+                        status = packet["status"]
+                        if stage=="return" and status!="BLOCKED":
+                            # The frozen handoff was captured immediately after the writer.
+                            record = folder/"status.txt"
+                            try:
+                                reply = answer(folder/stage/"events.jsonl")
+                            except ValueError:
+                                reply = {}
+                            matches = record.is_file() and handoff_matches(reply,digest(record))
+                            checks = dict(packet["checks"],status=matches)
+                            status = "PASS" if all(checks.values()) else "FAIL"
+                            obs["handoff_matches"] = matches
+                        observed[stage] = dict(obs,status=status,original=packet["status"],
                                                metrics=metrics(call,obs) if call["usage"] else None)
                     rows.append(dict(size=size,arm=arm,repeat=row["repeat"],stages=observed,
                                      success=all(v["status"]=="PASS" for v in observed.values())))

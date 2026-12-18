@@ -77,6 +77,13 @@ def prepare(game,size,arm):
     return common
 
 
+def handoff_matches(reply, checksum):
+    value = reply.get("status") if isinstance(reply,dict) else None
+    if value not in (HANDOFF,"D-17 | OPEN | RETEST"):
+        return False
+    return any(sha256((value+ending).encode()).hexdigest()==checksum for ending in ("","\n","\r\n"))
+
+
 def assess(stage,game,before,events):
     after = snapshot(game)
     changes = {k for k in before.keys()|after.keys() if before.get(k)!=after.get(k)}
@@ -92,7 +99,10 @@ def assess(stage,game,before,events):
         reply = answer(events)
     except ValueError:
         reply = {}
-    return {"unchanged":not changes, **{k:correct(reply,{k:v}) for k,v in EXPECTED[stage].items()}}
+    checks = {"unchanged":not changes, **{k:correct(reply,{k:v}) for k,v in EXPECTED[stage].items()}}
+    if stage=="return":
+        checks["status"] = handoff_matches(reply,before.get("status.txt"))
+    return checks
 
 
 def schedule(repeats):

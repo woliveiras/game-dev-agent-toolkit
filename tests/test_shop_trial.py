@@ -34,6 +34,7 @@ class ShopTrial(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             game = Path(tmp)/"lantern"
             prepare(game,10,"installed")
+            (game/"status.txt").write_text("D-17 | FIXED | RETEST\n")
             events = Path(tmp)/"events.jsonl"
             before = snapshot(game)
             def grade(stage, data):
@@ -51,3 +52,19 @@ class ShopTrial(unittest.TestCase):
                 self.assertFalse(grade("return",{**EXPECTED["return"],key:wrong})[key])
             (game/"live.json").write_text((game/"recovery.json").read_text())
             self.assertFalse(grade("return",EXPECTED["return"])["unchanged"])
+
+    def test_return_grades_the_frozen_handoff_even_after_a_failed_repair(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            game = Path(tmp)/"lantern"
+            prepare(game,10,"specialist")
+            events = Path(tmp)/"events.jsonl"
+            def check(status):
+                reply = dict(EXPECTED["return"],status=status)
+                events.write_text(json.dumps({"type":"item.completed","item":{
+                    "type":"agent_message","text":json.dumps(reply)}}))
+                return assess("return",game,snapshot(game),events)["status"]
+            self.assertTrue(check("D-17 | OPEN | RETEST"))
+            self.assertFalse(check("D-17 | FIXED | RETEST"))
+            (game/"status.txt").write_text("D-17 | FIXED | RETEST\n")
+            self.assertFalse(check("D-17 | OPEN | RETEST"))
+            self.assertTrue(check("D-17 | FIXED | RETEST"))
