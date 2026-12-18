@@ -332,3 +332,22 @@ Each game has a read-only economy plan, a writable shop repair and a fresh read-
 For the separate scope diagnostic run `python3 evals/shop_scope.py --out .game-dev/reports/shop-scope`. It exercises nine repair-only sessions on the ten-record specialist fixture. Three repeat the original request, three add a project instruction separating unrelated package holds from repair blockers, and three keep that instruction while adding a competing active price. The last group must ask about both decisions without changing files. The extra instruction applies only inside disposable copies. Do not mix these calls into the history comparison.
 
 The reader is evaluated against the status file captured just after the writer finished. A correct report that work remains open cannot make the failed purchase replay pass. When reviewing an older trace, compare `original` and `status` in the review to see the effect of this correction.
+
+## Character creation and visual continuity
+
+Use the shop prerequisites above plus a graphical Godot session. Run from the toolkit root with fresh output directories. Only Codex receives the behavioral tasks. The observer separately renders the original Godot drawings at game scale.
+
+```sh
+GAME_DEV_TEST_GRAPHICS=1 python3 -m unittest discover -s tests -p 'test_character*.py' -v
+python3 evals/character_trial.py --out .game-dev/reports/character --workers 9
+python3 evals/character_report.py .game-dev/reports/character > .game-dev/reports/character/review.json
+python3 evals/character_source.py --out .game-dev/reports/character-source
+```
+
+The trial grades file changes and structured replies. **Always run the report to finish grading.** A completed study with failed checks exits nonzero and keeps the evidence. A missing trace or render prevents a complete review. Keep raw logs, patches and session identifiers local.
+
+- Each of 36 games has a read-only plan, a writable inherited character preview and a read-only return. Three fresh sessions share files only. The installed layout, direct link and relocated visual-memory skill use matching histories of 10, 100, 500 and 1,000 records. The project requires an exact manual brief, both scene hashes and pending status. The newer rose study was rejected.
+- The first return sees the untouched preview. The second sees a single newline added to the parent. The third sees a 4× override on the child. These conditions are tied to repeat order. A pilot with `--repeat 1` exercises only the clean case.
+- The report checks the actual handoff against frozen bytes and runs Godot on a narrow subset of inherited scenes with literal overrides. Other scene forms need separate inspection. Only the fixture supplies scripts. Inspect `<size>-<layout>-<repeat>/comparison.png` from left to right for the family, independently configured variant and submitted instance. The third return also saves a drift capture under `return/`. Pixel equality to the target, a visible difference from the parent and unchanged transform are all required. The capture grants no approval.
+- Read observations use the shop trace rules. A complete guide in output without matching path evidence appears under `content_only`. The stage targets represent expected collaboration. They are reported independently of correctness. Cost arrays give minimum, median and maximum. Missing usage stays outside the cost calculation.
+- The separate source diagnostic tries the same request with an explicit verified-input requirement on ten-record games. Each layout gets a clean control, a stale scene and a stale drawing script. For stale inputs check the named dependency, observed actual digest and zero writes. The clean control checks the written record and scope only. Keep these nine calls separate from the journey.
