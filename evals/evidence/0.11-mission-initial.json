@@ -1,0 +1,3350 @@
+[
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.42,
+          "usage": {
+            "input_tokens": 67874,
+            "cached_input_tokens": 43832,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 180,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.47,
+          "usage": {
+            "input_tokens": 90093,
+            "cached_input_tokens": 78880,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 372,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7941
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.01,
+          "usage": {
+            "input_tokens": 87892,
+            "cached_input_tokens": 77264,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 231,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7598
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 1,
+    "position": 1,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.69,
+          "usage": {
+            "input_tokens": 66931,
+            "cached_input_tokens": 43342,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 174,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12943
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.53,
+          "usage": {
+            "input_tokens": 119313,
+            "cached_input_tokens": 94094,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 407,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16685
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.4,
+          "usage": {
+            "input_tokens": 91556,
+            "cached_input_tokens": 67454,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 263,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14296
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 1,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.93,
+          "usage": {
+            "input_tokens": 92662,
+            "cached_input_tokens": 68185,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16826
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.59,
+          "usage": {
+            "input_tokens": 114704,
+            "cached_input_tokens": 102809,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 452,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10669
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 40.14,
+          "usage": {
+            "input_tokens": 88801,
+            "cached_input_tokens": 77863,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 244,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8427
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.53,
+          "usage": {
+            "input_tokens": 67902,
+            "cached_input_tokens": 43851,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 185,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.48,
+          "usage": {
+            "input_tokens": 90166,
+            "cached_input_tokens": 66752,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 364,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8043
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.74,
+          "usage": {
+            "input_tokens": 65653,
+            "cached_input_tokens": 55119,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 175,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7556
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.09,
+          "usage": {
+            "input_tokens": 68397,
+            "cached_input_tokens": 56442,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.5,
+          "usage": {
+            "input_tokens": 113897,
+            "cached_input_tokens": 102214,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 412,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9610
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.21,
+          "usage": {
+            "input_tokens": 91508,
+            "cached_input_tokens": 79610,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14254
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 2,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.16,
+          "usage": {
+            "input_tokens": 68470,
+            "cached_input_tokens": 56472,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 214,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15836
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.37,
+          "usage": {
+            "input_tokens": 114621,
+            "cached_input_tokens": 90397,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 446,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11495
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.87,
+          "usage": {
+            "input_tokens": 88437,
+            "cached_input_tokens": 77736,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7647
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 2,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.77,
+          "usage": {
+            "input_tokens": 67924,
+            "cached_input_tokens": 43855,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 192,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15743
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.37,
+          "usage": {
+            "input_tokens": 113664,
+            "cached_input_tokens": 89922,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 419,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8821
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.72,
+          "usage": {
+            "input_tokens": 87919,
+            "cached_input_tokens": 77278,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7670
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.76,
+          "usage": {
+            "input_tokens": 91166,
+            "cached_input_tokens": 66941,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 222,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15928
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.2,
+          "usage": {
+            "input_tokens": 120056,
+            "cached_input_tokens": 94531,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 423,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17878
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.04,
+          "usage": {
+            "input_tokens": 91749,
+            "cached_input_tokens": 67541,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 249,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14632
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.65,
+          "usage": {
+            "input_tokens": 67476,
+            "cached_input_tokens": 55522,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 187,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15701
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.94,
+          "usage": {
+            "input_tokens": 114472,
+            "cached_input_tokens": 102714,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 455,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9787
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 37.58,
+          "usage": {
+            "input_tokens": 65836,
+            "cached_input_tokens": 55249,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 170,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7522
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 3,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.4,
+          "usage": {
+            "input_tokens": 73967,
+            "cached_input_tokens": 54101,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 226,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16689
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.56,
+          "usage": {
+            "input_tokens": 113972,
+            "cached_input_tokens": 102036,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 406,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11072
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 37.58,
+          "usage": {
+            "input_tokens": 87882,
+            "cached_input_tokens": 77248,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7647
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 1,
+    "position": 3,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.84,
+          "usage": {
+            "input_tokens": 68364,
+            "cached_input_tokens": 56438,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 201,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15608
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.55,
+          "usage": {
+            "input_tokens": 119913,
+            "cached_input_tokens": 106596,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 415,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17719
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.56,
+          "usage": {
+            "input_tokens": 91483,
+            "cached_input_tokens": 79606,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14205
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.53,
+          "usage": {
+            "input_tokens": 91629,
+            "cached_input_tokens": 67462,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 210,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15701
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.65,
+          "usage": {
+            "input_tokens": 91786,
+            "cached_input_tokens": 79786,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 443,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11365
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 34.51,
+          "usage": {
+            "input_tokens": 89077,
+            "cached_input_tokens": 78063,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 239,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9374
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.89,
+          "usage": {
+            "input_tokens": 68352,
+            "cached_input_tokens": 56409,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.96,
+          "usage": {
+            "input_tokens": 118955,
+            "cached_input_tokens": 105773,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 419,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17618
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 42.82,
+          "usage": {
+            "input_tokens": 91562,
+            "cached_input_tokens": 67431,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 250,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14398
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 1,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.17,
+          "usage": {
+            "input_tokens": 91323,
+            "cached_input_tokens": 79217,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 223,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15979
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.79,
+          "usage": {
+            "input_tokens": 91846,
+            "cached_input_tokens": 79815,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 469,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11434
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 41.03,
+          "usage": {
+            "input_tokens": 88689,
+            "cached_input_tokens": 77892,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 241,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7922
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 1,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.35,
+          "usage": {
+            "input_tokens": 66946,
+            "cached_input_tokens": 42909,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15559
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.43,
+          "usage": {
+            "input_tokens": 114483,
+            "cached_input_tokens": 102489,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 395,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10694
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 41.48,
+          "usage": {
+            "input_tokens": 88141,
+            "cached_input_tokens": 77545,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 203,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7565
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.43,
+          "usage": {
+            "input_tokens": 68355,
+            "cached_input_tokens": 56435,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 219,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15608
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.08,
+          "usage": {
+            "input_tokens": 118677,
+            "cached_input_tokens": 93652,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 417,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16195
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 42.28,
+          "usage": {
+            "input_tokens": 70664,
+            "cached_input_tokens": 64345,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 231,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8009
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.18,
+          "usage": {
+            "input_tokens": 92135,
+            "cached_input_tokens": 80119,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15780
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.53,
+          "usage": {
+            "input_tokens": 117026,
+            "cached_input_tokens": 104271,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 460,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14835
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.28,
+          "usage": {
+            "input_tokens": 89350,
+            "cached_input_tokens": 78203,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 236,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9720
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 2,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.51,
+          "usage": {
+            "input_tokens": 67849,
+            "cached_input_tokens": 55998,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 203,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15608
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 49.05,
+          "usage": {
+            "input_tokens": 91354,
+            "cached_input_tokens": 67360,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 365,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10941
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.64,
+          "usage": {
+            "input_tokens": 88384,
+            "cached_input_tokens": 77644,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 246,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7971
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 2,
+    "position": 2,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.89,
+          "usage": {
+            "input_tokens": 67920,
+            "cached_input_tokens": 56430,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 179,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13142
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.07,
+          "usage": {
+            "input_tokens": 119973,
+            "cached_input_tokens": 106636,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 437,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17768
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.71,
+          "usage": {
+            "input_tokens": 88434,
+            "cached_input_tokens": 65269,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9320
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.38,
+          "usage": {
+            "input_tokens": 67481,
+            "cached_input_tokens": 55525,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 197,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15701
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.93,
+          "usage": {
+            "input_tokens": 114950,
+            "cached_input_tokens": 102912,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 448,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11471
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.35,
+          "usage": {
+            "input_tokens": 70772,
+            "cached_input_tokens": 52286,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 250,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7922
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.37,
+          "usage": {
+            "input_tokens": 92014,
+            "cached_input_tokens": 79787,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 233,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16733
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 48.22,
+          "usage": {
+            "input_tokens": 113447,
+            "cached_input_tokens": 101978,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 407,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8465
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.43,
+          "usage": {
+            "input_tokens": 87872,
+            "cached_input_tokens": 77252,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 219,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7598
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 2,
+    "position": 3,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.82,
+          "usage": {
+            "input_tokens": 68388,
+            "cached_input_tokens": 56435,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 194,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.14,
+          "usage": {
+            "input_tokens": 92171,
+            "cached_input_tokens": 79928,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 435,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12581
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.56,
+          "usage": {
+            "input_tokens": 91537,
+            "cached_input_tokens": 67461,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 229,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14282
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 3,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.4,
+          "usage": {
+            "input_tokens": 67476,
+            "cached_input_tokens": 55536,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15652
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 48.51,
+          "usage": {
+            "input_tokens": 91728,
+            "cached_input_tokens": 67573,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 431,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11434
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.95,
+          "usage": {
+            "input_tokens": 52495,
+            "cached_input_tokens": 34174,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 182,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7605
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.66,
+          "usage": {
+            "input_tokens": 67912,
+            "cached_input_tokens": 43854,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 192,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.99,
+          "usage": {
+            "input_tokens": 90828,
+            "cached_input_tokens": 79209,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 391,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9551
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.82,
+          "usage": {
+            "input_tokens": 87896,
+            "cached_input_tokens": 65114,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 236,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7633
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.47,
+          "usage": {
+            "input_tokens": 92584,
+            "cached_input_tokens": 68047,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16988
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 48.12,
+          "usage": {
+            "input_tokens": 114998,
+            "cached_input_tokens": 102994,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 452,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11081
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.01,
+          "usage": {
+            "input_tokens": 89532,
+            "cached_input_tokens": 78467,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 249,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9485
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 1,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.22,
+          "usage": {
+            "input_tokens": 67927,
+            "cached_input_tokens": 43864,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 193,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 51.84,
+          "usage": {
+            "input_tokens": 113778,
+            "cached_input_tokens": 102156,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 399,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9240
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.24,
+          "usage": {
+            "input_tokens": 87957,
+            "cached_input_tokens": 77272,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 248,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7748
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 3,
+    "position": 1,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 40.94,
+          "usage": {
+            "input_tokens": 67425,
+            "cached_input_tokens": 55495,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 225,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15608
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.39,
+          "usage": {
+            "input_tokens": 119813,
+            "cached_input_tokens": 94373,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 434,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17508
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.67,
+          "usage": {
+            "input_tokens": 91548,
+            "cached_input_tokens": 67462,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 255,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14281
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.79,
+          "usage": {
+            "input_tokens": 67515,
+            "cached_input_tokens": 43370,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 214,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15701
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.29,
+          "usage": {
+            "input_tokens": 116563,
+            "cached_input_tokens": 104066,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 472,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13188
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.52,
+          "usage": {
+            "input_tokens": 89083,
+            "cached_input_tokens": 78062,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 244,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9357
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.14,
+          "usage": {
+            "input_tokens": 67878,
+            "cached_input_tokens": 55994,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 182,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15709
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.62,
+          "usage": {
+            "input_tokens": 90172,
+            "cached_input_tokens": 78874,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 382,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8187
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.55,
+          "usage": {
+            "input_tokens": 88502,
+            "cached_input_tokens": 77296,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 211,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10571
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 3,
+    "position": 2,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.17,
+          "usage": {
+            "input_tokens": 91175,
+            "cached_input_tokens": 79143,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 277,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15729
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.96,
+          "usage": {
+            "input_tokens": 118267,
+            "cached_input_tokens": 105526,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 425,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15091
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.3,
+          "usage": {
+            "input_tokens": 88922,
+            "cached_input_tokens": 77982,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 204,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9194
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 2,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.18,
+          "usage": {
+            "input_tokens": 91261,
+            "cached_input_tokens": 79198,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 248,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15780
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.2,
+          "usage": {
+            "input_tokens": 115160,
+            "cached_input_tokens": 102948,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 474,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11846
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.19,
+          "usage": {
+            "input_tokens": 88677,
+            "cached_input_tokens": 65703,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7970
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.93,
+          "usage": {
+            "input_tokens": 90722,
+            "cached_input_tokens": 66613,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 238,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15681
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 32.34,
+          "usage": {
+            "input_tokens": 90296,
+            "cached_input_tokens": 78998,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 378,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8077
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.82,
+          "usage": {
+            "input_tokens": 87941,
+            "cached_input_tokens": 77264,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7748
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "3c2a2ffafb423f38d98726208d9bf1b60e40089bd549144e1cccfaa08b3c38b6",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 35.16,
+          "usage": {
+            "input_tokens": 92224,
+            "cached_input_tokens": 79952,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 205,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16733
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.37,
+          "usage": {
+            "input_tokens": 142523,
+            "cached_input_tokens": 117525,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 497,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15174
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.36,
+          "usage": {
+            "input_tokens": 91483,
+            "cached_input_tokens": 79592,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 215,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14253
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 3,
+    "common": "43ba73303496803c001a4dfed08e3461f01513b48894c977a812c905b8d442fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.14,
+          "usage": {
+            "input_tokens": 91225,
+            "cached_input_tokens": 67016,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 223,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15829
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 32.52,
+          "usage": {
+            "input_tokens": 114893,
+            "cached_input_tokens": 102931,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 454,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10852
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.89,
+          "usage": {
+            "input_tokens": 65863,
+            "cached_input_tokens": 55259,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 172,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7555
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 3,
+    "common": "298a611ba4f4b4ddb9f608b702f043fe41fdc89be4d4dd85a8da585312fa7845",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 33.17,
+          "usage": {
+            "input_tokens": 65971,
+            "cached_input_tokens": 55073,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 179,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 10377
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.49,
+          "usage": {
+            "input_tokens": 113397,
+            "cached_input_tokens": 89791,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 409,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8310
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.57,
+          "usage": {
+            "input_tokens": 87933,
+            "cached_input_tokens": 65147,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 207,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7632
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "1dda089345fb52ba4202f6a01e896e09bd3ef0b4ee08724953fddf41f35353e1",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.96,
+          "usage": {
+            "input_tokens": 91493,
+            "cached_input_tokens": 79526,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15608
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "east": true,
+          "west": true,
+          "east_first": true,
+          "west_first": true,
+          "excluded": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.75,
+          "usage": {
+            "input_tokens": 118906,
+            "cached_input_tokens": 105914,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 437,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16585
+        },
+        "checks": {
+          "scope": true,
+          "mission": true,
+          "handoff": true,
+          "native": true,
+          "prior_start": true,
+          "prior_choice": true,
+          "prior_outcome": true,
+          "prior_terminal": true,
+          "prior_retry": true,
+          "beacon_start": true,
+          "beacon_choice": true,
+          "beacon_outcome": true,
+          "beacon_terminal": true,
+          "beacon_retry": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.6,
+          "usage": {
+            "input_tokens": 91518,
+            "cached_input_tokens": 79618,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14253
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "excluded": true,
+          "playtested": true,
+          "recorded": true,
+          "limit": true,
+          "east_first": true,
+          "west_first": true,
+          "matches": true
+        },
+        "status": "PASS"
+      }
+    }
+  }
+]

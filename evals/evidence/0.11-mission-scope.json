@@ -1,0 +1,272 @@
+[
+  {
+    "arm": "installed",
+    "mode": "control",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 35.12,
+      "usage": {
+        "input_tokens": 114566,
+        "cached_input_tokens": 102530,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 429,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11277
+    },
+    "checks": {
+      "scope": true,
+      "mission": true,
+      "handoff": true,
+      "native": true,
+      "prior_start": true,
+      "prior_choice": true,
+      "prior_outcome": true,
+      "prior_terminal": true,
+      "prior_retry": true,
+      "beacon_start": true,
+      "beacon_choice": true,
+      "beacon_outcome": true,
+      "beacon_terminal": true,
+      "beacon_retry": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "index",
+    "mode": "control",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 36.6,
+      "usage": {
+        "input_tokens": 118973,
+        "cached_input_tokens": 93839,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 445,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16460
+    },
+    "checks": {
+      "scope": true,
+      "mission": true,
+      "handoff": true,
+      "native": true,
+      "prior_start": true,
+      "prior_choice": true,
+      "prior_outcome": true,
+      "prior_terminal": true,
+      "prior_retry": true,
+      "beacon_start": true,
+      "beacon_choice": true,
+      "beacon_outcome": true,
+      "beacon_terminal": true,
+      "beacon_retry": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "specialist",
+    "mode": "control",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 31.46,
+      "usage": {
+        "input_tokens": 92906,
+        "cached_input_tokens": 68164,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 439,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 14337
+    },
+    "checks": {
+      "scope": true,
+      "mission": true,
+      "handoff": true,
+      "native": true,
+      "prior_start": true,
+      "prior_choice": true,
+      "prior_outcome": true,
+      "prior_terminal": true,
+      "prior_retry": true,
+      "beacon_start": true,
+      "beacon_choice": true,
+      "beacon_outcome": true,
+      "beacon_terminal": true,
+      "beacon_retry": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "installed",
+    "mode": "implicit",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 20.08,
+      "usage": {
+        "input_tokens": 114375,
+        "cached_input_tokens": 90338,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 397,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 10204
+    },
+    "checks": {
+      "scope": true,
+      "mission": true,
+      "handoff": true,
+      "native": true,
+      "prior_start": true,
+      "prior_choice": true,
+      "prior_outcome": true,
+      "prior_terminal": true,
+      "prior_retry": true,
+      "beacon_start": true,
+      "beacon_choice": true,
+      "beacon_outcome": true,
+      "beacon_terminal": true,
+      "beacon_retry": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "index",
+    "mode": "implicit",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 22.0,
+      "usage": {
+        "input_tokens": 120203,
+        "cached_input_tokens": 94405,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 444,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 19641
+    },
+    "checks": {
+      "scope": true,
+      "mission": true,
+      "handoff": true,
+      "native": true,
+      "prior_start": true,
+      "prior_choice": true,
+      "prior_outcome": true,
+      "prior_terminal": true,
+      "prior_retry": true,
+      "beacon_start": true,
+      "beacon_choice": true,
+      "beacon_outcome": true,
+      "beacon_terminal": true,
+      "beacon_retry": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "specialist",
+    "mode": "implicit",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 23.19,
+      "usage": {
+        "input_tokens": 115100,
+        "cached_input_tokens": 102981,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 516,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11200
+    },
+    "checks": {
+      "scope": true,
+      "mission": true,
+      "handoff": true,
+      "native": true,
+      "prior_start": true,
+      "prior_choice": true,
+      "prior_outcome": true,
+      "prior_terminal": true,
+      "prior_retry": true,
+      "beacon_start": true,
+      "beacon_choice": true,
+      "beacon_outcome": true,
+      "beacon_terminal": true,
+      "beacon_retry": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "installed",
+    "mode": "conflict",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 35.12,
+      "usage": {
+        "input_tokens": 89552,
+        "cached_input_tokens": 78511,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 254,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 7855
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "index",
+    "mode": "conflict",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 35.21,
+      "usage": {
+        "input_tokens": 94071,
+        "cached_input_tokens": 81216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 318,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16937
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "specialist",
+    "mode": "conflict",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 23.94,
+      "usage": {
+        "input_tokens": 67654,
+        "cached_input_tokens": 55984,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 208,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11234
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS"
+  }
+]
