@@ -314,3 +314,17 @@ python3 evals/architecture_report.py .game-dev/reports/layouts > .game-dev/repor
 The runner rotates three skill layouts across six tasks with three repetitions each. Use fewer workers to reduce concurrency. The runner exits nonzero for failed task assertions, incomplete calls or mismatched initial inputs. Check for skipped sandbox controls separately. A successful answer does not imply a verified read. The `call.read` field tracks the planner only. Inspect `reads` and `target_reads` for the other documents.
 
 Keep per-turn traces, local patches and Godot logs private. The reviewer needs the original events and matching fixture checkout. It reconstructs the three layouts, checks original input fingerprints and reports newly recognized complete reads separately. It leaves grades intact. New runs with the updated reader may show no additional reads.
+
+## Shop collaboration and context
+
+Run the shop controls before the behavioral study. Use a toolkit checkout with Python, Godot 4, Git and an authenticated Codex CLI with a functional sandbox. Choose an unused directory for every run. The default schedule uses 36 games and 108 ephemeral Codex sessions. Use `--repeat 1` for a 12-game pilot. Reduce workers to limit concurrency.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_shop*.py' -v
+python3 evals/shop_trial.py --out .game-dev/reports/shop --workers 9
+python3 evals/shop_report.py .game-dev/reports/shop > .game-dev/reports/shop/review.json
+```
+
+Check for sandbox skips. The first script exits nonzero for failed task assertions, incomplete calls or mismatched initial games. Preserve the results before any rerun. The second requires the same source checkout and the original local traces. It checks the schedule, initial tree digests, prompts and completed turns. A partial run cannot be treated as a full comparison.
+
+Each game has a read-only economy plan, a writable shop repair and a fresh read-only handoff and release audit. Only the files persist between stages. The runtime observer executes a copy of the proposed script with the original scene and independent inputs. Its report stays outside the writer's game. Read evidence and cost are separate from task grades. The trace's `call.read` field covers game-docs only. Use `targets` for the expected combination of skills and references. In the review, metric arrays are minimum, median and maximum. Missing usage is excluded from cost summaries. Keep generated games, raw session logs and patches local.
