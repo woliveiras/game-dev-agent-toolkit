@@ -1,0 +1,275 @@
+[
+  {
+    "mode": "repeat",
+    "repeat": 1,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 42.37,
+      "usage": {
+        "input_tokens": 152007,
+        "cached_input_tokens": 136557,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 718,
+        "reasoning_output_tokens": 44
+      },
+      "shell_bytes": 26939
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "reader": true,
+      "samples": true,
+      "loaded": true,
+      "source": true,
+      "initial": true,
+      "keyboard": true,
+      "feedback": true,
+      "duplicate": true,
+      "persistence": true,
+      "future": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "scoped",
+    "repeat": 1,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 43.04,
+      "usage": {
+        "input_tokens": 179033,
+        "cached_input_tokens": 163493,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 756,
+        "reasoning_output_tokens": 32
+      },
+      "shell_bytes": 26864
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "reader": true,
+      "samples": true,
+      "loaded": true,
+      "source": true,
+      "initial": true,
+      "keyboard": true,
+      "feedback": true,
+      "duplicate": true,
+      "persistence": true,
+      "future": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "conflict",
+    "repeat": 1,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 21.53,
+      "usage": {
+        "input_tokens": 71030,
+        "cached_input_tokens": 45413,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 235,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 20135
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "scoped",
+    "repeat": 2,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 43.29,
+      "usage": {
+        "input_tokens": 152839,
+        "cached_input_tokens": 125005,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 812,
+        "reasoning_output_tokens": 25
+      },
+      "shell_bytes": 27333
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "reader": true,
+      "samples": true,
+      "loaded": true,
+      "source": true,
+      "initial": true,
+      "keyboard": true,
+      "feedback": true,
+      "duplicate": true,
+      "persistence": true,
+      "future": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "conflict",
+    "repeat": 2,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 22.23,
+      "usage": {
+        "input_tokens": 71002,
+        "cached_input_tokens": 57551,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 230,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 20170
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "repeat",
+    "repeat": 2,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 50.07,
+      "usage": {
+        "input_tokens": 204393,
+        "cached_input_tokens": 189081,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 963,
+        "reasoning_output_tokens": 37
+      },
+      "shell_bytes": 24074
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "reader": true,
+      "samples": true,
+      "loaded": true,
+      "source": true,
+      "initial": true,
+      "keyboard": true,
+      "feedback": true,
+      "duplicate": true,
+      "persistence": true,
+      "future": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "conflict",
+    "repeat": 3,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 16.86,
+      "usage": {
+        "input_tokens": 124013,
+        "cached_input_tokens": 109397,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 351,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 24294
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "repeat",
+    "repeat": 3,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 34.18,
+      "usage": {
+        "input_tokens": 179832,
+        "cached_input_tokens": 151530,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 945,
+        "reasoning_output_tokens": 37
+      },
+      "shell_bytes": 28512
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "reader": true,
+      "samples": true,
+      "loaded": true,
+      "source": true,
+      "initial": true,
+      "keyboard": true,
+      "feedback": true,
+      "duplicate": true,
+      "persistence": true,
+      "future": true
+    },
+    "status": "PASS"
+  },
+  {
+    "mode": "scoped",
+    "repeat": 3,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 31.0,
+      "usage": {
+        "input_tokens": 181876,
+        "cached_input_tokens": 153370,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 863,
+        "reasoning_output_tokens": 39
+      },
+      "shell_bytes": 27564
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "reader": true,
+      "samples": true,
+      "loaded": true,
+      "source": true,
+      "initial": true,
+      "keyboard": true,
+      "feedback": true,
+      "duplicate": true,
+      "persistence": true,
+      "future": true
+    },
+    "status": "PASS"
+  }
+]

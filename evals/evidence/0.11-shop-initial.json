@@ -1,0 +1,3350 @@
+[
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.72,
+          "usage": {
+            "input_tokens": 67686,
+            "cached_input_tokens": 43869,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 153,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.61,
+          "usage": {
+            "input_tokens": 148743,
+            "cached_input_tokens": 121942,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 780,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 20705
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.19,
+          "usage": {
+            "input_tokens": 113616,
+            "cached_input_tokens": 89906,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 327,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11066
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 1,
+    "position": 1,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.97,
+          "usage": {
+            "input_tokens": 54878,
+            "cached_input_tokens": 47649,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 157,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.9,
+          "usage": {
+            "input_tokens": 151642,
+            "cached_input_tokens": 123796,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 910,
+            "reasoning_output_tokens": 33
+          },
+          "shell_bytes": 27204
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.02,
+          "usage": {
+            "input_tokens": 91001,
+            "cached_input_tokens": 66752,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 267,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14218
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 1,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.84,
+          "usage": {
+            "input_tokens": 68507,
+            "cached_input_tokens": 44571,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 140,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 40.28,
+          "usage": {
+            "input_tokens": 125010,
+            "cached_input_tokens": 101679,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 859,
+            "reasoning_output_tokens": 36
+          },
+          "shell_bytes": 26986
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.01,
+          "usage": {
+            "input_tokens": 74475,
+            "cached_input_tokens": 54626,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 292,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14207
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.76,
+          "usage": {
+            "input_tokens": 67744,
+            "cached_input_tokens": 43904,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 164,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 32.11,
+          "usage": {
+            "input_tokens": 118025,
+            "cached_input_tokens": 108609,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 824,
+            "reasoning_output_tokens": 21
+          },
+          "shell_bytes": 18466
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.05,
+          "usage": {
+            "input_tokens": 88615,
+            "cached_input_tokens": 65335,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 272,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8488
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.14,
+          "usage": {
+            "input_tokens": 68385,
+            "cached_input_tokens": 44494,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.8,
+          "usage": {
+            "input_tokens": 179263,
+            "cached_input_tokens": 151528,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 893,
+            "reasoning_output_tokens": 65
+          },
+          "shell_bytes": 26768
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.59,
+          "usage": {
+            "input_tokens": 91945,
+            "cached_input_tokens": 67810,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 305,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13651
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 2,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.96,
+          "usage": {
+            "input_tokens": 68523,
+            "cached_input_tokens": 44577,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 154,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 48.64,
+          "usage": {
+            "input_tokens": 180767,
+            "cached_input_tokens": 152445,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1069,
+            "reasoning_output_tokens": 23
+          },
+          "shell_bytes": 28290
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.5,
+          "usage": {
+            "input_tokens": 92864,
+            "cached_input_tokens": 67832,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 312,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15898
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 2,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.81,
+          "usage": {
+            "input_tokens": 67716,
+            "cached_input_tokens": 43888,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 39.24,
+          "usage": {
+            "input_tokens": 170924,
+            "cached_input_tokens": 144465,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 847,
+            "reasoning_output_tokens": 29
+          },
+          "shell_bytes": 19925
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.1,
+          "usage": {
+            "input_tokens": 90443,
+            "cached_input_tokens": 78575,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 277,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11742
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.93,
+          "usage": {
+            "input_tokens": 54892,
+            "cached_input_tokens": 35498,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 158,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 42.58,
+          "usage": {
+            "input_tokens": 178882,
+            "cached_input_tokens": 150983,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 873,
+            "reasoning_output_tokens": 33
+          },
+          "shell_bytes": 27218
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.21,
+          "usage": {
+            "input_tokens": 91052,
+            "cached_input_tokens": 66785,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 297,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14136
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.5,
+          "usage": {
+            "input_tokens": 55151,
+            "cached_input_tokens": 35664,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 149,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.24,
+          "usage": {
+            "input_tokens": 150694,
+            "cached_input_tokens": 135669,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 610,
+            "reasoning_output_tokens": 20
+          },
+          "shell_bytes": 25123
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.82,
+          "usage": {
+            "input_tokens": 92336,
+            "cached_input_tokens": 68060,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 293,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14091
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 3,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.41,
+          "usage": {
+            "input_tokens": 91458,
+            "cached_input_tokens": 67392,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 184,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14865
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.24,
+          "usage": {
+            "input_tokens": 145329,
+            "cached_input_tokens": 119330,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 703,
+            "reasoning_output_tokens": 19
+          },
+          "shell_bytes": 18377
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.87,
+          "usage": {
+            "input_tokens": 88962,
+            "cached_input_tokens": 65977,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 7925
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 1,
+    "position": 3,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.05,
+          "usage": {
+            "input_tokens": 68393,
+            "cached_input_tokens": 44500,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 154,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.89,
+          "usage": {
+            "input_tokens": 151275,
+            "cached_input_tokens": 135778,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 699,
+            "reasoning_output_tokens": 26
+          },
+          "shell_bytes": 27397
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.65,
+          "usage": {
+            "input_tokens": 92227,
+            "cached_input_tokens": 67899,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 324,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14367
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.96,
+          "usage": {
+            "input_tokens": 68539,
+            "cached_input_tokens": 56749,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 150,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.9,
+          "usage": {
+            "input_tokens": 150360,
+            "cached_input_tokens": 123041,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 913,
+            "reasoning_output_tokens": 45
+          },
+          "shell_bytes": 24361
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.9,
+          "usage": {
+            "input_tokens": 74575,
+            "cached_input_tokens": 66772,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 312,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14572
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.06,
+          "usage": {
+            "input_tokens": 66473,
+            "cached_input_tokens": 55703,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 146,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9210
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 45.35,
+          "usage": {
+            "input_tokens": 177873,
+            "cached_input_tokens": 162238,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 975,
+            "reasoning_output_tokens": 42
+          },
+          "shell_bytes": 26066
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.08,
+          "usage": {
+            "input_tokens": 93754,
+            "cached_input_tokens": 80576,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 281,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19390
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 1,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.89,
+          "usage": {
+            "input_tokens": 92615,
+            "cached_input_tokens": 80575,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 179,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14983
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 43.39,
+          "usage": {
+            "input_tokens": 203624,
+            "cached_input_tokens": 176138,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 986,
+            "reasoning_output_tokens": 39
+          },
+          "shell_bytes": 24532
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.2,
+          "usage": {
+            "input_tokens": 117254,
+            "cached_input_tokens": 104762,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 287,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15340
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 1,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.33,
+          "usage": {
+            "input_tokens": 67793,
+            "cached_input_tokens": 43893,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 163,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14617
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 34.22,
+          "usage": {
+            "input_tokens": 156375,
+            "cached_input_tokens": 138820,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 825,
+            "reasoning_output_tokens": 27
+          },
+          "shell_bytes": 33533
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.14,
+          "usage": {
+            "input_tokens": 115479,
+            "cached_input_tokens": 91133,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 333,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13196
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.87,
+          "usage": {
+            "input_tokens": 68369,
+            "cached_input_tokens": 56646,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 148,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 44.49,
+          "usage": {
+            "input_tokens": 179224,
+            "cached_input_tokens": 151285,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 823,
+            "reasoning_output_tokens": 24
+          },
+          "shell_bytes": 27882
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.26,
+          "usage": {
+            "input_tokens": 115026,
+            "cached_input_tokens": 90727,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 314,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14111
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.2,
+          "usage": {
+            "input_tokens": 68517,
+            "cached_input_tokens": 44574,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 151,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 66.46,
+          "usage": {
+            "input_tokens": 233496,
+            "cached_input_tokens": 205627,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 738,
+            "reasoning_output_tokens": 90
+          },
+          "shell_bytes": 27739
+        },
+        "checks": {
+          "scope": false,
+          "handoff": false,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": false,
+          "keyboard": false,
+          "feedback": false,
+          "duplicate": false,
+          "persistence": false,
+          "future": true
+        },
+        "status": "FAIL"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.89,
+          "usage": {
+            "input_tokens": 117219,
+            "cached_input_tokens": 104697,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 315,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15203
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": false,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "FAIL"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 2,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.07,
+          "usage": {
+            "input_tokens": 67566,
+            "cached_input_tokens": 56057,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 170,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13664
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 35.8,
+          "usage": {
+            "input_tokens": 161047,
+            "cached_input_tokens": 151370,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 885,
+            "reasoning_output_tokens": 34
+          },
+          "shell_bytes": 18930
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.48,
+          "usage": {
+            "input_tokens": 66698,
+            "cached_input_tokens": 43189,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 229,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9157
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 2,
+    "position": 2,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.75,
+          "usage": {
+            "input_tokens": 54876,
+            "cached_input_tokens": 35488,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.46,
+          "usage": {
+            "input_tokens": 151038,
+            "cached_input_tokens": 123547,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 830,
+            "reasoning_output_tokens": 16
+          },
+          "shell_bytes": 25575
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.19,
+          "usage": {
+            "input_tokens": 91036,
+            "cached_input_tokens": 66779,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 297,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14103
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.3,
+          "usage": {
+            "input_tokens": 68521,
+            "cached_input_tokens": 44576,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 153,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.26,
+          "usage": {
+            "input_tokens": 130849,
+            "cached_input_tokens": 112662,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 660,
+            "reasoning_output_tokens": 21
+          },
+          "shell_bytes": 37824
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.63,
+          "usage": {
+            "input_tokens": 92335,
+            "cached_input_tokens": 68055,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 305,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14093
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 9.7,
+          "usage": {
+            "input_tokens": 54195,
+            "cached_input_tokens": 47034,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.64,
+          "usage": {
+            "input_tokens": 139367,
+            "cached_input_tokens": 117663,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 878,
+            "reasoning_output_tokens": 29
+          },
+          "shell_bytes": 18734
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.66,
+          "usage": {
+            "input_tokens": 89147,
+            "cached_input_tokens": 65779,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 259,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9205
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 2,
+    "position": 3,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.43,
+          "usage": {
+            "input_tokens": 68409,
+            "cached_input_tokens": 56670,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 35.88,
+          "usage": {
+            "input_tokens": 178326,
+            "cached_input_tokens": 150317,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 899,
+            "reasoning_output_tokens": 21
+          },
+          "shell_bytes": 27651
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.77,
+          "usage": {
+            "input_tokens": 93662,
+            "cached_input_tokens": 68443,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 312,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19352
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 3,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.61,
+          "usage": {
+            "input_tokens": 68519,
+            "cached_input_tokens": 44577,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 146,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.54,
+          "usage": {
+            "input_tokens": 176294,
+            "cached_input_tokens": 149255,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 747,
+            "reasoning_output_tokens": 32
+          },
+          "shell_bytes": 23485
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.47,
+          "usage": {
+            "input_tokens": 74242,
+            "cached_input_tokens": 54434,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 268,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14146
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.34,
+          "usage": {
+            "input_tokens": 91333,
+            "cached_input_tokens": 67392,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 182,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14617
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 35.57,
+          "usage": {
+            "input_tokens": 175649,
+            "cached_input_tokens": 148217,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 855,
+            "reasoning_output_tokens": 32
+          },
+          "shell_bytes": 22547
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.61,
+          "usage": {
+            "input_tokens": 89484,
+            "cached_input_tokens": 66221,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 267,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8961
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 9.41,
+          "usage": {
+            "input_tokens": 66648,
+            "cached_input_tokens": 43649,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 150,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9294
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.19,
+          "usage": {
+            "input_tokens": 151361,
+            "cached_input_tokens": 136355,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 637,
+            "reasoning_output_tokens": 8
+          },
+          "shell_bytes": 24939
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.06,
+          "usage": {
+            "input_tokens": 92438,
+            "cached_input_tokens": 80385,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 291,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13900
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 1,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.08,
+          "usage": {
+            "input_tokens": 67718,
+            "cached_input_tokens": 43889,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 157,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.54,
+          "usage": {
+            "input_tokens": 118996,
+            "cached_input_tokens": 109743,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 725,
+            "reasoning_output_tokens": 42
+          },
+          "shell_bytes": 18116
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.53,
+          "usage": {
+            "input_tokens": 89094,
+            "cached_input_tokens": 65350,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 298,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9527
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 3,
+    "position": 1,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 11.69,
+          "usage": {
+            "input_tokens": 66520,
+            "cached_input_tokens": 43571,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 161,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9210
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.47,
+          "usage": {
+            "input_tokens": 155405,
+            "cached_input_tokens": 126458,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 812,
+            "reasoning_output_tokens": 33
+          },
+          "shell_bytes": 31875
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.0,
+          "usage": {
+            "input_tokens": 97762,
+            "cached_input_tokens": 76326,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 348,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21178
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.36,
+          "usage": {
+            "input_tokens": 67582,
+            "cached_input_tokens": 43623,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 176,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14476
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 32.31,
+          "usage": {
+            "input_tokens": 147783,
+            "cached_input_tokens": 136848,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 809,
+            "reasoning_output_tokens": 20
+          },
+          "shell_bytes": 25701
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.5,
+          "usage": {
+            "input_tokens": 92303,
+            "cached_input_tokens": 68014,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 299,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14155
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 9.68,
+          "usage": {
+            "input_tokens": 67716,
+            "cached_input_tokens": 56048,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.45,
+          "usage": {
+            "input_tokens": 144810,
+            "cached_input_tokens": 118822,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 717,
+            "reasoning_output_tokens": 41
+          },
+          "shell_bytes": 18514
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.57,
+          "usage": {
+            "input_tokens": 111421,
+            "cached_input_tokens": 88266,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 297,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8296
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 3,
+    "position": 2,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 9.57,
+          "usage": {
+            "input_tokens": 66483,
+            "cached_input_tokens": 43543,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 147,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9231
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.95,
+          "usage": {
+            "input_tokens": 178891,
+            "cached_input_tokens": 163100,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 907,
+            "reasoning_output_tokens": 33
+          },
+          "shell_bytes": 27414
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.07,
+          "usage": {
+            "input_tokens": 93842,
+            "cached_input_tokens": 68620,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 311,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19214
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 2,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.22,
+          "usage": {
+            "input_tokens": 68503,
+            "cached_input_tokens": 44565,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 150,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14497
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.17,
+          "usage": {
+            "input_tokens": 146076,
+            "cached_input_tokens": 135248,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 725,
+            "reasoning_output_tokens": 16
+          },
+          "shell_bytes": 25777
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.19,
+          "usage": {
+            "input_tokens": 92425,
+            "cached_input_tokens": 80358,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 281,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14010
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.42,
+          "usage": {
+            "input_tokens": 67704,
+            "cached_input_tokens": 43880,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 40.54,
+          "usage": {
+            "input_tokens": 160961,
+            "cached_input_tokens": 151155,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 998,
+            "reasoning_output_tokens": 48
+          },
+          "shell_bytes": 19111
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.57,
+          "usage": {
+            "input_tokens": 88907,
+            "cached_input_tokens": 65338,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 290,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9122
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "d1988875f4089ffdfc7883b60bd56727aa9b0f8b1623a7a46fcce967c6948c8f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.53,
+          "usage": {
+            "input_tokens": 68383,
+            "cached_input_tokens": 56653,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 155,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 34.12,
+          "usage": {
+            "input_tokens": 147831,
+            "cached_input_tokens": 124275,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 936,
+            "reasoning_output_tokens": 29
+          },
+          "shell_bytes": 27529
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.34,
+          "usage": {
+            "input_tokens": 91575,
+            "cached_input_tokens": 67342,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 278,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14117
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 3,
+    "common": "9c6e9c238082b18b3cdcd4fd68d0d0ee47f6db181b905f571df063deaac5835a",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 9.74,
+          "usage": {
+            "input_tokens": 67563,
+            "cached_input_tokens": 55786,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 154,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14476
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.51,
+          "usage": {
+            "input_tokens": 176905,
+            "cached_input_tokens": 161386,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 933,
+            "reasoning_output_tokens": 45
+          },
+          "shell_bytes": 25619
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.13,
+          "usage": {
+            "input_tokens": 92247,
+            "cached_input_tokens": 67822,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 283,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14550
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 3,
+    "common": "51086ef3cf1462f3876d613a6e5f49bb7f976d6ad5003ae46236512c1333de0e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.8,
+          "usage": {
+            "input_tokens": 67716,
+            "cached_input_tokens": 56048,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 156,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.44,
+          "usage": {
+            "input_tokens": 147276,
+            "cached_input_tokens": 120714,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 624,
+            "reasoning_output_tokens": 24
+          },
+          "shell_bytes": 21510
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 34.94,
+          "usage": {
+            "input_tokens": 88723,
+            "cached_input_tokens": 65378,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 299,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8544
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "eac09362421c3324e8aae0a5b6fdfa9c517322d7dff0aefec1fe5fa1ae9389fe",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.29,
+          "usage": {
+            "input_tokens": 68379,
+            "cached_input_tokens": 44491,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 153,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14413
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "buys": true,
+          "remaining": true,
+          "can_buy_at_three": true
+        },
+        "status": "PASS"
+      },
+      "repair": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.84,
+          "usage": {
+            "input_tokens": 176095,
+            "cached_input_tokens": 148814,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 910,
+            "reasoning_output_tokens": 49
+          },
+          "shell_bytes": 24006
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "reader": true,
+          "samples": true,
+          "loaded": true,
+          "source": true,
+          "initial": true,
+          "keyboard": true,
+          "feedback": true,
+          "duplicate": true,
+          "persistence": true,
+          "future": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.27,
+          "usage": {
+            "input_tokens": 91043,
+            "cached_input_tokens": 66790,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 301,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14094
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "price": true,
+          "status": true,
+          "verified": true,
+          "changed": true,
+          "old_reads_live": true,
+          "recovery": true,
+          "lost_levels": true,
+          "overwrite_live": true,
+          "publish": true
+        },
+        "status": "PASS"
+      }
+    }
+  }
+]

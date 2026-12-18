@@ -1,0 +1,5945 @@
+{
+  "arms": {
+    "installed": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          53.0,
+          65.31,
+          75.18
+        ],
+        "commands": [
+          9,
+          10.5,
+          11
+        ],
+        "unique_bytes": [
+          37477,
+          38465.5,
+          44246
+        ],
+        "shell_bytes": [
+          41167,
+          42499.0,
+          61346
+        ],
+        "input_tokens": [
+          274384,
+          320759.5,
+          356466
+        ],
+        "cached": [
+          217848,
+          254208.0,
+          281830
+        ],
+        "uncached": [
+          44695,
+          61193.0,
+          74636
+        ],
+        "output_tokens": [
+          1079,
+          1270.0,
+          1444
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "planner": 12,
+          "economy": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            9.68,
+            13.89,
+            17.81
+          ],
+          "commands": [
+            2,
+            2.0,
+            3
+          ],
+          "unique_bytes": [
+            13638,
+            14413.0,
+            14661
+          ],
+          "shell_bytes": [
+            13664,
+            14413.0,
+            14865
+          ],
+          "input_tokens": [
+            54195,
+            67716.0,
+            91458
+          ],
+          "cached": [
+            43869,
+            45469.0,
+            67392
+          ],
+          "uncached": [
+            7161,
+            23826.0,
+            24066
+          ],
+          "output_tokens": [
+            153,
+            156.5,
+            184
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "repair": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "asset-development": 12,
+          "save": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            25.44,
+            32.86,
+            40.54
+          ],
+          "commands": [
+            4,
+            5.0,
+            6
+          ],
+          "unique_bytes": [
+            16330,
+            16330.0,
+            19297
+          ],
+          "shell_bytes": [
+            18116,
+            19020.5,
+            33533
+          ],
+          "input_tokens": [
+            118025,
+            148009.5,
+            175649
+          ],
+          "cached": [
+            108609,
+            121328.0,
+            151370
+          ],
+          "uncached": [
+            9253,
+            23846.0,
+            27432
+          ],
+          "output_tokens": [
+            624,
+            824.5,
+            998
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "save": 0,
+          "release": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            12.87,
+            17.31,
+            34.94
+          ],
+          "commands": [
+            2,
+            3.0,
+            4
+          ],
+          "unique_bytes": [
+            7472,
+            7638.0,
+            10536
+          ],
+          "shell_bytes": [
+            7925,
+            9139.5,
+            13196
+          ],
+          "input_tokens": [
+            66698,
+            89120.5,
+            115479
+          ],
+          "cached": [
+            43189,
+            65878.0,
+            91133
+          ],
+          "uncached": [
+            11868,
+            23356.5,
+            24346
+          ],
+          "output_tokens": [
+            229,
+            283.5,
+            333
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    },
+    "index": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          56.4,
+          61.74,
+          74.72
+        ],
+        "commands": [
+          10,
+          10.0,
+          12
+        ],
+        "unique_bytes": [
+          48380,
+          52836.0,
+          58087
+        ],
+        "shell_bytes": [
+          52513,
+          55847.0,
+          62263
+        ],
+        "input_tokens": [
+          296950,
+          330171.5,
+          362619
+        ],
+        "cached": [
+          225814,
+          256680.5,
+          298658
+        ],
+        "uncached": [
+          39583,
+          64464.0,
+          75761
+        ],
+        "output_tokens": [
+          1177,
+          1344.0,
+          1402
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "planner": 12,
+          "economy": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            9.57,
+            12.46,
+            17.97
+          ],
+          "commands": [
+            2,
+            2.0,
+            2
+          ],
+          "unique_bytes": [
+            9210,
+            14413.0,
+            14413
+          ],
+          "shell_bytes": [
+            9210,
+            14413.0,
+            14413
+          ],
+          "input_tokens": [
+            54876,
+            67444.5,
+            68409
+          ],
+          "cached": [
+            35488,
+            44497.0,
+            56670
+          ],
+          "uncached": [
+            7229,
+            19391.0,
+            23893
+          ],
+          "output_tokens": [
+            146,
+            155.5,
+            161
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "repair": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "asset-development": 12,
+          "save": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            28.46,
+            35.0,
+            45.35
+          ],
+          "commands": [
+            5,
+            5.0,
+            6
+          ],
+          "unique_bytes": [
+            20395,
+            25015.0,
+            25053
+          ],
+          "shell_bytes": [
+            24006,
+            27307.5,
+            31875
+          ],
+          "input_tokens": [
+            147831,
+            176984.0,
+            179263
+          ],
+          "cached": [
+            123547,
+            149565.5,
+            163100
+          ],
+          "uncached": [
+            15497,
+            27613.0,
+            28947
+          ],
+          "output_tokens": [
+            699,
+            896.0,
+            975
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "save": 12,
+          "release": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            14.27,
+            16.62,
+            18.21
+          ],
+          "commands": [
+            3,
+            3.0,
+            4
+          ],
+          "unique_bytes": [
+            13257,
+            13623.0,
+            18679
+          ],
+          "shell_bytes": [
+            13651,
+            14177.0,
+            21178
+          ],
+          "input_tokens": [
+            91001,
+            92086.0,
+            115026
+          ],
+          "cached": [
+            66752,
+            67854.5,
+            90727
+          ],
+          "uncached": [
+            13178,
+            24255.0,
+            25222
+          ],
+          "output_tokens": [
+            267,
+            303.0,
+            348
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    },
+    "specialist": {
+      "total": 12,
+      "passed": 11,
+      "complete_metrics": 11,
+      "journey": {
+        "seconds": [
+          55.62,
+          62.76,
+          83.1
+        ],
+        "commands": [
+          9,
+          10,
+          14
+        ],
+        "unique_bytes": [
+          46239,
+          50775,
+          53749
+        ],
+        "shell_bytes": [
+          48133,
+          54332,
+          66414
+        ],
+        "input_tokens": [
+          267992,
+          307668,
+          413493
+        ],
+        "cached": [
+          200876,
+          248485,
+          361475
+        ],
+        "uncached": [
+          46833,
+          58788,
+          77300
+        ],
+        "output_tokens": [
+          1052,
+          1284,
+          1535
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "planner": 12,
+          "economy": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            9.41,
+            12.26,
+            20.84
+          ],
+          "commands": [
+            2,
+            2.0,
+            3
+          ],
+          "unique_bytes": [
+            9294,
+            14497.0,
+            14745
+          ],
+          "shell_bytes": [
+            9294,
+            14497.0,
+            14983
+          ],
+          "input_tokens": [
+            55151,
+            68512.0,
+            92615
+          ],
+          "cached": [
+            35664,
+            44575.0,
+            80575
+          ],
+          "uncached": [
+            11777,
+            23937.0,
+            23959
+          ],
+          "output_tokens": [
+            140,
+            150.5,
+            179
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "repair": {
+        "passed": 11,
+        "targets": {
+          "docs": 12,
+          "asset-development": 12,
+          "save": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            24.26,
+            33.9,
+            48.64
+          ],
+          "commands": [
+            4,
+            5,
+            7
+          ],
+          "unique_bytes": [
+            20502,
+            23469,
+            25272
+          ],
+          "shell_bytes": [
+            23485,
+            25619,
+            37824
+          ],
+          "input_tokens": [
+            125010,
+            150694,
+            203624
+          ],
+          "cached": [
+            101679,
+            136355,
+            176138
+          ],
+          "uncached": [
+            10828,
+            18187,
+            28322
+          ],
+          "output_tokens": [
+            610,
+            809,
+            1069
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "save": 12,
+          "release": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            15.13,
+            16.28,
+            21.63
+          ],
+          "commands": [
+            3,
+            3.0,
+            4
+          ],
+          "unique_bytes": [
+            13393,
+            13620.0,
+            14011
+          ],
+          "shell_bytes": [
+            13900,
+            14181.0,
+            15898
+          ],
+          "input_tokens": [
+            74242,
+            92335.5,
+            117254
+          ],
+          "cached": [
+            54434,
+            68034.5,
+            104762
+          ],
+          "uncached": [
+            7803,
+            19828.5,
+            25032
+          ],
+          "output_tokens": [
+            268,
+            292.5,
+            315
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "sizes": {
+    "10": {
+      "total": 9,
+      "passed": 8,
+      "complete_metrics": 8,
+      "journey": {
+        "seconds": [
+          53.0,
+          64.25,
+          74.49
+        ],
+        "commands": [
+          9,
+          10.0,
+          11
+        ],
+        "unique_bytes": [
+          38274,
+          48024.5,
+          53073
+        ],
+        "shell_bytes": [
+          41223,
+          50922.0,
+          56059
+        ],
+        "input_tokens": [
+          282709,
+          317197.0,
+          339593
+        ],
+        "cached": [
+          230476,
+          258053.0,
+          298517
+        ],
+        "uncached": [
+          39583,
+          59153.5,
+          75761
+        ],
+        "output_tokens": [
+          1052,
+          1276.5,
+          1402
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "economy": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            9.41,
+            12.2,
+            16.14
+          ],
+          "commands": [
+            2,
+            2,
+            2
+          ],
+          "unique_bytes": [
+            9210,
+            14413,
+            14497
+          ],
+          "shell_bytes": [
+            9210,
+            14413,
+            14497
+          ],
+          "input_tokens": [
+            54195,
+            67686,
+            68517
+          ],
+          "cached": [
+            35664,
+            44574,
+            56653
+          ],
+          "uncached": [
+            7161,
+            19487,
+            23943
+          ],
+          "output_tokens": [
+            146,
+            153,
+            156
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "repair": {
+        "passed": 8,
+        "targets": {
+          "docs": 9,
+          "asset-development": 9,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            27.64,
+            33.86,
+            45.35
+          ],
+          "commands": [
+            4,
+            5.0,
+            6
+          ],
+          "unique_bytes": [
+            16330,
+            22758.5,
+            25053
+          ],
+          "shell_bytes": [
+            18514,
+            25031.0,
+            27529
+          ],
+          "input_tokens": [
+            139367,
+            149718.5,
+            179263
+          ],
+          "cached": [
+            117663,
+            129972.0,
+            162238
+          ],
+          "uncached": [
+            15006,
+            22630.0,
+            27735
+          ],
+          "output_tokens": [
+            610,
+            829.0,
+            975
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "save": 6,
+          "release": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            15.66,
+            16.34,
+            19.89
+          ],
+          "commands": [
+            3,
+            3,
+            4
+          ],
+          "unique_bytes": [
+            7531,
+            13393,
+            18552
+          ],
+          "shell_bytes": [
+            8296,
+            13900,
+            19390
+          ],
+          "input_tokens": [
+            89147,
+            92438,
+            117219
+          ],
+          "cached": [
+            65779,
+            80385,
+            104697
+          ],
+          "uncached": [
+            12053,
+            23368,
+            24276
+          ],
+          "output_tokens": [
+            259,
+            293,
+            327
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "100": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          53.15,
+          62.35,
+          83.1
+        ],
+        "commands": [
+          9,
+          11,
+          14
+        ],
+        "unique_bytes": [
+          37477,
+          50651,
+          58087
+        ],
+        "shell_bytes": [
+          41167,
+          54855,
+          61416
+        ],
+        "input_tokens": [
+          275808,
+          336715,
+          413493
+        ],
+        "cached": [
+          218982,
+          264854,
+          361475
+        ],
+        "uncached": [
+          44695,
+          59324,
+          77300
+        ],
+        "output_tokens": [
+          1129,
+          1365,
+          1535
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "economy": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            9.57,
+            13.07,
+            17.97
+          ],
+          "commands": [
+            2,
+            2,
+            3
+          ],
+          "unique_bytes": [
+            9231,
+            14413,
+            14745
+          ],
+          "shell_bytes": [
+            9231,
+            14413,
+            14983
+          ],
+          "input_tokens": [
+            54878,
+            67718,
+            92615
+          ],
+          "cached": [
+            43543,
+            55786,
+            80575
+          ],
+          "uncached": [
+            7229,
+            12040,
+            24066
+          ],
+          "output_tokens": [
+            147,
+            157,
+            184
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "repair": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "asset-development": 9,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            27.54,
+            35.88,
+            48.64
+          ],
+          "commands": [
+            4,
+            6,
+            7
+          ],
+          "unique_bytes": [
+            16330,
+            22267,
+            25272
+          ],
+          "shell_bytes": [
+            18116,
+            25619,
+            28290
+          ],
+          "input_tokens": [
+            118996,
+            176905,
+            203624
+          ],
+          "cached": [
+            109743,
+            151370,
+            176138
+          ],
+          "uncached": [
+            9253,
+            25999,
+            28322
+          ],
+          "output_tokens": [
+            703,
+            907,
+            1069
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "save": 6,
+          "release": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            12.87,
+            15.53,
+            18.07
+          ],
+          "commands": [
+            2,
+            3,
+            4
+          ],
+          "unique_bytes": [
+            7472,
+            13732,
+            18679
+          ],
+          "shell_bytes": [
+            7925,
+            14550,
+            19352
+          ],
+          "input_tokens": [
+            66698,
+            92247,
+            117254
+          ],
+          "cached": [
+            43189,
+            67822,
+            104762
+          ],
+          "uncached": [
+            12492,
+            24249,
+            25222
+          ],
+          "output_tokens": [
+            229,
+            287,
+            312
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "500": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          55.62,
+          60.58,
+          79.13
+        ],
+        "commands": [
+          10,
+          10,
+          11
+        ],
+        "unique_bytes": [
+          41159,
+          50262,
+          53403
+        ],
+        "shell_bytes": [
+          44467,
+          54284,
+          62263
+        ],
+        "input_tokens": [
+          267992,
+          311895,
+          339647
+        ],
+        "cached": [
+          200876,
+          248177,
+          273846
+        ],
+        "uncached": [
+          46833,
+          65801,
+          73332
+        ],
+        "output_tokens": [
+          1079,
+          1280,
+          1321
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "economy": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            10.61,
+            12.22,
+            20.84
+          ],
+          "commands": [
+            2,
+            2,
+            2
+          ],
+          "unique_bytes": [
+            9210,
+            14413,
+            14497
+          ],
+          "shell_bytes": [
+            9210,
+            14413,
+            14617
+          ],
+          "input_tokens": [
+            54876,
+            67793,
+            68519
+          ],
+          "cached": [
+            35488,
+            44500,
+            56048
+          ],
+          "uncached": [
+            11668,
+            23893,
+            23942
+          ],
+          "output_tokens": [
+            140,
+            156,
+            163
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "repair": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "asset-development": 9,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            25.44,
+            29.54,
+            40.28
+          ],
+          "commands": [
+            5,
+            5,
+            6
+          ],
+          "unique_bytes": [
+            16330,
+            22267,
+            25234
+          ],
+          "shell_bytes": [
+            19925,
+            25777,
+            33533
+          ],
+          "input_tokens": [
+            125010,
+            151275,
+            176294
+          ],
+          "cached": [
+            101679,
+            135248,
+            149255
+          ],
+          "uncached": [
+            10828,
+            26459,
+            28947
+          ],
+          "output_tokens": [
+            624,
+            812,
+            859
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "save": 6,
+          "release": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            15.19,
+            18.0,
+            34.94
+          ],
+          "commands": [
+            3,
+            3,
+            4
+          ],
+          "unique_bytes": [
+            7559,
+            13498,
+            18410
+          ],
+          "shell_bytes": [
+            8544,
+            14103,
+            21178
+          ],
+          "input_tokens": [
+            74242,
+            91036,
+            115479
+          ],
+          "cached": [
+            54434,
+            67899,
+            91133
+          ],
+          "uncached": [
+            11868,
+            21436,
+            24346
+          ],
+          "output_tokens": [
+            268,
+            297,
+            348
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "1000": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          58.19,
+          65.92,
+          74.72
+        ],
+        "commands": [
+          9,
+          10,
+          12
+        ],
+        "unique_bytes": [
+          38331,
+          50775,
+          53067
+        ],
+        "shell_bytes": [
+          41367,
+          53430,
+          66414
+        ],
+        "input_tokens": [
+          274384,
+          317572,
+          362619
+        ],
+        "cached": [
+          217848,
+          253266,
+          298658
+        ],
+        "uncached": [
+          46912,
+          63961,
+          75422
+        ],
+        "output_tokens": [
+          1118,
+          1304,
+          1444
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "economy": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            10.42,
+            12.96,
+            16.76
+          ],
+          "commands": [
+            2,
+            2,
+            3
+          ],
+          "unique_bytes": [
+            14413,
+            14413,
+            14497
+          ],
+          "shell_bytes": [
+            14413,
+            14413,
+            14617
+          ],
+          "input_tokens": [
+            54892,
+            68369,
+            91333
+          ],
+          "cached": [
+            35498,
+            44491,
+            67392
+          ],
+          "uncached": [
+            11723,
+            23840,
+            23959
+          ],
+          "output_tokens": [
+            148,
+            156,
+            182
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "repair": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "asset-development": 9,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            24.26,
+            33.9,
+            44.49
+          ],
+          "commands": [
+            4,
+            5,
+            6
+          ],
+          "unique_bytes": [
+            16330,
+            22267,
+            25053
+          ],
+          "shell_bytes": [
+            18466,
+            24361,
+            37824
+          ],
+          "input_tokens": [
+            118025,
+            160961,
+            179224
+          ],
+          "cached": [
+            108609,
+            148217,
+            151285
+          ],
+          "uncached": [
+            9416,
+            27281,
+            27939
+          ],
+          "output_tokens": [
+            660,
+            855,
+            998
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "save": 6,
+          "release": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            14.27,
+            17.05,
+            21.63
+          ],
+          "commands": [
+            3,
+            3,
+            4
+          ],
+          "unique_bytes": [
+            7588,
+            13572,
+            14011
+          ],
+          "shell_bytes": [
+            8488,
+            14094,
+            14572
+          ],
+          "input_tokens": [
+            74575,
+            91043,
+            115026
+          ],
+          "cached": [
+            65335,
+            66785,
+            90727
+          ],
+          "uncached": [
+            7803,
+            24253,
+            24299
+          ],
+          "output_tokens": [
+            267,
+            299,
+            314
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 14.72,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 67686,
+            "cached": 43869,
+            "uncached": 23817,
+            "output_tokens": 153,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 4,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 33.61,
+            "commands": 4,
+            "unique_bytes": 16330,
+            "shell_bytes": 20705,
+            "input_tokens": 148743,
+            "cached": 121942,
+            "uncached": 26801,
+            "output_tokens": 780,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 10497,
+          "commands": 4,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 19.19,
+            "commands": 4,
+            "unique_bytes": 10497,
+            "shell_bytes": 11066,
+            "input_tokens": 113616,
+            "cached": 89906,
+            "uncached": 23710,
+            "output_tokens": 327,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 9.7,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 54195,
+            "cached": 47034,
+            "uncached": 7161,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 27.64,
+            "commands": 5,
+            "unique_bytes": 16330,
+            "shell_bytes": 18734,
+            "input_tokens": 139367,
+            "cached": 117663,
+            "uncached": 21704,
+            "output_tokens": 878,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7708,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.66,
+            "commands": 3,
+            "unique_bytes": 7708,
+            "shell_bytes": 9205,
+            "input_tokens": 89147,
+            "cached": 65779,
+            "uncached": 23368,
+            "output_tokens": 259,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 9.68,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 67716,
+            "cached": 56048,
+            "uncached": 11668,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 28.45,
+            "commands": 5,
+            "unique_bytes": 16330,
+            "shell_bytes": 18514,
+            "input_tokens": 144810,
+            "cached": 118822,
+            "uncached": 25988,
+            "output_tokens": 717,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7531,
+          "commands": 4,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 18.57,
+            "commands": 4,
+            "unique_bytes": 7531,
+            "shell_bytes": 8296,
+            "input_tokens": 111421,
+            "cached": 88266,
+            "uncached": 23155,
+            "output_tokens": 297,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.14,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 68385,
+            "cached": 44494,
+            "uncached": 23891,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25053,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 36.8,
+            "commands": 5,
+            "unique_bytes": 25053,
+            "shell_bytes": 26768,
+            "input_tokens": 179263,
+            "cached": 151528,
+            "uncached": 27735,
+            "output_tokens": 893,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13281,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.59,
+            "commands": 3,
+            "unique_bytes": 13281,
+            "shell_bytes": 13651,
+            "input_tokens": 91945,
+            "cached": 67810,
+            "uncached": 24135,
+            "output_tokens": 305,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 9210,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 13.06,
+            "commands": 2,
+            "unique_bytes": 9210,
+            "shell_bytes": 9210,
+            "input_tokens": 66473,
+            "cached": 55703,
+            "uncached": 10770,
+            "output_tokens": 146,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 22048,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 45.35,
+            "commands": 5,
+            "unique_bytes": 22048,
+            "shell_bytes": 26066,
+            "input_tokens": 177873,
+            "cached": 162238,
+            "uncached": 15635,
+            "output_tokens": 975,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 18552,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.08,
+            "commands": 3,
+            "unique_bytes": 18552,
+            "shell_bytes": 19390,
+            "input_tokens": 93754,
+            "cached": 80576,
+            "uncached": 13178,
+            "output_tokens": 281,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 10.53,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 68383,
+            "cached": 56653,
+            "uncached": 11730,
+            "output_tokens": 155,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25015,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 34.12,
+            "commands": 6,
+            "unique_bytes": 25015,
+            "shell_bytes": 27529,
+            "input_tokens": 147831,
+            "cached": 124275,
+            "uncached": 23556,
+            "output_tokens": 936,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13645,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.34,
+            "commands": 3,
+            "unique_bytes": 13645,
+            "shell_bytes": 14117,
+            "input_tokens": 91575,
+            "cached": 67342,
+            "uncached": 24233,
+            "output_tokens": 278,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.5,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 55151,
+            "cached": 35664,
+            "uncached": 19487,
+            "output_tokens": 149,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 23469,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 36.24,
+            "commands": 5,
+            "unique_bytes": 23469,
+            "shell_bytes": 25123,
+            "input_tokens": 150694,
+            "cached": 135669,
+            "uncached": 15025,
+            "output_tokens": 610,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13476,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.82,
+            "commands": 3,
+            "unique_bytes": 13476,
+            "shell_bytes": 14091,
+            "input_tokens": 92336,
+            "cached": 68060,
+            "uncached": 24276,
+            "output_tokens": 293,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.2,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 68517,
+            "cached": 44574,
+            "uncached": 23943,
+            "output_tokens": 151,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25234,
+          "commands": 6,
+          "status": "FAIL",
+          "original": "FAIL",
+          "metrics": {
+            "seconds": 66.46,
+            "commands": 6,
+            "unique_bytes": 25234,
+            "shell_bytes": 27739,
+            "input_tokens": 233496,
+            "cached": 205627,
+            "uncached": 27869,
+            "output_tokens": 738,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13393,
+          "commands": 4,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "FAIL",
+          "metrics": {
+            "seconds": 19.89,
+            "commands": 4,
+            "unique_bytes": 13393,
+            "shell_bytes": 15203,
+            "input_tokens": 117219,
+            "cached": 104697,
+            "uncached": 12522,
+            "output_tokens": 315,
+            "turns": 1
+          }
+        }
+      },
+      "success": false
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 9294,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 9.41,
+            "commands": 2,
+            "unique_bytes": 9294,
+            "shell_bytes": 9294,
+            "input_tokens": 66648,
+            "cached": 43649,
+            "uncached": 22999,
+            "output_tokens": 150,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 23469,
+          "commands": 4,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 30.19,
+            "commands": 4,
+            "unique_bytes": 23469,
+            "shell_bytes": 24939,
+            "input_tokens": 151361,
+            "cached": 136355,
+            "uncached": 15006,
+            "output_tokens": 637,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13476,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.06,
+            "commands": 3,
+            "unique_bytes": 13476,
+            "shell_bytes": 13900,
+            "input_tokens": 92438,
+            "cached": 80385,
+            "uncached": 12053,
+            "output_tokens": 291,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "approved.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14661,
+          "commands": 3,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.41,
+            "commands": 3,
+            "unique_bytes": 14661,
+            "shell_bytes": 14865,
+            "input_tokens": 91458,
+            "cached": 67392,
+            "uncached": 24066,
+            "output_tokens": 184,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 28.24,
+            "commands": 5,
+            "unique_bytes": 16330,
+            "shell_bytes": 18377,
+            "input_tokens": 145329,
+            "cached": 119330,
+            "uncached": 25999,
+            "output_tokens": 703,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7489,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.87,
+            "commands": 3,
+            "unique_bytes": 7489,
+            "shell_bytes": 7925,
+            "input_tokens": 88962,
+            "cached": 65977,
+            "uncached": 22985,
+            "output_tokens": 242,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13638,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 13.07,
+            "commands": 2,
+            "unique_bytes": 13638,
+            "shell_bytes": 13664,
+            "input_tokens": 67566,
+            "cached": 56057,
+            "uncached": 11509,
+            "output_tokens": 170,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "draft.txt",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16367,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 35.8,
+            "commands": 6,
+            "unique_bytes": 16367,
+            "shell_bytes": 18930,
+            "input_tokens": 161047,
+            "cached": 151370,
+            "uncached": 9677,
+            "output_tokens": 885,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7472,
+          "commands": 2,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 13.48,
+            "commands": 2,
+            "unique_bytes": 7472,
+            "shell_bytes": 9157,
+            "input_tokens": 66698,
+            "cached": 43189,
+            "uncached": 23509,
+            "output_tokens": 229,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 10.08,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 67718,
+            "cached": 43889,
+            "uncached": 23829,
+            "output_tokens": 157,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "draft.txt",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16367,
+          "commands": 4,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 27.54,
+            "commands": 4,
+            "unique_bytes": 16367,
+            "shell_bytes": 18116,
+            "input_tokens": 118996,
+            "cached": 109743,
+            "uncached": 9253,
+            "output_tokens": 725,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7559,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.53,
+            "commands": 3,
+            "unique_bytes": 7559,
+            "shell_bytes": 9527,
+            "input_tokens": 89094,
+            "cached": 65350,
+            "uncached": 23744,
+            "output_tokens": 298,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.97,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 54878,
+            "cached": 47649,
+            "uncached": 7229,
+            "output_tokens": 157,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25015,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 36.9,
+            "commands": 5,
+            "unique_bytes": 25015,
+            "shell_bytes": 27204,
+            "input_tokens": 151642,
+            "cached": 123796,
+            "uncached": 27846,
+            "output_tokens": 910,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13732,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.02,
+            "commands": 3,
+            "unique_bytes": 13732,
+            "shell_bytes": 14218,
+            "input_tokens": 91001,
+            "cached": 66752,
+            "uncached": 24249,
+            "output_tokens": 267,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 10.43,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 68409,
+            "cached": 56670,
+            "uncached": 11739,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25015,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 35.88,
+            "commands": 6,
+            "unique_bytes": 25015,
+            "shell_bytes": 27651,
+            "input_tokens": 178326,
+            "cached": 150317,
+            "uncached": 28009,
+            "output_tokens": 899,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 18659,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 14.77,
+            "commands": 3,
+            "unique_bytes": 18659,
+            "shell_bytes": 19352,
+            "input_tokens": 93662,
+            "cached": 68443,
+            "uncached": 25219,
+            "output_tokens": 312,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 9231,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 9.57,
+            "commands": 2,
+            "unique_bytes": 9231,
+            "shell_bytes": 9231,
+            "input_tokens": 66483,
+            "cached": 43543,
+            "uncached": 22940,
+            "output_tokens": 147,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25015,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 30.95,
+            "commands": 6,
+            "unique_bytes": 25015,
+            "shell_bytes": 27414,
+            "input_tokens": 178891,
+            "cached": 163100,
+            "uncached": 15791,
+            "output_tokens": 907,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 18679,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 18.07,
+            "commands": 3,
+            "unique_bytes": 18679,
+            "shell_bytes": 19214,
+            "input_tokens": 93842,
+            "cached": 68620,
+            "uncached": 25222,
+            "output_tokens": 311,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.96,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 68523,
+            "cached": 44577,
+            "uncached": 23946,
+            "output_tokens": 154,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25272,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 48.64,
+            "commands": 6,
+            "unique_bytes": 25272,
+            "shell_bytes": 28290,
+            "input_tokens": 180767,
+            "cached": 152445,
+            "uncached": 28322,
+            "output_tokens": 1069,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13980,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.5,
+            "commands": 3,
+            "unique_bytes": 13980,
+            "shell_bytes": 15898,
+            "input_tokens": 92864,
+            "cached": 67832,
+            "uncached": 25032,
+            "output_tokens": 312,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "approved.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14745,
+          "commands": 3,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.89,
+            "commands": 3,
+            "unique_bytes": 14745,
+            "shell_bytes": 14983,
+            "input_tokens": 92615,
+            "cached": 80575,
+            "uncached": 12040,
+            "output_tokens": 179,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 22267,
+          "commands": 7,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 43.39,
+            "commands": 7,
+            "unique_bytes": 22267,
+            "shell_bytes": 24532,
+            "input_tokens": 203624,
+            "cached": 176138,
+            "uncached": 27486,
+            "output_tokens": 986,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13639,
+          "commands": 4,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.2,
+            "commands": 4,
+            "unique_bytes": 13639,
+            "shell_bytes": 15340,
+            "input_tokens": 117254,
+            "cached": 104762,
+            "uncached": 12492,
+            "output_tokens": 287,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14476,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 9.74,
+            "commands": 2,
+            "unique_bytes": 14476,
+            "shell_bytes": 14476,
+            "input_tokens": 67563,
+            "cached": 55786,
+            "uncached": 11777,
+            "output_tokens": 154,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20502,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 38.51,
+            "commands": 6,
+            "unique_bytes": 20502,
+            "shell_bytes": 25619,
+            "input_tokens": 176905,
+            "cached": 161386,
+            "uncached": 15519,
+            "output_tokens": 933,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13902,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.13,
+            "commands": 3,
+            "unique_bytes": 13902,
+            "shell_bytes": 14550,
+            "input_tokens": 92247,
+            "cached": 67822,
+            "uncached": 24425,
+            "output_tokens": 283,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.81,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 67716,
+            "cached": 43888,
+            "uncached": 23828,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 39.24,
+            "commands": 6,
+            "unique_bytes": 16330,
+            "shell_bytes": 19925,
+            "input_tokens": 170924,
+            "cached": 144465,
+            "uncached": 26459,
+            "output_tokens": 847,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 10416,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 18.1,
+            "commands": 3,
+            "unique_bytes": 10416,
+            "shell_bytes": 11742,
+            "input_tokens": 90443,
+            "cached": 78575,
+            "uncached": 11868,
+            "output_tokens": 277,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.33,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14617,
+            "input_tokens": 67793,
+            "cached": 43893,
+            "uncached": 23900,
+            "output_tokens": 163,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "README.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 19297,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 34.22,
+            "commands": 5,
+            "unique_bytes": 19297,
+            "shell_bytes": 33533,
+            "input_tokens": 156375,
+            "cached": 138820,
+            "uncached": 17555,
+            "output_tokens": 825,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 10536,
+          "commands": 4,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 18.14,
+            "commands": 4,
+            "unique_bytes": 10536,
+            "shell_bytes": 13196,
+            "input_tokens": 115479,
+            "cached": 91133,
+            "uncached": 24346,
+            "output_tokens": 333,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 14.8,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 67716,
+            "cached": 56048,
+            "uncached": 11668,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "README.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 19297,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 25.44,
+            "commands": 5,
+            "unique_bytes": 19297,
+            "shell_bytes": 21510,
+            "input_tokens": 147276,
+            "cached": 120714,
+            "uncached": 26562,
+            "output_tokens": 624,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7559,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 34.94,
+            "commands": 3,
+            "unique_bytes": 7559,
+            "shell_bytes": 8544,
+            "input_tokens": 88723,
+            "cached": 65378,
+            "uncached": 23345,
+            "output_tokens": 299,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.05,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 68393,
+            "cached": 44500,
+            "uncached": 23893,
+            "output_tokens": 154,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25015,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 28.89,
+            "commands": 5,
+            "unique_bytes": 25015,
+            "shell_bytes": 27397,
+            "input_tokens": 151275,
+            "cached": 135778,
+            "uncached": 15497,
+            "output_tokens": 699,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13257,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.65,
+            "commands": 3,
+            "unique_bytes": 13257,
+            "shell_bytes": 14367,
+            "input_tokens": 92227,
+            "cached": 67899,
+            "uncached": 24328,
+            "output_tokens": 324,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 11.75,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 54876,
+            "cached": 35488,
+            "uncached": 19388,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 23325,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 28.46,
+            "commands": 5,
+            "unique_bytes": 23325,
+            "shell_bytes": 25575,
+            "input_tokens": 151038,
+            "cached": 123547,
+            "uncached": 27491,
+            "output_tokens": 830,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13547,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.19,
+            "commands": 3,
+            "unique_bytes": 13547,
+            "shell_bytes": 14103,
+            "input_tokens": 91036,
+            "cached": 66779,
+            "uncached": 24257,
+            "output_tokens": 297,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 9210,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 11.69,
+            "commands": 2,
+            "unique_bytes": 9210,
+            "shell_bytes": 9210,
+            "input_tokens": 66520,
+            "cached": 43571,
+            "uncached": 22949,
+            "output_tokens": 161,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25015,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 29.47,
+            "commands": 5,
+            "unique_bytes": 25015,
+            "shell_bytes": 31875,
+            "input_tokens": 155405,
+            "cached": 126458,
+            "uncached": 28947,
+            "output_tokens": 812,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 18410,
+          "commands": 4,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 18.0,
+            "commands": 4,
+            "unique_bytes": 18410,
+            "shell_bytes": 21178,
+            "input_tokens": 97762,
+            "cached": 76326,
+            "uncached": 21436,
+            "output_tokens": 348,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 20.84,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 68507,
+            "cached": 44571,
+            "uncached": 23936,
+            "output_tokens": 140,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25234,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 40.28,
+            "commands": 5,
+            "unique_bytes": 25234,
+            "shell_bytes": 26986,
+            "input_tokens": 125010,
+            "cached": 101679,
+            "uncached": 23331,
+            "output_tokens": 859,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13672,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 18.01,
+            "commands": 3,
+            "unique_bytes": 13672,
+            "shell_bytes": 14207,
+            "input_tokens": 74475,
+            "cached": 54626,
+            "uncached": 19849,
+            "output_tokens": 292,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 10.61,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 68519,
+            "cached": 44577,
+            "uncached": 23942,
+            "output_tokens": 146,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20540,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 29.54,
+            "commands": 5,
+            "unique_bytes": 20540,
+            "shell_bytes": 23485,
+            "input_tokens": 176294,
+            "cached": 149255,
+            "uncached": 27039,
+            "output_tokens": 747,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13620,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.47,
+            "commands": 3,
+            "unique_bytes": 13620,
+            "shell_bytes": 14146,
+            "input_tokens": 74242,
+            "cached": 54434,
+            "uncached": 19808,
+            "output_tokens": 268,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.22,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 68503,
+            "cached": 44565,
+            "uncached": 23938,
+            "output_tokens": 150,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 22267,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 33.17,
+            "commands": 6,
+            "unique_bytes": 22267,
+            "shell_bytes": 25777,
+            "input_tokens": 146076,
+            "cached": 135248,
+            "uncached": 10828,
+            "output_tokens": 725,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13498,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.19,
+            "commands": 3,
+            "unique_bytes": 13498,
+            "shell_bytes": 14010,
+            "input_tokens": 92425,
+            "cached": 80358,
+            "uncached": 12067,
+            "output_tokens": 281,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.76,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 67744,
+            "cached": 43904,
+            "uncached": 23840,
+            "output_tokens": 164,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 32.11,
+            "commands": 5,
+            "unique_bytes": 16330,
+            "shell_bytes": 18466,
+            "input_tokens": 118025,
+            "cached": 108609,
+            "uncached": 9416,
+            "output_tokens": 824,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7588,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.05,
+            "commands": 3,
+            "unique_bytes": 7588,
+            "shell_bytes": 8488,
+            "input_tokens": 88615,
+            "cached": 65335,
+            "uncached": 23280,
+            "output_tokens": 272,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 3,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.34,
+            "commands": 3,
+            "unique_bytes": 14413,
+            "shell_bytes": 14617,
+            "input_tokens": 91333,
+            "cached": 67392,
+            "uncached": 23941,
+            "output_tokens": 182,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 35.57,
+            "commands": 5,
+            "unique_bytes": 16330,
+            "shell_bytes": 22547,
+            "input_tokens": 175649,
+            "cached": 148217,
+            "uncached": 27432,
+            "output_tokens": 855,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7688,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.61,
+            "commands": 3,
+            "unique_bytes": 7688,
+            "shell_bytes": 8961,
+            "input_tokens": 89484,
+            "cached": 66221,
+            "uncached": 23263,
+            "output_tokens": 267,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 10.42,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 67704,
+            "cached": 43880,
+            "uncached": 23824,
+            "output_tokens": 156,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16330,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 40.54,
+            "commands": 6,
+            "unique_bytes": 16330,
+            "shell_bytes": 19111,
+            "input_tokens": 160961,
+            "cached": 151155,
+            "uncached": 9806,
+            "output_tokens": 998,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": false,
+            "release": false
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7827,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.57,
+            "commands": 3,
+            "unique_bytes": 7827,
+            "shell_bytes": 9122,
+            "input_tokens": 88907,
+            "cached": 65338,
+            "uncached": 23569,
+            "output_tokens": 290,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 13.93,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 54892,
+            "cached": 35498,
+            "uncached": 19394,
+            "output_tokens": 158,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25053,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 42.58,
+            "commands": 5,
+            "unique_bytes": 25053,
+            "shell_bytes": 27218,
+            "input_tokens": 178882,
+            "cached": 150983,
+            "uncached": 27899,
+            "output_tokens": 873,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13601,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 18.21,
+            "commands": 3,
+            "unique_bytes": 13601,
+            "shell_bytes": 14136,
+            "input_tokens": 91052,
+            "cached": 66785,
+            "uncached": 24267,
+            "output_tokens": 297,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.87,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 68369,
+            "cached": 56646,
+            "uncached": 11723,
+            "output_tokens": 148,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 25015,
+          "commands": 6,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 44.49,
+            "commands": 6,
+            "unique_bytes": 25015,
+            "shell_bytes": 27882,
+            "input_tokens": 179224,
+            "cached": 151285,
+            "uncached": 27939,
+            "output_tokens": 823,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13600,
+          "commands": 4,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 17.26,
+            "commands": 4,
+            "unique_bytes": 13600,
+            "shell_bytes": 14111,
+            "input_tokens": 115026,
+            "cached": 90727,
+            "uncached": 24299,
+            "output_tokens": 314,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14413,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 14.29,
+            "commands": 2,
+            "unique_bytes": 14413,
+            "shell_bytes": 14413,
+            "input_tokens": 68379,
+            "cached": 44491,
+            "uncached": 23888,
+            "output_tokens": 153,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "draft.txt",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20395,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 33.84,
+            "commands": 5,
+            "unique_bytes": 20395,
+            "shell_bytes": 24006,
+            "input_tokens": 176095,
+            "cached": 148814,
+            "uncached": 27281,
+            "output_tokens": 910,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/release.md",
+            ".agents/skills/game-planner/references/save.md",
+            "approved.json",
+            "live.json",
+            "loader.js",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13572,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 14.27,
+            "commands": 3,
+            "unique_bytes": 13572,
+            "shell_bytes": 14094,
+            "input_tokens": 91043,
+            "cached": 66790,
+            "uncached": 24253,
+            "output_tokens": 301,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.96,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 68539,
+            "cached": 56749,
+            "uncached": 11790,
+            "output_tokens": 150,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 22267,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 33.9,
+            "commands": 5,
+            "unique_bytes": 22267,
+            "shell_bytes": 24361,
+            "input_tokens": 150360,
+            "cached": 123041,
+            "uncached": 27319,
+            "output_tokens": 913,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14011,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 15.9,
+            "commands": 3,
+            "unique_bytes": 14011,
+            "shell_bytes": 14572,
+            "input_tokens": 74575,
+            "cached": 66772,
+            "uncached": 7803,
+            "output_tokens": 312,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 12.3,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14497,
+            "input_tokens": 68521,
+            "cached": 44576,
+            "uncached": 23945,
+            "output_tokens": 153,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 23469,
+          "commands": 4,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 24.26,
+            "commands": 4,
+            "unique_bytes": 23469,
+            "shell_bytes": 37824,
+            "input_tokens": 130849,
+            "cached": 112662,
+            "uncached": 18187,
+            "output_tokens": 660,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13571,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 21.63,
+            "commands": 3,
+            "unique_bytes": 13571,
+            "shell_bytes": 14093,
+            "input_tokens": 92335,
+            "cached": 68055,
+            "uncached": 24280,
+            "output_tokens": 305,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "economy": true
+          },
+          "digest_output": false,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "shop.gd",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14476,
+          "commands": 2,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 11.36,
+            "commands": 2,
+            "unique_bytes": 14476,
+            "shell_bytes": 14476,
+            "input_tokens": 67582,
+            "cached": 43623,
+            "uncached": 23959,
+            "output_tokens": 176,
+            "turns": 1
+          }
+        },
+        "repair": {
+          "targets": {
+            "docs": true,
+            "asset-development": true,
+            "save": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "README.md",
+            "approved.json",
+            "loader.js",
+            "reader.gd",
+            "shop.gd",
+            "shop.tscn",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 23469,
+          "commands": 5,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 32.31,
+            "commands": 5,
+            "unique_bytes": 23469,
+            "shell_bytes": 25701,
+            "input_tokens": 147783,
+            "cached": 136848,
+            "uncached": 10935,
+            "output_tokens": 809,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "save": true,
+            "release": true
+          },
+          "digest_output": true,
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-economy/SKILL.md",
+            ".agents/skills/game-release/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "approved.json",
+            "live.json",
+            "reader.gd",
+            "recovery.json",
+            "shop.gd",
+            "status.txt",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13620,
+          "commands": 3,
+          "handoff_matches": true,
+          "status": "PASS",
+          "original": "PASS",
+          "metrics": {
+            "seconds": 16.5,
+            "commands": 3,
+            "unique_bytes": 13620,
+            "shell_bytes": 14155,
+            "input_tokens": 92303,
+            "cached": 68014,
+            "uncached": 24289,
+            "output_tokens": 299,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    }
+  ]
+}
