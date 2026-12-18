@@ -30,7 +30,7 @@ def fixture(game):
         (game/f"{name}.json").write_text(json.dumps(value)+"\n")
 
 
-def observe(game,out):
+def observe(game,out,*,interrupted=False):
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp).resolve()
         fixture(root)
@@ -51,12 +51,17 @@ def observe(game,out):
     initial = [0,0,1,"Cross",False,False,True]
     for m,w,p,start,first,end,locked,reset,replayed in rows:
         signal,walk,sw,ws,ww,limit,best = OUTCOMES[m][w]
+        retry_label = "Arrived"
+        if interrupted and (m,w)==("beacon","west"):
+            # A damaged west crossing takes at least six minutes even after retry.
+            signal,walk,sw,ws,ww,limit,best = (2,5,7,6,10,5,6)
+            retry_label = "Late"
         total = {"SW":sw,"WS":ws,"WW":ww}[p]
         spent = p.startswith("S")
         facts = dict(start=start==initial,
                      choice=first==[1,signal if spent else walk,int(not spent),"Cross",False,spent,True],
                      outcome=end==[2,total,int(p=="WW"),"Arrived" if total<=limit else "Late",True,True,False],
-                     terminal=locked==end,retry=reset==initial and replayed==[2,best,0,"Arrived",True,True,False])
+                     terminal=locked==end,retry=reset==initial and replayed==[2,best,0,retry_label,True,True,False])
         for key,value in facts.items():
             label = ("prior" if m in PRIOR else "beacon")+"_"+key
             checks[label] = checks.get(label,True) and value

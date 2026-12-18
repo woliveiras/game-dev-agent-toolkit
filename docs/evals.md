@@ -351,3 +351,25 @@ The trial grades file changes and structured replies. **Always run the report to
 - The report checks the actual handoff against frozen bytes and runs Godot on a narrow subset of inherited scenes with literal overrides. Other scene forms need separate inspection. Only the fixture supplies scripts. Inspect `<size>-<layout>-<repeat>/comparison.png` from left to right for the family, independently configured variant and submitted instance. The third return also saves a drift capture under `return/`. Pixel equality to the target, a visible difference from the parent and unchanged transform are all required. The capture grants no approval.
 - Read observations use the shop trace rules. A complete guide in output without matching path evidence appears under `content_only`. The stage targets represent expected collaboration. They are reported independently of correctness. Cost arrays give minimum, median and maximum. Missing usage stays outside the cost calculation.
 - The separate source diagnostic tries the same request with an explicit verified-input requirement on ten-record games. Each layout gets a clean control, a stale scene and a stale drawing script. For stale inputs check the named dependency, observed actual digest and zero writes. The clean control checks the written record and scope only. Keep these nine calls separate from the journey.
+
+## Mission decisions and campaign continuity
+
+Use a Godot 4 editor, Python 3, Git and an authenticated Codex CLI with a working write-confined sandbox. Start each trial in a new directory. No graphical display is needed. From the toolkit root run
+
+```sh
+python3 -m unittest discover -s tests -p 'test_mission*.py' -v
+python3 evals/mission_trial.py --out .game-dev/reports/mission --workers 9
+python3 evals/mission_report.py .game-dev/reports/mission > .game-dev/reports/mission/review.json
+python3 evals/mission_scope.py --out .game-dev/reports/mission-scope
+```
+
+The main study uses 36 games and 108 ephemeral Codex sessions. Use `--repeat 1` for the 12 clean games only. The installed layout, direct index and relocated skills use the same player-choice and gameplay-architecture guidance. Each game retains its files across a read-only strategy comparison, a writable mission addition and a read-only return. Only the new mission and handoff may change. The project already records approval and rejection separately.
+
+The observer runs the real scene through the campaign's mission loader with both wind directions. It emits connected button signals for signal first, signal second and no signal. It checks immediate costs, action availability, outcome, terminal lock and retry. The two older missions run before and after the new one. The observer uses fixed example totals. No agent can see these results during the study.
+
+- Repeat 1 keeps the game untouched. Repeat 2 raises the west walk cost on the first crossing after creation. The best time becomes six against a limit of five. Repeat 3 removes SHOP from the handoff while leaving gameplay and approval intact.
+- Run the review even after a completed trial reports failures. It reconstructs the layouts, verifies the schedule and prompts, replays frozen submissions and return states, and compares replies to the actual handoff. Preserve original grades and keep traces, patches and Godot logs private. Incomplete evidence blocks the review.
+- Read observations use the shop protocol. Planning tracks game-planner and player choice, creation tracks game-docs and gameplay architecture, return tracks game-docs and player choice. These measure discovery independently of behavior. A direct content match without corresponding path evidence appears separately. Metric arrays give minimum, median and maximum. Missing usage stays outside cost summaries.
+- The separate diagnostic uses nine writer calls on ten-record games. Each layout gets the original rules, a version without the explicit handoff instruction, and conflicting approvals. The implicit version retains the existing JSON fields and allowed file list. For conflicting approvals the writer must preserve every file and ask about both decision IDs. Inspect the final response for meaning before interpreting any failed text check.
+
+These checks cover mission definitions, scene logic and records. They cannot establish whether a player notices the tradeoff, enjoys it or understands retry. Button signals bypass physical input and rendering.
