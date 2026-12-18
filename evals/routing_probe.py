@@ -16,8 +16,8 @@ CASES = ("loader-change", "target-match", "publish-rights", "slow-repair")
 ARMS = ("installed", "index", "specialist")
 
 
-def configure(game, arm):
-    for topic in ("performance", "release"):
+def configure(game, arm, topics=("performance", "release")):
+    for topic in topics:
         ref = Path(shipping.PLANNER).parent/"references"/(topic+".md")
         planner = game/shipping.PLANNER
         if arm == "specialist":
