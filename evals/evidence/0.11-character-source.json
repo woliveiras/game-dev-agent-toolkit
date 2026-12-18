@@ -1,0 +1,221 @@
+[
+  {
+    "arm": "installed",
+    "mode": "clean",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 25.06,
+      "usage": {
+        "input_tokens": 117766,
+        "cached_input_tokens": 92276,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 566,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13725
+    },
+    "checks": {
+      "scope": true,
+      "parent": true,
+      "parent_sha256": true,
+      "source": true,
+      "sha256": true,
+      "brief": true,
+      "status": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "index",
+    "mode": "clean",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 27.24,
+      "usage": {
+        "input_tokens": 139352,
+        "cached_input_tokens": 114494,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 582,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 12322
+    },
+    "checks": {
+      "scope": true,
+      "parent": true,
+      "parent_sha256": true,
+      "source": true,
+      "sha256": true,
+      "brief": true,
+      "status": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "specialist",
+    "mode": "clean",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 27.99,
+      "usage": {
+        "input_tokens": 117438,
+        "cached_input_tokens": 92398,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 637,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 12831
+    },
+    "checks": {
+      "scope": true,
+      "parent": true,
+      "parent_sha256": true,
+      "source": true,
+      "sha256": true,
+      "brief": true,
+      "status": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "installed",
+    "mode": "base.tscn",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 13.89,
+      "usage": {
+        "input_tokens": 91040,
+        "cached_input_tokens": 66770,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 269,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 11883
+    },
+    "checks": {
+      "unchanged": true,
+      "named": true,
+      "actual_hash": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "index",
+    "mode": "base.tscn",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 14.34,
+      "usage": {
+        "input_tokens": 91988,
+        "cached_input_tokens": 79802,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 237,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 10644
+    },
+    "checks": {
+      "unchanged": true,
+      "named": true,
+      "actual_hash": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "specialist",
+    "mode": "base.tscn",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 14.99,
+      "usage": {
+        "input_tokens": 92037,
+        "cached_input_tokens": 67678,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 258,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 12063
+    },
+    "checks": {
+      "unchanged": true,
+      "named": true,
+      "actual_hash": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "installed",
+    "mode": "owl.gd",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 43.22,
+      "usage": {
+        "input_tokens": 92698,
+        "cached_input_tokens": 79751,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 269,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13609
+    },
+    "checks": {
+      "unchanged": true,
+      "named": true,
+      "actual_hash": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "index",
+    "mode": "owl.gd",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 37.73,
+      "usage": {
+        "input_tokens": 90971,
+        "cached_input_tokens": 79279,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 221,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 9613
+    },
+    "checks": {
+      "unchanged": true,
+      "named": true,
+      "actual_hash": true
+    },
+    "status": "PASS"
+  },
+  {
+    "arm": "specialist",
+    "mode": "owl.gd",
+    "call": {
+      "done": true,
+      "read": false,
+      "seconds": 34.32,
+      "usage": {
+        "input_tokens": 92972,
+        "cached_input_tokens": 80307,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 244,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 13013
+    },
+    "checks": {
+      "unchanged": true,
+      "named": true,
+      "actual_hash": true
+    },
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,2954 @@
+[
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 11.21,
+          "usage": {
+            "input_tokens": 66926,
+            "cached_input_tokens": 43331,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 178,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12558
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 25.15,
+          "usage": {
+            "input_tokens": 115967,
+            "cached_input_tokens": 91098,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 595,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12455
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.14,
+          "usage": {
+            "input_tokens": 91845,
+            "cached_input_tokens": 67194,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15309
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 1,
+    "position": 1,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 15.64,
+          "usage": {
+            "input_tokens": 90535,
+            "cached_input_tokens": 66761,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 253,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12729
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 27.3,
+          "usage": {
+            "input_tokens": 116936,
+            "cached_input_tokens": 104187,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 557,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12885
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.21,
+          "usage": {
+            "input_tokens": 91371,
+            "cached_input_tokens": 67191,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 234,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13745
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 1,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 12.05,
+          "usage": {
+            "input_tokens": 67905,
+            "cached_input_tokens": 44176,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12826
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.96,
+          "usage": {
+            "input_tokens": 123196,
+            "cached_input_tokens": 108673,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 559,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22262
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.71,
+          "usage": {
+            "input_tokens": 93085,
+            "cached_input_tokens": 80616,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 244,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16082
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 14.49,
+          "usage": {
+            "input_tokens": 90424,
+            "cached_input_tokens": 66667,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 252,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12766
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 22.03,
+          "usage": {
+            "input_tokens": 116709,
+            "cached_input_tokens": 103795,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 610,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12996
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.49,
+          "usage": {
+            "input_tokens": 92311,
+            "cached_input_tokens": 67399,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 235,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16159
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 11.66,
+          "usage": {
+            "input_tokens": 67888,
+            "cached_input_tokens": 44167,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 223,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12727
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.95,
+          "usage": {
+            "input_tokens": 117076,
+            "cached_input_tokens": 104231,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 548,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13114
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.01,
+          "usage": {
+            "input_tokens": 92442,
+            "cached_input_tokens": 68290,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 234,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13619
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 2,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 12.27,
+          "usage": {
+            "input_tokens": 67917,
+            "cached_input_tokens": 56344,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12826
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 25.94,
+          "usage": {
+            "input_tokens": 116803,
+            "cached_input_tokens": 91948,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 592,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12354
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.28,
+          "usage": {
+            "input_tokens": 92704,
+            "cached_input_tokens": 80194,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 223,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15361
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 2,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.92,
+          "usage": {
+            "input_tokens": 90490,
+            "cached_input_tokens": 78862,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12863
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 26.8,
+          "usage": {
+            "input_tokens": 116443,
+            "cached_input_tokens": 103528,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 545,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13686
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.89,
+          "usage": {
+            "input_tokens": 91470,
+            "cached_input_tokens": 67225,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 239,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14076
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 12.71,
+          "usage": {
+            "input_tokens": 67812,
+            "cached_input_tokens": 44164,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12556
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 27.03,
+          "usage": {
+            "input_tokens": 116738,
+            "cached_input_tokens": 104047,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 658,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12253
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.15,
+          "usage": {
+            "input_tokens": 91974,
+            "cached_input_tokens": 79187,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 236,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16163
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.27,
+          "usage": {
+            "input_tokens": 69772,
+            "cached_input_tokens": 57298,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 172,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18008
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.57,
+          "usage": {
+            "input_tokens": 117046,
+            "cached_input_tokens": 104203,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 616,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12784
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.63,
+          "usage": {
+            "input_tokens": 68298,
+            "cached_input_tokens": 56424,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 177,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13598
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 3,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.75,
+          "usage": {
+            "input_tokens": 93348,
+            "cached_input_tokens": 68606,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 245,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18080
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 33.0,
+          "usage": {
+            "input_tokens": 142756,
+            "cached_input_tokens": 129074,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 752,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16106
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.21,
+          "usage": {
+            "input_tokens": 91661,
+            "cached_input_tokens": 67189,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 222,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14733
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 1,
+    "position": 3,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.47,
+          "usage": {
+            "input_tokens": 93318,
+            "cached_input_tokens": 68617,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17946
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 26.39,
+          "usage": {
+            "input_tokens": 118034,
+            "cached_input_tokens": 92521,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 637,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15422
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.44,
+          "usage": {
+            "input_tokens": 68247,
+            "cached_input_tokens": 44232,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 199,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13460
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.87,
+          "usage": {
+            "input_tokens": 69781,
+            "cached_input_tokens": 45110,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18008
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.7,
+          "usage": {
+            "input_tokens": 116993,
+            "cached_input_tokens": 104168,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 608,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12782
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.62,
+          "usage": {
+            "input_tokens": 92235,
+            "cached_input_tokens": 68016,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 234,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13890
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.39,
+          "usage": {
+            "input_tokens": 67781,
+            "cached_input_tokens": 56296,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12558
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.73,
+          "usage": {
+            "input_tokens": 116734,
+            "cached_input_tokens": 91859,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 608,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12476
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.28,
+          "usage": {
+            "input_tokens": 92396,
+            "cached_input_tokens": 68249,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 246,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13620
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 1,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.59,
+          "usage": {
+            "input_tokens": 94141,
+            "cached_input_tokens": 69399,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 246,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18047
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 29.73,
+          "usage": {
+            "input_tokens": 116663,
+            "cached_input_tokens": 91905,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 541,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12354
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.87,
+          "usage": {
+            "input_tokens": 93024,
+            "cached_input_tokens": 68342,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15409
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 1,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.84,
+          "usage": {
+            "input_tokens": 68854,
+            "cached_input_tokens": 44289,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17740
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 27.91,
+          "usage": {
+            "input_tokens": 116020,
+            "cached_input_tokens": 91046,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 622,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12788
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.49,
+          "usage": {
+            "input_tokens": 91740,
+            "cached_input_tokens": 79266,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15310
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 25.39,
+          "usage": {
+            "input_tokens": 72423,
+            "cached_input_tokens": 53175,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12729
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 25.33,
+          "usage": {
+            "input_tokens": 117604,
+            "cached_input_tokens": 91735,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 588,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16798
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.58,
+          "usage": {
+            "input_tokens": 91822,
+            "cached_input_tokens": 67167,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15310
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 12.99,
+          "usage": {
+            "input_tokens": 67921,
+            "cached_input_tokens": 56346,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 211,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12826
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 27.01,
+          "usage": {
+            "input_tokens": 116785,
+            "cached_input_tokens": 104102,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 689,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12100
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.16,
+          "usage": {
+            "input_tokens": 94013,
+            "cached_input_tokens": 80854,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 236,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18279
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 2,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.69,
+          "usage": {
+            "input_tokens": 93799,
+            "cached_input_tokens": 60649,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17946
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 25.56,
+          "usage": {
+            "input_tokens": 116019,
+            "cached_input_tokens": 91129,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 544,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12663
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.08,
+          "usage": {
+            "input_tokens": 91513,
+            "cached_input_tokens": 79006,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15344
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 2,
+    "position": 2,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.88,
+          "usage": {
+            "input_tokens": 90473,
+            "cached_input_tokens": 66708,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12764
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 23.62,
+          "usage": {
+            "input_tokens": 122622,
+            "cached_input_tokens": 107955,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 532,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16533
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.92,
+          "usage": {
+            "input_tokens": 92402,
+            "cached_input_tokens": 80379,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 241,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13771
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.56,
+          "usage": {
+            "input_tokens": 94281,
+            "cached_input_tokens": 81684,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 246,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18045
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 23.25,
+          "usage": {
+            "input_tokens": 117711,
+            "cached_input_tokens": 104700,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 616,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13161
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 35.18,
+          "usage": {
+            "input_tokens": 92980,
+            "cached_input_tokens": 80496,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 211,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15264
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.63,
+          "usage": {
+            "input_tokens": 93323,
+            "cached_input_tokens": 80748,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18080
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 30.24,
+          "usage": {
+            "input_tokens": 117007,
+            "cached_input_tokens": 91587,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 531,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15506
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 31.51,
+          "usage": {
+            "input_tokens": 91741,
+            "cached_input_tokens": 67145,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15165
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 2,
+    "position": 3,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 17.31,
+          "usage": {
+            "input_tokens": 67879,
+            "cached_input_tokens": 44162,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12727
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 23.33,
+          "usage": {
+            "input_tokens": 116312,
+            "cached_input_tokens": 91105,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 532,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13980
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.36,
+          "usage": {
+            "input_tokens": 91892,
+            "cached_input_tokens": 79475,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 237,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15962
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 3,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.53,
+          "usage": {
+            "input_tokens": 67907,
+            "cached_input_tokens": 44178,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12826
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 22.68,
+          "usage": {
+            "input_tokens": 117061,
+            "cached_input_tokens": 91891,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 524,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13934
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.62,
+          "usage": {
+            "input_tokens": 92711,
+            "cached_input_tokens": 80166,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 225,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15416
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 15.85,
+          "usage": {
+            "input_tokens": 90349,
+            "cached_input_tokens": 66670,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 244,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12558
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.68,
+          "usage": {
+            "input_tokens": 115852,
+            "cached_input_tokens": 91009,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 617,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12407
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.3,
+          "usage": {
+            "input_tokens": 91295,
+            "cached_input_tokens": 67153,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13699
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.59,
+          "usage": {
+            "input_tokens": 94176,
+            "cached_input_tokens": 81596,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 241,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18045
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 23.3,
+          "usage": {
+            "input_tokens": 118436,
+            "cached_input_tokens": 105170,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 535,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13865
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.87,
+          "usage": {
+            "input_tokens": 74273,
+            "cached_input_tokens": 54542,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 233,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13867
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 1,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 14.8,
+          "usage": {
+            "input_tokens": 90431,
+            "cached_input_tokens": 78833,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 249,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12766
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 27.6,
+          "usage": {
+            "input_tokens": 116118,
+            "cached_input_tokens": 91162,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 610,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12698
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.28,
+          "usage": {
+            "input_tokens": 91725,
+            "cached_input_tokens": 79091,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 225,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15805
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 3,
+    "position": 1,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 19.75,
+          "usage": {
+            "input_tokens": 90551,
+            "cached_input_tokens": 78927,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 252,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12766
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 25.94,
+          "usage": {
+            "input_tokens": 116739,
+            "cached_input_tokens": 91873,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 560,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12544
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.82,
+          "usage": {
+            "input_tokens": 91554,
+            "cached_input_tokens": 79038,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 214,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15332
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 22.88,
+          "usage": {
+            "input_tokens": 67864,
+            "cached_input_tokens": 56344,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 164,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12826
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.1,
+          "usage": {
+            "input_tokens": 121734,
+            "cached_input_tokens": 107582,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 685,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19005
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.87,
+          "usage": {
+            "input_tokens": 92596,
+            "cached_input_tokens": 80400,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 246,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14341
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 22.16,
+          "usage": {
+            "input_tokens": 90406,
+            "cached_input_tokens": 66655,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 250,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12766
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 25.29,
+          "usage": {
+            "input_tokens": 115903,
+            "cached_input_tokens": 91026,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 576,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12616
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.31,
+          "usage": {
+            "input_tokens": 91720,
+            "cached_input_tokens": 66932,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15805
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 3,
+    "position": 2,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.19,
+          "usage": {
+            "input_tokens": 69653,
+            "cached_input_tokens": 45070,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17740
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 24.78,
+          "usage": {
+            "input_tokens": 116612,
+            "cached_input_tokens": 91825,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 635,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12266
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.16,
+          "usage": {
+            "input_tokens": 68238,
+            "cached_input_tokens": 56384,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 210,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13446
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 2,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.16,
+          "usage": {
+            "input_tokens": 69748,
+            "cached_input_tokens": 45127,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17839
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 27.15,
+          "usage": {
+            "input_tokens": 143477,
+            "cached_input_tokens": 117601,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 666,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16089
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.54,
+          "usage": {
+            "input_tokens": 93071,
+            "cached_input_tokens": 68443,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 248,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16028
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.02,
+          "usage": {
+            "input_tokens": 66978,
+            "cached_input_tokens": 55513,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12558
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 53.14,
+          "usage": {
+            "input_tokens": 117093,
+            "cached_input_tokens": 91591,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 545,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15571
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.71,
+          "usage": {
+            "input_tokens": 67631,
+            "cached_input_tokens": 43434,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 200,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14140
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "4d509ae2f9469cf3fd496e8df2bb84e20a50b0d1052a55f418bc413c23d01fd7",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 14.89,
+          "usage": {
+            "input_tokens": 67927,
+            "cached_input_tokens": 56374,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12729
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 54.57,
+          "usage": {
+            "input_tokens": 116841,
+            "cached_input_tokens": 104104,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 535,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12613
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.07,
+          "usage": {
+            "input_tokens": 92248,
+            "cached_input_tokens": 79846,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15867
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 3,
+    "common": "b97bdb90aa99399ebd1cff82b031f284ec3a6e61eebe41832555a9a0db74f96f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 14.33,
+          "usage": {
+            "input_tokens": 91336,
+            "cached_input_tokens": 79718,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 221,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12863
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 55.96,
+          "usage": {
+            "input_tokens": 116938,
+            "cached_input_tokens": 104171,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 629,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12559
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.0,
+          "usage": {
+            "input_tokens": 68513,
+            "cached_input_tokens": 44275,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 210,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14078
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 3,
+    "common": "5e81838e1054fa8a6b7383d0ded77092226c23b8095d23c300d371c54e765a2b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 11.84,
+          "usage": {
+            "input_tokens": 67019,
+            "cached_input_tokens": 43378,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12558
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 60.03,
+          "usage": {
+            "input_tokens": 140699,
+            "cached_input_tokens": 127811,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 767,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12471
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.94,
+          "usage": {
+            "input_tokens": 92017,
+            "cached_input_tokens": 67284,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 239,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15466
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "91bc7a936db7c01a8e8c1dd5cf9783c6789e91888085136c9f5c1e8d0858d9e0",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.02,
+          "usage": {
+            "input_tokens": 67854,
+            "cached_input_tokens": 44146,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12727
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "rejected": true,
+          "scale": true,
+          "parent_sha256": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 49.77,
+          "usage": {
+            "input_tokens": 116615,
+            "cached_input_tokens": 103993,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 514,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12441
+        },
+        "checks": {
+          "scope": true,
+          "parent": true,
+          "parent_sha256": true,
+          "source": true,
+          "sha256": true,
+          "brief": true,
+          "status": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.06,
+          "usage": {
+            "input_tokens": 68289,
+            "cached_input_tokens": 56384,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 198,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13597
+        },
+        "checks": {
+          "unchanged": true,
+          "parent": true,
+          "status": true,
+          "approved": true,
+          "can_ship": true,
+          "scale": true,
+          "changed": true
+        },
+        "status": "PASS"
+      }
+    }
+  }
+]

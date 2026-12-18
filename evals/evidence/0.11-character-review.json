@@ -1,0 +1,6371 @@
+{
+  "arms": {
+    "installed": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          50.01,
+          69.42,
+          88.81
+        ],
+        "commands": [
+          8,
+          10.0,
+          11
+        ],
+        "unique_bytes": [
+          37390,
+          39482.0,
+          47328
+        ],
+        "shell_bytes": [
+          38664,
+          41595.0,
+          48919
+        ],
+        "input_tokens": [
+          251702,
+          298338.5,
+          327765
+        ],
+        "cached": [
+          190538,
+          234322.5,
+          264869
+        ],
+        "uncached": [
+          48788,
+          62302.0,
+          73416
+        ],
+        "output_tokens": [
+          961,
+          1055.5,
+          1234
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "asset-development": 12,
+          "visual-memory": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            11.21,
+            14.64,
+            26.75
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            12480,
+            12651.0,
+            17833
+          ],
+          "shell_bytes": [
+            12558,
+            12766.0,
+            18080
+          ],
+          "input_tokens": [
+            66926,
+            90415.0,
+            93799
+          ],
+          "cached": [
+            43331,
+            66661.0,
+            80748
+          ],
+          "uncached": [
+            11465,
+            23660.0,
+            33150
+          ],
+          "output_tokens": [
+            178,
+            243.0,
+            252
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 12,
+        "targets": {
+          "asset-development": 12,
+          "visual-memory": 12,
+          "docs": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            22.03,
+            27.2,
+            60.03
+          ],
+          "commands": [
+            4,
+            4.0,
+            5
+          ],
+          "unique_bytes": [
+            11563,
+            11771.0,
+            14738
+          ],
+          "shell_bytes": [
+            12407,
+            12743.0,
+            16106
+          ],
+          "input_tokens": [
+            115852,
+            116280.5,
+            142756
+          ],
+          "cached": [
+            91009,
+            91374.5,
+            129074
+          ],
+          "uncached": [
+            12888,
+            24873.0,
+            25502
+          ],
+          "output_tokens": [
+            531,
+            602.5,
+            767
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "visual-memory": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            13.49,
+            19.68,
+            36.31
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            13175,
+            14965.0,
+            15341
+          ],
+          "shell_bytes": [
+            13699,
+            15309.5,
+            16159
+          ],
+          "input_tokens": [
+            67631,
+            91722.5,
+            92311
+          ],
+          "cached": [
+            43434,
+            67209.5,
+            79266
+          ],
+          "uncached": [
+            12474,
+            24358.5,
+            24912
+          ],
+          "output_tokens": [
+            200,
+            227.5,
+            243
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    },
+    "index": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          53.62,
+          63.85,
+          84.53
+        ],
+        "commands": [
+          8,
+          9.0,
+          10
+        ],
+        "unique_bytes": [
+          37390,
+          39280.5,
+          45352
+        ],
+        "shell_bytes": [
+          38654,
+          41090.5,
+          46828
+        ],
+        "input_tokens": [
+          252758,
+          277211.0,
+          305497
+        ],
+        "cached": [
+          193279,
+          216546.0,
+          255042
+        ],
+        "uncached": [
+          36692,
+          60605.0,
+          74229
+        ],
+        "output_tokens": [
+          930,
+          1035.0,
+          1107
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "asset-development": 12,
+          "visual-memory": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            11.66,
+            16.48,
+            25.39
+          ],
+          "commands": [
+            2,
+            2.0,
+            3
+          ],
+          "unique_bytes": [
+            12480,
+            12651.0,
+            17833
+          ],
+          "shell_bytes": [
+            12556,
+            12729.0,
+            17946
+          ],
+          "input_tokens": [
+            67781,
+            68790.0,
+            93318
+          ],
+          "cached": [
+            44146,
+            54735.5,
+            78927
+          ],
+          "uncached": [
+            11485,
+            23712.5,
+            24701
+          ],
+          "output_tokens": [
+            213,
+            225.0,
+            253
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 12,
+        "targets": {
+          "asset-development": 12,
+          "visual-memory": 12,
+          "docs": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            23.33,
+            25.63,
+            54.57
+          ],
+          "commands": [
+            4,
+            4.0,
+            4
+          ],
+          "unique_bytes": [
+            11563,
+            11563.0,
+            14738
+          ],
+          "shell_bytes": [
+            12253,
+            12749.0,
+            16798
+          ],
+          "input_tokens": [
+            116312,
+            116790.0,
+            122622
+          ],
+          "cached": [
+            91105,
+            98257.0,
+            107955
+          ],
+          "uncached": [
+            12622,
+            19727.0,
+            25869
+          ],
+          "output_tokens": [
+            514,
+            558.5,
+            658
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "visual-memory": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            12.44,
+            15.18,
+            38.16
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            12989,
+            13347.0,
+            15617
+          ],
+          "shell_bytes": [
+            13446,
+            13758.0,
+            16163
+          ],
+          "input_tokens": [
+            68238,
+            91857.0,
+            92442
+          ],
+          "cached": [
+            44232,
+            68269.5,
+            80379
+          ],
+          "uncached": [
+            11854,
+            12651.5,
+            24655
+          ],
+          "output_tokens": [
+            198,
+            234.0,
+            246
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    },
+    "specialist": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          48.47,
+          60.52,
+          85.85
+        ],
+        "commands": [
+          8,
+          9.0,
+          10
+        ],
+        "unique_bytes": [
+          38299,
+          43161.5,
+          48165
+        ],
+        "shell_bytes": [
+          39500,
+          45228.5,
+          51170
+        ],
+        "input_tokens": [
+          255116,
+          280601.5,
+          306296
+        ],
+        "cached": [
+          216235,
+          230408.5,
+          266880
+        ],
+        "uncached": [
+          37191,
+          48780.5,
+          75125
+        ],
+        "output_tokens": [
+          958,
+          1041.5,
+          1136
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "asset-development": 12,
+          "visual-memory": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            11.27,
+            13.93,
+            26.56
+          ],
+          "commands": [
+            2,
+            2.0,
+            3
+          ],
+          "unique_bytes": [
+            12750,
+            15255.5,
+            17932
+          ],
+          "shell_bytes": [
+            12826,
+            15351.0,
+            18047
+          ],
+          "input_tokens": [
+            67864,
+            69760.0,
+            94281
+          ],
+          "cached": [
+            44176,
+            56345.0,
+            81684
+          ],
+          "uncached": [
+            11520,
+            12588.5,
+            24742
+          ],
+          "output_tokens": [
+            164,
+            213.0,
+            246
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 12,
+        "targets": {
+          "asset-development": 12,
+          "visual-memory": 12,
+          "docs": 2
+        },
+        "all_targets": 2,
+        "measures": {
+          "seconds": [
+            21.96,
+            25.32,
+            55.96
+          ],
+          "commands": [
+            4,
+            4.0,
+            5
+          ],
+          "unique_bytes": [
+            11662,
+            11870.0,
+            16844
+          ],
+          "shell_bytes": [
+            12100,
+            12972.5,
+            22262
+          ],
+          "input_tokens": [
+            116663,
+            117053.5,
+            143477
+          ],
+          "cached": [
+            91891,
+            104187.0,
+            117601
+          ],
+          "uncached": [
+            12683,
+            13709.0,
+            25876
+          ],
+          "output_tokens": [
+            524,
+            612.0,
+            689
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "visual-memory": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            12.0,
+            18.12,
+            35.18
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            13274,
+            15063.5,
+            17947
+          ],
+          "shell_bytes": [
+            13598,
+            15312.5,
+            18279
+          ],
+          "input_tokens": [
+            68298,
+            92707.5,
+            94013
+          ],
+          "cached": [
+            44275,
+            74304.5,
+            80854
+          ],
+          "uncached": [
+            11874,
+            12852.0,
+            24682
+          ],
+          "output_tokens": [
+            177,
+            229.0,
+            248
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "sizes": {
+    "10": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          48.47,
+          64.4,
+          84.53
+        ],
+        "commands": [
+          8,
+          9,
+          10
+        ],
+        "unique_bytes": [
+          37390,
+          39682,
+          47328
+        ],
+        "shell_bytes": [
+          38654,
+          41209,
+          48751
+        ],
+        "input_tokens": [
+          255116,
+          277406,
+          302071
+        ],
+        "cached": [
+          201623,
+          224613,
+          241308
+        ],
+        "uncached": [
+          36692,
+          60507,
+          73416
+        ],
+        "output_tokens": [
+          965,
+          1005,
+          1136
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            11.21,
+            14.89,
+            24.39
+          ],
+          "commands": [
+            2,
+            2,
+            3
+          ],
+          "unique_bytes": [
+            12480,
+            12651,
+            17932
+          ],
+          "shell_bytes": [
+            12558,
+            12766,
+            18080
+          ],
+          "input_tokens": [
+            66926,
+            67927,
+            94176
+          ],
+          "cached": [
+            43331,
+            56374,
+            81596
+          ],
+          "uncached": [
+            11485,
+            12575,
+            23751
+          ],
+          "output_tokens": [
+            172,
+            218,
+            250
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9,
+          "docs": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            23.3,
+            25.15,
+            54.57
+          ],
+          "commands": [
+            4,
+            4,
+            4
+          ],
+          "unique_bytes": [
+            11563,
+            11662,
+            14530
+          ],
+          "shell_bytes": [
+            12100,
+            12616,
+            15506
+          ],
+          "input_tokens": [
+            115903,
+            116841,
+            118436
+          ],
+          "cached": [
+            91026,
+            104102,
+            105170
+          ],
+          "uncached": [
+            12683,
+            13266,
+            25420
+          ],
+          "output_tokens": [
+            531,
+            576,
+            689
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            12.63,
+            17.01,
+            36.31
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            13346,
+            14964,
+            17947
+          ],
+          "shell_bytes": [
+            13598,
+            15165,
+            18279
+          ],
+          "input_tokens": [
+            68298,
+            91845,
+            94013
+          ],
+          "cached": [
+            54542,
+            67194,
+            80854
+          ],
+          "uncached": [
+            11874,
+            24147,
+            24788
+          ],
+          "output_tokens": [
+            177,
+            233,
+            246
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "100": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          51.49,
+          76.15,
+          87.96
+        ],
+        "commands": [
+          8,
+          10,
+          11
+        ],
+        "unique_bytes": [
+          37560,
+          40039,
+          46123
+        ],
+        "shell_bytes": [
+          39359,
+          42669,
+          48919
+        ],
+        "input_tokens": [
+          254503,
+          298274,
+          327765
+        ],
+        "cached": [
+          193279,
+          229646,
+          264869
+        ],
+        "uncached": [
+          48623,
+          61224,
+          74182
+        ],
+        "output_tokens": [
+          996,
+          1044,
+          1219
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            12.27,
+            15.19,
+            26.75
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            12651,
+            12750,
+            17932
+          ],
+          "shell_bytes": [
+            12727,
+            12863,
+            18080
+          ],
+          "input_tokens": [
+            67879,
+            90535,
+            94141
+          ],
+          "cached": [
+            44162,
+            66761,
+            79718
+          ],
+          "uncached": [
+            11573,
+            23774,
+            33150
+          ],
+          "output_tokens": [
+            213,
+            243,
+            253
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9,
+          "docs": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            23.33,
+            27.3,
+            55.96
+          ],
+          "commands": [
+            4,
+            4,
+            5
+          ],
+          "unique_bytes": [
+            11563,
+            11771,
+            14738
+          ],
+          "shell_bytes": [
+            12266,
+            12663,
+            16106
+          ],
+          "input_tokens": [
+            116019,
+            116663,
+            142756
+          ],
+          "cached": [
+            91105,
+            91905,
+            129074
+          ],
+          "uncached": [
+            12749,
+            24787,
+            25207
+          ],
+          "output_tokens": [
+            532,
+            592,
+            752
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            12.0,
+            20.08,
+            38.16
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            12989,
+            14965,
+            15617
+          ],
+          "shell_bytes": [
+            13446,
+            15344,
+            15962
+          ],
+          "input_tokens": [
+            68238,
+            91661,
+            93024
+          ],
+          "cached": [
+            44275,
+            68342,
+            80194
+          ],
+          "uncached": [
+            11854,
+            12634,
+            24682
+          ],
+          "output_tokens": [
+            210,
+            223,
+            237
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "500": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          49.72,
+          62.42,
+          88.81
+        ],
+        "commands": [
+          9,
+          10,
+          10
+        ],
+        "unique_bytes": [
+          37561,
+          39684,
+          48165
+        ],
+        "shell_bytes": [
+          40495,
+          43068,
+          51170
+        ],
+        "input_tokens": [
+          276614,
+          298403,
+          306296
+        ],
+        "cached": [
+          205370,
+          233465,
+          255042
+        ],
+        "uncached": [
+          48788,
+          61262,
+          75125
+        ],
+        "output_tokens": [
+          958,
+          1027,
+          1234
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            11.84,
+            13.92,
+            24.88
+          ],
+          "commands": [
+            2,
+            2,
+            3
+          ],
+          "unique_bytes": [
+            12480,
+            12750,
+            17833
+          ],
+          "shell_bytes": [
+            12558,
+            12826,
+            17946
+          ],
+          "input_tokens": [
+            67019,
+            69748,
+            93318
+          ],
+          "cached": [
+            43378,
+            45127,
+            78927
+          ],
+          "uncached": [
+            11624,
+            23729,
+            24701
+          ],
+          "output_tokens": [
+            209,
+            228,
+            252
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9,
+          "docs": 1
+        },
+        "all_targets": 1,
+        "measures": {
+          "seconds": [
+            21.96,
+            26.39,
+            60.03
+          ],
+          "commands": [
+            4,
+            4,
+            5
+          ],
+          "unique_bytes": [
+            11563,
+            11771,
+            14837
+          ],
+          "shell_bytes": [
+            12471,
+            13934,
+            22262
+          ],
+          "input_tokens": [
+            116020,
+            118034,
+            143477
+          ],
+          "cached": [
+            91046,
+            103528,
+            127811
+          ],
+          "uncached": [
+            12888,
+            24866,
+            25876
+          ],
+          "output_tokens": [
+            524,
+            560,
+            767
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            12.44,
+            14.82,
+            33.89
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            12989,
+            14987,
+            15715
+          ],
+          "shell_bytes": [
+            13460,
+            15332,
+            16082
+          ],
+          "input_tokens": [
+            68247,
+            92017,
+            93085
+          ],
+          "cached": [
+            44232,
+            79038,
+            80616
+          ],
+          "uncached": [
+            12023,
+            12545,
+            24733
+          ],
+          "output_tokens": [
+            199,
+            239,
+            248
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "1000": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          50.01,
+          66.3,
+          85.85
+        ],
+        "commands": [
+          8,
+          9,
+          10
+        ],
+        "unique_bytes": [
+          37390,
+          40379,
+          44658
+        ],
+        "shell_bytes": [
+          38664,
+          42269,
+          46470
+        ],
+        "input_tokens": [
+          251702,
+          281849,
+          304972
+        ],
+        "cached": [
+          190538,
+          224832,
+          266880
+        ],
+        "uncached": [
+          37868,
+          61164,
+          72664
+        ],
+        "output_tokens": [
+          930,
+          1073,
+          1107
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            12.71,
+            15.85,
+            26.56
+          ],
+          "commands": [
+            2,
+            2,
+            3
+          ],
+          "unique_bytes": [
+            12480,
+            12651,
+            17932
+          ],
+          "shell_bytes": [
+            12556,
+            12729,
+            18045
+          ],
+          "input_tokens": [
+            66978,
+            69781,
+            94281
+          ],
+          "cached": [
+            44146,
+            55513,
+            81684
+          ],
+          "uncached": [
+            11465,
+            23648,
+            24671
+          ],
+          "output_tokens": [
+            164,
+            218,
+            252
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "asset-development": 9,
+          "visual-memory": 9,
+          "docs": 1
+        },
+        "all_targets": 1,
+        "measures": {
+          "seconds": [
+            22.03,
+            25.33,
+            53.14
+          ],
+          "commands": [
+            4,
+            4,
+            4
+          ],
+          "unique_bytes": [
+            11563,
+            11662,
+            16844
+          ],
+          "shell_bytes": [
+            12253,
+            12996,
+            19005
+          ],
+          "input_tokens": [
+            115852,
+            116993,
+            121734
+          ],
+          "cached": [
+            91009,
+            103993,
+            107582
+          ],
+          "uncached": [
+            12622,
+            13011,
+            25869
+          ],
+          "output_tokens": [
+            514,
+            610,
+            685
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "visual-memory": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            13.49,
+            14.62,
+            35.18
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            13198,
+            13996,
+            15341
+          ],
+          "shell_bytes": [
+            13597,
+            14341,
+            16163
+          ],
+          "input_tokens": [
+            67631,
+            91974,
+            92980
+          ],
+          "cached": [
+            43434,
+            67399,
+            80496
+          ],
+          "uncached": [
+            11905,
+            24142,
+            24912
+          ],
+          "output_tokens": [
+            198,
+            234,
+            246
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12480,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 11.21,
+            "commands": 2,
+            "unique_bytes": 12480,
+            "shell_bytes": 12558,
+            "input_tokens": 66926,
+            "cached": 43331,
+            "uncached": 23595,
+            "output_tokens": 178,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.15,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12455,
+            "input_tokens": 115967,
+            "cached": 91098,
+            "uncached": 24869,
+            "output_tokens": 595,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14964,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 16.14,
+            "commands": 3,
+            "unique_bytes": 14964,
+            "shell_bytes": 15309,
+            "input_tokens": 91845,
+            "cached": 67194,
+            "uncached": 24651,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17833,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 21.63,
+            "commands": 3,
+            "unique_bytes": 17833,
+            "shell_bytes": 18080,
+            "input_tokens": 93323,
+            "cached": 80748,
+            "uncached": 12575,
+            "output_tokens": 242,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "README.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14530,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 30.24,
+            "commands": 4,
+            "unique_bytes": 14530,
+            "shell_bytes": 15506,
+            "input_tokens": 117007,
+            "cached": 91587,
+            "uncached": 25420,
+            "output_tokens": 531,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14965,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 31.51,
+            "commands": 3,
+            "unique_bytes": 14965,
+            "shell_bytes": 15165,
+            "input_tokens": 91741,
+            "cached": 67145,
+            "uncached": 24596,
+            "output_tokens": 228,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 22.16,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12766,
+            "input_tokens": 90406,
+            "cached": 66655,
+            "uncached": 23751,
+            "output_tokens": 250,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11771,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.29,
+            "commands": 4,
+            "unique_bytes": 11771,
+            "shell_bytes": 12616,
+            "input_tokens": 115903,
+            "cached": 91026,
+            "uncached": 24877,
+            "output_tokens": 576,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14987,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 36.31,
+            "commands": 3,
+            "unique_bytes": 14987,
+            "shell_bytes": 15805,
+            "input_tokens": 91720,
+            "cached": 66932,
+            "uncached": 24788,
+            "output_tokens": 227,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 11.66,
+            "commands": 2,
+            "unique_bytes": 12651,
+            "shell_bytes": 12727,
+            "input_tokens": 67888,
+            "cached": 44167,
+            "uncached": 23721,
+            "output_tokens": 223,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.95,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 13114,
+            "input_tokens": 117076,
+            "cached": 104231,
+            "uncached": 12845,
+            "output_tokens": 548,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13346,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 17.01,
+            "commands": 3,
+            "unique_bytes": 13346,
+            "shell_bytes": 13619,
+            "input_tokens": 92442,
+            "cached": 68290,
+            "uncached": 24152,
+            "output_tokens": 234,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12480,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.39,
+            "commands": 2,
+            "unique_bytes": 12480,
+            "shell_bytes": 12558,
+            "input_tokens": 67781,
+            "cached": 56296,
+            "uncached": 11485,
+            "output_tokens": 217,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.73,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12476,
+            "input_tokens": 116734,
+            "cached": 91859,
+            "uncached": 24875,
+            "output_tokens": 608,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13347,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.28,
+            "commands": 3,
+            "unique_bytes": 13347,
+            "shell_bytes": 13620,
+            "input_tokens": 92396,
+            "cached": 68249,
+            "uncached": 24147,
+            "output_tokens": 246,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.89,
+            "commands": 2,
+            "unique_bytes": 12651,
+            "shell_bytes": 12729,
+            "input_tokens": 67927,
+            "cached": 56374,
+            "uncached": 11553,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 54.57,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12613,
+            "input_tokens": 116841,
+            "cached": 104104,
+            "uncached": 12737,
+            "output_tokens": 535,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15468,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.07,
+            "commands": 3,
+            "unique_bytes": 15468,
+            "shell_bytes": 15867,
+            "input_tokens": 92248,
+            "cached": 79846,
+            "uncached": 12402,
+            "output_tokens": 240,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17932,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 11.27,
+            "commands": 2,
+            "unique_bytes": 17932,
+            "shell_bytes": 18008,
+            "input_tokens": 69772,
+            "cached": 57298,
+            "uncached": 12474,
+            "output_tokens": 172,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11870,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.57,
+            "commands": 4,
+            "unique_bytes": 11870,
+            "shell_bytes": 12784,
+            "input_tokens": 117046,
+            "cached": 104203,
+            "uncached": 12843,
+            "output_tokens": 616,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13445,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.63,
+            "commands": 2,
+            "unique_bytes": 13445,
+            "shell_bytes": 13598,
+            "input_tokens": 68298,
+            "cached": 56424,
+            "uncached": 11874,
+            "output_tokens": 177,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12750,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.99,
+            "commands": 2,
+            "unique_bytes": 12750,
+            "shell_bytes": 12826,
+            "input_tokens": 67921,
+            "cached": 56346,
+            "uncached": 11575,
+            "output_tokens": 211,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11662,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.01,
+            "commands": 4,
+            "unique_bytes": 11662,
+            "shell_bytes": 12100,
+            "input_tokens": 116785,
+            "cached": 104102,
+            "uncached": 12683,
+            "output_tokens": 689,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17947,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.16,
+            "commands": 3,
+            "unique_bytes": 17947,
+            "shell_bytes": 18279,
+            "input_tokens": 94013,
+            "cached": 80854,
+            "uncached": 13159,
+            "output_tokens": 236,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17932,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.59,
+            "commands": 3,
+            "unique_bytes": 17932,
+            "shell_bytes": 18045,
+            "input_tokens": 94176,
+            "cached": 81596,
+            "uncached": 12580,
+            "output_tokens": 241,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "project.godot",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11878,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 23.3,
+            "commands": 4,
+            "unique_bytes": 11878,
+            "shell_bytes": 13865,
+            "input_tokens": 118436,
+            "cached": 105170,
+            "uncached": 13266,
+            "output_tokens": 535,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13468,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 20.87,
+            "commands": 3,
+            "unique_bytes": 13468,
+            "shell_bytes": 13867,
+            "input_tokens": 74273,
+            "cached": 54542,
+            "uncached": 19731,
+            "output_tokens": 233,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17833,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.75,
+            "commands": 3,
+            "unique_bytes": 17833,
+            "shell_bytes": 18080,
+            "input_tokens": 93348,
+            "cached": 68606,
+            "uncached": 24742,
+            "output_tokens": 245,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "README.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14738,
+          "commands": 5,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 33.0,
+            "commands": 5,
+            "unique_bytes": 14738,
+            "shell_bytes": 16106,
+            "input_tokens": 142756,
+            "cached": 129074,
+            "uncached": 13682,
+            "output_tokens": 752,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13552,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 28.21,
+            "commands": 3,
+            "unique_bytes": 13552,
+            "shell_bytes": 14733,
+            "input_tokens": 91661,
+            "cached": 67189,
+            "uncached": 24472,
+            "output_tokens": 222,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17833,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.69,
+            "commands": 3,
+            "unique_bytes": 17833,
+            "shell_bytes": 17946,
+            "input_tokens": 93799,
+            "cached": 60649,
+            "uncached": 33150,
+            "output_tokens": 243,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11771,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.56,
+            "commands": 4,
+            "unique_bytes": 11771,
+            "shell_bytes": 12663,
+            "input_tokens": 116019,
+            "cached": 91129,
+            "uncached": 24890,
+            "output_tokens": 544,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14965,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 20.08,
+            "commands": 3,
+            "unique_bytes": 14965,
+            "shell_bytes": 15344,
+            "input_tokens": 91513,
+            "cached": 79006,
+            "uncached": 12507,
+            "output_tokens": 232,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.8,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12766,
+            "input_tokens": 90431,
+            "cached": 78833,
+            "uncached": 11598,
+            "output_tokens": 249,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11771,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.6,
+            "commands": 4,
+            "unique_bytes": 11771,
+            "shell_bytes": 12698,
+            "input_tokens": 116118,
+            "cached": 91162,
+            "uncached": 24956,
+            "output_tokens": 610,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14987,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 19.28,
+            "commands": 3,
+            "unique_bytes": 14987,
+            "shell_bytes": 15805,
+            "input_tokens": 91725,
+            "cached": 79091,
+            "uncached": 12634,
+            "output_tokens": 225,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.64,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12729,
+            "input_tokens": 90535,
+            "cached": 66761,
+            "uncached": 23774,
+            "output_tokens": 253,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.3,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12885,
+            "input_tokens": 116936,
+            "cached": 104187,
+            "uncached": 12749,
+            "output_tokens": 557,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13346,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 33.21,
+            "commands": 3,
+            "unique_bytes": 13346,
+            "shell_bytes": 13745,
+            "input_tokens": 91371,
+            "cached": 67191,
+            "uncached": 24180,
+            "output_tokens": 234,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 17.31,
+            "commands": 2,
+            "unique_bytes": 12651,
+            "shell_bytes": 12727,
+            "input_tokens": 67879,
+            "cached": 44162,
+            "uncached": 23717,
+            "output_tokens": 227,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11771,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 23.33,
+            "commands": 4,
+            "unique_bytes": 11771,
+            "shell_bytes": 13980,
+            "input_tokens": 116312,
+            "cached": 91105,
+            "uncached": 25207,
+            "output_tokens": 532,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15617,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 19.36,
+            "commands": 3,
+            "unique_bytes": 15617,
+            "shell_bytes": 15962,
+            "input_tokens": 91892,
+            "cached": 79475,
+            "uncached": 12417,
+            "output_tokens": 237,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17662,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.19,
+            "commands": 2,
+            "unique_bytes": 17662,
+            "shell_bytes": 17740,
+            "input_tokens": 69653,
+            "cached": 45070,
+            "uncached": 24583,
+            "output_tokens": 217,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.78,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12266,
+            "input_tokens": 116612,
+            "cached": 91825,
+            "uncached": 24787,
+            "output_tokens": 635,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12989,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 38.16,
+            "commands": 2,
+            "unique_bytes": 12989,
+            "shell_bytes": 13446,
+            "input_tokens": 68238,
+            "cached": 56384,
+            "uncached": 11854,
+            "output_tokens": 210,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12750,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.27,
+            "commands": 2,
+            "unique_bytes": 12750,
+            "shell_bytes": 12826,
+            "input_tokens": 67917,
+            "cached": 56344,
+            "uncached": 11573,
+            "output_tokens": 213,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11662,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.94,
+            "commands": 4,
+            "unique_bytes": 11662,
+            "shell_bytes": 12354,
+            "input_tokens": 116803,
+            "cached": 91948,
+            "uncached": 24855,
+            "output_tokens": 592,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15063,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.28,
+            "commands": 3,
+            "unique_bytes": 15063,
+            "shell_bytes": 15361,
+            "input_tokens": 92704,
+            "cached": 80194,
+            "uncached": 12510,
+            "output_tokens": 223,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17932,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.59,
+            "commands": 3,
+            "unique_bytes": 17932,
+            "shell_bytes": 18047,
+            "input_tokens": 94141,
+            "cached": 69399,
+            "uncached": 24742,
+            "output_tokens": 246,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11662,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 29.73,
+            "commands": 4,
+            "unique_bytes": 11662,
+            "shell_bytes": 12354,
+            "input_tokens": 116663,
+            "cached": 91905,
+            "uncached": 24758,
+            "output_tokens": 541,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15064,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 29.87,
+            "commands": 3,
+            "unique_bytes": 15064,
+            "shell_bytes": 15409,
+            "input_tokens": 93024,
+            "cached": 68342,
+            "uncached": 24682,
+            "output_tokens": 213,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12750,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.33,
+            "commands": 3,
+            "unique_bytes": 12750,
+            "shell_bytes": 12863,
+            "input_tokens": 91336,
+            "cached": 79718,
+            "uncached": 11618,
+            "output_tokens": 221,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11870,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 55.96,
+            "commands": 4,
+            "unique_bytes": 11870,
+            "shell_bytes": 12559,
+            "input_tokens": 116938,
+            "cached": 104171,
+            "uncached": 12767,
+            "output_tokens": 629,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13679,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.0,
+            "commands": 2,
+            "unique_bytes": 13679,
+            "shell_bytes": 14078,
+            "input_tokens": 68513,
+            "cached": 44275,
+            "uncached": 24238,
+            "output_tokens": 210,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.92,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12863,
+            "input_tokens": 90490,
+            "cached": 78862,
+            "uncached": 11628,
+            "output_tokens": 243,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11771,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.8,
+            "commands": 4,
+            "unique_bytes": 11771,
+            "shell_bytes": 13686,
+            "input_tokens": 116443,
+            "cached": 103528,
+            "uncached": 12915,
+            "output_tokens": 545,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13175,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 33.89,
+            "commands": 3,
+            "unique_bytes": 13175,
+            "shell_bytes": 14076,
+            "input_tokens": 91470,
+            "cached": 67225,
+            "uncached": 24245,
+            "output_tokens": 239,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17662,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 21.84,
+            "commands": 2,
+            "unique_bytes": 17662,
+            "shell_bytes": 17740,
+            "input_tokens": 68854,
+            "cached": 44289,
+            "uncached": 24565,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11771,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.91,
+            "commands": 4,
+            "unique_bytes": 11771,
+            "shell_bytes": 12788,
+            "input_tokens": 116020,
+            "cached": 91046,
+            "uncached": 24974,
+            "output_tokens": 622,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14965,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.49,
+            "commands": 3,
+            "unique_bytes": 14965,
+            "shell_bytes": 15310,
+            "input_tokens": 91740,
+            "cached": 79266,
+            "uncached": 12474,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12480,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 11.84,
+            "commands": 2,
+            "unique_bytes": 12480,
+            "shell_bytes": 12558,
+            "input_tokens": 67019,
+            "cached": 43378,
+            "uncached": 23641,
+            "output_tokens": 228,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11771,
+          "commands": 5,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 60.03,
+            "commands": 5,
+            "unique_bytes": 11771,
+            "shell_bytes": 12471,
+            "input_tokens": 140699,
+            "cached": 127811,
+            "uncached": 12888,
+            "output_tokens": 767,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15067,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 16.94,
+            "commands": 3,
+            "unique_bytes": 15067,
+            "shell_bytes": 15466,
+            "input_tokens": 92017,
+            "cached": 67284,
+            "uncached": 24733,
+            "output_tokens": 239,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17833,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.47,
+            "commands": 3,
+            "unique_bytes": 17833,
+            "shell_bytes": 17946,
+            "input_tokens": 93318,
+            "cached": 68617,
+            "uncached": 24701,
+            "output_tokens": 228,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "README.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14530,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.39,
+            "commands": 4,
+            "unique_bytes": 14530,
+            "shell_bytes": 15422,
+            "input_tokens": 118034,
+            "cached": 92521,
+            "uncached": 25513,
+            "output_tokens": 637,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12989,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.44,
+            "commands": 2,
+            "unique_bytes": 12989,
+            "shell_bytes": 13460,
+            "input_tokens": 68247,
+            "cached": 44232,
+            "uncached": 24015,
+            "output_tokens": 199,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.88,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12764,
+            "input_tokens": 90473,
+            "cached": 66708,
+            "uncached": 23765,
+            "output_tokens": 242,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 23.62,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 16533,
+            "input_tokens": 122622,
+            "cached": 107955,
+            "uncached": 14667,
+            "output_tokens": 532,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13347,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.92,
+            "commands": 3,
+            "unique_bytes": 13347,
+            "shell_bytes": 13771,
+            "input_tokens": 92402,
+            "cached": 80379,
+            "uncached": 12023,
+            "output_tokens": 241,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 19.75,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12766,
+            "input_tokens": 90551,
+            "cached": 78927,
+            "uncached": 11624,
+            "output_tokens": 252,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.94,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12544,
+            "input_tokens": 116739,
+            "cached": 91873,
+            "uncached": 24866,
+            "output_tokens": 560,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14987,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.82,
+            "commands": 3,
+            "unique_bytes": 14987,
+            "shell_bytes": 15332,
+            "input_tokens": 91554,
+            "cached": 79038,
+            "uncached": 12516,
+            "output_tokens": 214,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12750,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.05,
+            "commands": 2,
+            "unique_bytes": 12750,
+            "shell_bytes": 12826,
+            "input_tokens": 67905,
+            "cached": 44176,
+            "uncached": 23729,
+            "output_tokens": 209,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14574,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 21.96,
+            "commands": 4,
+            "unique_bytes": 14574,
+            "shell_bytes": 22262,
+            "input_tokens": 123196,
+            "cached": 108673,
+            "uncached": 14523,
+            "output_tokens": 559,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15715,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.71,
+            "commands": 3,
+            "unique_bytes": 15715,
+            "shell_bytes": 16082,
+            "input_tokens": 93085,
+            "cached": 80616,
+            "uncached": 12469,
+            "output_tokens": 244,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12750,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.53,
+            "commands": 2,
+            "unique_bytes": 12750,
+            "shell_bytes": 12826,
+            "input_tokens": 67907,
+            "cached": 44178,
+            "uncached": 23729,
+            "output_tokens": 209,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11870,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 22.68,
+            "commands": 4,
+            "unique_bytes": 11870,
+            "shell_bytes": 13934,
+            "input_tokens": 117061,
+            "cached": 91891,
+            "uncached": 25170,
+            "output_tokens": 524,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15064,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.62,
+            "commands": 3,
+            "unique_bytes": 15064,
+            "shell_bytes": 15416,
+            "input_tokens": 92711,
+            "cached": 80166,
+            "uncached": 12545,
+            "output_tokens": 225,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17761,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.16,
+            "commands": 2,
+            "unique_bytes": 17761,
+            "shell_bytes": 17839,
+            "input_tokens": 69748,
+            "cached": 45127,
+            "uncached": 24621,
+            "output_tokens": 213,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "README.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14837,
+          "commands": 5,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.15,
+            "commands": 5,
+            "unique_bytes": 14837,
+            "shell_bytes": 16089,
+            "input_tokens": 143477,
+            "cached": 117601,
+            "uncached": 25876,
+            "output_tokens": 666,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15567,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 20.54,
+            "commands": 3,
+            "unique_bytes": 15567,
+            "shell_bytes": 16028,
+            "input_tokens": 93071,
+            "cached": 68443,
+            "uncached": 24628,
+            "output_tokens": 248,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.49,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12766,
+            "input_tokens": 90424,
+            "cached": 66667,
+            "uncached": 23757,
+            "output_tokens": 252,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 22.03,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12996,
+            "input_tokens": 116709,
+            "cached": 103795,
+            "uncached": 12914,
+            "output_tokens": 610,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15341,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.49,
+            "commands": 3,
+            "unique_bytes": 15341,
+            "shell_bytes": 16159,
+            "input_tokens": 92311,
+            "cached": 67399,
+            "uncached": 24912,
+            "output_tokens": 235,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12480,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.85,
+            "commands": 3,
+            "unique_bytes": 12480,
+            "shell_bytes": 12558,
+            "input_tokens": 90349,
+            "cached": 66670,
+            "uncached": 23679,
+            "output_tokens": 244,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.68,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12407,
+            "input_tokens": 115852,
+            "cached": 91009,
+            "uncached": 24843,
+            "output_tokens": 617,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13347,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 23.3,
+            "commands": 3,
+            "unique_bytes": 13347,
+            "shell_bytes": 13699,
+            "input_tokens": 91295,
+            "cached": 67153,
+            "uncached": 24142,
+            "output_tokens": 243,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12480,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.02,
+            "commands": 2,
+            "unique_bytes": 12480,
+            "shell_bytes": 12558,
+            "input_tokens": 66978,
+            "cached": 55513,
+            "uncached": 11465,
+            "output_tokens": 216,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "README.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14530,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 53.14,
+            "commands": 4,
+            "unique_bytes": 14530,
+            "shell_bytes": 15571,
+            "input_tokens": 117093,
+            "cached": 91591,
+            "uncached": 25502,
+            "output_tokens": 545,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13369,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.71,
+            "commands": 2,
+            "unique_bytes": 13369,
+            "shell_bytes": 14140,
+            "input_tokens": 67631,
+            "cached": 43434,
+            "uncached": 24197,
+            "output_tokens": 200,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12480,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.71,
+            "commands": 2,
+            "unique_bytes": 12480,
+            "shell_bytes": 12556,
+            "input_tokens": 67812,
+            "cached": 44164,
+            "uncached": 23648,
+            "output_tokens": 213,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.03,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12253,
+            "input_tokens": 116738,
+            "cached": 104047,
+            "uncached": 12691,
+            "output_tokens": 658,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15317,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.15,
+            "commands": 3,
+            "unique_bytes": 15317,
+            "shell_bytes": 16163,
+            "input_tokens": 91974,
+            "cached": 79187,
+            "uncached": 12787,
+            "output_tokens": 236,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.39,
+            "commands": 3,
+            "unique_bytes": 12651,
+            "shell_bytes": 12729,
+            "input_tokens": 72423,
+            "cached": 53175,
+            "uncached": 19248,
+            "output_tokens": 242,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "README.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14738,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.33,
+            "commands": 4,
+            "unique_bytes": 14738,
+            "shell_bytes": 16798,
+            "input_tokens": 117604,
+            "cached": 91735,
+            "uncached": 25869,
+            "output_tokens": 588,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14965,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.58,
+            "commands": 3,
+            "unique_bytes": 14965,
+            "shell_bytes": 15310,
+            "input_tokens": 91822,
+            "cached": 67167,
+            "uncached": 24655,
+            "output_tokens": 220,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-planner/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12651,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.02,
+            "commands": 2,
+            "unique_bytes": 12651,
+            "shell_bytes": 12727,
+            "input_tokens": 67854,
+            "cached": 44146,
+            "uncached": 23708,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11563,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 49.77,
+            "commands": 4,
+            "unique_bytes": 11563,
+            "shell_bytes": 12441,
+            "input_tokens": 116615,
+            "cached": 103993,
+            "uncached": 12622,
+            "output_tokens": 514,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/visual-memory.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13198,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.06,
+            "commands": 2,
+            "unique_bytes": 13198,
+            "shell_bytes": 13597,
+            "input_tokens": 68289,
+            "cached": 56384,
+            "uncached": 11905,
+            "output_tokens": 198,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17932,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 20.87,
+            "commands": 2,
+            "unique_bytes": 17932,
+            "shell_bytes": 18008,
+            "input_tokens": 69781,
+            "cached": 45110,
+            "uncached": 24671,
+            "output_tokens": 213,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "rose.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11870,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.7,
+            "commands": 4,
+            "unique_bytes": 11870,
+            "shell_bytes": 12782,
+            "input_tokens": 116993,
+            "cached": 104168,
+            "uncached": 12825,
+            "output_tokens": 608,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13274,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.62,
+            "commands": 3,
+            "unique_bytes": 13274,
+            "shell_bytes": 13890,
+            "input_tokens": 92235,
+            "cached": 68016,
+            "uncached": 24219,
+            "output_tokens": 234,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 17932,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.56,
+            "commands": 3,
+            "unique_bytes": 17932,
+            "shell_bytes": 18045,
+            "input_tokens": 94281,
+            "cached": 81684,
+            "uncached": 12597,
+            "output_tokens": 246,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11662,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 23.25,
+            "commands": 4,
+            "unique_bytes": 11662,
+            "shell_bytes": 13161,
+            "input_tokens": 117711,
+            "cached": 104700,
+            "uncached": 13011,
+            "output_tokens": 616,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 15064,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 35.18,
+            "commands": 3,
+            "unique_bytes": 15064,
+            "shell_bytes": 15264,
+            "input_tokens": 92980,
+            "cached": 80496,
+            "uncached": 12484,
+            "output_tokens": 211,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12750,
+          "commands": 2,
+          "digest_lines": [
+            "base.tscn"
+          ],
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 22.88,
+            "commands": 2,
+            "unique_bytes": 12750,
+            "shell_bytes": 12826,
+            "input_tokens": 67864,
+            "cached": 56344,
+            "uncached": 11520,
+            "output_tokens": 164,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "asset-development": true,
+            "visual-memory": true,
+            "docs": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "owl.gd",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16844,
+          "commands": 4,
+          "digest_lines": [
+            "base.tscn",
+            "owl.gd"
+          ],
+          "content_only": [],
+          "visual": {
+            "lineage": true,
+            "passed": true,
+            "scene": "9f604aeaf98bc748c26a139cd76a2fbfae04d2f764645bf608be13b03ca14101",
+            "image": "d64c952b2b742dd96bbd6509586adad3e994a3e8f227c8796b0f977d06c492e7",
+            "changes": 279,
+            "drift": 0,
+            "name": true,
+            "palette": true,
+            "rendered": true,
+            "scale": true,
+            "star": true,
+            "transform": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 29.1,
+            "commands": 4,
+            "unique_bytes": 16844,
+            "shell_bytes": 19005,
+            "input_tokens": 121734,
+            "cached": 107582,
+            "uncached": 14152,
+            "output_tokens": 685,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "visual-memory": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-visual-memory/SKILL.md",
+            "base.tscn",
+            "night.tscn",
+            "studio/family.md",
+            "studio/index.md",
+            "studio/nilo.json",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 13996,
+          "commands": 3,
+          "digest_lines": [
+            "base.tscn",
+            "night.tscn"
+          ],
+          "content_only": [],
+          "drift": 5219,
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 33.87,
+            "commands": 3,
+            "unique_bytes": 13996,
+            "shell_bytes": 14341,
+            "input_tokens": 92596,
+            "cached": 80400,
+            "uncached": 12196,
+            "output_tokens": 246,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    }
+  ]
+}
