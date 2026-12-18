@@ -111,6 +111,9 @@ def literal_project_reads(request, work):
     root = r"(?:\.agents/skills|handbook)/[a-z0-9-]+"
     prefix = r"(?:^|;\s*)"
     paths = []
+    grouped = prefix + r"cat \.agents/skills/game-\{([a-z0-9-]+(?:,[a-z0-9-]+)+)\}/SKILL\.md(?=\s|;|$)"
+    for names in re.findall(grouped, cmd):
+        paths.extend(f".agents/skills/game-{name}/SKILL.md" for name in names.split(","))
     brace = prefix + rf"cat ({root}/)\{{((?:SKILL\.md|references/[a-z0-9-]+\.md)(?:,(?:SKILL\.md|references/[a-z0-9-]+\.md))+)\}}(?=\s|;|$)"
     for folder, names in re.findall(brace, cmd):
         paths.extend(folder + item for item in names.split(","))

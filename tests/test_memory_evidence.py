@@ -39,3 +39,21 @@ class ReadEvidence(unittest.TestCase):
             self.assertFalse(read(loop.replace("presentation","$name"),reference))
             (work/parent/"presentation.md").write_text("complete")
             self.assertFalse(read(find,reference))
+
+    def test_grouped_game_prefix_requires_literal_path_and_complete_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            events = work/"events.jsonl"
+            def read(path, content="whole skill"):
+                events.write_text(json.dumps({"type":"item.completed","item":{
+                    "type":"command_execution","command":f"/bin/zsh -lc 'cat {path} DESIGN.md; ls'",
+                    "aggregated_output":content}}))
+                return bool(observed_document(events,".agents/skills/game-save/SKILL.md","whole skill",work)[1])
+
+            path = ".agents/skills/game-{save,docs}/SKILL.md"
+            self.assertTrue(read(path))
+            self.assertFalse(read(path,"whole"))
+            self.assertFalse(read("sibling/"+path))
+            self.assertFalse(read(path+".old"))
+            self.assertFalse(read(path.replace("save","$name")))
+            self.assertFalse(read(path.replace("save","release")))
