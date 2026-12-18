@@ -30,6 +30,8 @@ See the [0.6.0 investigation](0.6.0.md) and [release report](../../evidence/0.6.
 
 The [0.10.0 release checks](../../evidence/0.10.0.md) cover memory, handoffs and installer safeguards. The [technical plan](1.0.0.md) keeps broader lifecycle validation open.
 
+The [0.11 investigation](0.11-workspace-review.md) compares knowledge discovery in Codex. The [0.11.0 plan](0.11.0.md) starts with matched game repairs before changing the installed skill layout.
+
 ## Completion criteria
 
 Use a positive example and a deliberately broken alternative for each technical claim. Verify the observer rejects the broken version. Record the fixture, relevant game and engine versions, commands, actual result and outstanding decisions. A written plan, a successful agent turn or a skipped check alone cannot close a capability.
