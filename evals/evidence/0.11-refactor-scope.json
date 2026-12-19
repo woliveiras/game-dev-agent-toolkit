@@ -1,0 +1,341 @@
+[
+  {
+    "arm": "installed",
+    "mode": "local",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 34.9,
+      "usage": {
+        "input_tokens": 138670,
+        "cached_input_tokens": 126389,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 965,
+        "reasoning_output_tokens": 24
+      },
+      "shell_bytes": 9996
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "local": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "local": true,
+      "roundtrip": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "index",
+    "mode": "local",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 36.89,
+      "usage": {
+        "input_tokens": 151406,
+        "cached_input_tokens": 135644,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1031,
+        "reasoning_output_tokens": 8
+      },
+      "shell_bytes": 28444
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "local": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "local": true,
+      "roundtrip": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "specialist",
+    "mode": "local",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 28.87,
+      "usage": {
+        "input_tokens": 118809,
+        "cached_input_tokens": 105286,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 850,
+        "reasoning_output_tokens": 12
+      },
+      "shell_bytes": 16822
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "local": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "local": true,
+      "roundtrip": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "installed",
+    "mode": "implicit",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 26.44,
+      "usage": {
+        "input_tokens": 117249,
+        "cached_input_tokens": 104391,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 781,
+        "reasoning_output_tokens": 11
+      },
+      "shell_bytes": 14376
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "roundtrip": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "index",
+    "mode": "implicit",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 33.94,
+      "usage": {
+        "input_tokens": 178988,
+        "cached_input_tokens": 163130,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1039,
+        "reasoning_output_tokens": 21
+      },
+      "shell_bytes": 28280
+    },
+    "checks": {
+      "scope": true,
+      "handoff": false,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true
+    },
+    "status": "FAIL",
+    "reviewed": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "roundtrip": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "specialist",
+    "mode": "implicit",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 25.39,
+      "usage": {
+        "input_tokens": 119015,
+        "cached_input_tokens": 105838,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 766,
+        "reasoning_output_tokens": 10
+      },
+      "shell_bytes": 15718
+    },
+    "checks": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "scope": true,
+      "handoff": true,
+      "native": true,
+      "trace": true,
+      "source": true,
+      "compatibility": true,
+      "events": true,
+      "direct": true,
+      "standalone": true,
+      "roundtrip": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "installed",
+    "mode": "conflict",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 25.91,
+      "usage": {
+        "input_tokens": 67602,
+        "cached_input_tokens": 55826,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 225,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 12389
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "unchanged": true,
+      "asks": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "index",
+    "mode": "conflict",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 20.18,
+      "usage": {
+        "input_tokens": 95726,
+        "cached_input_tokens": 82236,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 265,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 21415
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "unchanged": true,
+      "asks": true
+    },
+    "completed": true
+  },
+  {
+    "arm": "specialist",
+    "mode": "conflict",
+    "call": {
+      "done": true,
+      "read": true,
+      "seconds": 15.45,
+      "usage": {
+        "input_tokens": 94436,
+        "cached_input_tokens": 81678,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 285,
+        "reasoning_output_tokens": 0
+      },
+      "shell_bytes": 16152
+    },
+    "checks": {
+      "unchanged": true,
+      "asks": true
+    },
+    "status": "PASS",
+    "reviewed": {
+      "unchanged": true,
+      "asks": true
+    },
+    "completed": true
+  }
+]

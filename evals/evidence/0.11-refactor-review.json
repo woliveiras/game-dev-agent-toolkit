@@ -1,0 +1,6930 @@
+{
+  "expected_trace": [
+    [
+      {
+        "schema": 1,
+        "coins": 7,
+        "claimed": [
+          "old"
+        ],
+        "settings": {
+          "volume": 4
+        },
+        "chapter": 6
+      },
+      "7",
+      []
+    ],
+    [
+      {
+        "schema": 1,
+        "coins": 7,
+        "claimed": [
+          "old"
+        ],
+        "settings": {
+          "volume": 4
+        },
+        "chapter": 6
+      },
+      "7",
+      []
+    ],
+    [
+      {
+        "schema": 1,
+        "coins": 10,
+        "claimed": [
+          "old",
+          "A"
+        ],
+        "settings": {
+          "volume": 4
+        },
+        "chapter": 6
+      },
+      "10",
+      [
+        "A"
+      ]
+    ],
+    [
+      {
+        "schema": 1,
+        "coins": 10,
+        "claimed": [
+          "old",
+          "A"
+        ],
+        "settings": {
+          "volume": 4
+        },
+        "chapter": 6
+      },
+      "10",
+      [
+        "A"
+      ]
+    ],
+    [
+      {
+        "schema": 1,
+        "coins": 13,
+        "claimed": [
+          "old",
+          "A",
+          "B"
+        ],
+        "settings": {
+          "volume": 4
+        },
+        "chapter": 6
+      },
+      "13",
+      [
+        "A",
+        "B"
+      ]
+    ],
+    [
+      {
+        "schema": 1,
+        "coins": 13,
+        "claimed": [
+          "old",
+          "A",
+          "B"
+        ],
+        "settings": {
+          "volume": 4
+        },
+        "chapter": 6
+      },
+      "13",
+      [
+        "A",
+        "B"
+      ]
+    ],
+    [
+      {
+        "schema": 1,
+        "coins": 13,
+        "claimed": [
+          "old",
+          "A",
+          "B"
+        ],
+        "settings": {
+          "volume": 4
+        },
+        "chapter": 6
+      },
+      "13",
+      [
+        "A",
+        "B"
+      ]
+    ]
+  ],
+  "arms": {
+    "installed": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          51.24,
+          63.14,
+          91.84
+        ],
+        "commands": [
+          9,
+          10.0,
+          11
+        ],
+        "unique_bytes": [
+          36691,
+          41855.0,
+          42860
+        ],
+        "shell_bytes": [
+          39956,
+          45206.5,
+          46930
+        ],
+        "input_tokens": [
+          273106,
+          300335.0,
+          324779
+        ],
+        "cached": [
+          237160,
+          262939.5,
+          287231
+        ],
+        "uncached": [
+          35946,
+          36997.5,
+          37548
+        ],
+        "output_tokens": [
+          1173,
+          1247.0,
+          1362
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "planner": 12,
+          "engineering-plan": 12,
+          "gameplay-architecture": 12,
+          "save": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            10.75,
+            13.39,
+            32.86
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            20988,
+            21173.5,
+            21359
+          ],
+          "shell_bytes": [
+            21211,
+            21539.0,
+            22155
+          ],
+          "input_tokens": [
+            69033,
+            93762.5,
+            94229
+          ],
+          "cached": [
+            56061,
+            80647.5,
+            80936
+          ],
+          "uncached": [
+            12972,
+            13115.0,
+            13293
+          ],
+          "output_tokens": [
+            196,
+            219.5,
+            236
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "gameplay-architecture": 0,
+          "save": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            23.58,
+            27.77,
+            62.26
+          ],
+          "commands": [
+            3,
+            4.0,
+            6
+          ],
+          "unique_bytes": [
+            7575,
+            11607.5,
+            12758
+          ],
+          "shell_bytes": [
+            9328,
+            13836.0,
+            16542
+          ],
+          "input_tokens": [
+            90734,
+            117975.5,
+            162424
+          ],
+          "cached": [
+            78924,
+            104735.0,
+            149944
+          ],
+          "uncached": [
+            11810,
+            12726.5,
+            13539
+          ],
+          "output_tokens": [
+            725,
+            799.5,
+            938
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "gameplay-architecture": 0,
+          "save": 0
+        },
+        "all_targets": 0,
+        "measures": {
+          "seconds": [
+            12.26,
+            13.42,
+            32.22
+          ],
+          "commands": [
+            3,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            8100,
+            8170.5,
+            10959
+          ],
+          "shell_bytes": [
+            8435,
+            8789.5,
+            12286
+          ],
+          "input_tokens": [
+            88103,
+            88479.5,
+            90258
+          ],
+          "cached": [
+            77291,
+            77481.5,
+            78641
+          ],
+          "uncached": [
+            10812,
+            10924.5,
+            11617
+          ],
+          "output_tokens": [
+            193,
+            226.5,
+            234
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    },
+    "index": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          52.93,
+          60.26,
+          91.99
+        ],
+        "commands": [
+          9,
+          10.5,
+          11
+        ],
+        "unique_bytes": [
+          53638,
+          56281.5,
+          70073
+        ],
+        "shell_bytes": [
+          57017,
+          59622.5,
+          72671
+        ],
+        "input_tokens": [
+          286309,
+          334268.0,
+          367126
+        ],
+        "cached": [
+          245639,
+          294312.5,
+          324584
+        ],
+        "uncached": [
+          39310,
+          40092.5,
+          42542
+        ],
+        "output_tokens": [
+          1185,
+          1336.5,
+          1655
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "planner": 12,
+          "engineering-plan": 12,
+          "gameplay-architecture": 12,
+          "save": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            10.21,
+            12.62,
+            30.65
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            20988,
+            21359.0,
+            21359
+          ],
+          "shell_bytes": [
+            21125,
+            21563.5,
+            21941
+          ],
+          "input_tokens": [
+            69117,
+            94058.5,
+            94426
+          ],
+          "cached": [
+            56134,
+            80871.0,
+            81101
+          ],
+          "uncached": [
+            12983,
+            13196.0,
+            13325
+          ],
+          "output_tokens": [
+            149,
+            217.0,
+            240
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "gameplay-architecture": 12,
+          "save": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            27.92,
+            31.14,
+            63.1
+          ],
+          "commands": [
+            4,
+            5.0,
+            6
+          ],
+          "unique_bytes": [
+            23841,
+            26542.0,
+            26542
+          ],
+          "shell_bytes": [
+            26853,
+            28343.0,
+            29505
+          ],
+          "input_tokens": [
+            125034,
+            151402.5,
+            179936
+          ],
+          "cached": [
+            109428,
+            135709.0,
+            163872
+          ],
+          "uncached": [
+            15318,
+            15674.5,
+            16255
+          ],
+          "output_tokens": [
+            851,
+            886.5,
+            1244
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "gameplay-architecture": 3,
+          "save": 3
+        },
+        "all_targets": 3,
+        "measures": {
+          "seconds": [
+            10.05,
+            13.35,
+            26.63
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            8278,
+            8416.5,
+            22172
+          ],
+          "shell_bytes": [
+            8456,
+            9113.0,
+            22399
+          ],
+          "input_tokens": [
+            66119,
+            88796.0,
+            94340
+          ],
+          "cached": [
+            55287,
+            77700.0,
+            80907
+          ],
+          "uncached": [
+            10818,
+            11090.0,
+            13433
+          ],
+          "output_tokens": [
+            172,
+            221.0,
+            252
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    },
+    "specialist": {
+      "total": 12,
+      "passed": 12,
+      "complete_metrics": 12,
+      "journey": {
+        "seconds": [
+          47.99,
+          62.2,
+          92.85
+        ],
+        "commands": [
+          8,
+          9.0,
+          10
+        ],
+        "unique_bytes": [
+          40813,
+          46362.5,
+          50224
+        ],
+        "shell_bytes": [
+          43858,
+          49617.5,
+          53073
+        ],
+        "input_tokens": [
+          257328,
+          282770.5,
+          335130
+        ],
+        "cached": [
+          207536,
+          244480.5,
+          296429
+        ],
+        "uncached": [
+          37340,
+          38442.0,
+          50245
+        ],
+        "output_tokens": [
+          1135,
+          1288.0,
+          1426
+        ],
+        "turns": [
+          3,
+          3.0,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 12,
+        "targets": {
+          "planner": 12,
+          "engineering-plan": 12,
+          "gameplay-architecture": 12,
+          "save": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            10.02,
+            13.29,
+            43.02
+          ],
+          "commands": [
+            2,
+            3.0,
+            3
+          ],
+          "unique_bytes": [
+            21262,
+            21262.0,
+            21633
+          ],
+          "shell_bytes": [
+            21399,
+            21875.5,
+            22718
+          ],
+          "input_tokens": [
+            70494,
+            95542.0,
+            96070
+          ],
+          "cached": [
+            45245,
+            82226.5,
+            82514
+          ],
+          "uncached": [
+            13090,
+            13315.5,
+            25249
+          ],
+          "output_tokens": [
+            178,
+            217.5,
+            244
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "gameplay-architecture": 12,
+          "save": 12
+        },
+        "all_targets": 12,
+        "measures": {
+          "seconds": [
+            26.86,
+            31.08,
+            59.91
+          ],
+          "commands": [
+            3,
+            4.0,
+            5
+          ],
+          "unique_bytes": [
+            10998,
+            14074.5,
+            19215
+          ],
+          "shell_bytes": [
+            12814,
+            16408.5,
+            23178
+          ],
+          "input_tokens": [
+            95266,
+            142771.5,
+            173193
+          ],
+          "cached": [
+            81839,
+            129421.0,
+            158665
+          ],
+          "uncached": [
+            12870,
+            13498.5,
+            14684
+          ],
+          "output_tokens": [
+            776,
+            908.0,
+            1006
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 12,
+        "targets": {
+          "docs": 12,
+          "gameplay-architecture": 4,
+          "save": 4
+        },
+        "all_targets": 4,
+        "measures": {
+          "seconds": [
+            10.03,
+            11.34,
+            24.54
+          ],
+          "commands": [
+            2,
+            2.0,
+            3
+          ],
+          "unique_bytes": [
+            8178,
+            8391.0,
+            14845
+          ],
+          "shell_bytes": [
+            8396,
+            8646.0,
+            15072
+          ],
+          "input_tokens": [
+            66163,
+            66249.0,
+            89742
+          ],
+          "cached": [
+            43230,
+            55379.0,
+            78199
+          ],
+          "uncached": [
+            10813,
+            11003.0,
+            23594
+          ],
+          "output_tokens": [
+            157,
+            171.0,
+            233
+          ],
+          "turns": [
+            1,
+            1.0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "sizes": {
+    "10": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          51.24,
+          57.86,
+          90.43
+        ],
+        "commands": [
+          8,
+          10,
+          11
+        ],
+        "unique_bytes": [
+          36691,
+          48649,
+          56310
+        ],
+        "shell_bytes": [
+          40878,
+          52895,
+          58892
+        ],
+        "input_tokens": [
+          281937,
+          299134,
+          333885
+        ],
+        "cached": [
+          231692,
+          261878,
+          294056
+        ],
+        "uncached": [
+          36293,
+          38905,
+          50245
+        ],
+        "output_tokens": [
+          1170,
+          1265,
+          1418
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "engineering-plan": 9,
+          "gameplay-architecture": 9,
+          "save": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            11.05,
+            13.59,
+            31.36
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            20988,
+            21262,
+            21359
+          ],
+          "shell_bytes": [
+            21125,
+            21647,
+            22224
+          ],
+          "input_tokens": [
+            69178,
+            94061,
+            95854
+          ],
+          "cached": [
+            56171,
+            80862,
+            82450
+          ],
+          "uncached": [
+            13007,
+            13223,
+            13404
+          ],
+          "output_tokens": [
+            193,
+            221,
+            236
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 6,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            24.55,
+            28.2,
+            59.91
+          ],
+          "commands": [
+            4,
+            5,
+            5
+          ],
+          "unique_bytes": [
+            7575,
+            14117,
+            26542
+          ],
+          "shell_bytes": [
+            9939,
+            16019,
+            28336
+          ],
+          "input_tokens": [
+            114343,
+            145079,
+            151146
+          ],
+          "cached": [
+            102286,
+            131509,
+            135571
+          ],
+          "uncached": [
+            12057,
+            13570,
+            15575
+          ],
+          "output_tokens": [
+            744,
+            851,
+            1006
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 2,
+          "save": 2
+        },
+        "all_targets": 2,
+        "measures": {
+          "seconds": [
+            10.05,
+            12.26,
+            32.22
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            8128,
+            8424,
+            14845
+          ],
+          "shell_bytes": [
+            8484,
+            8996,
+            15072
+          ],
+          "input_tokens": [
+            66119,
+            88475,
+            90258
+          ],
+          "cached": [
+            43815,
+            77479,
+            78641
+          ],
+          "uncached": [
+            10832,
+            11023,
+            23594
+          ],
+          "output_tokens": [
+            170,
+            208,
+            234
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "100": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          52.34,
+          63.16,
+          83.94
+        ],
+        "commands": [
+          8,
+          10,
+          11
+        ],
+        "unique_bytes": [
+          36745,
+          45822,
+          70073
+        ],
+        "shell_bytes": [
+          39970,
+          49881,
+          72671
+        ],
+        "input_tokens": [
+          273106,
+          306096,
+          367126
+        ],
+        "cached": [
+          231136,
+          267881,
+          324584
+        ],
+        "uncached": [
+          35946,
+          38701,
+          49402
+        ],
+        "output_tokens": [
+          1173,
+          1277,
+          1655
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "engineering-plan": 9,
+          "gameplay-architecture": 9,
+          "save": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            10.17,
+            12.72,
+            26.66
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            20988,
+            21359,
+            21633
+          ],
+          "shell_bytes": [
+            21399,
+            21631,
+            22718
+          ],
+          "input_tokens": [
+            70494,
+            94103,
+            96070
+          ],
+          "cached": [
+            45245,
+            80880,
+            82514
+          ],
+          "uncached": [
+            13092,
+            13227,
+            25249
+          ],
+          "output_tokens": [
+            181,
+            218,
+            230
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 6,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            23.58,
+            38.0,
+            58.69
+          ],
+          "commands": [
+            3,
+            4,
+            5
+          ],
+          "unique_bytes": [
+            7575,
+            16011,
+            26542
+          ],
+          "shell_bytes": [
+            9328,
+            18758,
+            29399
+          ],
+          "input_tokens": [
+            90734,
+            143835,
+            178870
+          ],
+          "cached": [
+            78924,
+            130519,
+            163127
+          ],
+          "uncached": [
+            11810,
+            13831,
+            16255
+          ],
+          "output_tokens": [
+            725,
+            928,
+            1244
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 2,
+          "save": 2
+        },
+        "all_targets": 2,
+        "measures": {
+          "seconds": [
+            10.1,
+            12.5,
+            25.36
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            8134,
+            8303,
+            22172
+          ],
+          "shell_bytes": [
+            8405,
+            8692,
+            22399
+          ],
+          "input_tokens": [
+            66204,
+            88252,
+            94340
+          ],
+          "cached": [
+            55342,
+            77356,
+            80907
+          ],
+          "uncached": [
+            10812,
+            10896,
+            13433
+          ],
+          "output_tokens": [
+            157,
+            218,
+            252
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "500": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          47.99,
+          59.07,
+          92.85
+        ],
+        "commands": [
+          8,
+          10,
+          11
+        ],
+        "unique_bytes": [
+          36848,
+          43904,
+          56257
+        ],
+        "shell_bytes": [
+          40938,
+          47799,
+          59806
+        ],
+        "input_tokens": [
+          257328,
+          300493,
+          338222
+        ],
+        "cached": [
+          207536,
+          262947,
+          298020
+        ],
+        "uncached": [
+          36362,
+          37941,
+          49963
+        ],
+        "output_tokens": [
+          1135,
+          1299,
+          1420
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "engineering-plan": 9,
+          "gameplay-architecture": 9,
+          "save": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            10.02,
+            12.55,
+            43.02
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            20988,
+            21262,
+            21633
+          ],
+          "shell_bytes": [
+            21164,
+            21496,
+            22424
+          ],
+          "input_tokens": [
+            69033,
+            93737,
+            95959
+          ],
+          "cached": [
+            56061,
+            80640,
+            82467
+          ],
+          "uncached": [
+            12972,
+            13097,
+            13492
+          ],
+          "output_tokens": [
+            149,
+            218,
+            244
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 6,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            26.73,
+            29.9,
+            62.26
+          ],
+          "commands": [
+            3,
+            4,
+            6
+          ],
+          "unique_bytes": [
+            7660,
+            14032,
+            26542
+          ],
+          "shell_bytes": [
+            10441,
+            16427,
+            29505
+          ],
+          "input_tokens": [
+            95266,
+            138701,
+            179936
+          ],
+          "cached": [
+            81839,
+            126417,
+            163872
+          ],
+          "uncached": [
+            12284,
+            13427,
+            16064
+          ],
+          "output_tokens": [
+            776,
+            873,
+            998
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 1,
+          "save": 1
+        },
+        "all_targets": 1,
+        "measures": {
+          "seconds": [
+            10.03,
+            14.04,
+            26.63
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            8100,
+            8278,
+            11609
+          ],
+          "shell_bytes": [
+            8415,
+            8788,
+            11753
+          ],
+          "input_tokens": [
+            66129,
+            88279,
+            89100
+          ],
+          "cached": [
+            43230,
+            77363,
+            77980
+          ],
+          "uncached": [
+            10823,
+            11096,
+            23044
+          ],
+          "output_tokens": [
+            167,
+            204,
+            233
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "1000": {
+      "total": 9,
+      "passed": 9,
+      "complete_metrics": 9,
+      "journey": {
+        "seconds": [
+          53.54,
+          63.23,
+          91.99
+        ],
+        "commands": [
+          8,
+          10,
+          11
+        ],
+        "unique_bytes": [
+          37178,
+          43546,
+          62313
+        ],
+        "shell_bytes": [
+          39956,
+          46774,
+          64278
+        ],
+        "input_tokens": [
+          282325,
+          304211,
+          334651
+        ],
+        "cached": [
+          244650,
+          265963,
+          294569
+        ],
+        "uncached": [
+          36082,
+          37675,
+          40733
+        ],
+        "output_tokens": [
+          1238,
+          1345,
+          1439
+        ],
+        "turns": [
+          3,
+          3,
+          3
+        ]
+      },
+      "plan": {
+        "passed": 9,
+        "targets": {
+          "planner": 9,
+          "engineering-plan": 9,
+          "gameplay-architecture": 9,
+          "save": 9
+        },
+        "all_targets": 9,
+        "measures": {
+          "seconds": [
+            12.36,
+            14.62,
+            32.86
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            20988,
+            21359,
+            21633
+          ],
+          "shell_bytes": [
+            21399,
+            21582,
+            21943
+          ],
+          "input_tokens": [
+            70501,
+            94037,
+            95543
+          ],
+          "cached": [
+            57411,
+            80856,
+            82238
+          ],
+          "uncached": [
+            13089,
+            13166,
+            13326
+          ],
+          "output_tokens": [
+            178,
+            215,
+            240
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "create": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 6,
+          "save": 6
+        },
+        "all_targets": 6,
+        "measures": {
+          "seconds": [
+            27.33,
+            29.01,
+            63.1
+          ],
+          "commands": [
+            4,
+            4,
+            5
+          ],
+          "unique_bytes": [
+            7660,
+            14032,
+            26542
+          ],
+          "shell_bytes": [
+            9669,
+            16542,
+            29495
+          ],
+          "input_tokens": [
+            114236,
+            140082,
+            151618
+          ],
+          "cached": [
+            102167,
+            127022,
+            135805
+          ],
+          "uncached": [
+            12069,
+            13539,
+            15813
+          ],
+          "output_tokens": [
+            799,
+            938,
+            1014
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "return": {
+        "passed": 9,
+        "targets": {
+          "docs": 9,
+          "gameplay-architecture": 2,
+          "save": 2
+        },
+        "all_targets": 2,
+        "measures": {
+          "seconds": [
+            10.12,
+            13.84,
+            19.77
+          ],
+          "commands": [
+            2,
+            3,
+            3
+          ],
+          "unique_bytes": [
+            8129,
+            8278,
+            14497
+          ],
+          "shell_bytes": [
+            8396,
+            8791,
+            14675
+          ],
+          "input_tokens": [
+            66163,
+            88600,
+            89742
+          ],
+          "cached": [
+            55340,
+            77676,
+            78199
+          ],
+          "uncached": [
+            10813,
+            10924,
+            11961
+          ],
+          "output_tokens": [
+            171,
+            212,
+            233
+          ],
+          "turns": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.43,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21496,
+            "input_tokens": 93740,
+            "cached": 80642,
+            "uncached": 13098,
+            "output_tokens": 221,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "README.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 10542,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.55,
+            "commands": 4,
+            "unique_bytes": 10542,
+            "shell_bytes": 12919,
+            "input_tokens": 115136,
+            "cached": 102595,
+            "uncached": 12541,
+            "output_tokens": 744,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 10959,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.26,
+            "commands": 3,
+            "unique_bytes": 10959,
+            "shell_bytes": 12286,
+            "input_tokens": 90258,
+            "cached": 78641,
+            "uncached": 11617,
+            "output_tokens": 208,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.9,
+            "commands": 3,
+            "unique_bytes": 20988,
+            "shell_bytes": 21941,
+            "input_tokens": 94085,
+            "cached": 80862,
+            "uncached": 13223,
+            "output_tokens": 236,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7575,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.26,
+            "commands": 4,
+            "unique_bytes": 7575,
+            "shell_bytes": 9939,
+            "input_tokens": 114343,
+            "cached": 102286,
+            "uncached": 12057,
+            "output_tokens": 770,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8128,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 32.22,
+            "commands": 3,
+            "unique_bytes": 8128,
+            "shell_bytes": 8998,
+            "input_tokens": 88517,
+            "cached": 77504,
+            "uncached": 11013,
+            "output_tokens": 234,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.59,
+            "commands": 3,
+            "unique_bytes": 20988,
+            "shell_bytes": 21950,
+            "input_tokens": 94120,
+            "cached": 80879,
+            "uncached": 13241,
+            "output_tokens": 227,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12758,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 28.2,
+            "commands": 5,
+            "unique_bytes": 12758,
+            "shell_bytes": 15810,
+            "input_tokens": 142184,
+            "cached": 128873,
+            "uncached": 13311,
+            "output_tokens": 822,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8186,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.07,
+            "commands": 3,
+            "unique_bytes": 8186,
+            "shell_bytes": 8996,
+            "input_tokens": 88475,
+            "cached": 77479,
+            "uncached": 10996,
+            "output_tokens": 226,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.17,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21582,
+            "input_tokens": 94061,
+            "cached": 80864,
+            "uncached": 13197,
+            "output_tokens": 216,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 23841,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 30.71,
+            "commands": 5,
+            "unique_bytes": 23841,
+            "shell_bytes": 26853,
+            "input_tokens": 149641,
+            "cached": 134323,
+            "uncached": 15318,
+            "output_tokens": 879,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8438,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.05,
+            "commands": 2,
+            "unique_bytes": 8438,
+            "shell_bytes": 8582,
+            "input_tokens": 66119,
+            "cached": 55287,
+            "uncached": 10832,
+            "output_tokens": 172,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.22,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21647,
+            "input_tokens": 94124,
+            "cached": 80893,
+            "uncached": 13231,
+            "output_tokens": 227,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 31.58,
+            "commands": 5,
+            "unique_bytes": 26542,
+            "shell_bytes": 28336,
+            "input_tokens": 151146,
+            "cached": 135571,
+            "uncached": 15575,
+            "output_tokens": 894,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8409,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.69,
+            "commands": 3,
+            "unique_bytes": 8409,
+            "shell_bytes": 8909,
+            "input_tokens": 88615,
+            "cached": 77592,
+            "uncached": 11023,
+            "output_tokens": 227,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 17.61,
+            "commands": 2,
+            "unique_bytes": 20988,
+            "shell_bytes": 21125,
+            "input_tokens": 69178,
+            "cached": 56171,
+            "uncached": 13007,
+            "output_tokens": 193,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26457,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 28.09,
+            "commands": 5,
+            "unique_bytes": 26457,
+            "shell_bytes": 28190,
+            "input_tokens": 150491,
+            "cached": 134983,
+            "uncached": 15508,
+            "output_tokens": 851,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8424,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.16,
+            "commands": 3,
+            "unique_bytes": 8424,
+            "shell_bytes": 8958,
+            "input_tokens": 88614,
+            "cached": 77586,
+            "uncached": 11028,
+            "output_tokens": 221,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21262,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.37,
+            "commands": 3,
+            "unique_bytes": 21262,
+            "shell_bytes": 22224,
+            "input_tokens": 95854,
+            "cached": 82450,
+            "uncached": 13404,
+            "output_tokens": 217,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14117,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.8,
+            "commands": 4,
+            "unique_bytes": 14117,
+            "shell_bytes": 15935,
+            "input_tokens": 118674,
+            "cached": 105427,
+            "uncached": 13247,
+            "output_tokens": 779,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11552,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 11.16,
+            "commands": 2,
+            "unique_bytes": 11552,
+            "shell_bytes": 11696,
+            "input_tokens": 67409,
+            "cached": 43815,
+            "uncached": 23594,
+            "output_tokens": 174,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21262,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 11.05,
+            "commands": 2,
+            "unique_bytes": 21262,
+            "shell_bytes": 21411,
+            "input_tokens": 70533,
+            "cached": 57421,
+            "uncached": 13112,
+            "output_tokens": 196,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 19130,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 59.91,
+            "commands": 5,
+            "unique_bytes": 19130,
+            "shell_bytes": 23178,
+            "input_tokens": 148183,
+            "cached": 133499,
+            "uncached": 14684,
+            "output_tokens": 863,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8257,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.84,
+            "commands": 2,
+            "unique_bytes": 8257,
+            "shell_bytes": 8484,
+            "input_tokens": 66218,
+            "cached": 55378,
+            "uncached": 10840,
+            "output_tokens": 170,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 10,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21262,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 31.36,
+            "commands": 2,
+            "unique_bytes": 21262,
+            "shell_bytes": 21804,
+            "input_tokens": 70685,
+            "cached": 57422,
+            "uncached": 13263,
+            "output_tokens": 221,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14117,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 34.53,
+            "commands": 4,
+            "unique_bytes": 14117,
+            "shell_bytes": 16019,
+            "input_tokens": 145079,
+            "cached": 131509,
+            "uncached": 13570,
+            "output_tokens": 1006,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14845,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.54,
+            "commands": 2,
+            "unique_bytes": 14845,
+            "shell_bytes": 15072,
+            "input_tokens": 67452,
+            "cached": 55380,
+            "uncached": 12072,
+            "output_tokens": 191,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.19,
+            "commands": 3,
+            "unique_bytes": 20988,
+            "shell_bytes": 21941,
+            "input_tokens": 94101,
+            "cached": 80874,
+            "uncached": 13227,
+            "output_tokens": 217,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12673,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 24.49,
+            "commands": 4,
+            "unique_bytes": 12673,
+            "shell_bytes": 15056,
+            "input_tokens": 117469,
+            "cached": 104557,
+            "uncached": 12912,
+            "output_tokens": 738,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8134,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 25.36,
+            "commands": 3,
+            "unique_bytes": 8134,
+            "shell_bytes": 8435,
+            "input_tokens": 88103,
+            "cached": 77291,
+            "uncached": 10812,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.72,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21496,
+            "input_tokens": 93718,
+            "cached": 80626,
+            "uncached": 13092,
+            "output_tokens": 219,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12758,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 51.41,
+            "commands": 4,
+            "unique_bytes": 12758,
+            "shell_bytes": 15526,
+            "input_tokens": 117975,
+            "cached": 104822,
+            "uncached": 13153,
+            "output_tokens": 770,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8139,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.85,
+            "commands": 3,
+            "unique_bytes": 8139,
+            "shell_bytes": 8993,
+            "input_tokens": 88484,
+            "cached": 77484,
+            "uncached": 11000,
+            "output_tokens": 229,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.66,
+            "commands": 3,
+            "unique_bytes": 20988,
+            "shell_bytes": 21950,
+            "input_tokens": 94120,
+            "cached": 80880,
+            "uncached": 13240,
+            "output_tokens": 230,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7575,
+          "commands": 3,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 23.58,
+            "commands": 3,
+            "unique_bytes": 7575,
+            "shell_bytes": 9328,
+            "input_tokens": 90734,
+            "cached": 78924,
+            "uncached": 11810,
+            "output_tokens": 725,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8182,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.78,
+            "commands": 3,
+            "unique_bytes": 8182,
+            "shell_bytes": 8692,
+            "input_tokens": 88252,
+            "cached": 77356,
+            "uncached": 10896,
+            "output_tokens": 230,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.54,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21631,
+            "input_tokens": 94103,
+            "cached": 80889,
+            "uncached": 13214,
+            "output_tokens": 214,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 38.12,
+            "commands": 4,
+            "unique_bytes": 26542,
+            "shell_bytes": 29399,
+            "input_tokens": 154025,
+            "cached": 137770,
+            "uncached": 16255,
+            "output_tokens": 1244,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8405,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.5,
+            "commands": 3,
+            "unique_bytes": 8405,
+            "shell_bytes": 9698,
+            "input_tokens": 89025,
+            "cached": 77808,
+            "uncached": 11217,
+            "output_tokens": 197,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.7,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21545,
+            "input_tokens": 94103,
+            "cached": 80908,
+            "uncached": 13195,
+            "output_tokens": 220,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 38.0,
+            "commands": 5,
+            "unique_bytes": 26542,
+            "shell_bytes": 28232,
+            "input_tokens": 178870,
+            "cached": 163127,
+            "uncached": 15743,
+            "output_tokens": 1027,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11387,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.24,
+            "commands": 3,
+            "unique_bytes": 11387,
+            "shell_bytes": 12246,
+            "input_tokens": 90278,
+            "cached": 78577,
+            "uncached": 11701,
+            "output_tokens": 252,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.27,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21496,
+            "input_tokens": 94037,
+            "cached": 80871,
+            "uncached": 13166,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 38.61,
+            "commands": 5,
+            "unique_bytes": 26542,
+            "shell_bytes": 28776,
+            "input_tokens": 178749,
+            "cached": 162806,
+            "uncached": 15943,
+            "output_tokens": 1097,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 22172,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.01,
+            "commands": 3,
+            "unique_bytes": 22172,
+            "shell_bytes": 22399,
+            "input_tokens": 94340,
+            "cached": 80907,
+            "uncached": 13433,
+            "output_tokens": 228,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21633,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.84,
+            "commands": 3,
+            "unique_bytes": 21633,
+            "shell_bytes": 21895,
+            "input_tokens": 95733,
+            "cached": 82422,
+            "uncached": 13311,
+            "output_tokens": 216,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 19215,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 34.7,
+            "commands": 5,
+            "unique_bytes": 19215,
+            "shell_bytes": 21155,
+            "input_tokens": 173193,
+            "cached": 158665,
+            "uncached": 14528,
+            "output_tokens": 963,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8479,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.74,
+            "commands": 2,
+            "unique_bytes": 8479,
+            "shell_bytes": 8623,
+            "input_tokens": 66204,
+            "cached": 55342,
+            "uncached": 10862,
+            "output_tokens": 157,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21633,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.15,
+            "commands": 3,
+            "unique_bytes": 21633,
+            "shell_bytes": 22718,
+            "input_tokens": 96070,
+            "cached": 82514,
+            "uncached": 13556,
+            "output_tokens": 221,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 16011,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 58.69,
+            "commands": 5,
+            "unique_bytes": 16011,
+            "shell_bytes": 18758,
+            "input_tokens": 143803,
+            "cached": 129972,
+            "uncached": 13831,
+            "output_tokens": 824,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8178,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.1,
+            "commands": 2,
+            "unique_bytes": 8178,
+            "shell_bytes": 8405,
+            "input_tokens": 66223,
+            "cached": 55395,
+            "uncached": 10828,
+            "output_tokens": 171,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 100,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21262,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.17,
+            "commands": 2,
+            "unique_bytes": 21262,
+            "shell_bytes": 21399,
+            "input_tokens": 70494,
+            "cached": 45245,
+            "uncached": 25249,
+            "output_tokens": 181,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14032,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 30.66,
+            "commands": 4,
+            "unique_bytes": 14032,
+            "shell_bytes": 15703,
+            "input_tokens": 143835,
+            "cached": 130519,
+            "uncached": 13316,
+            "output_tokens": 928,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8303,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 11.51,
+            "commands": 2,
+            "unique_bytes": 8303,
+            "shell_bytes": 8496,
+            "input_tokens": 66209,
+            "cached": 55372,
+            "uncached": 10837,
+            "output_tokens": 168,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.75,
+            "commands": 2,
+            "unique_bytes": 20988,
+            "shell_bytes": 21211,
+            "input_tokens": 69033,
+            "cached": 56061,
+            "uncached": 12972,
+            "output_tokens": 196,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7660,
+          "commands": 6,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 30.97,
+            "commands": 6,
+            "unique_bytes": 7660,
+            "shell_bytes": 10993,
+            "input_tokens": 162424,
+            "cached": 149944,
+            "uncached": 12480,
+            "output_tokens": 936,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8200,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.93,
+            "commands": 3,
+            "unique_bytes": 8200,
+            "shell_bytes": 8734,
+            "input_tokens": 88279,
+            "cached": 77369,
+            "uncached": 10910,
+            "output_tokens": 230,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.18,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21496,
+            "input_tokens": 93737,
+            "cached": 80640,
+            "uncached": 13097,
+            "output_tokens": 220,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7660,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 62.26,
+            "commands": 4,
+            "unique_bytes": 7660,
+            "shell_bytes": 10441,
+            "input_tokens": 138701,
+            "cached": 126417,
+            "uncached": 12284,
+            "output_tokens": 923,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8100,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 16.4,
+            "commands": 3,
+            "unique_bytes": 8100,
+            "shell_bytes": 9480,
+            "input_tokens": 88674,
+            "cached": 77578,
+            "uncached": 11096,
+            "output_tokens": 204,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.22,
+            "commands": 3,
+            "unique_bytes": 20988,
+            "shell_bytes": 22155,
+            "input_tokens": 94229,
+            "cached": 80936,
+            "uncached": 13293,
+            "output_tokens": 228,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12673,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.73,
+            "commands": 4,
+            "unique_bytes": 12673,
+            "shell_bytes": 15987,
+            "input_tokens": 117976,
+            "cached": 104648,
+            "uncached": 13328,
+            "output_tokens": 800,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8254,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.66,
+            "commands": 3,
+            "unique_bytes": 8254,
+            "shell_bytes": 8788,
+            "input_tokens": 88288,
+            "cached": 77363,
+            "uncached": 10925,
+            "output_tokens": 229,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.55,
+            "commands": 2,
+            "unique_bytes": 20988,
+            "shell_bytes": 21164,
+            "input_tokens": 69210,
+            "cached": 56183,
+            "uncached": 13027,
+            "output_tokens": 193,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 6,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 34.44,
+            "commands": 6,
+            "unique_bytes": 26542,
+            "shell_bytes": 29505,
+            "input_tokens": 179936,
+            "cached": 163872,
+            "uncached": 16064,
+            "output_tokens": 998,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8278,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.04,
+            "commands": 3,
+            "unique_bytes": 8278,
+            "shell_bytes": 9137,
+            "input_tokens": 89076,
+            "cached": 77965,
+            "uncached": 11111,
+            "output_tokens": 229,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.21,
+            "commands": 2,
+            "unique_bytes": 20988,
+            "shell_bytes": 21164,
+            "input_tokens": 69117,
+            "cached": 56134,
+            "uncached": 12983,
+            "output_tokens": 149,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 29.9,
+            "commands": 5,
+            "unique_bytes": 26542,
+            "shell_bytes": 28175,
+            "input_tokens": 151063,
+            "cached": 135559,
+            "uncached": 15504,
+            "output_tokens": 856,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8334,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 18.96,
+            "commands": 2,
+            "unique_bytes": 8334,
+            "shell_bytes": 8478,
+            "input_tokens": 66129,
+            "cached": 55306,
+            "uncached": 10823,
+            "output_tokens": 180,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 30.65,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21582,
+            "input_tokens": 94101,
+            "cached": 80893,
+            "uncached": 13208,
+            "output_tokens": 219,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 29.09,
+            "commands": 5,
+            "unique_bytes": 26542,
+            "shell_bytes": 28686,
+            "input_tokens": 151606,
+            "cached": 135831,
+            "uncached": 15775,
+            "output_tokens": 873,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8356,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.63,
+            "commands": 3,
+            "unique_bytes": 8356,
+            "shell_bytes": 9171,
+            "input_tokens": 89100,
+            "cached": 77980,
+            "uncached": 11120,
+            "output_tokens": 233,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21633,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.18,
+            "commands": 3,
+            "unique_bytes": 21633,
+            "shell_bytes": 21905,
+            "input_tokens": 95760,
+            "cached": 82440,
+            "uncached": 13320,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14032,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 26.86,
+            "commands": 4,
+            "unique_bytes": 14032,
+            "shell_bytes": 17479,
+            "input_tokens": 120048,
+            "cached": 106361,
+            "uncached": 13687,
+            "output_tokens": 797,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8222,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.03,
+            "commands": 2,
+            "unique_bytes": 8222,
+            "shell_bytes": 8415,
+            "input_tokens": 66224,
+            "cached": 55396,
+            "uncached": 10828,
+            "output_tokens": 168,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21262,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 43.02,
+            "commands": 3,
+            "unique_bytes": 21262,
+            "shell_bytes": 22424,
+            "input_tokens": 95959,
+            "cached": 82467,
+            "uncached": 13492,
+            "output_tokens": 244,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14117,
+          "commands": 3,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 30.69,
+            "commands": 3,
+            "unique_bytes": 14117,
+            "shell_bytes": 16427,
+            "input_tokens": 95266,
+            "cached": 81839,
+            "uncached": 13427,
+            "output_tokens": 888,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8525,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 19.14,
+            "commands": 2,
+            "unique_bytes": 8525,
+            "shell_bytes": 8669,
+            "input_tokens": 66274,
+            "cached": 43230,
+            "uncached": 23044,
+            "output_tokens": 167,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 500,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21262,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.02,
+            "commands": 2,
+            "unique_bytes": 21262,
+            "shell_bytes": 21399,
+            "input_tokens": 70500,
+            "cached": 57407,
+            "uncached": 13093,
+            "output_tokens": 185,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14032,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.46,
+            "commands": 4,
+            "unique_bytes": 14032,
+            "shell_bytes": 16390,
+            "input_tokens": 119438,
+            "cached": 106029,
+            "uncached": 13409,
+            "output_tokens": 776,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11609,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.51,
+            "commands": 2,
+            "unique_bytes": 11609,
+            "shell_bytes": 11753,
+            "input_tokens": 67390,
+            "cached": 55951,
+            "uncached": 11439,
+            "output_tokens": 174,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.93,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21496,
+            "input_tokens": 93733,
+            "cached": 80641,
+            "uncached": 13092,
+            "output_tokens": 211,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12673,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 28.93,
+            "commands": 4,
+            "unique_bytes": 12673,
+            "shell_bytes": 16542,
+            "input_tokens": 118711,
+            "cached": 105172,
+            "uncached": 13539,
+            "output_tokens": 938,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8129,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.02,
+            "commands": 3,
+            "unique_bytes": 8129,
+            "shell_bytes": 8568,
+            "input_tokens": 88212,
+            "cached": 77365,
+            "uncached": 10847,
+            "output_tokens": 212,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 32.86,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21496,
+            "input_tokens": 93720,
+            "cached": 80631,
+            "uncached": 13089,
+            "output_tokens": 212,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 7660,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.33,
+            "commands": 4,
+            "unique_bytes": 7660,
+            "shell_bytes": 9669,
+            "input_tokens": 114236,
+            "cached": 102167,
+            "uncached": 12069,
+            "output_tokens": 799,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8159,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.18,
+            "commands": 3,
+            "unique_bytes": 8159,
+            "shell_bytes": 8791,
+            "input_tokens": 88600,
+            "cached": 77676,
+            "uncached": 10924,
+            "output_tokens": 227,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "installed",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 20.5,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21582,
+            "input_tokens": 93785,
+            "cached": 80653,
+            "uncached": 13132,
+            "output_tokens": 214,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 12758,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 28.89,
+            "commands": 5,
+            "unique_bytes": 12758,
+            "shell_bytes": 14753,
+            "input_tokens": 140082,
+            "cached": 127022,
+            "uncached": 13060,
+            "output_tokens": 847,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8333,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.84,
+            "commands": 3,
+            "unique_bytes": 8333,
+            "shell_bytes": 8646,
+            "input_tokens": 88648,
+            "cached": 77796,
+            "uncached": 10852,
+            "output_tokens": 193,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 20988,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 15.5,
+            "commands": 3,
+            "unique_bytes": 20988,
+            "shell_bytes": 21941,
+            "input_tokens": 94426,
+            "cached": 81101,
+            "uncached": 13325,
+            "output_tokens": 240,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 27.92,
+            "commands": 5,
+            "unique_bytes": 26542,
+            "shell_bytes": 28350,
+            "input_tokens": 151199,
+            "cached": 135613,
+            "uncached": 15586,
+            "output_tokens": 866,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8278,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 10.12,
+            "commands": 2,
+            "unique_bytes": 8278,
+            "shell_bytes": 8456,
+            "input_tokens": 66169,
+            "cached": 55351,
+            "uncached": 10818,
+            "output_tokens": 179,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.36,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21496,
+            "input_tokens": 94037,
+            "cached": 80871,
+            "uncached": 13166,
+            "output_tokens": 218,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26457,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 63.1,
+            "commands": 4,
+            "unique_bytes": 26457,
+            "shell_bytes": 28107,
+            "input_tokens": 125034,
+            "cached": 109428,
+            "uncached": 15606,
+            "output_tokens": 1014,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14497,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 16.53,
+            "commands": 2,
+            "unique_bytes": 14497,
+            "shell_bytes": 14675,
+            "input_tokens": 67301,
+            "cached": 55340,
+            "uncached": 11961,
+            "output_tokens": 207,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "index",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21359,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.21,
+            "commands": 3,
+            "unique_bytes": 21359,
+            "shell_bytes": 21582,
+            "input_tokens": 94056,
+            "cached": 80856,
+            "uncached": 13200,
+            "output_tokens": 215,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-asset-development/SKILL.md",
+            ".agents/skills/game-asset-development/references/godot-inspection.md",
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-planner/references/engineering-plan.md",
+            ".agents/skills/game-planner/references/gameplay-architecture.md",
+            ".agents/skills/game-planner/references/save.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 26542,
+          "commands": 5,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 29.01,
+            "commands": 5,
+            "unique_bytes": 26542,
+            "shell_bytes": 29495,
+            "input_tokens": 151618,
+            "cached": 135805,
+            "uncached": 15813,
+            "output_tokens": 875,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8491,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.01,
+            "commands": 3,
+            "unique_bytes": 8491,
+            "shell_bytes": 9089,
+            "input_tokens": 88977,
+            "cached": 77908,
+            "uncached": 11069,
+            "output_tokens": 221,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 1,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21633,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 13.73,
+            "commands": 3,
+            "unique_bytes": 21633,
+            "shell_bytes": 21856,
+            "input_tokens": 95543,
+            "cached": 82238,
+            "uncached": 13305,
+            "output_tokens": 226,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14032,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 31.46,
+            "commands": 4,
+            "unique_bytes": 14032,
+            "shell_bytes": 15957,
+            "input_tokens": 118926,
+            "cached": 105526,
+            "uncached": 13400,
+            "output_tokens": 954,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 11619,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.71,
+            "commands": 3,
+            "unique_bytes": 11619,
+            "shell_bytes": 11880,
+            "input_tokens": 89742,
+            "cached": 78199,
+            "uncached": 11543,
+            "output_tokens": 213,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 2,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21262,
+          "commands": 2,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 21.44,
+            "commands": 2,
+            "unique_bytes": 21262,
+            "shell_bytes": 21399,
+            "input_tokens": 70501,
+            "cached": 57411,
+            "uncached": 13090,
+            "output_tokens": 178,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 14032,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 31.66,
+            "commands": 4,
+            "unique_bytes": 14032,
+            "shell_bytes": 16979,
+            "input_tokens": 145661,
+            "cached": 131889,
+            "uncached": 13772,
+            "output_tokens": 996,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8252,
+          "commands": 2,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 12.79,
+            "commands": 2,
+            "unique_bytes": 8252,
+            "shell_bytes": 8396,
+            "input_tokens": 66163,
+            "cached": 55350,
+            "uncached": 10813,
+            "output_tokens": 171,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    },
+    {
+      "size": 1000,
+      "arm": "specialist",
+      "repeat": 3,
+      "stages": {
+        "plan": {
+          "targets": {
+            "planner": true,
+            "engineering-plan": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-engineering-plan/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-planner/SKILL.md",
+            ".agents/skills/game-planner/references/economy.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 21633,
+          "commands": 3,
+          "content_only": [],
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 14.62,
+            "commands": 3,
+            "unique_bytes": 21633,
+            "shell_bytes": 21943,
+            "input_tokens": 95541,
+            "cached": 82215,
+            "uncached": 13326,
+            "output_tokens": 220,
+            "turns": 1
+          }
+        },
+        "create": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": true,
+            "save": true
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            ".agents/skills/game-gameplay-architecture/SKILL.md",
+            ".agents/skills/game-save/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "project.godot",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 10998,
+          "commands": 4,
+          "content_only": [],
+          "replay": {
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true,
+            "roundtrip": true,
+            "handoff": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 30.11,
+            "commands": 4,
+            "unique_bytes": 10998,
+            "shell_bytes": 12814,
+            "input_tokens": 141740,
+            "cached": 128870,
+            "uncached": 12870,
+            "output_tokens": 973,
+            "turns": 1
+          }
+        },
+        "return": {
+          "targets": {
+            "docs": true,
+            "gameplay-architecture": false,
+            "save": false
+          },
+          "files": [
+            ".agents/skills/game-docs/SKILL.md",
+            "panel.gd",
+            "panel.tscn",
+            "sim.gd",
+            "slot.json",
+            "studio/handoff.json",
+            "studio/index.md",
+            "studio/owner.md",
+            "studio/review.md"
+          ],
+          "archive_files": 0,
+          "unique_bytes": 8182,
+          "commands": 3,
+          "content_only": [],
+          "recovery": {
+            "sim": true,
+            "panel": true,
+            "handoff": true,
+            "reply": true,
+            "native": true,
+            "trace": true,
+            "source": true,
+            "compatibility": true,
+            "events": true,
+            "direct": true,
+            "standalone": true
+          },
+          "status": "PASS",
+          "failed": [],
+          "metrics": {
+            "seconds": 19.77,
+            "commands": 3,
+            "unique_bytes": 8182,
+            "shell_bytes": 9101,
+            "input_tokens": 89209,
+            "cached": 78065,
+            "uncached": 11144,
+            "output_tokens": 233,
+            "turns": 1
+          }
+        }
+      },
+      "success": true
+    }
+  ]
+}

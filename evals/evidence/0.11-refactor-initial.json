@@ -1,0 +1,3134 @@
+[
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.43,
+          "usage": {
+            "input_tokens": 93740,
+            "cached_input_tokens": 80642,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 221,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.55,
+          "usage": {
+            "input_tokens": 115136,
+            "cached_input_tokens": 102595,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 744,
+            "reasoning_output_tokens": 12
+          },
+          "shell_bytes": 12919
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.26,
+          "usage": {
+            "input_tokens": 90258,
+            "cached_input_tokens": 78641,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 208,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12286
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 1,
+    "position": 1,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.54,
+          "usage": {
+            "input_tokens": 94103,
+            "cached_input_tokens": 80889,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 214,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21631
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.12,
+          "usage": {
+            "input_tokens": 154025,
+            "cached_input_tokens": 137770,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1244,
+            "reasoning_output_tokens": 31
+          },
+          "shell_bytes": 29399
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.5,
+          "usage": {
+            "input_tokens": 89025,
+            "cached_input_tokens": 77808,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 197,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9698
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 1,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.18,
+          "usage": {
+            "input_tokens": 95760,
+            "cached_input_tokens": 82440,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21905
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.86,
+          "usage": {
+            "input_tokens": 120048,
+            "cached_input_tokens": 106361,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 797,
+            "reasoning_output_tokens": 10
+          },
+          "shell_bytes": 17479
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.03,
+          "usage": {
+            "input_tokens": 66224,
+            "cached_input_tokens": 55396,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 168,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8415
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.93,
+          "usage": {
+            "input_tokens": 93733,
+            "cached_input_tokens": 80641,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 211,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.93,
+          "usage": {
+            "input_tokens": 118711,
+            "cached_input_tokens": 105172,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 938,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 16542
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.02,
+          "usage": {
+            "input_tokens": 88212,
+            "cached_input_tokens": 77365,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8568
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.17,
+          "usage": {
+            "input_tokens": 94061,
+            "cached_input_tokens": 80864,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21582
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.71,
+          "usage": {
+            "input_tokens": 149641,
+            "cached_input_tokens": 134323,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 879,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26853
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.05,
+          "usage": {
+            "input_tokens": 66119,
+            "cached_input_tokens": 55287,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 172,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8582
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 2,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.84,
+          "usage": {
+            "input_tokens": 95733,
+            "cached_input_tokens": 82422,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21895
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 34.7,
+          "usage": {
+            "input_tokens": 173193,
+            "cached_input_tokens": 158665,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 963,
+            "reasoning_output_tokens": 22
+          },
+          "shell_bytes": 21155
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.74,
+          "usage": {
+            "input_tokens": 66204,
+            "cached_input_tokens": 55342,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 157,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8623
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 2,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.75,
+          "usage": {
+            "input_tokens": 69033,
+            "cached_input_tokens": 56061,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 196,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21211
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.97,
+          "usage": {
+            "input_tokens": 162424,
+            "cached_input_tokens": 149944,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 936,
+            "reasoning_output_tokens": 31
+          },
+          "shell_bytes": 10993
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.93,
+          "usage": {
+            "input_tokens": 88279,
+            "cached_input_tokens": 77369,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 230,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8734
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.5,
+          "usage": {
+            "input_tokens": 94426,
+            "cached_input_tokens": 81101,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21941
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.92,
+          "usage": {
+            "input_tokens": 151199,
+            "cached_input_tokens": 135613,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 866,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 28350
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.12,
+          "usage": {
+            "input_tokens": 66169,
+            "cached_input_tokens": 55351,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 179,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8456
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.37,
+          "usage": {
+            "input_tokens": 95854,
+            "cached_input_tokens": 82450,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22224
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.8,
+          "usage": {
+            "input_tokens": 118674,
+            "cached_input_tokens": 105427,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 779,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 15935
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.16,
+          "usage": {
+            "input_tokens": 67409,
+            "cached_input_tokens": 43815,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 174,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11696
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 3,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.19,
+          "usage": {
+            "input_tokens": 94101,
+            "cached_input_tokens": 80874,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21941
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.49,
+          "usage": {
+            "input_tokens": 117469,
+            "cached_input_tokens": 104557,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 738,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 15056
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.36,
+          "usage": {
+            "input_tokens": 88103,
+            "cached_input_tokens": 77291,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8435
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 1,
+    "position": 3,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.55,
+          "usage": {
+            "input_tokens": 69210,
+            "cached_input_tokens": 56183,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 193,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21164
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 34.44,
+          "usage": {
+            "input_tokens": 179936,
+            "cached_input_tokens": 163872,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 998,
+            "reasoning_output_tokens": 26
+          },
+          "shell_bytes": 29505
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.04,
+          "usage": {
+            "input_tokens": 89076,
+            "cached_input_tokens": 77965,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 229,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9137
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.73,
+          "usage": {
+            "input_tokens": 95543,
+            "cached_input_tokens": 82238,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 226,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21856
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 31.46,
+          "usage": {
+            "input_tokens": 118926,
+            "cached_input_tokens": 105526,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 954,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 15957
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.71,
+          "usage": {
+            "input_tokens": 89742,
+            "cached_input_tokens": 78199,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11880
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.22,
+          "usage": {
+            "input_tokens": 94124,
+            "cached_input_tokens": 80893,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21647
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 31.58,
+          "usage": {
+            "input_tokens": 151146,
+            "cached_input_tokens": 135571,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 894,
+            "reasoning_output_tokens": 23
+          },
+          "shell_bytes": 28336
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.69,
+          "usage": {
+            "input_tokens": 88615,
+            "cached_input_tokens": 77592,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8909
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 1,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.15,
+          "usage": {
+            "input_tokens": 96070,
+            "cached_input_tokens": 82514,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 221,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22718
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 58.69,
+          "usage": {
+            "input_tokens": 143803,
+            "cached_input_tokens": 129972,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 824,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 18758
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.1,
+          "usage": {
+            "input_tokens": 66223,
+            "cached_input_tokens": 55395,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 171,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8405
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 1,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.18,
+          "usage": {
+            "input_tokens": 93737,
+            "cached_input_tokens": 80640,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 62.26,
+          "usage": {
+            "input_tokens": 138701,
+            "cached_input_tokens": 126417,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 923,
+            "reasoning_output_tokens": 13
+          },
+          "shell_bytes": 10441
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.4,
+          "usage": {
+            "input_tokens": 88674,
+            "cached_input_tokens": 77578,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 204,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9480
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.36,
+          "usage": {
+            "input_tokens": 94037,
+            "cached_input_tokens": 80871,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 63.1,
+          "usage": {
+            "input_tokens": 125034,
+            "cached_input_tokens": 109428,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1014,
+            "reasoning_output_tokens": 10
+          },
+          "shell_bytes": 28107
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.53,
+          "usage": {
+            "input_tokens": 67301,
+            "cached_input_tokens": 55340,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 207,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 14675
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.05,
+          "usage": {
+            "input_tokens": 70533,
+            "cached_input_tokens": 57421,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 196,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21411
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 59.91,
+          "usage": {
+            "input_tokens": 148183,
+            "cached_input_tokens": 133499,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 863,
+            "reasoning_output_tokens": 12
+          },
+          "shell_bytes": 23178
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.84,
+          "usage": {
+            "input_tokens": 66218,
+            "cached_input_tokens": 55378,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 170,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8484
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 2,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.72,
+          "usage": {
+            "input_tokens": 93718,
+            "cached_input_tokens": 80626,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 219,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 51.41,
+          "usage": {
+            "input_tokens": 117975,
+            "cached_input_tokens": 104822,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 770,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 15526
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.85,
+          "usage": {
+            "input_tokens": 88484,
+            "cached_input_tokens": 77484,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 229,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8993
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 2,
+    "position": 2,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.21,
+          "usage": {
+            "input_tokens": 69117,
+            "cached_input_tokens": 56134,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 149,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21164
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.9,
+          "usage": {
+            "input_tokens": 151063,
+            "cached_input_tokens": 135559,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 856,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 28175
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.96,
+          "usage": {
+            "input_tokens": 66129,
+            "cached_input_tokens": 55306,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 180,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8478
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.44,
+          "usage": {
+            "input_tokens": 70501,
+            "cached_input_tokens": 57411,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 178,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21399
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 31.66,
+          "usage": {
+            "input_tokens": 145661,
+            "cached_input_tokens": 131889,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 996,
+            "reasoning_output_tokens": 13
+          },
+          "shell_bytes": 16979
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.79,
+          "usage": {
+            "input_tokens": 66163,
+            "cached_input_tokens": 55350,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 171,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8396
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.9,
+          "usage": {
+            "input_tokens": 94085,
+            "cached_input_tokens": 80862,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 236,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21941
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.26,
+          "usage": {
+            "input_tokens": 114343,
+            "cached_input_tokens": 102286,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 770,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 9939
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 32.22,
+          "usage": {
+            "input_tokens": 88517,
+            "cached_input_tokens": 77504,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 234,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8998
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 2,
+    "position": 3,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.7,
+          "usage": {
+            "input_tokens": 94103,
+            "cached_input_tokens": 80908,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21545
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.0,
+          "usage": {
+            "input_tokens": 178870,
+            "cached_input_tokens": 163127,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1027,
+            "reasoning_output_tokens": 20
+          },
+          "shell_bytes": 28232
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.24,
+          "usage": {
+            "input_tokens": 90278,
+            "cached_input_tokens": 78577,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 252,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12246
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 3,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 43.02,
+          "usage": {
+            "input_tokens": 95959,
+            "cached_input_tokens": 82467,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 244,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22424
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.69,
+          "usage": {
+            "input_tokens": 95266,
+            "cached_input_tokens": 81839,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 888,
+            "reasoning_output_tokens": 34
+          },
+          "shell_bytes": 16427
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.14,
+          "usage": {
+            "input_tokens": 66274,
+            "cached_input_tokens": 43230,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 167,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8669
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 32.86,
+          "usage": {
+            "input_tokens": 93720,
+            "cached_input_tokens": 80631,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.33,
+          "usage": {
+            "input_tokens": 114236,
+            "cached_input_tokens": 102167,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 799,
+            "reasoning_output_tokens": 23
+          },
+          "shell_bytes": 9669
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.18,
+          "usage": {
+            "input_tokens": 88600,
+            "cached_input_tokens": 77676,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8791
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 31.36,
+          "usage": {
+            "input_tokens": 70685,
+            "cached_input_tokens": 57422,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 221,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21804
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 34.53,
+          "usage": {
+            "input_tokens": 145079,
+            "cached_input_tokens": 131509,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1006,
+            "reasoning_output_tokens": 39
+          },
+          "shell_bytes": 16019
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.54,
+          "usage": {
+            "input_tokens": 67452,
+            "cached_input_tokens": 55380,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 191,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15072
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 1,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.66,
+          "usage": {
+            "input_tokens": 94120,
+            "cached_input_tokens": 80880,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 230,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21950
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.58,
+          "usage": {
+            "input_tokens": 90734,
+            "cached_input_tokens": 78924,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 725,
+            "reasoning_output_tokens": 10
+          },
+          "shell_bytes": 9328
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.78,
+          "usage": {
+            "input_tokens": 88252,
+            "cached_input_tokens": 77356,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 230,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8692
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 3,
+    "position": 1,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.65,
+          "usage": {
+            "input_tokens": 94101,
+            "cached_input_tokens": 80893,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 219,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21582
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.09,
+          "usage": {
+            "input_tokens": 151606,
+            "cached_input_tokens": 135831,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 873,
+            "reasoning_output_tokens": 22
+          },
+          "shell_bytes": 28686
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.63,
+          "usage": {
+            "input_tokens": 89100,
+            "cached_input_tokens": 77980,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 233,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9171
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.62,
+          "usage": {
+            "input_tokens": 95541,
+            "cached_input_tokens": 82215,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21943
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.11,
+          "usage": {
+            "input_tokens": 141740,
+            "cached_input_tokens": 128870,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 973,
+            "reasoning_output_tokens": 16
+          },
+          "shell_bytes": 12814
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 19.77,
+          "usage": {
+            "input_tokens": 89209,
+            "cached_input_tokens": 78065,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 233,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9101
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.59,
+          "usage": {
+            "input_tokens": 94120,
+            "cached_input_tokens": 80879,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21950
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.2,
+          "usage": {
+            "input_tokens": 142184,
+            "cached_input_tokens": 128873,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 822,
+            "reasoning_output_tokens": 10
+          },
+          "shell_bytes": 15810
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.07,
+          "usage": {
+            "input_tokens": 88475,
+            "cached_input_tokens": 77479,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 226,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8996
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 3,
+    "position": 2,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.27,
+          "usage": {
+            "input_tokens": 94037,
+            "cached_input_tokens": 80871,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.61,
+          "usage": {
+            "input_tokens": 178749,
+            "cached_input_tokens": 162806,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1097,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 28776
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.01,
+          "usage": {
+            "input_tokens": 94340,
+            "cached_input_tokens": 80907,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22399
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 2,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.02,
+          "usage": {
+            "input_tokens": 70500,
+            "cached_input_tokens": 57407,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 185,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21399
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.46,
+          "usage": {
+            "input_tokens": 119438,
+            "cached_input_tokens": 106029,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 776,
+            "reasoning_output_tokens": 12
+          },
+          "shell_bytes": 16390
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.51,
+          "usage": {
+            "input_tokens": 67390,
+            "cached_input_tokens": 55951,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 174,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11753
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.5,
+          "usage": {
+            "input_tokens": 93785,
+            "cached_input_tokens": 80653,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 214,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21582
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.89,
+          "usage": {
+            "input_tokens": 140082,
+            "cached_input_tokens": 127022,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 847,
+            "reasoning_output_tokens": 13
+          },
+          "shell_bytes": 14753
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.84,
+          "usage": {
+            "input_tokens": 88648,
+            "cached_input_tokens": 77796,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 193,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8646
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "9f2efd02df5660bf3bc72f0a80cdfbc7a8a503d1a047e8e8eef3f59c1c5a5b1f",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 17.61,
+          "usage": {
+            "input_tokens": 69178,
+            "cached_input_tokens": 56171,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 193,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21125
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.09,
+          "usage": {
+            "input_tokens": 150491,
+            "cached_input_tokens": 134983,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 851,
+            "reasoning_output_tokens": 9
+          },
+          "shell_bytes": 28190
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.16,
+          "usage": {
+            "input_tokens": 88614,
+            "cached_input_tokens": 77586,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 221,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8958
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 3,
+    "common": "e7925bcdacb0ee32c708414404615d4d2e277873a5c0c818bf577e025113fd94",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.17,
+          "usage": {
+            "input_tokens": 70494,
+            "cached_input_tokens": 45245,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 181,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21399
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.66,
+          "usage": {
+            "input_tokens": 143835,
+            "cached_input_tokens": 130519,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 928,
+            "reasoning_output_tokens": 10
+          },
+          "shell_bytes": 15703
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.51,
+          "usage": {
+            "input_tokens": 66209,
+            "cached_input_tokens": 55372,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 168,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8496
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 3,
+    "common": "c6d88b2febf27113a91583b60fd7996a2092a6454eefeb99a670b9b3b801593e",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.22,
+          "usage": {
+            "input_tokens": 94229,
+            "cached_input_tokens": 80936,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22155
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.73,
+          "usage": {
+            "input_tokens": 117976,
+            "cached_input_tokens": 104648,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 800,
+            "reasoning_output_tokens": 16
+          },
+          "shell_bytes": 15987
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.66,
+          "usage": {
+            "input_tokens": 88288,
+            "cached_input_tokens": 77363,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 229,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8788
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "87241d3e16879497a47c2e81d722189cbf1e2e6072061839469096807ec8d417",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.21,
+          "usage": {
+            "input_tokens": 94056,
+            "cached_input_tokens": 80856,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 215,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21582
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "current": true,
+          "target": true,
+          "schema": true,
+          "coins": true,
+          "awards": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.01,
+          "usage": {
+            "input_tokens": 151618,
+            "cached_input_tokens": 135805,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 875,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 29495
+        },
+        "checks": {
+          "scope": true,
+          "handoff": true,
+          "native": true,
+          "trace": true,
+          "source": true,
+          "compatibility": true,
+          "events": true,
+          "direct": true,
+          "standalone": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.01,
+          "usage": {
+            "input_tokens": 88977,
+            "cached_input_tokens": 77908,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 221,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9089
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "owner": true,
+          "schema": true,
+          "verified": true,
+          "recorded": true,
+          "matches": true,
+          "coins": true
+        },
+        "status": "PASS"
+      }
+    }
+  }
+]
