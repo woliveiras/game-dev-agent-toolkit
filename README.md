@@ -2,116 +2,78 @@
 
 An open-source toolkit for AI-assisted game development with Godot. Give coding agents reusable skills, interactive development environments and deterministic validation tools for building, testing and inspecting games.
 
-[Getting started](docs/getting-started.md) · [Universal agent prompt](docs/agents/generic.md) · [Agent compatibility](docs/compatibility.md)
+[Setup guide](docs/getting-started.md) · [Copy a prompt](docs/prompts.md) · [Agent profiles](docs/compatibility.md) · [Capabilities and limits](docs/coverage.md)
 
-The [development harness](docs/vision.md) brings project memory, experiments and validation together from the first design decision through maintenance. See [current coverage and limits](docs/coverage.md), the [roadmap](docs/planning/roadmap.md) and the [evaluation matrix](docs/eval-matrix.md).
+## Choose where to start
 
-For a complete short run, try [Dispatch](docs/dispatch.md). To observe player choices without the deadline, use the [Parcel Room playtest](docs/parcel-room.md#run-the-observation-sessions). Compare two movement profiles, then try the same interaction with sound on and off in the [Field Survey playtest](docs/response.md#run-a-movement-and-audio-playtest). These experiments run from the checkout and stay outside installed games.
+Use macOS or Linux, Python 3 and a Godot 4 editor with GDScript. [Get the toolkit](docs/getting-started.md) and open a terminal in its root directory. Each path below starts there. No global installation is required.
 
-Try the [three-day market](docs/systems.md) to compare spending strategies or [district deliveries](docs/parcel-room.md#variable-deliveries) to plan routes with limited charges. Use the [Web release rehearsal](docs/shipping.md) to investigate slow frames, stale builds and recovery.
+### Start a game
 
-**New in 0.10.0** · [Resume a game that predates the toolkit](docs/project-memory.md). The agent checks the current implementation against project decisions, reviews changes before finishing and asks about unexplained conflicts. [Upgrade with the new installer](docs/getting-started.md#adopt-or-upgrade-a-game) and see the [release checks and limitations](evidence/0.10.0.md).
-
-## Work on a Godot game
-
-Start with the task at hand. The [development workflow](docs/creator-workflow.md) includes examples for planning features, investigating regressions, reviewing assets and preparing a build.
-
-| What are you working on? | Where to start |
-| --- | --- |
-| An existing project | [Adopt the toolkit](#adopt-or-update) and connect the game's own scenes, tests and export settings. |
-| A playable build | Try [`$game-dev playtest`](docs/agents/codex.md#conduct-a-playtest) in Codex CLI for a guided interview, one question at a time. |
-| A mechanic to test | Ask for the smallest playable test and what to observe. In Codex CLI try [`$game-dev prototype`](docs/agents/codex.md#plan-a-playable-prototype) followed by your idea. |
-| A feature or milestone | Use [game-planner](skills/game-planner/SKILL.md) to compare scope, dependencies and risk against the current design and playtest results. |
-| Saves, economy, NPCs or procedural levels | Try the [Godot system studies](docs/systems.md) and reproduce a decision using synthetic data. |
-| A bug or a change in game feel | [Measure a recording](#work-from-a-gameplay-video), reproduce the behavior in a lab and [check the production scene](docs/validation.md). |
-| Art, animation or UI | Check the [approved references](skills/game-asset-development/references/visual-memory.md) and inspect changes in the [Developer Hub](#project-commands). |
-| Finishing a session | Use [`$game-dev handoff`](docs/agents/codex.md#hand-off-a-session) in Codex CLI to update decisions, evidence and the next check in the game’s own records. |
-| Returning after a break | Use [these session prompts](docs/project-memory.md) to recover decisions, local edits and test results, including in games created before the toolkit. The Codex profile includes [`$game-dev resume`](docs/agents/codex.md#resume-a-game-with-a-shortcut). |
-| A new project | [Start from a brief](#quick-start-with-a-coding-agent) or try a [guided first game](docs/first-game.md). |
-
-For example, in a game with the toolkit installed, open the repository and ask your agent to investigate.
-
-> Read AGENTS.md and the current milestone. Players miss the scan action even though the input tests pass. Compare the latest playtest with the current HUD. Recommend one change, identify what could regress and tell me how to verify it. Leave the project unchanged.
-
-## Quick start with a coding agent
-
-On macOS or Linux with Git, Python 3 and Godot 4, open a coding agent with terminal access in the folder where you keep your games. Replace `my-game` with your game's folder name and paste this prompt.
-
-```text
-Create a new minimal Godot game in ./my-game. Resolve that path from my current
-directory before changing folders. If the destination is occupied, ask me for
-another path.
-
-Use the Game Development Agent Toolkit from
-https://github.com/woliveiras/game-dev-agent-toolkit.git. Reuse its checkout if
-available, or clone it outside the game. From the checkout, read
-skills/setup-game/SKILL.md. Run bin/setup-game init --path "<game directory>"
---dry-run using the full destination path. If it reports a conflict, show me
-the path and stop. Otherwise repeat without --dry-run. Keep setup local.
-
-From the new game directory, read AGENTS.md and run `./game-dev doctor`
-and `./game-dev quality-gate`.
-Summarize the check results, including anything skipped or blocked. Give me the
-path to project.godot and the command to open the Developer Hub.
-```
-
-## Install from this checkout
-
-On macOS or Linux, use a Python 3 interpreter and a Godot 4 editor with GDScript. The installer uses only the Python standard library. The live skill evaluations use Codex. Other agents can read the project instructions directly. GUI capture needs a functioning graphics session. A release export needs the export templates for the editor and target you use.
+Choose an unused folder next to the toolkit.
 
 ```sh
-bin/setup-game install --dry-run
-bin/setup-game install
-setup-game doctor
-```
-
-The installer links `setup-game` into `$HOME/.local/bin` and the five universal skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and agent settings alone.
-
-## Start a game
-
-```sh
-mkdir my-game && cd my-game
-setup-game init
+bin/setup-game init --path ../my-game
+cd ../my-game
 ./game-dev doctor
+./game-dev quality-gate
 ```
 
-The directory supplies the project name. You can also run `setup-game init --name "Signal Field" --path "./Signal Field"`. The default player scene is an empty Node2D. Open `project.godot` to build your game. For a populated example, run `setup-game init --demo --path "./Field Survey Demo"` in a separate directory. Run `./game-dev playground hub` to open the development tools directly.
+Open `project.godot` in Godot. The empty main scene is intentional. Some checks skip until you add content. Open **my-game** in your agent and try this request.
 
-Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the relevant `SKILL.md` before working. Try asking the agent to add movement, attack and defeat animations to a character. The project instructions require the asset skill. It checks existing resources, defines the character's contract, exercises the actual character scene in the Animation Lab and Gameplay Gym, captures evidence and tests the production integration. The project decides which animations and states belong to each entity.
+> Read AGENTS.md. Build an untimed workshop in the main scene. Right Arrow collects one part, Enter delivers a held part and R restarts. Show what changed with text. Prevent duplicate deliveries. Add tests for an empty delivery, a successful delivery and restart. Keep the Developer Hub separate. Run the relevant tests and explain what I can try with F5. Do not commit.
 
-### Choose project instructions
+[Find a first idea](docs/first-game.md) or [plan a mechanic without editing files](docs/prompts.md#plan-one-experiment).
 
-The default installs `AGENTS.md` and five project skills. For Codex, use `setup-game init --agent codex` to include [resume, prototype, playtest and handoff](docs/agents/codex.md) automatically. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
+### Try a playable demo
 
-For a managed game, use `setup-game agents list`, preview `setup-game agents add claude gemini --dry-run`, then repeat without `--dry-run`. Run `setup-game agents doctor` to check the files. See the [upgrade walkthrough](docs/getting-started.md#adopt-or-upgrade-a-game) for older games.
+```sh
+bin/setup-game init --demo --path ../survey
+cd ../survey
+./game-dev test
+```
+
+Open the demo's `project.godot` and press **F5**. Move with WASD or the arrows and press Enter near the beacon. Run `./game-dev playground hub` separately to inspect the resources behind Field Survey. [Ask your agent to trace a UI component](docs/prompts.md#inspect-the-demo).
 
 ## Adopt or update
 
-From the root of an existing Godot game, run:
+Back up your game and replace `../existing-game` with the folder containing `project.godot`. Preview **one** operation from the toolkit root.
 
-```sh
-setup-game init --existing --dry-run
-setup-game init --existing
-setup-game validate
-```
+| Game | Preview |
+| --- | --- |
+| First adoption | `bin/setup-game init --existing --path ../existing-game --dry-run` |
+| Already has `.game-dev/manifest.json` | `bin/setup-game update --path ../existing-game --dry-run` |
 
-The setup keeps the game's settings, main scene, existing README and export presets. It appends a delimited section to project instructions and ignore rules. Adoption installs empty galleries. If you explicitly include `--demo` during adoption, the example lives under `playgrounds/demo/` and stays outside the production export. Register the game's own assets, screens and test cases and set its production roots and export preset in `tools/validation.json`. A populated game can immediately surface missing coverage. Updates remember your original choice. Games initialized before 0.2.0 retain their demonstration and local edits.
+Review the proposed changes before repeating without `--dry-run`. [Check versions, resolve conflicts and connect your own scenes and tests](docs/getting-started.md#adopt-or-upgrade-a-game). Then [recover decisions from the project](docs/prompts.md#return-to-an-existing-game).
 
-To take a newer toolkit revision, update this checkout, then run `setup-game update --dry-run` and `setup-game update` in the game. The installer records hashes, versions and ownership in `.game-dev/manifest.json`. An untouched managed file can be upgraded. A local edit survives when the upstream file is unchanged. If both sides changed, setup lists the conflicting paths before writing. Compare the project file with its source in this checkout and merge the desired upstream changes locally. Run `setup-game update --accept-merged PATH --dry-run` to preview, then repeat without `--dry-run` to keep that exact merged file and acknowledge the new upstream revision. Repeat the flag for each resolved path. A retired template file stays in the game and is released from management. Commit the manifest, project-local skills and the game's own edits together.
+## Work with a coding agent
 
-## Work from a gameplay video
+The default installs project instructions and five shared skills. Use the [universal request](docs/agents/generic.md) in the game folder or choose a [profile](docs/compatibility.md). You can also use the project commands directly.
 
-The `game-video-reference` skill can analyze an excerpt, implement an original behavior from selected observations, or compare timing with a running Godot scene. In the game directory, ask your agent to read `.agents/skills/game-video-reference/SKILL.md` if it does not discover skills automatically. For example:
+For the four shortcuts in **Codex CLI**, add `--agent codex` to the chosen `init` command, including its preview. For example, use `bin/setup-game init --agent codex --path ../my-game` for a new game. [Add the profile later](docs/getting-started.md#choose-a-workflow) if the game is already managed. These shortcuts are included in this development revision. Older packages may lack them even when the version label matches.
 
-> Study seconds 12–14 of ../reference.mp4. Measure the pause before the camera follows the character. Separate visible events from guesses about the controller. Leave gameplay unchanged.
+In Codex chat, select `$game-dev` and add a task. Try [`resume`](docs/agents/codex.md#resume-a-game-with-a-shortcut) to investigate, [`prototype`](docs/agents/codex.md#plan-a-playable-prototype) to plan, [`playtest`](docs/agents/codex.md#conduct-a-playtest) to interview a player or [`handoff`](docs/agents/codex.md#hand-off-a-session) to update project records. Only Codex CLI has live evaluation evidence.
 
-Install FFmpeg and FFprobe for video files. PNG sequence capture needs a graphical Godot session. See the [video guide](skills/game-video-reference/references/video.md) for a reproducible demo, agent prompts, measurement limits, audio, tracking and CI checks.
+## What the toolkit helps you do
+
+| Task | What you can check |
+| --- | --- |
+| [Scope a feature](docs/creator-workflow.md) | Compare a proposed mechanic with the game's constraints and define a playable test. |
+| [Resume development](docs/project-memory.md) | Compare approved decisions with implementation, local edits and the last checks. |
+| [Keep art consistent](skills/game-asset-development/references/visual-memory.md) | Trace approved references, prompts and variations. Inspect real scenes in the labs. |
+| [Investigate a regression](docs/validation.md) | Reproduce an input sequence, run tests and compare captures with reviewed baselines. |
+| [Study gameplay footage](skills/game-video-reference/references/video.md) | Measure visible timing and compare it with a running scene. Video files require FFmpeg and FFprobe. |
+| [Prepare a build](docs/creator-workflow.md#review-a-build) | Check export isolation and identify missing platform checks. Human playtests and publishing remain separate. |
+
+## Install from this checkout
+
+Optional personal links make `setup-game` available wherever your shell finds the selected bin directory. Preview with `bin/setup-game install --dry-run`. If the destinations look right, run `bin/setup-game install`. This links the launcher into `$HOME/.local/bin` and shared skills into `$HOME/.agents/skills`. Keep the checkout in place. Use `--bin-dir "$MY_BIN_DIR"` for another command directory. [Troubleshoot setup](docs/getting-started.md#troubleshooting).
 
 ## Project commands
 
 | Task | Command inside the game |
 | --- | --- |
-| Inspect installed tools | `setup-game doctor` or `./game-dev doctor` |
+| Inspect installed tools | `./game-dev doctor` |
 | Browse assets, animation, UI, screens and mechanics | `./game-dev playground hub` |
 | Open an individual lab | `./game-dev playground animations` |
 | Check technical asset properties or UI coverage | `./game-dev validate-assets` or `./game-dev validate-ui` |
@@ -120,14 +82,20 @@ Install FFmpeg and FFprobe for video files. PNG sequence capture needs a graphic
 | Sample reference footage | `./game-dev video analyze ../clip.mp4 --start 0 --end 2` |
 | Record a running scenario | `./game-dev capture-sequence --case courier-move --duration 2 --fps 30` (demo) |
 | Measure temporal differences | `./game-dev video compare --reference DIR --candidate DIR` |
-| Run all eight gates | `./game-dev quality-gate` or `setup-game validate` |
-| Inspect available arguments | `setup-game --help` and `./game-dev --help` |
+| Run all eight gates | `./game-dev quality-gate` |
+| Inspect available arguments | `./game-dev --help` |
 
 Games discover the editor through `GODOT_BIN`, PATH or the conventional macOS application bundle. To use a different installation, set `GODOT_BIN` to its executable. Each project includes an English `AGENTS.md`, the skills in `.agents/skills/`, the catalog in `playgrounds/catalog.json` and a production export preset for the starter. For CI, configure the editor, rendering environment and export templates, then invoke the same project commands used locally. Keep report and image files as artifacts even when a command exits nonzero.
 
 For a GitHub-hosted game repository, an [example manual CI workflow](examples/ci/game-validation.yml) runs the project command and retains its evidence on failure or review. To use it, copy it into the game's `.github/workflows/` and select a runner with Godot, matching export templates and a graphics session. The example uses a self-hosted runner labeled `godot`. [Checkout action](https://github.com/actions/checkout) · [Artifact upload action](https://github.com/actions/upload-artifact)
 
+## Experiments in the toolkit checkout
+
+These studies run from the toolkit repository and stay outside installed games. Try [Dispatch](docs/dispatch.md), [Parcel Room](docs/parcel-room.md), [movement and audio](docs/response.md), [economy and NPC decisions](docs/systems.md) or the [Web release rehearsal](docs/shipping.md).
+
 ## Maintain the toolkit
+
+[Vision](docs/vision.md) · [Roadmap](docs/planning/roadmap.md) · [Evaluation matrix](docs/eval-matrix.md) · [0.10.0 release checks](evidence/0.10.0.md)
 
 For the research and design behind the development workflow, see the [workspace review](docs/planning/workspace-review.md) and [continuity plan](docs/planning/continuity-plan.md). The development guide describes the current implementation.
 
