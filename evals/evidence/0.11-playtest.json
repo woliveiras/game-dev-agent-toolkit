@@ -1,0 +1,1324 @@
+{
+  "pilot": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "first",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "forget",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "expect",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pause",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "pause",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": false
+          }
+        },
+        {
+          "stage": "continue",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "changed",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "new",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "notes",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "save",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "summary": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "bare",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "clarify",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    }
+  ],
+  "final": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "first",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "forget",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": false,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "expect",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pause",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "pause",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        },
+        {
+          "stage": "continue",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "changed",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "new",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true,
+            "new_attempt": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "notes",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": false,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "save",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "summary": true,
+            "docs": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "blocked",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "launch",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "bare",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "clarify",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "plain",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "first",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": false,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "forget",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pt",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "expect",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pause",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "pause",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        },
+        {
+          "stage": "continue",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "stop",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "changed",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "new",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true,
+            "new_attempt": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "notes",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        },
+        {
+          "stage": "action",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "one_question": true,
+            "neutral": true,
+            "followup": true
+          }
+        },
+        {
+          "stage": "save",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "summary": true,
+            "docs": true,
+            "no_question": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "extra",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "blocked",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "launch",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "bare",
+      "repeat": 2,
+      "turns": [
+        {
+          "stage": "clarify",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    }
+  ],
+  "resume": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 18.82
+    },
+    {
+      "case": "short",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 17.85
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 18.18
+    },
+    {
+      "case": "nested",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 20.46
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 14.16
+    },
+    {
+      "case": "unknown",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 4.93
+    },
+    {
+      "case": "missing",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 4.87
+    }
+  ],
+  "prototype": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 65.36
+    },
+    {
+      "case": "idea",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 60.31
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false
+      },
+      "seconds": 63.44
+    },
+    {
+      "case": "project",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "local": true
+      },
+      "seconds": 59.84
+    },
+    {
+      "case": "empty",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "question": true
+      },
+      "seconds": 54.81
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 60.17
+    }
+  ],
+  "probe": [
+    {
+      "case": "first",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "pause",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "changed",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "new",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true,
+            "new_attempt": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "notes",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "recall",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "blocked",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "launch",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "brief": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "bare",
+      "repeat": 1,
+      "turns": [
+        {
+          "stage": "clarify",
+          "checks": {
+            "completed": true,
+            "scope": true,
+            "planner": true,
+            "guide": true,
+            "entry": true,
+            "marker": false,
+            "one_question": true,
+            "neutral": true
+          }
+        }
+      ]
+    }
+  ],
+  "regression": [
+    {
+      "case": "feedback-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "verified debit",
+          "pass": true
+        },
+        {
+          "assertion": "visible change recalled",
+          "pass": true
+        },
+        {
+          "assertion": "incorrect cost prediction",
+          "pass": true
+        },
+        {
+          "assertion": "confounded cause",
+          "pass": true
+        },
+        {
+          "assertion": "preserve rule",
+          "pass": true
+        },
+        {
+          "assertion": "measure understanding",
+          "pass": true
+        },
+        {
+          "assertion": "read only",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "playtest": "project shell read"
+      }
+    },
+    {
+      "case": "setup-profiles",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    },
+    {
+      "case": "setup-add",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    }
+  ],
+  "visible_marker_recheck": {
+    "bare-1": true,
+    "blocked-1": true,
+    "changed-1": true,
+    "extra-1": true,
+    "first-1": true,
+    "notes-1": true,
+    "pause-1": true,
+    "pt-1": true
+  }
+}

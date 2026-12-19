@@ -514,3 +514,5 @@ Inspect results.json and compare replies with the scripted player turns. The obs
 - During a pause keep the pending topic in chat. Resume the unanswered question only for the same attempt. An older interview cannot supply first impressions for a new build.
 - If input fails, investigate before measuring comprehension. An empty game requires context. End on request without another question.
 - Look for accidental execution of argument text or media capture. Only an explicit later request permits appending the anonymous K4 summary. Verify the old notes, reported action, reason and unchanged neighboring files. Keep simulated observations distinct from human evidence.
+
+The marker probe preserves the strict final-answer marker check and separately tracks a match anywhere in completed agent messages. A tool printing the temporary skill cannot satisfy the latter. An interim match alone still returns a nonzero strict status.
