@@ -72,6 +72,7 @@ These are research candidates without a schedule or support commitment. Reconsid
 
 | Candidate | Question before adoption |
 | --- | --- |
+| Dedicated graphical capture environment | Can an isolated runner with display access render a trusted game revision and return images, frame sequences and hashes tied to the exact fixture and renderer? Preserve [BLOCKED when no display is accessible](../../evidence/0.11-display.md), keep sandbox permissions intact and require separate human approval for baselines. |
 | Remote update discovery | After 1.0, evaluate opt-in GitHub release checks, stable and prerelease channels, offline cache expiry and notices. Keep project updates explicit and local. |
 | Client command adapters | Where direct `/game-dev resume` invocation is unavailable, can an optional native shortcut reuse the English agent resources without intercepting other commands? |
 | Additional engines | Which recurring need would justify revisiting the Godot-specific scope and maintaining separate engine contracts? |
