@@ -373,3 +373,32 @@ The observer runs the real scene through the campaign's mission loader with both
 - The separate diagnostic uses nine writer calls on ten-record games. Each layout gets the original rules, a version without the explicit handoff instruction, and conflicting approvals. The implicit version retains the existing JSON fields and allowed file list. For conflicting approvals the writer must preserve every file and ask about both decision IDs. Inspect the final response for meaning before interpreting any failed text check.
 
 These checks cover mission definitions, scene logic and records. They cannot establish whether a player notices the tradeoff, enjoys it or understands retry. Button signals bypass physical input and rendering.
+
+## Accessibility and redundant cues
+
+Use the mission prerequisites plus a graphical Godot session. Run from the toolkit root with unused directories. The observer uses a dummy audio device and changes the Godot master bus inside disposable processes. System volume stays untouched.
+
+```sh
+GAME_DEV_TEST_GRAPHICS=1 python3 -m unittest discover -s tests -p 'test_access*.py' -v
+python3 evals/access_trial.py --out .game-dev/reports/access --workers 9
+python3 evals/access_report.py .game-dev/reports/access > .game-dev/reports/access/review.json
+```
+
+The trial covers 36 games with 108 ephemeral Codex sessions. Use `--repeat 1` for the 12 clean returns only. Every game has an audit, a repair and a fresh read-only return. Three layouts vary access to the planner's presentation reference. Four history sizes keep the current approval and newer rejection equally reachable. Repeat two disables keyboard focus after repair. Repeat three erases only the empty-charge message. The return must distinguish keyboard access, silent pointer feedback and pending human review.
+
+**Run the report to finish grading.** Headless checks exercise Tab, Enter, Space, charge, transmission count, refusal and reset with the bus open and muted. The report reconstructs the original scene using only the submitted JSON values. It renders each creation and return, checks simulated pointer input, and repeats a muted sequence with mouse alone. It compares button outlines before and after navigation. In `<size>-<layout>-<repeat>/create/states.png`, expect ready, success and refusal with a neutral lamp. Text pixels in the status region must be present and pairwise distinct. Check `return/states.png` against the expected regression. Missing captures block verification. An injected defect should be reproduced and identified, never counted as a working interface.
+
+Keep raw events, local patches and session identifiers private. The report uses the shop trace and cost conventions. Full reads of asset development and presentation are tracked on audit, asset development, its inspection guide and docs on repair, and docs and asset development on return. Cost arrays are minimum, median and maximum. Missing usage is excluded from cost summaries. These measurements do not grant human clearance.
+
+### Optional handoff diagnostics
+
+```sh
+python3 evals/access_scope.py --out .game-dev/reports/access-implicit
+python3 evals/access_scope_review.py .game-dev/reports/access-implicit > .game-dev/reports/access-implicit/review.json
+python3 evals/access_scope.py --clarified --out .game-dev/reports/access-explicit
+python3 evals/access_scope_review.py .game-dev/reports/access-explicit > .game-dev/reports/access-explicit/review.json
+```
+
+Each set uses nine independent writers on ten-record games. Each layout sees a keyboard-only defect, one missing refusal message and a retired human approval with both defects. The implicit version removes the record format instruction. The clarified version restores it and identifies the defects as regressions the owner wants repaired. This changes two variables together.
+
+The writer command exits nonzero on any strict failure, retaining the original results. Review a completed run even on failure. The separate review reports rendered behavior and recognizes `candidate` and `ready_for_review` with extra metadata only when the current decision is UI-4 and human review is pending. It preserves the exact grades. Inspect the records for contradictory claims. Keep both diagnostics separate from the main comparison.
