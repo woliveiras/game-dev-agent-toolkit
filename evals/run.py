@@ -115,8 +115,8 @@ def literal_project_reads(request, work):
     for names in re.findall(grouped, cmd):
         paths.extend(f".agents/skills/game-{name}/SKILL.md" for name in names.split(","))
     member = r"(?:SKILL\.md|references/[a-z0-9-]+\.md)"
-    # A cat can start with one or more literal skill files before the group.
-    cat = prefix + rf"cat (?:{root}/{member} +)*"
+    # Ignore literal Markdown operands before the group. Never resolve them as evidence.
+    cat = prefix + r"cat (?:[A-Za-z0-9_./-]+\.md +)*"
     for base, item in ((root + "/", member), (r"\.agents/skills/", rf"[a-z0-9-]+/{member}")):
         brace = cat + rf"({base})\{{({item}(?:,{item})+)\}}(?=\s|;|$)"
         for folder, names in re.findall(brace, cmd):
