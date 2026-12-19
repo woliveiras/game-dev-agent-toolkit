@@ -1,0 +1,41 @@
+name: Local toolkit distribution checks
+on:
+  workflow_dispatch:
+    inputs:
+      previous_tag:
+        description: Reviewed previous annotated release tag
+        required: true
+        type: string
+      previous_commit:
+        description: Independently reviewed full commit ID
+        required: true
+        type: string
+      preview:
+        description: Temporary beta or rc tag for this run
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check release controls
+        run: |
+          python3 -m unittest discover -s tests -p test_distribution.py -v
+          python3 -m unittest discover -s tests -p test_rehearsal.py -v
+      - name: Exercise extracted installers and restore a backup
+        env:
+          PREVIOUS: ${{ inputs.previous_tag }}
+          REVIEWED: ${{ inputs.previous_commit }}
+          PREVIEW: ${{ inputs.preview }}
+        run: |
+          python3 -m scripts.rehearse_distribution --previous "$PREVIOUS" \
+            --previous-commit "$REVIEWED" --preview "$PREVIEW"

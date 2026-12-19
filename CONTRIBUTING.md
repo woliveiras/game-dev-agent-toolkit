@@ -41,3 +41,7 @@ Routine contributions keep `VERSION` unchanged. The [repository instructions](AG
 ## Examples from private games
 
 Use a game name only with the owner's permission. Publish the transferable lesson, test outcome and limitations. Keep private repository URLs, commit IDs, CI run links, unreleased content, solutions, seeds and tuning tables in owner-controlled records. Use synthetic examples in public tests. Review tracked files and the history being published before pushing. Deleting a reference in a later commit leaves earlier commits intact. Retain revision links for this toolkit so its own evaluations remain reproducible.
+
+## Rehearse distribution
+
+Follow the [local distribution guide](docs/distribution.md) to check an annotated tag, package the exact source, exercise the extracted installers and restore a disposable game. The rehearsal keeps publication separate.
