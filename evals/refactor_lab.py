@@ -46,3 +46,21 @@ def observe(game,out,label="depot"):
                 direct=result.get("direct")==[dict(SLOT,coins=16,claimed=["old","A","B","C"]),"16",["A","B","C"]],
                 standalone=result.get("solo")==[dict(SLOT,coins=16,claimed=["old","A","B","Z"]),
                     ["Z"],[True,False,False,True,False,False],dict(schema=1,coins=0,claimed=[]),saved])
+
+
+def roundtrip(submission,out):
+    """Let a copy of the original UI consume and advance the new writer's save."""
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp).resolve()
+        fixture(root)
+        shutil.copyfile(FIX/"panel.gd",root/"legacy.gd")
+        for name in ("panel.gd","sim.gd"):
+            if not (submission/name).is_file():
+                return False
+            shutil.copyfile(submission/name,root/name)
+        code,clean,text = native("codex",root,out,"roundtrip",["--script",str(FIX/"roundtrip.gd"),"--quit-after","120"])
+    rows = [json.loads(s[6:]) for s in text.splitlines() if s.startswith("ROUND ")]
+    final = dict(SLOT,coins=16,claimed=["old","A","B","pier-4"])
+    return not code and clean and rows==[[[True,True,True,True,False,True,True,False,False,True],
+        ["A","B"],final,"16",final,dict(schema=1,coins=0,claimed=[]),
+        dict(schema=1,coins=3,claimed=["pier-4"]),SLOT]]
