@@ -1,7 +1,7 @@
+import json
 import os
 from pathlib import Path
 import subprocess
-import sys
 import tempfile
 import unittest
 
@@ -21,19 +21,60 @@ class ResumeInstall(unittest.TestCase):
         subprocess.run([ROOT/"bin/setup-game","init","--path",self.game],
                        check=True, capture_output=True, env=self.env)
 
-    def install(self, success=False):
-        result = subprocess.run([sys.executable, ADAPTER/"install.py", self.game],
+    def cli(self, *args, code=0):
+        result = subprocess.run([ROOT/"bin/setup-game", *args, "--path", self.game],
                                 capture_output=True, env=self.env, text=True)
-        self.assertEqual(result.returncode, 0 if success else 1, result.stderr)
-        if not success:
-            self.assertIn("Cannot install", result.stderr)
+        self.assertEqual(result.returncode, code, result.stdout + result.stderr)
+        return result.stdout + result.stderr
 
-    def test_optional_and_never_replaces(self):
+    def install(self):
+        manifest = self.game/".game-dev/manifest.json"
+        before = manifest.read_bytes()
+        self.cli("agents", "add", "codex", code=1)
+        self.assertEqual(before, manifest.read_bytes())
+
+    def test_profile_add_and_integrity(self):
         self.assertFalse(self.entry.exists())
-        self.install(True)
+        self.assertIn("game-dev/SKILL.md", self.cli("agents", "add", "codex", "--dry-run"))
+        self.assertFalse(self.entry.exists())
+        self.cli("agents", "add", "codex")
         self.assertEqual(self.entry.read_bytes(), (ADAPTER/"game-dev/SKILL.md").read_bytes())
+        self.cli("agents", "doctor")
         self.entry.write_text("custom")
-        self.install()
+        self.cli("update")
+        self.assertEqual(self.entry.read_text(), "custom")
+        self.assertIn("game-dev/SKILL.md", self.cli("agents", "doctor", code=1))
+
+    def test_old_profile_gets_managed_shortcut(self):
+        manifest = self.game/".game-dev/manifest.json"
+        state = json.loads(manifest.read_text())
+        state["agents"] = ["codex"]
+        manifest.write_text(json.dumps(state))
+        self.cli("agents", "doctor", code=1)
+        self.cli("update", "--dry-run")
+        self.assertFalse(self.entry.exists())
+        self.cli("update")
+        self.assertIn(".agents/skills/game-dev/SKILL.md", json.loads(manifest.read_text())["files"])
+        self.cli("agents", "doctor")
+        self.entry.unlink()
+        self.cli("agents", "doctor", code=1)
+
+    def test_matching_standalone_copy_joins_profile_without_rewriting(self):
+        self.entry.parent.mkdir()
+        self.entry.write_bytes((ADAPTER/"game-dev/SKILL.md").read_bytes())
+        inode = self.entry.stat().st_ino
+        self.cli("agents", "add", "codex")
+        self.assertEqual(inode, self.entry.stat().st_ino)
+        self.cli("agents", "doctor")
+        alias = self.home/"personal/skills/game-dev"
+        alias.mkdir(parents=True)
+        self.assertIn("already exists", self.cli("agents", "doctor", code=1))
+
+    def test_existing_shortcut_blocks_whole_operation(self):
+        self.entry.parent.mkdir()
+        self.entry.write_text("custom")
+        self.cli("agents", "add", "codex", "claude", code=1)
+        self.assertFalse((self.game/"CLAUDE.md").exists())
         self.assertEqual(self.entry.read_text(), "custom")
 
     def test_conflicting_names(self):

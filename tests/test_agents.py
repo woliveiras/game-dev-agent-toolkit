@@ -35,7 +35,8 @@ class AgentProfilesTest(unittest.TestCase):
         before = self.snapshot()
         self.cli("update")
         self.assertEqual(before, self.snapshot())
-        self.assertEqual(len(list(self.game.rglob("SKILL.md"))), 5)
+        self.assertEqual(len(list(self.game.rglob("SKILL.md"))), 6)
+        self.assertTrue((self.game/".agents/skills/game-dev/SKILL.md").is_file())
         manifest = json.loads((self.game / ".game-dev/manifest.json").read_text())
         self.assertEqual(manifest["agents"], ["claude", "codex"])
 

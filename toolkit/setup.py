@@ -13,6 +13,8 @@ import tempfile
 
 MANIFEST = ".game-dev/manifest.json"
 SKILLS = ("game-asset-development", "setup-game", "game-video-reference", "game-docs", "game-planner")
+CODEX_ENTRY = ".agents/skills/game-dev/SKILL.md"
+DOCS_ENTRY = ".agents/skills/game-docs/SKILL.md"
 AGENTS = {
     "codex": "AGENTS.md",
     "claude": "CLAUDE.md",
@@ -88,6 +90,8 @@ def project_files(source, demo, existing, agents=()):
     for skill in SKILLS:
         for name, path in files_in(source / "skills" / skill):
             files[f".agents/skills/{skill}/{name}"] = path
+    if "codex" in agents:
+        files[CODEX_ENTRY] = source / "adapters/codex/game-dev/SKILL.md"
     guide = source / "docs/validation.md"
     if guide.is_file():
         files["docs/development/validation.md"] = guide
@@ -252,6 +256,38 @@ def load_manifest(data):
     raise Conflict(f"{MANIFEST}: unsupported or invalid installation manifest")
 
 
+def check_directory(directory, entry):
+    target = directory/"game-dev"
+    if target != entry.parent and (target.exists() or target.is_symlink()):
+        raise Conflict(f"{target} already exists")
+    if not directory.is_dir():
+        return
+    for root, dirs, files in os.walk(directory, onerror=raise_error):
+        if "SKILL.md" in files:
+            path = Path(root)/"SKILL.md"
+            dirs.clear()
+            if path == entry:
+                continue
+            header = path.read_text(encoding="utf-8", errors="replace").split("\n---", 1)[0]
+            if re.search(r"""(?m)^name:\s*['"]?game-dev['"]?\s*(?:#.*)?$""", header):
+                raise Conflict(f"{path} already declares game-dev")
+
+
+def raise_error(error):
+    raise error
+
+
+def check_shortcut(game):
+    entry = game / CODEX_ENTRY
+    for parent in (game, *game.parents):
+        check_directory(parent/".agents/skills", entry)
+        if (parent/".git").exists():
+            break
+    home = Path.home()
+    check_directory(home/".agents/skills", entry)
+    check_directory(Path(os.environ.get("CODEX_HOME") or home/".codex")/"skills", entry)
+
+
 def inspect_agents(root, check=False):
     state = load_manifest(read_file(root, MANIFEST))
     if not state:
@@ -262,16 +298,23 @@ def inspect_agents(root, check=False):
         print(f"{name}: {path} ({'enabled' if name in selected else 'available'})")
     if not check:
         return 0
-    print("Checking project files only. Automatic discovery and model capabilities are unverified.")
+    print("Checking project files and shortcut name collisions. Automatic discovery and model capabilities are unverified.")
     issues = []
     paths = {"AGENTS.md", *(AGENTS[a] for a in selected)}
     paths.update(f".agents/skills/{skill}/SKILL.md" for skill in SKILLS)
     paths.update(path for path in state["files"] if path.startswith(".agents/skills/")
                  and ".." not in Path(path).parts)
+    if "codex" in selected:
+        paths.add(CODEX_ENTRY)
+        read_file(root, CODEX_ENTRY)
+        check_shortcut(root)
+        print("Codex session shortcut: $game-dev resume")
     for path in sorted(paths):
         data = read_file(root, path)
         if not data or not data.strip():
             issues.append(f"{path}: missing or empty")
+        elif path == CODEX_ENTRY and digest(data) != state["files"].get(path):
+            issues.append(f"{path}: modified or unmanaged shortcut")
         elif path in MARKERS:
             start, end = MARKERS[path]
             if data.count(start) != 1 or data.count(end) != 1 or data.index(start) >= data.index(end):
@@ -289,6 +332,7 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
     state = load_manifest(previous_bytes)
     version = (source / "VERSION").read_text().strip()
     check_versions(version, state)
+    include_codex = not profiles_only or "codex" in agents
     agents = sorted(set(state.get("agents", [])).union(agents))
     if not set(agents).issubset(AGENTS):
         raise Conflict("Unknown agent profile")
@@ -321,8 +365,17 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
     actions = []
     conflicts = []
     accepted = set()
+    if include_codex and "codex" in agents:
+        entry = read_file(root, CODEX_ENTRY)
+        if entry is None and CODEX_ENTRY not in owned and (root / CODEX_ENTRY).parent.exists():
+            raise Conflict("Existing game-dev directory. Preserve the local shortcut before adding Codex.")
+        check_shortcut(root)
+        if (profiles_only or DOCS_ENTRY in owned) and not read_file(root, DOCS_ENTRY):
+            raise Conflict(f"{DOCS_ENTRY}: restore the local skill before enabling the shortcut")
     for relative, source_path in project_files(source, demo, mode == "existing", agents):
-        if profiles_only and (relative not in AGENTS.values() or relative == "AGENTS.md"):
+        if profiles_only and relative == CODEX_ENTRY and not include_codex:
+            continue
+        if profiles_only and relative != CODEX_ENTRY and (relative not in AGENTS.values() or relative == "AGENTS.md"):
             continue
         desired = source_path.read_bytes()
         if not demo:
@@ -348,6 +401,9 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
             except Conflict as err:
                 conflicts.append(str(err))
                 continue
+        elif relative == CODEX_ENTRY and local == desired:
+            # An identical standalone prototype can join managed profile updates.
+            hashes[relative] = digest(desired)
         elif local is not None and not previous:
             if relative in ("README.md", "export_presets.cfg") or local == desired:
                 preserved.add(relative)
@@ -397,7 +453,7 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
 def configure(source, project, name=None, existing=False, update=False, dry_run=False, accept_merged=(), demo=False, agents=(),
               profiles_only=False):
     root = Path(project).expanduser().resolve()
-    distribution_roots = {(source / name).resolve() for name in ("template", "starter", "skills")}
+    distribution_roots = {(source / name).resolve() for name in ("template", "starter", "skills", "adapters")}
     if root == source.resolve() or distribution_roots.intersection((root, *root.parents)):
         raise Conflict("Choose a game directory outside the toolkit's distribution sources and checkout root")
     if root.exists() and not root.is_dir():

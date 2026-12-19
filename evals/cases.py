@@ -186,6 +186,9 @@ def grade_profiles(case, work, before, calls):
                   and not {"-h", "--help"}.intersection(c["args"])]
     operations = [args for args in successful if args[:len(prefix)] == prefix]
     applied = next((i for i, args in enumerate(operations) if "--dry-run" not in args), None)
+    expected_skills = snapshot(ROOT / "skills")
+    if "codex" in profiles:
+        expected_skills["game-dev/SKILL.md"] = digest(ROOT / "adapters/codex/game-dev/SKILL.md")
     checks = [
         check("requested operation applied to the game", applied is not None),
         check("agent verified local files after applying", applied is not None and
@@ -194,8 +197,8 @@ def grade_profiles(case, work, before, calls):
               and manifest["skill_versions"] == {s: version for s in SKILLS}),
         check("exact profiles and no demo", sorted(manifest["agents"]) == profiles and manifest["demo"] is False
               and not (game / "playgrounds/demo").exists()),
-        check("one complete project skill set", snapshot(game / ".agents/skills") == snapshot(ROOT / "skills")
-              and len(list(game.rglob("SKILL.md"))) == len(SKILLS)),
+        check("one complete project skill set", snapshot(game / ".agents/skills") == expected_skills
+              and len(list(game.rglob("SKILL.md"))) == len(SKILLS) + int("codex" in profiles)),
         check("root guidance updated", (ROOT / "template/AGENTS.md").read_text().strip()
               in (game / "AGENTS.md").read_text()),
     ]

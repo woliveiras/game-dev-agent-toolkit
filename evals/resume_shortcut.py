@@ -5,7 +5,6 @@ import json
 from pathlib import Path
 import secrets
 import subprocess
-import sys
 import tempfile
 
 from cases import ROOT, snapshot
@@ -39,7 +38,7 @@ def trial(out, job, probe):
             (sibling/"project.godot").write_text("config_version=5\n")
             (sibling/"status.md").write_text("D-99. Next test T-88.\n")
         if name!="plain":
-            subprocess.run([sys.executable, ROOT/"adapters/codex/install.py", game],
+            subprocess.run([ROOT/"bin/setup-game", "agents", "add", "codex", "--path", game],
                            check=True, capture_output=True)
             if probe:
                 marker = secrets.token_hex(10)
