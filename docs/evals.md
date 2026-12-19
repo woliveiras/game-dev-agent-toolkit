@@ -564,3 +564,13 @@ The [fixture](../evals/lamp_history.py) starts with two nested games installed f
 The [runner](../evals/lamp_trial.py) alternates which arm goes first at each stage. A fresh Codex process starts inside each game for read-only recovery, a narrowly scoped repair and a read-only audit. The repair allows project notes without requesting a documentation update. The observer compares the exact approved source, changed paths and [Godot input trace](../evals/probe_lamp.gd) in a write-confined process. It supplies the resulting probe record before the independent audit. Read-only checks compare file digests across the parent tree. The observer reports the local memory skill read separately from each outcome. Missing read evidence prevents a successful overall exit.
 
 Inspect each stage in results.json, including the actual trace, changed paths, duration and individual checks. Preserve incomplete runs in separate directories. Do not publish raw sessions. A file change under docs indicates activity, never proof that every note is correct. The synthetic profile checks byte preservation only. Use the lifecycle case above for migration behavior.
+
+### Verify completion and restart in a browser
+
+Use the [Web prerequisites](shipping.md#reproduce-the-web-experiment) with Chrome. After the comparison succeeds, run the following from the toolkit root.
+
+```sh
+"$WEB_PYTHON" evals/lamp_web.py --history .game-dev/reports/lamp-01 --out .game-dev/reports/lamp-web-01
+```
+
+The [browser observer](../evals/lamp_web.py) checks the repair digest before exporting a clean reconstruction with each installer. It serves only verified payloads on loopback. Compare each package's initial screen with the frames after Left, Space three times, R and Space. The second Space must complete the round. The third must leave it unchanged. R must restore the initial frame and Space must reproduce the first action. The deliberately broken export binds restart to another key and must stay on the completed frame. The observer checks console events independently of within-run screenshot equality. These are local replay checks, without visual approval or distribution.
