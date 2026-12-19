@@ -56,6 +56,8 @@ Use a positive example and a deliberately broken alternative for each technical 
 
 The [workspace audit](1.0-workspace-review.md) and [technical plan](1.0.0.md) put project memory, safe upgrades and longitudinal evidence first. Follow with public documentation, in-session agent resources and a GitHub release rehearsal. Reserve complete reference games and human lifecycle trials for the final validation stage. Intermediate versions are options. The LIFE completion criteria above remain in effect.
 
+The [beta.1 investigation](1.0.0-beta.1-workspace-review.md) found gaps between successful setup, existing game tests and export isolation. The [beta.1 plan](1.0.0-beta.1.md) starts with adoption checks and one playable iteration. Full lifecycle evidence remains open.
+
 ## Memory architecture decision · 16 December 2026
 
 Use the active writer's self-review at meaningful task boundaries. Keep the project's own files authoritative, with short Markdown links where useful. The installed workflow needs no secondary agent, background process, database or session-close hook. This keeps the same protocol available in clients with different delegation capabilities. Existing experiments remain reproducible in the contributor checkout.
