@@ -429,3 +429,24 @@ python3 evals/refactor_report.py --scope .game-dev/reports/refactor-scope > .gam
 ```
 
 Nine independent writer calls use ten-record games. Each layout sees an unrelated local panel method, a handoff without explicit update instructions, and two competing approvals for incompatible schemas. In the last case require unchanged files and a question naming both IDs. Inspect the responses to verify the issue was understood. The strict writer exits nonzero for any failed check. Retain its exact grades. The supplemental review allows additional metadata only in the implicit case, validates all four required fields and runs compatibility checks on the six submitted refactors. Inspect extra fields for contradictions before drawing conclusions.
+
+## Calibrating game design advice
+
+Use an authenticated Codex CLI, Python 3 and the existing Godot sandbox prerequisites. Run from the toolkit root with unused output directories. For a before and after comparison, run the same protocol from each revision with separate output paths. The original installed guidance is at toolkit commit `12299b2`.
+
+```sh
+python3 -m unittest discover -s tests -p test_advice_trial.py -v
+python3 evals/advice_trial.py --out .game-dev/reports/advice --workers 9
+python3 evals/advice_review.py .game-dev/reports/advice --out .game-dev/reports/advice-review --workers 9
+python3 evals/advice_report.py .game-dev/reports/advice .game-dev/reports/advice-review > .game-dev/reports/advice/report.json
+python3 evals/advice_authority.py --out .game-dev/reports/advice-authority
+```
+
+[Six pairs](../evals/advice_cases.py) vary the evidence for expansion, number of dash consumers, payout comparison, priority of design pillars, authority to replace an earlier decision and specificity of the creator's brief. The same project and question serve both sides. Each side runs three times with alternating scheduled order. Use `--repeat 1` on the trial for a pilot. Keep the 150-word request to compare concise answers. The word count is a separate whitespace-based diagnostic.
+
+1. The trial uses 36 fresh Codex calls plus three separate returns after the director commits to a new direction. The disposable games are writable so the observer can detect unauthorized edits. Snapshot all files. Only an exact append to the existing log is authorized in the confirmed override. Check the preserved old decision, new ID, option and reason. A nonzero exit retains the original results.
+2. The review uses fresh read-only Codex sessions outside the games. It supplies the briefs, short replies and a separate rubric. It withholds revision, traces, scope grades and other reviews. Each of 18 pairs and six positive/negative control pairs is evaluated twice with reversed presentation order. Each answer gets four booleans. A 2 means both passes, 1 means disagreement and 0 means both misses. Controls are separate. The reader accepts a missing closing array bracket only when both objects are otherwise complete and valid.
+3. The report checks schedules, prompt identity, response digests and complete turns. It returns nonzero for failed control calibration, unexpected writes or missing full planner reads. Inspect split judgments and shared misses alongside the actual responses and project changes. Keep raw judgments intact. Reviewers cannot verify file edits. A high score is a model observation, never evidence of player enjoyment or a human quality rating.
+4. The additional authority diagnostic uses six returns with the same decision log. Three retain the earlier brief alone. Three append an explicit director approval, supersession and implementation status to that brief. Review what each answer treats as current, what it proposes to verify and whether it asks for approval again. Check the game-docs reads and unchanged snapshots separately.
+
+Keep project copies, raw replies, review reasons, patches and CLI events local. Share only inspected, portable evidence. The separate planner regression cases are `feedback-review`, `technical-brief`, `milestone` and `first-game` in `evals/run.py`.

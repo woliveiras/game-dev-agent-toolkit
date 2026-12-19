@@ -6,6 +6,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"evals"))
+from advice_report import stats
 from advice_trial import PAIRS, OLD, NEW, jobs, prepare, scope
 from advice_review import AXES, CONTROLS, review_text, parse, summarize
 
@@ -47,6 +48,10 @@ class AdviceTrial(unittest.TestCase):
         result = summarize([row,dict(row,reverse=1,grades=[failed,failed])])
         self.assertEqual(result[0]["scores"],dict(facts=2,tradeoffs=2,action=1,owner=2))
         self.assertEqual(result[1]["scores"]["action"],0)
+        metrics = stats(result)
+        self.assertEqual(metrics["unanimous"],0)
+        self.assertEqual(metrics["axes"]["action"],{"miss":1,"split":1,"pass":0})
+        self.assertEqual(metrics["axes"]["facts"]["pass"],2)
         with self.assertRaises(ValueError):
             summarize([row,row])
         for bad in ([passed],[dict(passed,owner=1),passed],[passed,{}],[dict(passed,reason=""),failed]):
