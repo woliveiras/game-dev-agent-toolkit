@@ -50,7 +50,7 @@ Review the proposed changes before repeating without `--dry-run`. [Check version
 
 The default installs project instructions and five shared skills. Use the [universal request](docs/agents/generic.md) in the game folder or choose a [profile](docs/compatibility.md). You can also use the project commands directly.
 
-For the four shortcuts in **Codex CLI**, add `--agent codex` to the chosen `init` command, including its preview. For example, use `bin/setup-game init --agent codex --path ../my-game` for a new game. [Add the profile later](docs/getting-started.md#choose-a-workflow) if the game is already managed. These shortcuts are included in this development revision. Older packages may lack them even when the version label matches.
+For the four shortcuts in **Codex CLI**, add `--agent codex` to the chosen `init` command, including its preview. For example, use `bin/setup-game init --agent codex --path ../my-game` for a new game. [Add the profile later](docs/getting-started.md#choose-a-workflow) if the game is already managed. For a game with the Codex profile from 0.10.0, [update the installed tools](docs/getting-started.md#update-a-managed-game) and reopen the project.
 
 In Codex chat, select `$game-dev` and add a task. Try [`resume`](docs/agents/codex.md#resume-a-game-with-a-shortcut) to investigate, [`prototype`](docs/agents/codex.md#plan-a-playable-prototype) to plan, [`playtest`](docs/agents/codex.md#conduct-a-playtest) to interview a player or [`handoff`](docs/agents/codex.md#hand-off-a-session) to update project records. Only Codex CLI has live evaluation evidence.
 
@@ -95,7 +95,7 @@ These studies run from the toolkit repository and stay outside installed games. 
 
 ## Maintain the toolkit
 
-[Vision](docs/vision.md) · [Roadmap](docs/planning/roadmap.md) · [Evaluation matrix](docs/eval-matrix.md) · [0.10.0 release checks](evidence/0.10.0.md)
+[Vision](docs/vision.md) · [Roadmap](docs/planning/roadmap.md) · [Evaluation matrix](docs/eval-matrix.md) · [0.11.0 release checks](evidence/0.11.0.md)
 
 For the research and design behind the development workflow, see the [workspace review](docs/planning/workspace-review.md) and [continuity plan](docs/planning/continuity-plan.md). The development guide describes the current implementation.
 

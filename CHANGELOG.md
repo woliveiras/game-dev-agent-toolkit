@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.0
+
+- Use [Codex CLI session shortcuts](docs/agents/codex.md) to resume a project, plan a prototype, conduct a playtest or hand off work. Choose `--agent codex` during setup. Existing Codex games receive the resource through a full update. The universal installation keeps five shared skills.
+- Start with a new game, an existing project or Field Survey using [the setup guide](docs/getting-started.md). [Task prompts](docs/prompts.md) describe what the agent may change and how to verify the result.
+- [Planning guidance](evidence/0.11-advice.md) now distinguishes observed outcomes from proposed checks and explains the cost of a recommendation when design priorities conflict.
+- [Headless Godot checks](docs/validation.md#headless-checks-in-a-restricted-macos-terminal) use temporary editor state in the macOS Codex sandbox. Capture commands detect unavailable display access before launching Godot. Use a graphical session for visual review.
+- [Rehearse distribution](docs/distribution.md) with local annotated tags, archive verification, isolated upgrades and backup recovery. See [release evidence and limitations](evidence/0.11.0.md).
+
 ## 0.10.0
 
 - [Resume an existing game](docs/project-memory.md) from the repository root or its Godot folder. Follow current decisions, unfinished work and visual approvals across sessions.

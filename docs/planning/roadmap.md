@@ -30,7 +30,7 @@ See the [0.6.0 investigation](0.6.0.md) and [release report](../../evidence/0.6.
 
 The [0.10.0 release checks](../../evidence/0.10.0.md) cover memory, handoffs and installer safeguards. The [technical plan](1.0.0.md) keeps broader lifecycle validation open.
 
-The [0.11 investigation](0.11-workspace-review.md) compares knowledge discovery in Codex. The [0.11.0 plan](0.11.0.md) starts with matched game repairs before changing the installed skill layout.
+The [0.11 investigation](0.11-workspace-review.md) compares knowledge discovery in Codex. The [0.11.0 closing review](0.11-readiness.md) records the decision to retain five skills, session task evidence and [release results](../../evidence/0.11.0.md).
 
 ## Completion criteria
 
