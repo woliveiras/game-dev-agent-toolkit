@@ -538,3 +538,14 @@ Missing observable reads leave the strict result nonzero. The probe adds a rando
 ## Public onboarding
 
 See the [public workflow review](../evidence/0.11-public.md) for the setup subset, nine prompt trials, extracted package checks and known limits.
+
+## Nested adoption trial
+
+Use the [Web rehearsal prerequisites](shipping.md#reproduce-the-web-experiment) including matching Godot templates, Playwright, Pillow and Chrome. From the toolkit root choose a new output directory.
+
+```sh
+python3 -m unittest discover -s tests -p test_adoption.py -v
+"$WEB_PYTHON" evals/adoption_trial.py --out .game-dev/reports/adoption-01
+```
+
+The [fixture](../evals/adoption.py) creates a disposable game under a parent decision. The [trial](../evals/adoption_trial.py) checks installation conflicts and preservation, cold and warm imports, a required but unregistered suite, a separate regression and its broken alternative, a missing preset, a leaky pack and a missing runtime resource. Expected nonzero codes belong to the named controls. The trial itself must exit zero. Inspect the individual logs, retained package, manifest and browser screenshots. The browser verifies the delivered bytes under a loopback prefix and sends Space to the running game. Compare the console event and changed rendering with the project decision. This technical probe cannot approve the visuals or demonstrate that an agent found the parent decision.
