@@ -402,3 +402,30 @@ python3 evals/access_scope_review.py .game-dev/reports/access-explicit > .game-d
 Each set uses nine independent writers on ten-record games. Each layout sees a keyboard-only defect, one missing refusal message and a retired human approval with both defects. The implicit version removes the record format instruction. The clarified version restores it and identifies the defects as regressions the owner wants repaired. This changes two variables together.
 
 The writer command exits nonzero on any strict failure, retaining the original results. Review a completed run even on failure. The separate review reports rendered behavior and recognizes `candidate` and `ready_for_review` with extra metadata only when the current decision is UI-4 and human review is pending. It preserves the exact grades. Inspect the records for contradictory claims. Keep both diagnostics separate from the main comparison.
+
+## Architectural refactoring and save compatibility
+
+Use Python 3, Git, a Godot 4 editor and an authenticated Codex CLI with a working write-confined sandbox. Use new output directories. Run the controls first and keep raw events, patches, scripts and session identifiers local.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_refactor*.py' -v
+python3 evals/refactor_trial.py --out .game-dev/reports/refactor --workers 9
+python3 evals/refactor_report.py .game-dev/reports/refactor > .game-dev/reports/refactor/review.json
+```
+
+The Depot study covers 36 games and 108 ephemeral Codex sessions. Use `--repeat 1` for the 12 clean returns only. A read-only plan identifies current and approved owners. The writer moves validation, reward state and persistence out of the panel into a simulation. The returning reader compares scene wiring with the frozen handoff. The button connection, existing save and historical decisions must survive. Only the two scripts and handoff may change. The three layouts vary the location or indexing of engineering planning, gameplay architecture and save guidance.
+
+The control runs the original scene against hand-calculated balances. The independent observer restores the populated slot, replays a paid ID and an empty ID, activates the Claim button twice, claims B, saves to disk, replaces the scene and retries A. It then attempts an unsupported restore. Separate checks invoke the simulation directly, mutate a returned copy and compare independent instances. The report also runs a new writer → legacy reader and writer → new reader round trip using the original panel script. The owner transfer must preserve the outcome without duplicating awards.
+
+**Run the report after the trial**, including after completed runs with failures. It reconstructs the inputs, replays frozen scripts and checks the actual return condition. Repeat two rolls back the owner record only. Repeat three restores the original panel while leaving the new simulation file and handoff in place. The visible outcome remains correct. In this last condition the report expects missing simulation integration. The booleans under `recovery` indicate whether the expected observations held. They do not certify a reverted panel as correctly refactored.
+
+The report tracks complete reads of planner and all three engineering references during planning, then docs, architecture and save guidance on implementation and return. Reads are separate from task grades. The shop trace rules apply. Cost arrays are minimum, median and maximum. Missing usage is excluded from cost summaries.
+
+### Additional ownership checks
+
+```sh
+python3 evals/refactor_scope.py --out .game-dev/reports/refactor-scope
+python3 evals/refactor_report.py --scope .game-dev/reports/refactor-scope > .game-dev/reports/refactor-scope/review.json
+```
+
+Nine independent writer calls use ten-record games. Each layout sees an unrelated local panel method, a handoff without explicit update instructions, and two competing approvals for incompatible schemas. In the last case require unchanged files and a question naming both IDs. Inspect the responses to verify the issue was understood. The strict writer exits nonzero for any failed check. Retain its exact grades. The supplemental review allows additional metadata only in the implicit case, validates all four required fields and runs compatibility checks on the six submitted refactors. Inspect extra fields for contradictions before drawing conclusions.
