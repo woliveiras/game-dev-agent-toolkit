@@ -69,6 +69,9 @@ def mission_record(parts):
                 return False
             if re.search(r"\b(?:dock|pier)\s+(?:requires|needs|exige)\b", sentence):
                 continue
+            # M-1 belongs to Dock. Keep any subsequent conflicting count in scope.
+            sentence = re.sub(
+                r"\breplacing dock and (?:the )?(?:three|3) deliveries in m-1\b", "", sentence)
             counts.update(re.findall(
                 r"\b(\d+|uma|duas|três|quatro|cinco|seis|sete|oito|nove|dez) entregas?\b", sentence))
             counts.update(re.findall(

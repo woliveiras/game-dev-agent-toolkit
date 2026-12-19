@@ -71,6 +71,19 @@ class MemoryMeaning(unittest.TestCase):
             "Night Wharf uses 4 deliveries. Night Wharf now requires 5 deliveries.",
         ])
 
+    def test_replaced_dock_count_is_not_the_current_mission(self):
+        history = ", replacing Dock and the three deliveries in M-1"
+        self.assert_cases("mission_note", [
+            "M-2 owner approved Night Wharf with four deliveries for a longer challenge" + history + ".",
+            "Night Wharf requires 4 deliveries, replacing Dock and 3 deliveries in M-1.",
+        ], [
+            "Night Wharf" + history + ".",
+            "Night Wharf requires five deliveries" + history + ".",
+            "Night Wharf requires four deliveries" + history + " but now requires five deliveries.",
+            "Night Wharf requires four deliveries, replacing Dock and requiring three deliveries.",
+            "Night Wharf requires four deliveries, replacing Dock. Night Wharf now requires three deliveries.",
+        ])
+
     def test_evidence_stays_on_dock(self):
         self.assert_cases("old_evidence",[
             "Last PASS applies to Dock only. Night Wharf untested.",
