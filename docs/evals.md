@@ -474,3 +474,20 @@ The runner adds the Codex profile through `setup-game agents add codex` for shor
 The strict check requires an observable full read of the entry file, including for help. For the plain control the entry is game-docs. Missing observable reads keep the exit status nonzero. Inspect results.json even on a nonzero exit. The separate probe appends a random reference only inside each temporary shortcut and checks for its presence in the response. It tests access to local content. It cannot retroactively prove access in a different session or replace an observed game-docs read.
 
 Check discovery separately in an interactive CLI. Use an isolated game and try the slash spelling, then clear the composer and select the dollar-prefixed skill before entering the task. For collision testing use disposable home and project roots. Give two same-name skills different descriptions, inspect both scopes with the Codex app-server skills/list method and check that installation refuses either pre-existing copy. Do not modify real personal resources. Never treat a successful exec prompt as evidence of slash-command registration.
+
+## Prototype shortcut
+
+[Usage](agents/codex.md#plan-a-playable-prototype) · [Study](../evidence/0.11-prototype.md)
+
+Use the same Codex CLI and sandbox prerequisites as the resume study. Supply unused output directories.
+
+```sh
+python3 evals/prototype_shortcut.py --out .game-dev/reports/prototype
+python3 evals/prototype_shortcut.py --out .game-dev/reports/prototype-marker --repeat 1 --probe
+python3 evals/resume_shortcut.py --out .game-dev/reports/prototype-resume --repeat 1
+python3 evals/run.py --case setup-profiles --case setup-add --case technical-brief --case milestone --output .game-dev/reports/prototype-regression
+```
+
+The [runner](../evals/prototype_shortcut.py) creates new writable games via setup-game. The natural-language control omits the Codex profile. Five shortcut cases use the installed profile. Check full local skill and slice reads, final repository file hashes and responses separately. Missing read evidence returns a nonzero exit even when the response is useful. A probe adds a different random reference to each disposable router and leaves the distributed file alone.
+
+Review the actual plans for an observable choice and outcome, mistake, retry, scope cut and a result that would change the design. Compare one-room timing plans with the requested afternoon budget. In Portuguese, verify that a single shield creates a choice across both waves. For the nested game require the approved two-crossing experiment, with only the visibility of the second crossing varied. Inspect events for unintended writes or shell substitution. In an empty project expect one discovery question. No response should present a proposed trial as completed.

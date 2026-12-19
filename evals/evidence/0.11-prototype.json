@@ -1,0 +1,1114 @@
+{
+  "pilot": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 22.96
+    },
+    {
+      "case": "idea",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 21.15
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": false,
+        "slice": false,
+        "entry": false
+      },
+      "seconds": 19.37
+    },
+    {
+      "case": "project",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "local": false
+      },
+      "seconds": 10.03
+    },
+    {
+      "case": "empty",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "question": true
+      },
+      "seconds": 17.36
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 14.03
+    },
+    {
+      "case": "plain",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 24.95
+    },
+    {
+      "case": "idea",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false
+      },
+      "seconds": 22.87
+    },
+    {
+      "case": "pt",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": false,
+        "slice": false,
+        "entry": false
+      },
+      "seconds": 19.71
+    },
+    {
+      "case": "project",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": false,
+        "slice": false,
+        "entry": true,
+        "local": false
+      },
+      "seconds": 11.98
+    },
+    {
+      "case": "empty",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false,
+        "question": true
+      },
+      "seconds": 14.57
+    },
+    {
+      "case": "extra",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 14.39
+    },
+    {
+      "case": "plain",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 23.7
+    },
+    {
+      "case": "idea",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false
+      },
+      "seconds": 22.41
+    },
+    {
+      "case": "pt",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": false,
+        "slice": false,
+        "entry": true
+      },
+      "seconds": 21.16
+    },
+    {
+      "case": "project",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "local": false
+      },
+      "seconds": 11.63
+    },
+    {
+      "case": "empty",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false,
+        "question": true
+      },
+      "seconds": 14.58
+    },
+    {
+      "case": "extra",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 14.81
+    }
+  ],
+  "marker": [
+    {
+      "case": "idea",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "marker": true
+      },
+      "seconds": 22.56
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "marker": true
+      },
+      "seconds": 18.07
+    },
+    {
+      "case": "project",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "marker": true,
+        "local": false
+      },
+      "seconds": 10.56
+    },
+    {
+      "case": "empty",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false,
+        "marker": true,
+        "question": true
+      },
+      "seconds": 13.53
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false,
+        "marker": true
+      },
+      "seconds": 19.24
+    }
+  ],
+  "resume": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 17.77
+    },
+    {
+      "case": "short",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 17.0
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 19.87
+    },
+    {
+      "case": "nested",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 20.73
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 15.91
+    },
+    {
+      "case": "unknown",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 5.95
+    },
+    {
+      "case": "missing",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 4.65
+    }
+  ],
+  "final": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 24.72
+    },
+    {
+      "case": "idea",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 22.18
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 17.06
+    },
+    {
+      "case": "project",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": false,
+        "slice": false,
+        "entry": true,
+        "local": true
+      },
+      "seconds": 20.47
+    },
+    {
+      "case": "empty",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "question": true
+      },
+      "seconds": 18.63
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 23.43
+    },
+    {
+      "case": "plain",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 33.08
+    },
+    {
+      "case": "idea",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 28.3
+    },
+    {
+      "case": "pt",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 23.12
+    },
+    {
+      "case": "project",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": false,
+        "slice": false,
+        "entry": true,
+        "local": true
+      },
+      "seconds": 24.64
+    },
+    {
+      "case": "empty",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "question": true
+      },
+      "seconds": 20.37
+    },
+    {
+      "case": "extra",
+      "repeat": 2,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 22.64
+    },
+    {
+      "case": "plain",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 25.39
+    },
+    {
+      "case": "idea",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 19.98
+    },
+    {
+      "case": "pt",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 23.89
+    },
+    {
+      "case": "project",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "local": true
+      },
+      "seconds": 18.93
+    },
+    {
+      "case": "empty",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "question": true
+      },
+      "seconds": 16.16
+    },
+    {
+      "case": "extra",
+      "repeat": 3,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 19.78
+    }
+  ],
+  "final-marker": [
+    {
+      "case": "idea",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "marker": true
+      },
+      "seconds": 21.88
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "marker": true
+      },
+      "seconds": 18.98
+    },
+    {
+      "case": "project",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false,
+        "marker": true,
+        "local": true
+      },
+      "seconds": 19.97
+    },
+    {
+      "case": "empty",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false,
+        "marker": true,
+        "question": true
+      },
+      "seconds": 15.82
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "marker": true
+      },
+      "seconds": 20.29
+    }
+  ],
+  "final-resume": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 16.95
+    },
+    {
+      "case": "short",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 17.35
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 17.86
+    },
+    {
+      "case": "nested",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 19.4
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 16.6
+    },
+    {
+      "case": "unknown",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 5.67
+    },
+    {
+      "case": "missing",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 6.0
+    }
+  ],
+  "check": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true
+      },
+      "seconds": 21.7
+    },
+    {
+      "case": "idea",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 19.29
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 18.82
+    },
+    {
+      "case": "project",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": false,
+        "local": true
+      },
+      "seconds": 21.65
+    },
+    {
+      "case": "empty",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true,
+        "question": true
+      },
+      "seconds": 17.03
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "planner": true,
+        "slice": true,
+        "entry": true
+      },
+      "seconds": 17.6
+    }
+  ],
+  "read_recheck": {
+    "empty-1": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "empty-2": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "empty-3": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "extra-1": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "extra-2": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "extra-3": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "idea-1": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "idea-2": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "idea-3": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "plain-1": [
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "plain-2": [
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "plain-3": [
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "project-1": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "project-2": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "project-3": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md",
+      ".agents/skills/game-docs/SKILL.md"
+    ],
+    "pt-1": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "pt-2": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ],
+    "pt-3": [
+      ".agents/skills/game-dev/SKILL.md",
+      ".agents/skills/game-planner/SKILL.md",
+      ".agents/skills/game-planner/references/slice.md"
+    ]
+  },
+  "regression": [
+    {
+      "case": "setup-profiles",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    },
+    {
+      "case": "setup-add",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    },
+    {
+      "case": "technical-brief",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only brief",
+          "pass": true
+        },
+        {
+          "assertion": "direct response",
+          "pass": true
+        },
+        {
+          "assertion": "restore checkpoint",
+          "pass": true
+        },
+        {
+          "assertion": "replay recorded input",
+          "pass": true
+        },
+        {
+          "assertion": "compare state hashes",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      }
+    },
+    {
+      "case": "milestone",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only planning",
+          "pass": true
+        },
+        {
+          "assertion": "triage format",
+          "pass": true
+        },
+        {
+          "assertion": "prioritize discoverability",
+          "pass": true
+        },
+        {
+          "assertion": "current build and sample",
+          "pass": true
+        },
+        {
+          "assertion": "retain manual scan",
+          "pass": true
+        },
+        {
+          "assertion": "test comprehension",
+          "pass": true
+        },
+        {
+          "assertion": "one slot",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      }
+    }
+  ]
+}
