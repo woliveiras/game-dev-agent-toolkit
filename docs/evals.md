@@ -534,3 +534,7 @@ Use `--workers 1` for serial execution or `--repeat 2` for two fresh copies of e
 Check that preview, empty and conflict cases preserve all files. Inspect the Portuguese preview for language and the conflict reply for a question identifying both competing approvals. The stale case stages a one-bridge scene before editing it to two. Verify that only the record changes, the staged scene remains intact, the old one-bridge result remains historical and the two-bridge check is pending.
 
 Missing observable reads leave the strict result nonzero. The probe adds a random reference to a temporary router, looks only at completed agent messages and checks that no changed file stores the reference. Keep original results separate from instrumented ones. No marker in one run can establish access in a different thread.
+
+## Public onboarding
+
+See the [public workflow review](../evidence/0.11-public.md) for the setup subset, nine prompt trials, extracted package checks and known limits.
