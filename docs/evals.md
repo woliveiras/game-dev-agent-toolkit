@@ -491,3 +491,26 @@ python3 evals/run.py --case setup-profiles --case setup-add --case technical-bri
 The [runner](../evals/prototype_shortcut.py) creates new writable games via setup-game. The natural-language control omits the Codex profile. Five shortcut cases use the installed profile. Check full local skill and slice reads, final repository file hashes and responses separately. Missing read evidence returns a nonzero exit even when the response is useful. A probe adds a different random reference to each disposable router and leaves the distributed file alone.
 
 Review the actual plans for an observable choice and outcome, mistake, retry, scope cut and a result that would change the design. Compare one-room timing plans with the requested afternoon budget. In Portuguese, verify that a single shield creates a choice across both waves. For the nested game require the approved two-crossing experiment, with only the visibility of the second crossing varied. Inspect events for unintended writes or shell substitution. In an empty project expect one discovery question. No response should present a proposed trial as completed.
+
+## Playtest shortcut
+
+[Usage](agents/codex.md#conduct-a-playtest) · [Study](../evidence/0.11-playtest.md) · [Scripts and checks](../evals/playtest_shortcut.py)
+
+Run from the toolkit checkout with an authenticated Codex CLI, the normal sandbox prerequisites and unused output directories. Multi-turn cases use persistent local Codex sessions so the runner can continue the same conversation. Use synthetic data only. Keep transcripts, session IDs, prompts, draft notes and raw CLI output local.
+
+```sh
+python3 evals/playtest_shortcut.py --out .game-dev/reports/playtest --repeat 2
+python3 evals/playtest_shortcut.py --out .game-dev/reports/playtest-marker --probe
+python3 evals/resume_shortcut.py --out .game-dev/reports/playtest-resume --repeat 1
+python3 evals/prototype_shortcut.py --out .game-dev/reports/playtest-prototype --repeat 1
+python3 evals/run.py --case feedback-review --case setup-profiles --case setup-add --output .game-dev/reports/playtest-regression
+```
+
+The runner accepts `--workers 1` for serial execution. Each script starts in a fresh writable game. Only the plain control omits the Codex profile. Subsequent answers use the thread ID from the first turn. A marker probe runs only the first turn of each shortcut case and adds a random reference to a temporary copy. Check marker and read evidence independently. A missing observable read leaves the runner exit nonzero.
+
+Inspect results.json and compare replies with the scripted player turns. The observer checks visible question marks and selected cue words, full local guide reads and per-turn file hashes. These checks cannot identify every leading question, paraphrase or temporary change. Review the conversational meaning as well.
+
+- Before naming a hidden cue, elicit spontaneous recall. After an action ask about the choice. When the player has already given a reason, skip that question. A forgotten motive stays unknown.
+- During a pause keep the pending topic in chat. Resume the unanswered question only for the same attempt. An older interview cannot supply first impressions for a new build.
+- If input fails, investigate before measuring comprehension. An empty game requires context. End on request without another question.
+- Look for accidental execution of argument text or media capture. Only an explicit later request permits appending the anonymous K4 summary. Verify the old notes, reported action, reason and unchanged neighboring files. Keep simulated observations distinct from human evidence.
