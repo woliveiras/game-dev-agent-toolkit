@@ -113,3 +113,7 @@ A minimal input example for testing the format follows. Real measurements need r
 ```
 
 Run numbers start at zero. Optional `hud` hashes must match across samples. Percentiles use linear interpolation at fraction times (count minus one). The report includes per-run peak and memory change. Each candidate run must satisfy absolute p95 and peak memory budgets and stay within the allowed p95 increase over its paired baseline. Exit 0 means pass, 1 means measured regression or budget violation, 2 means incomplete or incompatible evidence. A positive memory delta alone does not establish a leak.
+
+### First import with generated translations
+
+On a clean checkout Godot may read configured translations before it has imported their CSV. The gate runs one verification import only when the editor exited successfully, every error refers to a previously absent configured translation with a CSV source and the expected nonempty outputs now exist. Compare `import.log` and `import-verify.log` under the same report directory. A missing source, abort, timeout, unrelated diagnostic or failed verification remains a failure. Keep the original logs when reporting a cold start.

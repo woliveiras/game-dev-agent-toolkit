@@ -12,7 +12,7 @@ import time
 from pathlib import Path
 
 from checks import catalog_checks, inventory, local_path, review_items, script_boundaries
-from engine import Blocked, EngineError, call, confined_editor, executable, result_marker
+from engine import Blocked, EngineError, ImportDiagnostics, call, confined_editor, executable, result_marker
 from visual import approve, capture_sequence, visual_gate, write_json
 
 GATES = ("Asset validation", "Playground coverage", "Component testing", "Integration testing",
@@ -76,11 +76,33 @@ class Run:
 
     marker = staticmethod(result_marker)
 
+    def import_project(self):
+        # A cold editor can load configured translations before importing their CSV.
+        settings = (self.root / "project.godot").read_text()
+        missing = {}
+        for uri in re.findall(r'"(res://[^"\n]+[.]translation)"', settings):
+            path = local_path(self.root, uri)
+            if not path.exists() and path.with_suffix("").with_suffix(".csv").is_file():
+                missing[uri] = path
+        args = ["--headless", "--import"]
+        try:
+            self.engine("import", args)
+        except ImportDiagnostics as exc:
+            allowed = set()
+            for uri, path in missing.items():
+                if path.is_file() and path.stat().st_size:
+                    allowed.update((f"ERROR: Cannot open file '{uri}'.",
+                                    f"ERROR: Failed loading resource: {uri}."))
+            if not exc.errors or not allowed.issuperset(exc.errors):
+                raise
+            print("Verifying newly generated CSV translations with a second import. See import.log.")
+            self.engine("import-verify", args)
+
     def do_import(self):
         if not self.import_done:
             self.import_done = True
             try:
-                self.engine("import", ["--headless", "--import"])
+                self.import_project()
             except (Blocked, EngineError) as exc:
                 self.import_failure = exc
         if self.import_failure:

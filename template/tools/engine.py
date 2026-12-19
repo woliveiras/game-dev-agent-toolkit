@@ -17,6 +17,14 @@ class EngineError(Exception):
     """The engine ran but the requested operation failed."""
 
 
+class ImportDiagnostics(EngineError):
+    """The editor completed import but reported resource errors."""
+
+    def __init__(self, message, errors):
+        super().__init__(message)
+        self.errors = errors
+
+
 def executable():
     configured = os.environ.get("GODOT_BIN")
     candidates = [configured] if configured else ["godot", "godot4", "/Applications/Godot.app/Contents/MacOS/Godot"]
@@ -78,6 +86,10 @@ def call(binary, arguments, root, log, timeout):
     if proc.returncode or re.search(r"^\s*(?:SCRIPT ERROR|ERROR):", output, re.MULTILINE):
         lines = [s.strip() for s in output.splitlines() if re.search(r"error|failed|missing", s, re.I)]
         failure = EngineError(f"{log.stem} failed ({proc.returncode}): " + " / ".join(lines[:3]))
+        if not proc.returncode and "--import" in arguments and "res://" in output:
+            errors = [s.strip() for s in output.splitlines()
+                      if s.strip().startswith(("SCRIPT ERROR:", "ERROR:"))]
+            raise ImportDiagnostics(str(failure), errors)
         if re.search(r"^\s*(?:SCRIPT ERROR|ERROR:.*res://)", output, re.MULTILINE):
             raise failure
         unavailable_data = r"(?:could not create|cannot (?:save|create)|failed to open|error attempting to create)[^\n]*(?:app_userdata/|editor_settings[^/\n]*\.tres|user://logs/)"
