@@ -92,5 +92,15 @@ func run() -> void:
                     delta += int(pixel!=frames[(i+2)%3].get_pixel(x,y))
             marks.append([ink,delta])
         sheet.save_png("res://states.png")
+        # Independent mouse-only baseline, even if Tab never reached a button.
+        panel = load("res://radio.tscn").instantiate()
+        view.add_child(panel)
+        await process_frame
+        var mouse := [state()]
+        for action in ["Send","Send","Reset"]:
+            await click(panel.get_node(action))
+            mouse.append(state())
+        marks.append(mouse)
+        panel.free()
     print("RADIO ",JSON.stringify([rows,marks]))
     quit()

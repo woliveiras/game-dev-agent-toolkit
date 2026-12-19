@@ -28,5 +28,8 @@ class RadioControls(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
             self.assertTrue(all(observe(GOOD,out,render=True).values()))
+            broken = observe(dict(GOOD,keyboard=False),out,render=True)
+            self.assertFalse(broken["muted_keyboard"])
+            self.assertTrue(broken["muted_mouse_only"])
             for text in ("",GOOD["sent"]):
                 self.assertFalse(observe(dict(GOOD,empty=text),out,render=True)["distinct"])
