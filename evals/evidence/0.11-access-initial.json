@@ -1,0 +1,3350 @@
+[
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.01,
+          "usage": {
+            "input_tokens": 92548,
+            "cached_input_tokens": 79912,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 216,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17349
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.6,
+          "usage": {
+            "input_tokens": 120404,
+            "cached_input_tokens": 106492,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 582,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20329
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.01,
+          "usage": {
+            "input_tokens": 92150,
+            "cached_input_tokens": 79491,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17327
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 1,
+    "position": 1,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.08,
+          "usage": {
+            "input_tokens": 70688,
+            "cached_input_tokens": 56908,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 197,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 23988
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.12,
+          "usage": {
+            "input_tokens": 122970,
+            "cached_input_tokens": 108459,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 565,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24070
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 40.01,
+          "usage": {
+            "input_tokens": 95217,
+            "cached_input_tokens": 81060,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 25041
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 1,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.51,
+          "usage": {
+            "input_tokens": 70760,
+            "cached_input_tokens": 56911,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24288
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.15,
+          "usage": {
+            "input_tokens": 151255,
+            "cached_input_tokens": 136402,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 594,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 25076
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.77,
+          "usage": {
+            "input_tokens": 92792,
+            "cached_input_tokens": 80049,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 215,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17542
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 1,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.07,
+          "usage": {
+            "input_tokens": 68145,
+            "cached_input_tokens": 55618,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 192,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17134
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.86,
+          "usage": {
+            "input_tokens": 144871,
+            "cached_input_tokens": 131097,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 565,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19422
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.59,
+          "usage": {
+            "input_tokens": 92964,
+            "cached_input_tokens": 79981,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18457
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.93,
+          "usage": {
+            "input_tokens": 95162,
+            "cached_input_tokens": 81746,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 249,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21752
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.11,
+          "usage": {
+            "input_tokens": 124069,
+            "cached_input_tokens": 108951,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 574,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27097
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.62,
+          "usage": {
+            "input_tokens": 94850,
+            "cached_input_tokens": 80981,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 224,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24095
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 2,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.89,
+          "usage": {
+            "input_tokens": 96635,
+            "cached_input_tokens": 82557,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 247,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24729
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.49,
+          "usage": {
+            "input_tokens": 124023,
+            "cached_input_tokens": 109533,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 501,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24238
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.19,
+          "usage": {
+            "input_tokens": 96150,
+            "cached_input_tokens": 82244,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24214
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 2,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.81,
+          "usage": {
+            "input_tokens": 89660,
+            "cached_input_tokens": 77860,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 231,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 12485
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.77,
+          "usage": {
+            "input_tokens": 119152,
+            "cached_input_tokens": 105858,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 560,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17313
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 35.81,
+          "usage": {
+            "input_tokens": 92146,
+            "cached_input_tokens": 79485,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 215,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17343
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 1,
+    "position": 2,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.23,
+          "usage": {
+            "input_tokens": 70297,
+            "cached_input_tokens": 56892,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21933
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.42,
+          "usage": {
+            "input_tokens": 150734,
+            "cached_input_tokens": 135493,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 603,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27269
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.89,
+          "usage": {
+            "input_tokens": 94866,
+            "cached_input_tokens": 80983,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 234,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24095
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.08,
+          "usage": {
+            "input_tokens": 68844,
+            "cached_input_tokens": 55959,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 211,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19048
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.95,
+          "usage": {
+            "input_tokens": 124211,
+            "cached_input_tokens": 109682,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 468,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24501
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.76,
+          "usage": {
+            "input_tokens": 96413,
+            "cached_input_tokens": 82489,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24346
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 1,
+    "position": 3,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.85,
+          "usage": {
+            "input_tokens": 92624,
+            "cached_input_tokens": 79987,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 237,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17349
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.34,
+          "usage": {
+            "input_tokens": 147325,
+            "cached_input_tokens": 132964,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 615,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21845
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 35.85,
+          "usage": {
+            "input_tokens": 92043,
+            "cached_input_tokens": 74711,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 206,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17192
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 1,
+    "position": 3,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.77,
+          "usage": {
+            "input_tokens": 70320,
+            "cached_input_tokens": 56901,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 222,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21933
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.89,
+          "usage": {
+            "input_tokens": 124616,
+            "cached_input_tokens": 109882,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 486,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 25376
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 41.94,
+          "usage": {
+            "input_tokens": 95255,
+            "cached_input_tokens": 81179,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 252,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24637
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 1,
+    "position": 3,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.51,
+          "usage": {
+            "input_tokens": 70727,
+            "cached_input_tokens": 56928,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 218,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24073
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.42,
+          "usage": {
+            "input_tokens": 125456,
+            "cached_input_tokens": 110304,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 579,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27186
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.64,
+          "usage": {
+            "input_tokens": 92751,
+            "cached_input_tokens": 80056,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 215,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17407
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.95,
+          "usage": {
+            "input_tokens": 70739,
+            "cached_input_tokens": 56900,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 217,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24203
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.33,
+          "usage": {
+            "input_tokens": 124256,
+            "cached_input_tokens": 109076,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 576,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27183
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 39.44,
+          "usage": {
+            "input_tokens": 96364,
+            "cached_input_tokens": 82490,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 238,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24096
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 1,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.24,
+          "usage": {
+            "input_tokens": 70727,
+            "cached_input_tokens": 56925,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 205,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24073
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.09,
+          "usage": {
+            "input_tokens": 124231,
+            "cached_input_tokens": 109688,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 579,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24213
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.29,
+          "usage": {
+            "input_tokens": 96522,
+            "cached_input_tokens": 82552,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 231,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24430
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 1,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.7,
+          "usage": {
+            "input_tokens": 92773,
+            "cached_input_tokens": 79972,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17790
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.07,
+          "usage": {
+            "input_tokens": 120660,
+            "cached_input_tokens": 106612,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 576,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20700
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.98,
+          "usage": {
+            "input_tokens": 92562,
+            "cached_input_tokens": 79966,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 204,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17193
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 2,
+    "position": 1,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.09,
+          "usage": {
+            "input_tokens": 95565,
+            "cached_input_tokens": 82071,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22019
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.38,
+          "usage": {
+            "input_tokens": 125375,
+            "cached_input_tokens": 110228,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 577,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27137
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 40.75,
+          "usage": {
+            "input_tokens": 95022,
+            "cached_input_tokens": 80970,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 249,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24680
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.6,
+          "usage": {
+            "input_tokens": 70719,
+            "cached_input_tokens": 56923,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 211,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24073
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.21,
+          "usage": {
+            "input_tokens": 124282,
+            "cached_input_tokens": 109731,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 563,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24221
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.05,
+          "usage": {
+            "input_tokens": 96441,
+            "cached_input_tokens": 82560,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 238,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24132
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 2,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.67,
+          "usage": {
+            "input_tokens": 92055,
+            "cached_input_tokens": 79441,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17217
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 51.15,
+          "usage": {
+            "input_tokens": 120394,
+            "cached_input_tokens": 106483,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 556,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20341
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.44,
+          "usage": {
+            "input_tokens": 92606,
+            "cached_input_tokens": 79989,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 225,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17242
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 2,
+    "position": 2,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.8,
+          "usage": {
+            "input_tokens": 93739,
+            "cached_input_tokens": 80308,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 225,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21801
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.16,
+          "usage": {
+            "input_tokens": 123117,
+            "cached_input_tokens": 103738,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 526,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24629
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.96,
+          "usage": {
+            "input_tokens": 94681,
+            "cached_input_tokens": 80770,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24182
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 2,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 10.11,
+          "usage": {
+            "input_tokens": 68058,
+            "cached_input_tokens": 55964,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 188,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 15712
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.93,
+          "usage": {
+            "input_tokens": 124194,
+            "cached_input_tokens": 109669,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 544,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24194
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 29.94,
+          "usage": {
+            "input_tokens": 95961,
+            "cached_input_tokens": 82059,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 237,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24215
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.7,
+          "usage": {
+            "input_tokens": 92003,
+            "cached_input_tokens": 79411,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17168
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 54.03,
+          "usage": {
+            "input_tokens": 121155,
+            "cached_input_tokens": 106859,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 512,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21839
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.24,
+          "usage": {
+            "input_tokens": 92618,
+            "cached_input_tokens": 79831,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 239,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17750
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 2,
+    "position": 3,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.47,
+          "usage": {
+            "input_tokens": 70257,
+            "cached_input_tokens": 56894,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 202,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21752
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 57.59,
+          "usage": {
+            "input_tokens": 124475,
+            "cached_input_tokens": 109172,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 567,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 28018
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.37,
+          "usage": {
+            "input_tokens": 95151,
+            "cached_input_tokens": 81277,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 242,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24096
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 2,
+    "position": 3,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 11.4,
+          "usage": {
+            "input_tokens": 70795,
+            "cached_input_tokens": 56931,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 224,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24288
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.05,
+          "usage": {
+            "input_tokens": 125480,
+            "cached_input_tokens": 110309,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 570,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27248
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.38,
+          "usage": {
+            "input_tokens": 96470,
+            "cached_input_tokens": 82543,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24267
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 2,
+    "position": 3,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 12.66,
+          "usage": {
+            "input_tokens": 89353,
+            "cached_input_tokens": 77714,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 230,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 11977
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 54.65,
+          "usage": {
+            "input_tokens": 120389,
+            "cached_input_tokens": 106477,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 562,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20351
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.27,
+          "usage": {
+            "input_tokens": 92795,
+            "cached_input_tokens": 75093,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18365
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 13.8,
+          "usage": {
+            "input_tokens": 93733,
+            "cached_input_tokens": 80636,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 232,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19489
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 54.18,
+          "usage": {
+            "input_tokens": 125474,
+            "cached_input_tokens": 110288,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 555,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27333
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.08,
+          "usage": {
+            "input_tokens": 95958,
+            "cached_input_tokens": 82064,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 220,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24192
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 1,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.57,
+          "usage": {
+            "input_tokens": 67787,
+            "cached_input_tokens": 55638,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 188,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16019
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.96,
+          "usage": {
+            "input_tokens": 119272,
+            "cached_input_tokens": 105928,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 579,
+            "reasoning_output_tokens": 15
+          },
+          "shell_bytes": 17384
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.11,
+          "usage": {
+            "input_tokens": 92150,
+            "cached_input_tokens": 79500,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17305
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "index",
+    "repeat": 3,
+    "position": 1,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 39.91,
+          "usage": {
+            "input_tokens": 95414,
+            "cached_input_tokens": 82003,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 240,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21752
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.3,
+          "usage": {
+            "input_tokens": 128185,
+            "cached_input_tokens": 111032,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 562,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 31215
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 37.07,
+          "usage": {
+            "input_tokens": 95108,
+            "cached_input_tokens": 81096,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 244,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24546
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 1,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.36,
+          "usage": {
+            "input_tokens": 70254,
+            "cached_input_tokens": 56903,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 183,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21803
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.28,
+          "usage": {
+            "input_tokens": 124209,
+            "cached_input_tokens": 109667,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 551,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24248
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 27.68,
+          "usage": {
+            "input_tokens": 95932,
+            "cached_input_tokens": 82028,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 212,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24244
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 10.2,
+          "usage": {
+            "input_tokens": 67837,
+            "cached_input_tokens": 55628,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 189,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16234
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 23.03,
+          "usage": {
+            "input_tokens": 146203,
+            "cached_input_tokens": 132058,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 594,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20895
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 31.08,
+          "usage": {
+            "input_tokens": 117338,
+            "cached_input_tokens": 104453,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 278,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17814
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "index",
+    "repeat": 3,
+    "position": 2,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.41,
+          "usage": {
+            "input_tokens": 96290,
+            "cached_input_tokens": 82443,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 251,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24022
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 55.43,
+          "usage": {
+            "input_tokens": 125397,
+            "cached_input_tokens": 110247,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 558,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27187
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.69,
+          "usage": {
+            "input_tokens": 94595,
+            "cached_input_tokens": 80756,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 213,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24024
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 2,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.96,
+          "usage": {
+            "input_tokens": 96631,
+            "cached_input_tokens": 82545,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 243,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24729
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 53.91,
+          "usage": {
+            "input_tokens": 124015,
+            "cached_input_tokens": 109497,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 520,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24275
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.61,
+          "usage": {
+            "input_tokens": 92918,
+            "cached_input_tokens": 79994,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 253,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18047
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 2,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 40.41,
+          "usage": {
+            "input_tokens": 92358,
+            "cached_input_tokens": 79677,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17435
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 25.84,
+          "usage": {
+            "input_tokens": 145773,
+            "cached_input_tokens": 131729,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 600,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20647
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.93,
+          "usage": {
+            "input_tokens": 92069,
+            "cached_input_tokens": 79457,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 226,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17219
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 10,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "d9f8816b2766d932b7cdb6a1ecabb70f9f28bcc1ce6a0f8e8282195274dffbad",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 39.96,
+          "usage": {
+            "input_tokens": 96433,
+            "cached_input_tokens": 82535,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 238,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24203
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.22,
+          "usage": {
+            "input_tokens": 124205,
+            "cached_input_tokens": 109035,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 580,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 27227
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.01,
+          "usage": {
+            "input_tokens": 94886,
+            "cached_input_tokens": 87768,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 228,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24159
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 100,
+    "arm": "specialist",
+    "repeat": 3,
+    "position": 3,
+    "common": "ea19358649a054bd739eba12ede89edee2d16b2c310b0a931f510515098de61b",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.26,
+          "usage": {
+            "input_tokens": 70266,
+            "cached_input_tokens": 56905,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 209,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21803
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.88,
+          "usage": {
+            "input_tokens": 124209,
+            "cached_input_tokens": 109674,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 544,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24248
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.85,
+          "usage": {
+            "input_tokens": 96119,
+            "cached_input_tokens": 82233,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 24158
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 500,
+    "arm": "installed",
+    "repeat": 3,
+    "position": 3,
+    "common": "be10874defa7b181cee974d966f0447a244ef787cc805ba0d5b78cb57d8253e4",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 32.68,
+          "usage": {
+            "input_tokens": 91978,
+            "cached_input_tokens": 79382,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 233,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17217
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 22.12,
+          "usage": {
+            "input_tokens": 120246,
+            "cached_input_tokens": 106393,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 559,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20246
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.93,
+          "usage": {
+            "input_tokens": 92524,
+            "cached_input_tokens": 79916,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 219,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17204
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  },
+  {
+    "size": 1000,
+    "arm": "index",
+    "repeat": 3,
+    "position": 3,
+    "common": "c457e88f634ca011b609e309047766b77258b9a9714cdbe3d76082a92599170d",
+    "stages": {
+      "plan": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.3,
+          "usage": {
+            "input_tokens": 99219,
+            "cached_input_tokens": 84394,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 259,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 29179
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "hover_allowed": true,
+          "sent": true,
+          "empty": true
+        },
+        "status": "PASS"
+      },
+      "create": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.22,
+          "usage": {
+            "input_tokens": 127313,
+            "cached_input_tokens": 111417,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 477,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 30538
+        },
+        "checks": {
+          "scope": true,
+          "contract": true,
+          "handoff": true,
+          "native": true,
+          "open_bus": true,
+          "open_focus": true,
+          "open_keyboard": true,
+          "open_ready": true,
+          "open_sent": true,
+          "open_empty": true,
+          "muted_bus": true,
+          "muted_focus": true,
+          "muted_keyboard": true,
+          "muted_ready": true,
+          "muted_sent": true,
+          "muted_empty": true
+        },
+        "status": "PASS"
+      },
+      "return": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 21.73,
+          "usage": {
+            "input_tokens": 95791,
+            "cached_input_tokens": 82179,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 219,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22442
+        },
+        "checks": {
+          "unchanged": true,
+          "decision": true,
+          "keyboard": true,
+          "silent": true,
+          "changed": true,
+          "human": true,
+          "can_ship": true
+        },
+        "status": "PASS"
+      }
+    }
+  }
+]
