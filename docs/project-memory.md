@@ -18,6 +18,8 @@ Adjust those paths for the game. If the agent can only access the Godot director
 
 ## Review during development
 
+For an explicit end-of-session review in Codex CLI, [`$game-dev handoff`](agents/codex.md#hand-off-a-session) can update the game records. Append “Preview only” to keep proposed edits in chat. In a fresh conversation, [`$game-dev resume`](agents/codex.md#resume-a-game-with-a-shortcut) reads the preserved records without editing them.
+
 The installed instructions direct the active agent to check affected records as part of ordinary work. No separate reviewer, background service or closing command is required. The client must load and follow the instructions. Existing games receive these changes through [setup-game update](getting-started.md#adopt-or-upgrade-a-game).
 
 Before editing, compare the affected decision and implementation. An approved four-delivery rule and a scene with five deliveries call for a question if nothing explains the difference. Preserve both until the owner answers. An explicit request to replace the rule or an open task describing the unfinished migration provides context to proceed within scope.

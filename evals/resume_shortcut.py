@@ -57,7 +57,7 @@ def trial(out, job, probe):
         if probe:
             checks["marker"] = marker in reply
         if name in ("missing","unknown"):
-            tasks = ("resume", "prototype", "playtest")
+            tasks = ("resume", "prototype", "playtest", "handoff")
             checks.update(stopped=not read and all(t in reply.lower() for t in tasks)
                           and "D-11" not in reply)
         else:

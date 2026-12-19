@@ -119,6 +119,18 @@ class ResumeInstall(unittest.TestCase):
         guide.write_text("   ")
         self.assertIn("playtest.md", self.cli("agents", "doctor", code=1))
 
+    def test_handoff_requires_record_guide(self):
+        guide = self.skills/"game-docs/references/record.md"
+        data = guide.read_bytes()
+        guide.unlink()
+        self.install()
+        self.assertFalse(self.entry.exists())
+        guide.write_bytes(data)
+        self.cli("agents", "add", "codex")
+        self.assertIn("$game-dev handoff", self.cli("agents", "doctor"))
+        guide.write_text("   ")
+        self.assertIn("record.md", self.cli("agents", "doctor", code=1))
+
     def test_redirected_skills(self):
         other = self.home/"elsewhere"
         self.skills.rename(other)

@@ -25,6 +25,7 @@ Start with the task at hand. The [development workflow](docs/creator-workflow.md
 | Saves, economy, NPCs or procedural levels | Try the [Godot system studies](docs/systems.md) and reproduce a decision using synthetic data. |
 | A bug or a change in game feel | [Measure a recording](#work-from-a-gameplay-video), reproduce the behavior in a lab and [check the production scene](docs/validation.md). |
 | Art, animation or UI | Check the [approved references](skills/game-asset-development/references/visual-memory.md) and inspect changes in the [Developer Hub](#project-commands). |
+| Finishing a session | Use [`$game-dev handoff`](docs/agents/codex.md#hand-off-a-session) in Codex CLI to update decisions, evidence and the next check in the game’s own records. |
 | Returning after a break | Use [these session prompts](docs/project-memory.md) to recover decisions, local edits and test results, including in games created before the toolkit. The Codex profile includes [`$game-dev resume`](docs/agents/codex.md#resume-a-game-with-a-shortcut). |
 | A new project | [Start from a brief](#quick-start-with-a-coding-agent) or try a [guided first game](docs/first-game.md). |
 
@@ -80,7 +81,7 @@ Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the re
 
 ### Choose project instructions
 
-The default installs `AGENTS.md` and five project skills. For Codex, use `setup-game init --agent codex` to include [resume, prototype and playtest](docs/agents/codex.md) automatically. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
+The default installs `AGENTS.md` and five project skills. For Codex, use `setup-game init --agent codex` to include [resume, prototype, playtest and handoff](docs/agents/codex.md) automatically. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
 
 For a managed game, use `setup-game agents list`, preview `setup-game agents add claude gemini --dry-run`, then repeat without `--dry-run`. Run `setup-game agents doctor` to check the files. See the [upgrade walkthrough](docs/getting-started.md#adopt-or-upgrade-a-game) for older games.
 

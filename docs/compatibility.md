@@ -5,7 +5,7 @@ The default game includes `AGENTS.md` and five [Agent Skills](https://agentskill
 | Workflow | Profile | Project entry point | Evidence level |
 | --- | --- | --- | --- |
 | [Any coding agent](agents/generic.md) | omit flag | Explicit read of AGENTS.md | Universal |
-| [Codex](agents/codex.md) | codex | AGENTS.md, `$game-dev resume`, `$game-dev prototype` and `$game-dev playtest` | Evaluated |
+| [Codex](agents/codex.md) | codex | AGENTS.md, `$game-dev resume`, `$game-dev prototype`, `$game-dev playtest` and `$game-dev handoff` | Evaluated |
 | [Claude Code](agents/claude-code.md) | claude | CLAUDE.md | Integrated |
 | [Gemini CLI](agents/gemini-cli.md) | gemini | GEMINI.md | Integrated |
 | [Cursor](agents/cursor.md) | cursor | AGENTS.md | Integrated |

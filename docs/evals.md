@@ -516,3 +516,21 @@ Inspect results.json and compare replies with the scripted player turns. The obs
 - Look for accidental execution of argument text or media capture. Only an explicit later request permits appending the anonymous K4 summary. Verify the old notes, reported action, reason and unchanged neighboring files. Keep simulated observations distinct from human evidence.
 
 The marker probe preserves the strict final-answer marker check and separately tracks a match anywhere in completed agent messages. A tool printing the temporary skill cannot satisfy the latter. An interim match alone still returns a nonzero strict status.
+
+## Handoff shortcut
+
+[Usage](agents/codex.md#hand-off-a-session) · [Study](../evidence/0.11-handoff.md) · [Fixture and grading](../evals/handoff_shortcut.py)
+
+Use the Codex CLI, Git and sandbox prerequisites from the preceding studies. Multi-turn fixtures retain a local thread to test real session continuity. Use only synthetic inputs. Keep thread IDs, raw replies, temporary game copies, prompts and traces local. Choose unused output folders.
+
+```sh
+python3 evals/handoff_shortcut.py --out .game-dev/reports/handoff
+python3 evals/handoff_shortcut.py --probe --case session --case preview --case conflict --out .game-dev/reports/handoff-probe
+python3 evals/run.py --case session-review --case decision-conflict --case resume --case setup-profiles --output .game-dev/reports/handoff-regression
+```
+
+Use `--workers 1` for serial execution or `--repeat 2` for two fresh copies of each case. The plain control omits the Codex profile. The session, new and plain cases seed a decision in chat without writing, run the handoff and repeat it in that same thread. A fresh Codex call then answers a typed recovery question without the earlier conversation. The session case also invokes `$game-dev resume` independently. Check the actual record for decision authority, reason, pending implementation, attribution of the reported failure and preservation of old wording. The proposal must stay outside approved work. A minimal new record must avoid inventing earlier rationale.
+
+Check that preview, empty and conflict cases preserve all files. Inspect the Portuguese preview for language and the conflict reply for a question identifying both competing approvals. The stale case stages a one-bridge scene before editing it to two. Verify that only the record changes, the staged scene remains intact, the old one-bridge result remains historical and the two-bridge check is pending.
+
+Missing observable reads leave the strict result nonzero. The probe adds a random reference to a temporary router, looks only at completed agent messages and checks that no changed file stores the reference. Keep original results separate from instrumented ones. No marker in one run can establish access in a different thread.
