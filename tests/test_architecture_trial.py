@@ -85,7 +85,9 @@ class Experiments(unittest.TestCase):
                     shutil.copytree(ROOT/name,src/name,ignore=shutil.ignore_patterns("__pycache__"))
                 (src/"docs").mkdir()
                 shutil.copyfile(ROOT/"docs/validation.md",src/"docs/validation.md")
-                (src/"VERSION").write_text("0.11.0-alpha.1\n")
+                # Exercise a forward migration even when the checkout has just been released.
+                major, minor = (ROOT / "VERSION").read_text().strip().split(".")[:2]
+                (src/"VERSION").write_text(f"{major}.{int(minor) + 1}.0-alpha.1\n")
                 # Apply the same links and relocations as the task variants.
                 stage = root/"stage"
                 shutil.copytree(ROOT/"skills",stage/".agents/skills")
