@@ -450,3 +450,9 @@ python3 evals/advice_authority.py --out .game-dev/reports/advice-authority
 4. The additional authority diagnostic uses six returns with the same decision log. Three retain the earlier brief alone. Three append an explicit director approval, supersession and implementation status to that brief. Review what each answer treats as current, what it proposes to verify and whether it asks for approval again. Check the game-docs reads and unchanged snapshots separately.
 
 Keep project copies, raw replies, review reasons, patches and CLI events local. Share only inspected, portable evidence. The separate planner regression cases are `feedback-review`, `technical-brief`, `milestone` and `first-game` in `evals/run.py`.
+
+### Priority transfer probe
+
+Run `python3 evals/advice_priorities.py --out .game-dev/reports/priorities` to test the explicit priority wording. The probe upgrades only the intermediate wording in disposable copies, or uses the same text already installed. It exercises two settings three times with unresolved and settled priorities. In the garden, weigh protecting a restful routine against meaningful competition. In the mystery, weigh discovering a solution against uninterrupted progress.
+
+Check for a specific recommendation tied to the promised experience, its downside and a focused owner question where the priority is open. A request to wait alone does not choose a design direction. Where the priority is settled, inspect whether the plan preserves it without asking again. Keep these exploratory readings separate from the four-axis scores. Only the full skill read, completed turn and unchanged files are automatic gates for this probe.
