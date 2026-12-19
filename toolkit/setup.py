@@ -18,6 +18,7 @@ CODEX_DEPENDENCIES = (
     ".agents/skills/game-docs/SKILL.md",
     ".agents/skills/game-planner/SKILL.md",
     ".agents/skills/game-planner/references/slice.md",
+    ".agents/skills/game-planner/references/playtest.md",
 )
 AGENTS = {
     "codex": "AGENTS.md",
@@ -330,8 +331,10 @@ def inspect_agents(root, check=False):
         raise Conflict("\n".join(issues))
     if "codex" in selected:
         print("Codex session shortcut: $game-dev resume")
-        if b"- `prototype`" in read_file(root, CODEX_ENTRY):
-            print("Codex session shortcut: $game-dev prototype")
+        entry = read_file(root, CODEX_ENTRY)
+        for task in ("prototype", "playtest"):
+            if f"- `{task}`".encode() in entry:
+                print(f"Codex session shortcut: $game-dev {task}")
     return 0
 
 

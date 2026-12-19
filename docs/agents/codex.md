@@ -8,7 +8,7 @@ cd my-game
 codex
 ```
 
-The Codex profile includes [resume](#resume-a-game-with-a-shortcut) and [prototype](#plan-a-playable-prototype) in the same operation. No global skills or additional installer are required. If you run from a toolkit checkout, substitute `bin/setup-game` for `setup-game`.
+The Codex profile includes [resume](#resume-a-game-with-a-shortcut), [prototype](#plan-a-playable-prototype) and [playtest](#conduct-a-playtest) in the same operation. No global skills or additional installer are required. If you run from a toolkit checkout, substitute `bin/setup-game` for `setup-game`.
 
 | Current project | From the Godot directory |
 | --- | --- |
@@ -69,10 +69,47 @@ $game-dev prototype
 
 The agent looks for an open design question in the game's records. Start in the intended Godot folder even if the brief lives at the repository root. If there is no clear choice, expect one question. Answer in your own language. The output is a plan in chat. Building the prototype, running a playtest and recording decisions require separate requests.
 
-With the previous Codex profile, run `setup-game update` from the game with the updated checkout, then reopen Codex. Check `setup-game agents doctor` for both tasks. For a missing local resource, inspect game-planner and its `references/slice.md` before updating. Preserve customizations.
+With the previous Codex profile, run `setup-game update` from the game with the updated checkout, then reopen Codex. Check `setup-game agents doctor` for the installed tasks. For a missing local resource, inspect game-planner and its `references/slice.md` before updating. Preserve customizations.
 
 For any agent, use this equivalent request with your idea.
 
 > Use the local game-planner skill and slice guide. Propose the smallest playable test of this choice. Explain what the player sees, how to retry, what to observe and which result would change the design. Keep the plan in chat and leave all files unchanged.
 
 See the [Codex prototype study](../../evidence/0.11-prototype.md).
+
+## Conduct a playtest
+
+Select `$game-dev` in the Codex CLI composer and type `playtest`. Add where you are in the session. For an older Codex profile, run `setup-game update` from the game with the updated checkout and reopen Codex. There is no separate shortcut installer.
+
+Before playing, give the agent the build, device and task if known. Keep the facilitator's hypothesis away from the player.
+
+```text
+$game-dev playtest Help me test the first delivery in build K4 on desktop. I haven't started yet.
+```
+
+Look for a short goal, the controls needed to start and a stopping point. Open the game yourself. If the launch path is unclear or the window ignores input, describe what you see so the agent can address that first. Use an isolated profile for a score or save experiment. An empty project needs a playable build before the interview can measure anything.
+
+Already played? Start here instead, in your own language.
+
+```text
+$game-dev playtest I finished my first delivery and left the window open. Please interview me.
+```
+
+Expect one neutral question at a time, beginning with what you noticed. Say when you are unsure or cannot remember. Mention any prior exposure or help. Answer normally in the same conversation. You do not need to repeat the shortcut. The agent cannot see your actions from the chat alone.
+
+| What you need | Example follow-up in chat |
+| --- | --- |
+| Pause | Pause here. Keep the checkpoint in chat. |
+| Continue the same run | Resume the interview. Same build, same attempt, window still open. |
+| Change builds | I closed K4 and tried K5. Treat this as a new attempt. |
+| End immediately | Stop the interview now. |
+| Debrief in chat | End the interview. Separate my observations from hypotheses and suggest one retest. |
+| Save notes | End the interview and append an anonymous summary to observations.md only. Preserve existing notes. |
+
+A pause leaves a short checkpoint in the conversation. To continue in a new chat, provide that checkpoint and the current build and run state. The shortcut leaves project files alone by default. Give separate permission for a specific written summary. That permission does not cover media capture, implementation or changes to the game. Use a read-only sandbox when you need enforced write restrictions.
+
+For clients without this shortcut, try the same request directly.
+
+> Read the local game-planner playtest guide. Interview me one neutral question at a time. Ask what I noticed before naming any cues. Wait after each question and keep notes in chat.
+
+See the [Codex interview study](../../evidence/0.11-playtest.md) for the scripted cases and limits.

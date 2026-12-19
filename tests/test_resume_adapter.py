@@ -107,6 +107,18 @@ class ResumeInstall(unittest.TestCase):
             self.assertFalse(self.entry.exists())
             path.write_bytes(original)
 
+    def test_playtest_requires_local_interview_guide(self):
+        guide = self.skills/"game-planner/references/playtest.md"
+        data = guide.read_bytes()
+        guide.unlink()
+        self.install()
+        self.assertFalse(self.entry.exists())
+        guide.write_bytes(data)
+        self.cli("agents", "add", "codex")
+        self.assertIn("$game-dev playtest", self.cli("agents", "doctor"))
+        guide.write_text("   ")
+        self.assertIn("playtest.md", self.cli("agents", "doctor", code=1))
+
     def test_redirected_skills(self):
         other = self.home/"elsewhere"
         self.skills.rename(other)

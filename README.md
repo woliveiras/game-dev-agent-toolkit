@@ -19,6 +19,7 @@ Start with the task at hand. The [development workflow](docs/creator-workflow.md
 | What are you working on? | Where to start |
 | --- | --- |
 | An existing project | [Adopt the toolkit](#adopt-or-update) and connect the game's own scenes, tests and export settings. |
+| A playable build | Try [`$game-dev playtest`](docs/agents/codex.md#conduct-a-playtest) in Codex CLI for a guided interview, one question at a time. |
 | A mechanic to test | Ask for the smallest playable test and what to observe. In Codex CLI try [`$game-dev prototype`](docs/agents/codex.md#plan-a-playable-prototype) followed by your idea. |
 | A feature or milestone | Use [game-planner](skills/game-planner/SKILL.md) to compare scope, dependencies and risk against the current design and playtest results. |
 | Saves, economy, NPCs or procedural levels | Try the [Godot system studies](docs/systems.md) and reproduce a decision using synthetic data. |
@@ -79,7 +80,7 @@ Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the re
 
 ### Choose project instructions
 
-The default installs `AGENTS.md` and five project skills. For Codex, use `setup-game init --agent codex` to include [resume and prototype](docs/agents/codex.md) automatically. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
+The default installs `AGENTS.md` and five project skills. For Codex, use `setup-game init --agent codex` to include [resume, prototype and playtest](docs/agents/codex.md) automatically. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
 
 For a managed game, use `setup-game agents list`, preview `setup-game agents add claude gemini --dry-run`, then repeat without `--dry-run`. Run `setup-game agents doctor` to check the files. See the [upgrade walkthrough](docs/getting-started.md#adopt-or-upgrade-a-game) for older games.
 
