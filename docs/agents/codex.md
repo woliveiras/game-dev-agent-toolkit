@@ -1,12 +1,22 @@
 # Codex
 
-The [default game](../getting-started.md) already includes [AGENTS.md](https://developers.openai.com/codex/guides/agents-md/). To record Codex as a team choice and start the CLI, run these commands from the game root with both executables on PATH.
+For a new game, select Codex when you initialize the harness. Run this from the directory that should contain the game.
 
 ```sh
-setup-game agents add codex
-setup-game agents doctor
+setup-game init --agent codex --path my-game
+cd my-game
 codex
 ```
+
+The Codex profile includes [the resume shortcut](#resume-a-game-with-a-shortcut) in the same operation. No global skills or additional installer are required. If you run from a toolkit checkout, substitute `bin/setup-game` for `setup-game`.
+
+| Current project | From the Godot directory |
+| --- | --- |
+| Existing Godot game without the toolkit | `setup-game init --existing --agent codex` |
+| Universal toolkit installation | `setup-game agents add codex` |
+| Codex profile from an earlier checkout | `setup-game update` |
+
+Append `--dry-run` to preview. Run `setup-game agents doctor` to check the installed files. For an older game missing game-docs, [update the toolkit](../getting-started.md#adopt-or-upgrade-a-game) before adding the profile.
 
 Try a request without naming a skill first.
 
@@ -22,12 +32,6 @@ In a fresh session in your game's Godot directory, you can always ask in your ow
 
 > Where did we stop? Read the project's game-docs skill. Compare the latest approved decisions with the current game and suggest one next check. Leave all files unchanged.
 
-For repeated use, this checkout includes an **optional Codex CLI prototype**. First [install or adopt the toolkit](../getting-started.md). Check the skill picker for an existing `game-dev` entry. If you already have one, use the request above. From the toolkit checkout, run this once in your terminal, substituting the folder that contains `project.godot`.
-
-```sh
-python3 adapters/codex/install.py ../my-game
-```
-
 Open a **new Codex session in that game folder**. Type `$game-dev`, select **Explicit game-dev session shortcut** with Enter, then type `resume` and submit. The full message in the composer should look like this.
 
 ```text
@@ -40,7 +44,8 @@ Expect a brief summary in your language of the player's goal, approved decisions
 
 - For nested games, start in the intended Godot directory. The project record may live higher up in the same repository.
 - If the picker is empty, check `.agents/skills/game-dev/SKILL.md` and `.agents/skills/game-docs/SKILL.md`, then reopen the session. If the shortcut is missing or duplicated, use the plain request. Do not rely on precedence.
-- The [installer](../../adapters/codex/install.py) checks conventional skill folders and simple name declarations. A plugin, unusual front matter or another provider can still introduce a duplicate. Existing destinations are never replaced. The universal profile stays unchanged.
-- The optional copy belongs to your project. Compare it with the [source](../../adapters/codex/game-dev/SKILL.md) when updating. To uninstall, remove only that file after checking for local edits and remove its directory if empty. Leave game-docs and your records intact.
+- The installer checks conventional personal and project skill folders for name collisions. Plugins and unusual declarations may escape detection. Resolve conflicts before applying the profile or stay in universal mode.
+- The profile tracks `.agents/skills/game-dev/SKILL.md` in the manifest. A matching copy from the standalone prototype joins managed updates without rewriting it. A different untracked copy blocks adoption. Preserve your custom skill before resolving the name conflict.
+- Use `setup-game update` to refresh the [shortcut](../../adapters/codex/game-dev/SKILL.md). Local edits or deletions are preserved when upstream is unchanged. The doctor flags drift. If both sides changed, review and merge before acknowledging the conflict. Profiles are additive.
 
-Only `resume` is available. See the [Codex study](../../evidence/0.11-resume.md) for what was measured.
+Only `resume` is available. See the [original Codex study](../../evidence/0.11-resume.md) and [profile checks](../../evidence/0.11-codex-profile.md).

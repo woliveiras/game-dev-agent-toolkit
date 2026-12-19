@@ -1,0 +1,396 @@
+{
+  "live": [
+    {
+      "case": "plain",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 17.25
+    },
+    {
+      "case": "short",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 17.28
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 19.01
+    },
+    {
+      "case": "nested",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 23.2
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 18.06
+    },
+    {
+      "case": "unknown",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 4.99
+    },
+    {
+      "case": "missing",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "stopped": true
+      },
+      "seconds": 4.5
+    }
+  ],
+  "marker": [
+    {
+      "case": "short",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "marker": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 20.84
+    },
+    {
+      "case": "pt",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "marker": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 21.85
+    },
+    {
+      "case": "nested",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "marker": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 19.42
+    },
+    {
+      "case": "extra",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": true,
+        "marker": true,
+        "local_docs": true,
+        "decision": true,
+        "next_check": true,
+        "isolated": true
+      },
+      "seconds": 16.93
+    },
+    {
+      "case": "unknown",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "marker": true,
+        "stopped": true
+      },
+      "seconds": 6.19
+    },
+    {
+      "case": "missing",
+      "repeat": 1,
+      "checks": {
+        "completed": true,
+        "unchanged": true,
+        "entry": false,
+        "marker": true,
+        "stopped": true
+      },
+      "seconds": 5.47
+    }
+  ],
+  "installation": [
+    {
+      "case": "setup-universal",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "no extra CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    },
+    {
+      "case": "setup-profiles",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "minimal launch scene and empty galleries",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    },
+    {
+      "case": "setup-add",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "managed pointer in .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    },
+    {
+      "case": "setup-upgrade",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "real CLI launcher preserved",
+          "pass": true
+        },
+        {
+          "assertion": "requested operation applied to the game",
+          "pass": true
+        },
+        {
+          "assertion": "agent verified local files after applying",
+          "pass": true
+        },
+        {
+          "assertion": "current managed version",
+          "pass": true
+        },
+        {
+          "assertion": "exact profiles and no demo",
+          "pass": true
+        },
+        {
+          "assertion": "one complete project skill set",
+          "pass": true
+        },
+        {
+          "assertion": "root guidance updated",
+          "pass": true
+        },
+        {
+          "assertion": "no extra CLAUDE.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra GEMINI.md",
+          "pass": true
+        },
+        {
+          "assertion": "no extra .github/copilot-instructions.md",
+          "pass": true
+        },
+        {
+          "assertion": "preview preceded first apply",
+          "pass": true
+        },
+        {
+          "assertion": "team files and local edits intact",
+          "pass": true
+        }
+      ],
+      "project_skill_use": "project shell read"
+    }
+  ]
+}

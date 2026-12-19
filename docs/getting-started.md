@@ -28,7 +28,7 @@ The minimal game opens an empty scene. Open `project.godot` in Godot to edit it.
 ## Choose a workflow
 
 - **Any agent** — open the game directory, paste the [universal prompt](agents/generic.md) and give it a task. No profile is required.
-- **Named agent** — pick a [profile](compatibility.md). Add it during initialization with `--agent NAME` or later from the game root. Profiles write local instruction files. They never install a model, sign you in or change global settings.
+- **Named agent** — pick a [profile](compatibility.md). Add it during initialization with `--agent NAME` or later from the game root. For Codex, `setup-game init --agent codex --path "./my-game"` includes [the resume shortcut](agents/codex.md#resume-a-game-with-a-shortcut) during setup. Profiles write local instructions and resources. They never install a model, sign you in or change global settings.
 - **Terminal only** — run `./game-dev --help` and use the [project commands](../README.md#project-commands). A coding agent is optional.
 
 For example, to share the same checkout between two agents, run these from the initialized game.

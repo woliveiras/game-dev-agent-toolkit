@@ -1,11 +1,11 @@
 # Agent compatibility
 
-The default game includes `AGENTS.md` and five [Agent Skills](https://agentskills.io/specification) under `.agents/skills/`. Choose a profile for project instructions. The same game, commands, skills and acceptance criteria apply to every profile. You can [get started](getting-started.md) without a global installation.
+The default game includes `AGENTS.md` and five [Agent Skills](https://agentskills.io/specification) under `.agents/skills/`. Profiles add project instructions or session shortcuts. All share the same core skills, game commands and acceptance criteria. You can [get started](getting-started.md) without a global installation.
 
 | Workflow | Profile | Project entry point | Evidence level |
 | --- | --- | --- | --- |
 | [Any coding agent](agents/generic.md) | omit flag | Explicit read of AGENTS.md | Universal |
-| [Codex](agents/codex.md) | codex | AGENTS.md | Evaluated |
+| [Codex](agents/codex.md) | codex | AGENTS.md and `$game-dev resume` | Evaluated |
 | [Claude Code](agents/claude-code.md) | claude | CLAUDE.md | Integrated |
 | [Gemini CLI](agents/gemini-cli.md) | gemini | GEMINI.md | Integrated |
 | [Cursor](agents/cursor.md) | cursor | AGENTS.md | Integrated |
@@ -23,6 +23,6 @@ Only Codex ran live tasks. File checks cannot certify model behavior. See the [p
 
 ## Shared repositories
 
-A profile using AGENTS.md records the selection without adding another rules file. Other profiles add a short managed block directing the client to the game root. The installer leaves personal client settings alone. No client-specific skill copies are maintained. If the game is nested inside a larger repository, repository-wide instructions may need an explicit reference from the repository root. Setup writes only inside the chosen game.
+A profile using AGENTS.md records the selection without adding another rules file. Other profiles add a short managed block directing the client to the game root. The installer leaves personal client settings alone. The Codex profile adds a small project shortcut that delegates to the shared game-docs skill. If the game is nested inside a larger repository, repository-wide instructions may need an explicit reference from the repository root. Setup writes only inside the chosen game.
 
 Use `setup-game agents list` for selections and `setup-game agents doctor` for files. In custom export presets, exclude all entry points above, `.agents/`, the manifest and the other [development content](validation.md). If a client cannot load an instruction file, follow the [explicit workflow](agents/generic.md).

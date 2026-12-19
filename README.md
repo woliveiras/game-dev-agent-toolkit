@@ -23,7 +23,7 @@ Start with the task at hand. The [development workflow](docs/creator-workflow.md
 | Saves, economy, NPCs or procedural levels | Try the [Godot system studies](docs/systems.md) and reproduce a decision using synthetic data. |
 | A bug or a change in game feel | [Measure a recording](#work-from-a-gameplay-video), reproduce the behavior in a lab and [check the production scene](docs/validation.md). |
 | Art, animation or UI | Check the [approved references](skills/game-asset-development/references/visual-memory.md) and inspect changes in the [Developer Hub](#project-commands). |
-| Returning after a break | Use [these session prompts](docs/project-memory.md) to recover decisions, local edits and test results, including in games created before the toolkit. Try the optional [`$game-dev resume` shortcut in Codex CLI](docs/agents/codex.md#resume-a-game-with-a-shortcut) from this checkout. |
+| Returning after a break | Use [these session prompts](docs/project-memory.md) to recover decisions, local edits and test results, including in games created before the toolkit. The Codex profile includes [`$game-dev resume`](docs/agents/codex.md#resume-a-game-with-a-shortcut). |
 | A new project | [Start from a brief](#quick-start-with-a-coding-agent) or try a [guided first game](docs/first-game.md). |
 
 For example, in a game with the toolkit installed, open the repository and ask your agent to investigate.
@@ -62,7 +62,7 @@ bin/setup-game install
 setup-game doctor
 ```
 
-The installer links `setup-game` into `$HOME/.local/bin` and all skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and agent settings alone.
+The installer links `setup-game` into `$HOME/.local/bin` and the five universal skills into `$HOME/.agents/skills`. Keep the checkout in place. If you already have another personal command directory on PATH, use `bin/setup-game install --bin-dir "$MY_BIN_DIR"`. You can also call `bin/setup-game` directly from the checkout. The installer reports collisions before linking. It leaves shell profiles and agent settings alone.
 
 ## Start a game
 
@@ -78,7 +78,7 @@ Open the game folder in your coding agent. Ask it to read `AGENTS.md` and the re
 
 ### Choose project instructions
 
-The default installs `AGENTS.md` and five project skills. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
+The default installs `AGENTS.md` and five project skills. For Codex, use `setup-game init --agent codex` to include the [resume shortcut](docs/agents/codex.md#resume-a-game-with-a-shortcut) automatically. To share a game, repeat the optional profile flag, for example `setup-game init --agent codex --agent claude`. Codex, Cursor and OpenCode share the root file. Claude Code, Gemini CLI and Copilot get a short pointer in their respective instruction files. Profiles configure files only. Keep the shared skills and manifest under version control.
 
 For a managed game, use `setup-game agents list`, preview `setup-game agents add claude gemini --dry-run`, then repeat without `--dry-run`. Run `setup-game agents doctor` to check the files. See the [upgrade walkthrough](docs/getting-started.md#adopt-or-upgrade-a-game) for older games.
 
