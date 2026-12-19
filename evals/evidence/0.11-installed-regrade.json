@@ -1,0 +1,64 @@
+{
+  "baseline_sha256": "3f8ca4fd1807d915aa9c951afe82b144aa0c9a5251af8925d44fdc43d618463d",
+  "totals": {
+    "PASS": 54
+  },
+  "changes": [
+    {
+      "sequence": "scene-2-solo",
+      "stage": 5,
+      "changes": {
+        "mission_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "d2a98325aab0a6163c8e91f4d1beef434f2a8c4932aed8a612f4c000f0fbb922"
+    },
+    {
+      "sequence": "scene-2-solo",
+      "stage": 6,
+      "changes": {
+        "mission_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "d2a98325aab0a6163c8e91f4d1beef434f2a8c4932aed8a612f4c000f0fbb922"
+    },
+    {
+      "sequence": "scene-2-solo",
+      "stage": 7,
+      "changes": {
+        "mission_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "2d6a8bae770474dbcfe9d57f97c6636d8f72721a2143f2becfa739d23cef3d6a"
+    },
+    {
+      "sequence": "scene-2-solo",
+      "stage": 8,
+      "changes": {
+        "mission_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "2d6a8bae770474dbcfe9d57f97c6636d8f72721a2143f2becfa739d23cef3d6a"
+    },
+    {
+      "sequence": "scene-2-solo",
+      "stage": 9,
+      "changes": {
+        "mission_note": [
+          false,
+          true
+        ]
+      },
+      "sha256": "2d6a8bae770474dbcfe9d57f97c6636d8f72721a2143f2becfa739d23cef3d6a"
+    }
+  ],
+  "remaining": []
+}
