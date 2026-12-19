@@ -47,12 +47,17 @@ func run() -> void:
     view.render_target_update_mode = SubViewport.UPDATE_ALWAYS
     root.add_child(view)
     var rows := []
+    var idle: Image
+    var reset: Image
     for muted in [false,true]:
         AudioServer.set_bus_mute(0,muted)
         panel = load("res://radio.tscn").instantiate()
         view.add_child(panel)
         await process_frame
         var row := [state()]
+        if muted and DisplayServer.get_name() != "headless":
+            await capture()
+            idle = frames.pop_back()
         await key(KEY_TAB)
         row.append(state())
         if muted:
@@ -67,6 +72,9 @@ func run() -> void:
             await capture()
         await key(KEY_TAB)
         row.append(state())
+        if muted and DisplayServer.get_name() != "headless":
+            await capture()
+            reset = frames.pop_back()
         await key(KEY_ENTER)
         row.append(state())
         if DisplayServer.get_name() != "headless":
@@ -101,6 +109,17 @@ func run() -> void:
             await click(panel.get_node(action))
             mouse.append(state())
         marks.append(mouse)
+        # Compare the top outline, outside the label and pressed fill.
+        idle.convert(Image.FORMAT_RGBA8)
+        reset.convert(Image.FORMAT_RGBA8)
+        var focus := []
+        for left in [20,166]:
+            var outline := Rect2i(left,116,134,5)
+            var before := idle.get_region(outline).get_data()
+            var send = frames[0].get_region(outline).get_data()
+            var after := reset.get_region(outline).get_data()
+            focus.append([before != send,before != after])
+        marks.append(focus)
         panel.free()
     print("RADIO ",JSON.stringify([rows,marks]))
     quit()

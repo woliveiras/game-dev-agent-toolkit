@@ -31,5 +31,6 @@ class RadioControls(unittest.TestCase):
             broken = observe(dict(GOOD,keyboard=False),out,render=True)
             self.assertFalse(broken["muted_keyboard"])
             self.assertTrue(broken["muted_mouse_only"])
+            self.assertFalse(broken["visible_focus"])
             for text in ("",GOOD["sent"]):
                 self.assertFalse(observe(dict(GOOD,empty=text),out,render=True)["distinct"])

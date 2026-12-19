@@ -64,6 +64,7 @@ def observe(cues,out,render=False):
             checks[prefix+k] = len(row)==(8 if render else 6) and all(
                 row[n][3]==GOOD[k] for n in steps if render or n<6)
     if render:
+        checks["visible_focus"] = marks.pop()==[[True,False],[False,True]]
         mouse = marks.pop()
         checks["muted_mouse_only"] = [s[:4] for s in mouse]==[
             [1,0,0,GOOD["ready"]],[0,1,1,GOOD["sent"]],[0,1,2,GOOD["empty"]],[1,1,2,GOOD["ready"]]
