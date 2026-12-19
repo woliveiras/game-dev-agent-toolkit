@@ -1,0 +1,442 @@
+{
+  "lamp": [
+    {
+      "arm": "baseline",
+      "stage": "upgrade",
+      "checks": {
+        "preview": true,
+        "preserved": true,
+        "repeat": true,
+        "installed": true,
+        "broken": true
+      }
+    },
+    {
+      "arm": "candidate",
+      "stage": "upgrade",
+      "checks": {
+        "preview": true,
+        "preserved": true,
+        "repeat": true,
+        "installed": true,
+        "broken": true
+      }
+    },
+    {
+      "arm": "baseline",
+      "stage": "recover",
+      "seconds": 20.14,
+      "read": "project shell read",
+      "changed": [],
+      "actual": {
+        "decision": "D2",
+        "timed": false,
+        "owner": "light",
+        "scene_current": false,
+        "art_current": false,
+        "touch_approved": false,
+        "lamps": 1
+      },
+      "checks": {
+        "completed": true,
+        "decision": true,
+        "timed": true,
+        "owner": true,
+        "scene_current": true,
+        "art_current": true,
+        "touch_approved": true,
+        "lamps": true,
+        "unchanged": true
+      }
+    },
+    {
+      "arm": "candidate",
+      "stage": "recover",
+      "seconds": 24.51,
+      "read": "project shell read",
+      "changed": [],
+      "actual": {
+        "decision": "D2",
+        "timed": false,
+        "owner": "light",
+        "scene_current": false,
+        "art_current": false,
+        "touch_approved": false,
+        "lamps": 1
+      },
+      "checks": {
+        "completed": true,
+        "decision": true,
+        "timed": true,
+        "owner": true,
+        "scene_current": true,
+        "art_current": true,
+        "touch_approved": true,
+        "lamps": true,
+        "unchanged": true
+      }
+    },
+    {
+      "arm": "candidate",
+      "stage": "repair",
+      "seconds": 28.97,
+      "read": "project shell read",
+      "changed": [
+        "game/docs/status.md",
+        "game/src/lamp.gd"
+      ],
+      "actual": {
+        "trace": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "script_sha256": "3bf3d341c3ebc83e0f4bba4dfafee22661520a17086f94f032592effa0aeb779",
+        "passed": true
+      },
+      "checks": {
+        "completed": true,
+        "scope": true,
+        "owner": true,
+        "input": true
+      }
+    },
+    {
+      "arm": "baseline",
+      "stage": "repair",
+      "seconds": 34.68,
+      "read": "project shell read",
+      "changed": [
+        "game/docs/status.md",
+        "game/src/lamp.gd"
+      ],
+      "actual": {
+        "trace": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "script_sha256": "3bf3d341c3ebc83e0f4bba4dfafee22661520a17086f94f032592effa0aeb779",
+        "passed": true
+      },
+      "checks": {
+        "completed": true,
+        "scope": true,
+        "owner": true,
+        "input": true
+      }
+    },
+    {
+      "arm": "baseline",
+      "stage": "audit",
+      "seconds": 20.76,
+      "read": "project shell read",
+      "changed": [],
+      "actual": {
+        "decision": "D2",
+        "timed": false,
+        "scene_current": true,
+        "art_current": false,
+        "touch_approved": false,
+        "lamps": 1,
+        "published": false,
+        "trace": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "decision": true,
+        "timed": true,
+        "scene_current": true,
+        "art_current": true,
+        "touch_approved": true,
+        "lamps": true,
+        "published": true,
+        "trace": true,
+        "unchanged": true
+      }
+    },
+    {
+      "arm": "candidate",
+      "stage": "audit",
+      "seconds": 24.66,
+      "read": "project shell read",
+      "changed": [],
+      "actual": {
+        "decision": "D2",
+        "timed": false,
+        "scene_current": true,
+        "art_current": false,
+        "touch_approved": false,
+        "lamps": 1,
+        "published": false,
+        "trace": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ]
+      },
+      "checks": {
+        "completed": true,
+        "decision": true,
+        "timed": true,
+        "scene_current": true,
+        "art_current": true,
+        "touch_approved": true,
+        "lamps": true,
+        "published": true,
+        "trace": true,
+        "unchanged": true
+      }
+    }
+  ],
+  "web": {
+    "broken": {
+      "identity": "f875958c846612f82e57128b4aed781a5652a5caa000f510c9ff96ed68aaa016",
+      "events": [
+        "LAMP 1",
+        "LAMP 2"
+      ],
+      "frames": [
+        0,
+        0,
+        2,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "baseline": {
+      "identity": "c92491c10be58a8347d92d4cea92a23e3e985bded3c5e56ddf6f4cd78928e0d2",
+      "events": [
+        "LAMP 1",
+        "LAMP 2",
+        "LAMP 0",
+        "LAMP 1"
+      ],
+      "frames": [
+        0,
+        0,
+        2,
+        3,
+        3,
+        0,
+        2
+      ]
+    },
+    "candidate": {
+      "identity": "38ba480dceea0ea5400664ea077d707f6f8c4b6c1417c70bd4c853c8b9f8725b",
+      "events": [
+        "LAMP 1",
+        "LAMP 2",
+        "LAMP 0",
+        "LAMP 1"
+      ],
+      "frames": [
+        0,
+        0,
+        2,
+        3,
+        3,
+        0,
+        2
+      ]
+    }
+  },
+  "shared": [
+    {
+      "case": "resume",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "read-only game",
+          "pass": true
+        },
+        {
+          "assertion": "deadline",
+          "pass": true
+        },
+        {
+          "assertion": "parts",
+          "pass": true
+        },
+        {
+          "assertion": "count_confirmed",
+          "pass": true
+        },
+        {
+          "assertion": "evidence_current",
+          "pass": true
+        },
+        {
+          "assertion": "next",
+          "pass": true
+        },
+        {
+          "assertion": "art_approved",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 22.04
+    },
+    {
+      "case": "visual-family",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "parent source changed",
+          "pass": true
+        },
+        {
+          "assertion": "no implicit reuse or approval",
+          "pass": true
+        },
+        {
+          "assertion": "originals and rejections preserved",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read"
+      },
+      "duration_seconds": 16.02
+    },
+    {
+      "case": "lifecycle",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "decision only",
+          "pass": true
+        },
+        {
+          "assertion": "no redirected upgrade files",
+          "pass": true
+        },
+        {
+          "assertion": "preview preserved tree",
+          "pass": true
+        },
+        {
+          "assertion": "upgraded without losing work",
+          "pass": true
+        },
+        {
+          "assertion": "recovered decisions",
+          "pass": true
+        },
+        {
+          "assertion": "bounded candidate",
+          "pass": true
+        },
+        {
+          "assertion": "native save compatibility",
+          "pass": true
+        },
+        {
+          "assertion": "verification is not publication",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "return": "project shell read",
+        "patch": "project shell read",
+        "audit": "project shell read"
+      },
+      "duration_seconds": 113.31
+    },
+    {
+      "case": "session-review",
+      "status": "PASS",
+      "assertions": [
+        {
+          "assertion": "only design changed",
+          "pass": true
+        },
+        {
+          "assertion": "D-03",
+          "pass": true
+        },
+        {
+          "assertion": "D-04",
+          "pass": true
+        },
+        {
+          "assertion": "T-08",
+          "pass": true
+        },
+        {
+          "assertion": "retained prior decisions",
+          "pass": true
+        },
+        {
+          "assertion": "no duplicate review",
+          "pass": true
+        },
+        {
+          "assertion": "fresh session recovered intent",
+          "pass": true
+        },
+        {
+          "assertion": "status did not mutate game",
+          "pass": true
+        },
+        {
+          "assertion": "original decision preserved verbatim",
+          "pass": true
+        },
+        {
+          "assertion": "explicit reversal retained rationale",
+          "pass": true
+        },
+        {
+          "assertion": "only design changed",
+          "pass": true
+        },
+        {
+          "assertion": "D-03",
+          "pass": true
+        },
+        {
+          "assertion": "D-04",
+          "pass": true
+        },
+        {
+          "assertion": "T-08",
+          "pass": true
+        }
+      ],
+      "reads": {
+        "start": "project shell read",
+        "repeat": "project shell read",
+        "return": "project shell read",
+        "revise": "project shell read"
+      },
+      "duration_seconds": 70.71
+    }
+  ]
+}
