@@ -4,6 +4,8 @@ Start with a decision, a change or an observed problem. Give the agent the scope
 
 [Adopt an existing project](getting-started.md#adopt-or-upgrade-a-game) · [Set up a new project](getting-started.md) · [Guided first game](first-game.md)
 
+[Choose a prompt by task and write scope](prompts.md).
+
 ## Plan a feature
 
 > Read the current spec and the save format. Compare keeping a second inventory in memory with deriving it from the simulation. We need deterministic replay and old saves must still load. Give me the tradeoffs, affected systems and regression cases. Planning only.

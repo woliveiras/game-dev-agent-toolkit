@@ -2,6 +2,8 @@
 
 Open the directory containing `project.godot`. Use a client with file access and terminal execution for the full workflow. With a chat-only client, supply the relevant documents yourself and run the commands locally. Keep private assets and logs out of shared prompts.
 
+[Choose a prompt by task and write scope](../prompts.md).
+
 ## First request
 
 > Read AGENTS.md at the game root. Open the appropriate project-local SKILL.md and its relevant references before working. Run ./game-dev doctor. Summarize the available checks and any missing tools. Leave game content unchanged.
