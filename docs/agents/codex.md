@@ -40,7 +40,7 @@ $game-dev resume
 
 This is chat input. A shell would expand the dollar sign. Codex CLI 0.171.0 rejected `/game-dev resume`. Its built-in `codex resume` reopens a conversation. This shortcut instead recovers the game from its files, even in a new conversation. Desktop and other clients remain unverified.
 
-Expect a brief summary in your language of the player's goal, approved decisions, actual implementation, uncertain evidence and one next check. For example, a scene can require three deliveries while the last passing test covers only two. The next step is to recheck the current scene. Approving or implementing changes takes a separate request. Use the client's read-only sandbox for an enforced write restriction. The shortcut itself is an instruction.
+Expect a brief summary in your language of the player's goal, approved decisions, actual implementation, uncertain evidence and one next check. Keep stable decision and test IDs in your records so resume can point to the exact check. An incomplete procedure should surface as a gap. For example, a scene can require three deliveries while the last passing test covers only two. The next step is to recheck the current scene. Approving or implementing changes takes a separate request. Use the client's read-only sandbox for an enforced write restriction. The shortcut itself is an instruction.
 
 - For nested games, start in the intended Godot directory. The project record may live higher up in the same repository.
 - If the picker is empty, check `.agents/skills/game-dev/SKILL.md` and `.agents/skills/game-docs/SKILL.md`, then reopen the session. If the shortcut is missing or duplicated, use the plain request. Do not rely on precedence.
