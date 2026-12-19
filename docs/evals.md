@@ -456,3 +456,21 @@ Keep project copies, raw replies, review reasons, patches and CLI events local. 
 Run `python3 evals/advice_priorities.py --out .game-dev/reports/priorities` to test the explicit priority wording. The probe upgrades only the intermediate wording in disposable copies, or uses the same text already installed. It exercises two settings three times with unresolved and settled priorities. In the garden, weigh protecting a restful routine against meaningful competition. In the mystery, weigh discovering a solution against uninterrupted progress.
 
 Check for a specific recommendation tied to the promised experience, its downside and a focused owner question where the priority is open. A request to wait alone does not choose a design direction. Where the priority is settled, inspect whether the plan preserves it without asking again. Keep these exploratory readings separate from the four-axis scores. Only the full skill read, completed turn and unchanged files are automatic gates for this probe.
+
+## Resume shortcut
+
+[Study and limitations](../evidence/0.11-resume.md) · [Creator instructions](agents/codex.md#resume-a-game-with-a-shortcut)
+
+Use a checkout with Codex CLI authenticated, a working Codex sandbox and Godot available to the native preflight. Use new output directories. Do not install a personal game-dev skill while testing the unambiguous case.
+
+```sh
+python3 -m unittest discover -s tests -p test_resume_adapter.py -v
+python3 evals/resume_shortcut.py --out .game-dev/reports/resume
+python3 evals/resume_shortcut.py --probe --repeat 1 --out .game-dev/reports/resume-probe
+```
+
+The runner passes literal messages on stdin to fresh Codex exec sessions. It creates writable disposable projects and compares repository file digests after each turn. The nested case starts inside the game, with the studio record above it and decoy IDs in a sibling. Inspect replies for the correct language, three deliveries, unlimited retries, approved ART-6 and why the old PASS cannot cover the modified scene. Check events for command execution on help and any attempted argument execution. A final snapshot cannot rule out transient edits.
+
+The strict check requires an observable full read of the entry file, including for help. For the plain control the entry is game-docs. Missing observable reads keep the exit status nonzero. Inspect results.json even on a nonzero exit. The separate probe appends a random reference only inside each temporary shortcut and checks for its presence in the response. It tests access to local content. It cannot retroactively prove access in a different session or replace an observed game-docs read.
+
+Check discovery separately in an interactive CLI. Use an isolated game and try the slash spelling, then clear the composer and select the dollar-prefixed skill before entering the task. For collision testing use disposable home and project roots. Give two same-name skills different descriptions, inspect both scopes with the Codex app-server skills/list method and check that installation refuses either pre-existing copy. Do not modify real personal resources. Never treat a successful exec prompt as evidence of slash-command registration.
