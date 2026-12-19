@@ -12,7 +12,7 @@ import time
 from pathlib import Path
 
 from checks import catalog_checks, inventory, local_path, review_items, script_boundaries
-from engine import Blocked, EngineError, call, executable, result_marker
+from engine import Blocked, EngineError, call, confined_editor, executable, result_marker
 from visual import approve, capture_sequence, visual_gate, write_json
 
 GATES = ("Asset validation", "Playground coverage", "Component testing", "Integration testing",
@@ -122,7 +122,7 @@ class Run:
         filename = self.args.export_filename or policy["export_filename"]
         if not filename or Path(filename).name != filename or filename in {".", ".."}:
             raise ValueError("export_filename must be a plain filename for the selected target.")
-        with tempfile.TemporaryDirectory(prefix="game-release-") as tmp:
+        with tempfile.TemporaryDirectory(prefix="game-release-", dir=self.logs if confined_editor() else None) as tmp:
             output = Path(tmp) / filename
             self.engine("export-release", ["--headless", "--export-release", preset, str(output)])
             if not output.is_file() or output.stat().st_size == 0:

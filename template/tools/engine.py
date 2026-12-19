@@ -4,6 +4,8 @@ import os
 import re
 import shutil
 import subprocess
+import tempfile
+from contextlib import contextmanager
 from pathlib import Path
 
 
@@ -32,15 +34,47 @@ def result_marker(out, marker):
     return json.loads(matched[-1])
 
 
+# Godot queries the system trust store even during offline editor startup.
+_MACOS_CA = re.compile(
+    r'^ERROR: Condition "ret != noErr" is true\. Returning: ""\n'
+    r'[ \t]+at: get_system_ca_certificates \(platform/macos/os_macos\.mm:\d+\)$',
+    re.MULTILINE,
+)
+
+
+def confined_editor():
+    return os.environ.get("CODEX_SANDBOX") == "seatbelt"
+
+
+@contextmanager
+def editor_environment(confined, directory, exporting):
+    if not confined:
+        yield None
+        return
+    with tempfile.TemporaryDirectory(dir=directory, prefix="editor-") as home:
+        if exporting:
+            relative = Path("Library/Application Support/Godot/export_templates")
+            templates = Path.home() / relative
+            if templates.is_dir():
+                link = Path(home) / relative
+                link.parent.mkdir(parents=True)
+                link.symlink_to(templates, target_is_directory=True)
+        yield dict(os.environ, HOME=home, CFFIXED_USER_HOME=home, TMPDIR=home)
+
+
 def call(binary, arguments, root, log, timeout):
+    confined = confined_editor() and "--headless" in arguments
     try:
-        proc = subprocess.run([binary, *arguments], cwd=root, stdout=subprocess.PIPE,
-                              stderr=subprocess.STDOUT, timeout=timeout, check=False)
+        with editor_environment(confined, log.parent, "--export-release" in arguments) as env:
+            proc = subprocess.run([binary, *arguments], cwd=root, stdout=subprocess.PIPE,
+                                  stderr=subprocess.STDOUT, timeout=timeout, check=False, env=env)
         output = proc.stdout.decode("utf-8", errors="replace")
     except subprocess.TimeoutExpired as exc:
         log.write_bytes(exc.stdout or b"")
         raise EngineError(f"{log.stem} exceeded the {timeout}s timeout.") from exc
     log.write_text(output, encoding="utf-8")
+    if confined and not proc.returncode and os.environ.get("CODEX_SANDBOX_NETWORK_DISABLED") == "1":
+        output = _MACOS_CA.sub("", output)
     if proc.returncode or re.search(r"^\s*(?:SCRIPT ERROR|ERROR):", output, re.MULTILINE):
         lines = [s.strip() for s in output.splitlines() if re.search(r"error|failed|missing", s, re.I)]
         failure = EngineError(f"{log.stem} failed ({proc.returncode}): " + " / ".join(lines[:3]))

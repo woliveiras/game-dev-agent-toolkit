@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -189,6 +190,63 @@ class QualityGatesTests(unittest.TestCase):
         project.write_text(project.read_text().replace("res://scenes/game.tscn", "res://world/live.tscn"))
         report = self.gate("production", expected=1)
         self.assertIn("world/boot.gd references development", " ".join(report["gates"][6]["items"]))
+
+    def test_confined_headless_import_keeps_keychain_diagnostic_in_raw_log(self):
+        message = ('ERROR: Condition "ret != noErr" is true. Returning: ""\n'
+                   '   at: get_system_ca_certificates (platform/macos/os_macos.mm:1035)')
+        log = self.game / "import.log"
+
+        def run(output, status=0, headless=True):
+            cmd = ["-c", f"print({output!r}); raise SystemExit({status})"]
+            if headless:
+                cmd.append("--headless")
+            return call(sys.executable, cmd, self.game, log, 10)
+
+        with patch.dict(os.environ, CODEX_SANDBOX="seatbelt", CODEX_SANDBOX_NETWORK_DISABLED="1"):
+            self.assertNotIn("ERROR:", run(message))
+            self.assertIn(message, log.read_text())
+            for error in ("SCRIPT ERROR: Parse Error", "ERROR: Missing texture",
+                          "ERROR: Failed to load res://scene.tscn"):
+                with self.assertRaises(EngineError):
+                    run(message + "\n" + error)
+            with self.assertRaises(EngineError):
+                run(message.replace("get_system_ca_certificates", "another_method"))
+            with self.assertRaises(EngineError):
+                run(message, status=1)
+            with self.assertRaises(EngineError):
+                run(message, headless=False)
+            os.environ.pop("CODEX_SANDBOX_NETWORK_DISABLED")
+            with self.assertRaises(EngineError):
+                run(message)
+
+    def test_confined_headless_editor_has_temporary_writable_home(self):
+        log = self.game / "import.log"
+        with patch.dict(os.environ, CODEX_SANDBOX="seatbelt", CODEX_SANDBOX_NETWORK_DISABLED="1"):
+            before = dict(os.environ)
+            command = ["-c", "import os; print(os.environ['HOME'], os.getenv('CFFIXED_USER_HOME'), sep='\\n')",
+                       "--headless"]
+            home, fixed = call(sys.executable, command, self.game, log, 10).splitlines()
+            self.assertEqual(os.environ, before)
+            self.assertEqual(home, fixed)
+            self.assertEqual(Path(home).parent, log.parent)
+            self.assertFalse(Path(home).exists())
+
+    def test_confined_export_can_read_installed_templates_without_leaving_editor_state(self):
+        log = self.game / "export-release.log"
+        home = self.game / "fake home"
+        relative = Path("Library/Application Support/Godot/export_templates/version/web.zip")
+        template = home / relative
+        template.parent.mkdir(parents=True)
+        template.write_text("installed")
+        script = ("from pathlib import Path; print(Path.home()); "
+                  f"print((Path.home() / {relative.as_posix()!r}).read_text())")
+        with patch.dict(os.environ, HOME=str(home), CODEX_SANDBOX="seatbelt"):
+            output = call(sys.executable, ["-c", script, "--headless", "--export-release"],
+                          self.game, log, 10)
+        transient, contents = output.splitlines()
+        self.assertEqual(contents, "installed")
+        self.assertFalse(Path(transient).exists())
+        self.assertEqual(template.read_text(), "installed")
 
     def test_user_data_permissions_block_but_parse_errors_still_fail(self):
         log = self.game / "import.log"

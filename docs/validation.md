@@ -28,6 +28,14 @@ The eight gate records in `.game-dev/reports/latest.json` contain the checked it
 
 A capture-only job can complete successfully with the visual comparison gate marked SKIPPED. Automation should test both the command and its selected gates when interpreting a report.
 
+## Headless checks in a restricted macOS terminal
+
+Run `./game-dev quality-gate` directly from the game. In a Codex Seatbelt sandbox each headless Godot process uses a temporary home under the run directory. Editor settings and user data disappear after that process. Use explicit synthetic fixtures for tests that need to share state. The export step can read matching templates from the original home. Overriding HOME manually may hide those templates and block production inspection.
+
+In this sandbox with networking disabled, Godot can report a failed system certificate lookup at startup even on a successful offline import. The raw log retains the diagnostic. Only the exact macOS `get_system_ca_certificates` diagnostic with a zero process exit is excluded from error classification. Other errors, nonzero exits and missing assertions still fail. These checks do not verify networking or certificate trust.
+
+For a managed game, preview `setup-game update --dry-run` with the updated toolkit, review the changes and apply `setup-game update` before retrying. Inspect the first import log and the status of each gate in the report. An unavailable export template requires the matching editor templates, even when import and tests succeed.
+
 ## Starting from an empty game
 
 The health gate launches the real main scene, hub and registered labs. Playground coverage scans the configured asset and UI directories, including when their catalogs are still empty. A new sprite without a catalog entry or a reusable component without stories fails coverage. With no assets, tests, visual fixtures or reviews to evaluate, the corresponding gate reports SKIPPED with its reason. Registering a UI story automatically adds a visual case.
