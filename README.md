@@ -23,7 +23,7 @@ Start with the task at hand. The [development workflow](docs/creator-workflow.md
 | Saves, economy, NPCs or procedural levels | Try the [Godot system studies](docs/systems.md) and reproduce a decision using synthetic data. |
 | A bug or a change in game feel | [Measure a recording](#work-from-a-gameplay-video), reproduce the behavior in a lab and [check the production scene](docs/validation.md). |
 | Art, animation or UI | Check the [approved references](skills/game-asset-development/references/visual-memory.md) and inspect changes in the [Developer Hub](#project-commands). |
-| Returning after a break | Use [these session prompts](docs/project-memory.md) to recover decisions, local edits and test results, including in games created before the toolkit. |
+| Returning after a break | Use [these session prompts](docs/project-memory.md) to recover decisions, local edits and test results, including in games created before the toolkit. Try the optional [`$game-dev resume` shortcut in Codex CLI](docs/agents/codex.md#resume-a-game-with-a-shortcut) from this checkout. |
 | A new project | [Start from a brief](#quick-start-with-a-coding-agent) or try a [guided first game](docs/first-game.md). |
 
 For example, in a game with the toolkit installed, open the repository and ask your agent to investigate.
