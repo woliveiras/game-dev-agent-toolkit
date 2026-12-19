@@ -38,6 +38,14 @@ Distinguish permission to edit from the verification method in your request.
 
 The first allows the writer to maintain affected records. The second keeps the full project unchanged. Neither requires a command to start a second agent.
 
+### Preserve an informed design choice
+
+When a creator accepts a tradeoff, record who had authority to decide, which decision changed, why it changed and whether the game implements it. Use the existing log or current brief. A role is enough when the project does not require names. For example, a director might approve the following change.
+
+> D-4 replaces D-3. The game director approved a two-second recap so players can see what caused a failure. The slower retry is an accepted cost. The build still retries immediately. Implementation and player comprehension checks are pending.
+
+Keep D-3 as history. Link the current brief to D-4 when the scope permits it. If the log has a fixed format, preserve it and use the project's approved place for supporting context. Report any remaining conflict. A later agent can now implement the decision without asking the director to make it again. Never infer approval from a suggestion, a passing test or a newer timestamp.
+
 ## Reusable requests for an agent conversation
 
 Use these as messages in the agent session. The agent can respond in your language. No shell command or additional plugin is required.

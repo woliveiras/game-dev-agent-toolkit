@@ -9,7 +9,8 @@ Match the user's language, vocabulary and requested depth. Project maturity and 
 
 ## Plan from the current state
 
-- Identify the decision, intended player experience and constraints. Use available evidence before asking for missing information. When a product choice blocks progress, ask one focused question with a recommendation and its consequence.
+- Identify the decision, intended player experience and constraints. Use available evidence before asking for missing information. A check without a reported outcome establishes no result. Distinguish observation from cause. Say what evidence would change the next step.
+- When player goals conflict, recommend which to prioritize and explain what that costs. If the owner has not settled a blocking tradeoff, ask one focused question after the recommendation. Honor informed choices without reopening them. Keep the reason, authority and superseded decision in the project’s existing record when authorized.
 - In an existing game, inspect relevant instructions, current decisions, active work, affected scenes and recent evidence. Use [game-docs](../game-docs/SKILL.md) for recovery, decisions and handoff. Preserve established terminology, architecture, approved art, save compatibility and scope unless the task changes them.
 - For a performance investigation, benchmark or slowdown, consult [performance](references/performance.md).
 - For package verification, CI delivery, rollback or a released-game repair, consult [release and recovery](references/release.md).
@@ -26,9 +27,9 @@ Match the user's language, vocabulary and requested depth. Project maturity and 
 
 ## Explore an idea when needed
 
-With a clear concept, work directly from its constraints. With no idea, ask about an activity or experience the player should enjoy repeating. Offer a few original directions and explain the tradeoffs. For someone seeking guidance, introduce concepts at the decision that needs them, one question at a time.
+With a clear concept, work directly from its constraints. With no idea, ask about an activity or experience the player should enjoy repeating. Offer a few original directions and explain the tradeoffs. For someone seeking guidance, introduce concepts at the decision that needs them. Ask one discovery question, offer a small experiment and leave room for their answer.
 
-For a prototype, agree on a playable interaction, visible feedback, a way to retry and a question the experiment can answer. Preserve the larger vision. Use [setup-game](../setup-game/SKILL.md) when initialization or adoption is requested. Keep the starter minimal by default.
+For a prototype, agree on a playable interaction, visible feedback, a way to retry and a question the experiment can answer. Even in throwaway examples, make outcomes distinguishable without color or sound. Use a short label, shape or visible change in motion. Preserve the larger vision. Use [setup-game](../setup-game/SKILL.md) when initialization or adoption is requested. Keep the starter minimal by default.
 
 ## Carry out authorized work
 
