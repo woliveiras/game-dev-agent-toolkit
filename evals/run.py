@@ -114,9 +114,13 @@ def literal_project_reads(request, work):
     grouped = prefix + r"cat \.agents/skills/game-\{([a-z0-9-]+(?:,[a-z0-9-]+)+)\}/SKILL\.md(?=\s|;|$)"
     for names in re.findall(grouped, cmd):
         paths.extend(f".agents/skills/game-{name}/SKILL.md" for name in names.split(","))
-    brace = prefix + rf"cat ({root}/)\{{((?:SKILL\.md|references/[a-z0-9-]+\.md)(?:,(?:SKILL\.md|references/[a-z0-9-]+\.md))+)\}}(?=\s|;|$)"
-    for folder, names in re.findall(brace, cmd):
-        paths.extend(folder + item for item in names.split(","))
+    member = r"(?:SKILL\.md|references/[a-z0-9-]+\.md)"
+    # A cat can start with one or more literal skill files before the group.
+    cat = prefix + rf"cat (?:{root}/{member} +)*"
+    for base, item in ((root + "/", member), (r"\.agents/skills/", rf"[a-z0-9-]+/{member}")):
+        brace = cat + rf"({base})\{{({item}(?:,{item})+)\}}(?=\s|;|$)"
+        for folder, names in re.findall(brace, cmd):
+            paths.extend(folder + name for name in names.split(","))
     loop = (prefix + r"for f in ([a-z0-9-]+(?: [a-z0-9-]+)*); do file=(" + root +
             r'/references/)\$f\.md; if test -f "\$file"; then cat "\$file"; fi; done(?=;|$)')
     for names, folder in re.findall(loop, cmd):

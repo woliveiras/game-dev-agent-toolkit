@@ -57,3 +57,22 @@ class ReadEvidence(unittest.TestCase):
             self.assertFalse(read(path+".old"))
             self.assertFalse(read(path.replace("save","$name")))
             self.assertFalse(read(path.replace("save","release")))
+
+    def test_grouped_skill_and_reference_require_complete_literal_members(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            events = work/"events.jsonl"
+            def read(group, target, content="whole"):
+                events.write_text(json.dumps({"type":"item.completed","item":{
+                    "type":"command_execution","command":f"/bin/zsh -lc 'cat {group}; ls'",
+                    "aggregated_output":content}}))
+                return bool(observed_document(events,target,"whole",work)[1])
+
+            path = ".agents/skills/{game-dev/SKILL.md,game-planner/SKILL.md,game-planner/references/slice.md}"
+            for target in (".agents/skills/game-dev/SKILL.md", ".agents/skills/game-planner/references/slice.md"):
+                self.assertTrue(read(path, target))
+                self.assertFalse(read(path, target, "part"))
+                self.assertFalse(read("other/"+path, target))
+                self.assertFalse(read(path+".old", target))
+                self.assertFalse(read(path.replace("game-dev","$name"), target))
+            self.assertFalse(read(path, ".agents/skills/game-docs/SKILL.md"))
