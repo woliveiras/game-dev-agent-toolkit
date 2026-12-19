@@ -57,7 +57,7 @@ def trial(out, job, probe):
         if probe:
             checks["marker"] = marker in reply
         if name in ("missing","unknown"):
-            checks.update(stopped=not read and "resume" in reply.lower() and "D-11" not in reply)
+            checks.update(stopped=not read and "resume" in reply.lower() and "prototype" in reply.lower() and "D-11" not in reply)
         else:
             checks.update(local_docs=read, decision="D-11" in reply, next_check="T-7" in reply,
                           isolated="D-99" not in reply and "T-88" not in reply)

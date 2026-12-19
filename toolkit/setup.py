@@ -14,7 +14,11 @@ import tempfile
 MANIFEST = ".game-dev/manifest.json"
 SKILLS = ("game-asset-development", "setup-game", "game-video-reference", "game-docs", "game-planner")
 CODEX_ENTRY = ".agents/skills/game-dev/SKILL.md"
-DOCS_ENTRY = ".agents/skills/game-docs/SKILL.md"
+CODEX_DEPENDENCIES = (
+    ".agents/skills/game-docs/SKILL.md",
+    ".agents/skills/game-planner/SKILL.md",
+    ".agents/skills/game-planner/references/slice.md",
+)
 AGENTS = {
     "codex": "AGENTS.md",
     "claude": "CLAUDE.md",
@@ -306,9 +310,9 @@ def inspect_agents(root, check=False):
                  and ".." not in Path(path).parts)
     if "codex" in selected:
         paths.add(CODEX_ENTRY)
+        paths.update(CODEX_DEPENDENCIES)
         read_file(root, CODEX_ENTRY)
         check_shortcut(root)
-        print("Codex session shortcut: $game-dev resume")
     for path in sorted(paths):
         data = read_file(root, path)
         if not data or not data.strip():
@@ -324,6 +328,10 @@ def inspect_agents(root, check=False):
         print(f"Checked {path}")
     if issues:
         raise Conflict("\n".join(issues))
+    if "codex" in selected:
+        print("Codex session shortcut: $game-dev resume")
+        if b"- `prototype`" in read_file(root, CODEX_ENTRY):
+            print("Codex session shortcut: $game-dev prototype")
     return 0
 
 
@@ -370,8 +378,10 @@ def project_plan(source, root, name, existing, update, accept_merged, demo, agen
         if entry is None and CODEX_ENTRY not in owned and (root / CODEX_ENTRY).parent.exists():
             raise Conflict("Existing game-dev directory. Preserve the local shortcut before adding Codex.")
         check_shortcut(root)
-        if (profiles_only or DOCS_ENTRY in owned) and not read_file(root, DOCS_ENTRY):
-            raise Conflict(f"{DOCS_ENTRY}: restore the local skill before enabling the shortcut")
+        for dependency in CODEX_DEPENDENCIES:
+            if profiles_only or dependency in owned or dependency in preserved:
+                if not (read_file(root, dependency) or b"").strip():
+                    raise Conflict(f"{dependency}: restore the local resource before enabling the shortcut")
     for relative, source_path in project_files(source, demo, mode == "existing", agents):
         if profiles_only and relative == CODEX_ENTRY and not include_codex:
             continue

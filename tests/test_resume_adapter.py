@@ -92,6 +92,21 @@ class ResumeInstall(unittest.TestCase):
         self.install()
         self.assertFalse(self.entry.exists())
 
+    def test_prototype_available_after_profile_add(self):
+        self.cli("agents", "add", "codex")
+        self.assertIn("$game-dev prototype", self.cli("agents", "doctor"))
+        (self.skills/"game-planner/SKILL.md").unlink()
+        self.cli("agents", "doctor", code=1)
+
+    def test_prototype_dependencies_checked_before_writes(self):
+        for name in ("SKILL.md", "references/slice.md"):
+            path = self.skills/"game-planner"/name
+            original = path.read_bytes()
+            path.unlink()
+            self.install()
+            self.assertFalse(self.entry.exists())
+            path.write_bytes(original)
+
     def test_redirected_skills(self):
         other = self.home/"elsewhere"
         self.skills.rename(other)

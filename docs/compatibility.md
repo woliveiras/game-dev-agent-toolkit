@@ -5,7 +5,7 @@ The default game includes `AGENTS.md` and five [Agent Skills](https://agentskill
 | Workflow | Profile | Project entry point | Evidence level |
 | --- | --- | --- | --- |
 | [Any coding agent](agents/generic.md) | omit flag | Explicit read of AGENTS.md | Universal |
-| [Codex](agents/codex.md) | codex | AGENTS.md and `$game-dev resume` | Evaluated |
+| [Codex](agents/codex.md) | codex | AGENTS.md, `$game-dev resume` and `$game-dev prototype` | Evaluated |
 | [Claude Code](agents/claude-code.md) | claude | CLAUDE.md | Integrated |
 | [Gemini CLI](agents/gemini-cli.md) | gemini | GEMINI.md | Integrated |
 | [Cursor](agents/cursor.md) | cursor | AGENTS.md | Integrated |
@@ -23,6 +23,6 @@ Only Codex ran live tasks. File checks cannot certify model behavior. See the [p
 
 ## Shared repositories
 
-A profile using AGENTS.md records the selection without adding another rules file. Other profiles add a short managed block directing the client to the game root. The installer leaves personal client settings alone. The Codex profile adds a small project shortcut that delegates to the shared game-docs skill. If the game is nested inside a larger repository, repository-wide instructions may need an explicit reference from the repository root. Setup writes only inside the chosen game.
+A profile using AGENTS.md records the selection without adding another rules file. Other profiles add a short managed block directing the client to the game root. The installer leaves personal client settings alone. The Codex profile adds a small project shortcut that delegates to the shared game-docs and game-planner skills. If the game is nested inside a larger repository, repository-wide instructions may need an explicit reference from the repository root. Setup writes only inside the chosen game.
 
 Use `setup-game agents list` for selections and `setup-game agents doctor` for files. In custom export presets, exclude all entry points above, `.agents/`, the manifest and the other [development content](validation.md). If a client cannot load an instruction file, follow the [explicit workflow](agents/generic.md).

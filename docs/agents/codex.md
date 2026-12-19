@@ -8,7 +8,7 @@ cd my-game
 codex
 ```
 
-The Codex profile includes [the resume shortcut](#resume-a-game-with-a-shortcut) in the same operation. No global skills or additional installer are required. If you run from a toolkit checkout, substitute `bin/setup-game` for `setup-game`.
+The Codex profile includes [resume](#resume-a-game-with-a-shortcut) and [prototype](#plan-a-playable-prototype) in the same operation. No global skills or additional installer are required. If you run from a toolkit checkout, substitute `bin/setup-game` for `setup-game`.
 
 | Current project | From the Godot directory |
 | --- | --- |
@@ -48,4 +48,31 @@ Expect a brief summary in your language of the player's goal, approved decisions
 - The profile tracks `.agents/skills/game-dev/SKILL.md` in the manifest. A matching copy from the standalone prototype joins managed updates without rewriting it. A different untracked copy blocks adoption. Preserve your custom skill before resolving the name conflict.
 - Use `setup-game update` to refresh the [shortcut](../../adapters/codex/game-dev/SKILL.md). Local edits or deletions are preserved when upstream is unchanged. The doctor flags drift. If both sides changed, review and merge before acknowledging the conflict. Profiles are additive.
 
-Only `resume` is available. See the [original Codex study](../../evidence/0.11-resume.md) and [profile checks](../../evidence/0.11-codex-profile.md).
+See the [original Codex study](../../evidence/0.11-resume.md) and [profile checks](../../evidence/0.11-codex-profile.md).
+
+
+## Plan a playable prototype
+
+Choose `$game-dev` in the Codex CLI composer and type `prototype` followed by the decision you want to test. Include real constraints such as available time, controls or a rule that must stay fixed.
+
+```text
+$game-dev prototype Can players learn when to dash across a pit? One room, one afternoon.
+```
+
+A useful plan might put two platforms and a gap in one room. Give the player one dash, mark its endpoint and reset immediately after a fall. Watch whether players adjust when they dash and can repeat a successful crossing. If they understand why they missed but keep falling, try a wider timing window. If they cannot explain a miss, test clearer feedback first. Save extra levels and final art for later.
+
+For an existing game, try the shortcut alone.
+
+```text
+$game-dev prototype
+```
+
+The agent looks for an open design question in the game's records. Start in the intended Godot folder even if the brief lives at the repository root. If there is no clear choice, expect one question. Answer in your own language. The output is a plan in chat. Building the prototype, running a playtest and recording decisions require separate requests.
+
+With the previous Codex profile, run `setup-game update` from the game with the updated checkout, then reopen Codex. Check `setup-game agents doctor` for both tasks. For a missing local resource, inspect game-planner and its `references/slice.md` before updating. Preserve customizations.
+
+For any agent, use this equivalent request with your idea.
+
+> Use the local game-planner skill and slice guide. Propose the smallest playable test of this choice. Explain what the player sees, how to retry, what to observe and which result would change the design. Keep the plan in chat and leave all files unchanged.
+
+See the [Codex prototype study](../../evidence/0.11-prototype.md).
