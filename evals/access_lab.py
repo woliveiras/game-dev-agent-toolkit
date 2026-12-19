@@ -38,13 +38,15 @@ def observe(cues,out,render=False):
     with tempfile.TemporaryDirectory() as tmp:
         game = Path(tmp).resolve()/"radio"
         fixture(game,cues)
-        args = ["--script",str(FIX/"check.gd"),"--quit-after","150"]
+        args = ["--script",str(FIX/"check.gd")]
         if render:
             text = run(game,"--audio-driver","Dummy",*args)
-            shutil.copyfile(game/"states.png",out/"states.png")
             (out/"render.log").write_text(text)
+            if not (game/"states.png").is_file():
+                raise RuntimeError(f"No rendered radio evidence for {out.name}")
+            shutil.copyfile(game/"states.png",out/"states.png")
         else:
-            code,clean,text = native("codex",game,out,"radio",args)
+            code,clean,text = native("codex",game,out,"radio",[*args,"--quit-after","150"])
             if code or not clean:
                 return {"native":False}
     packets = [json.loads(s[6:]) for s in text.splitlines() if s.startswith("RADIO ")]

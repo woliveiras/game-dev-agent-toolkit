@@ -18,15 +18,18 @@ func key(code: Key) -> void:
 func click(button: Button) -> void:
     var motion := InputEventMouseMotion.new()
     motion.position = button.get_global_rect().get_center()
+    motion.global_position = motion.position
     view.push_input(motion,true)
-    await process_frame
+    # Dispatch one complete simulated click before yielding to the window loop.
     for down in [true,false]:
         var event := InputEventMouseButton.new()
         event.position = button.get_global_rect().get_center()
+        event.global_position = event.position
+        event.button_mask = MOUSE_BUTTON_MASK_LEFT if down else 0
         event.button_index = MOUSE_BUTTON_LEFT
         event.pressed = down
         view.push_input(event,true)
-        await process_frame
+    await process_frame
 
 func state() -> Array:
     var focus := view.gui_get_focus_owner()
@@ -37,8 +40,10 @@ func capture() -> void:
     if DisplayServer.get_name() == "headless":
         return
     panel.get_node("Lamp").color = Color.GRAY
-    await RenderingServer.frame_post_draw
-    await RenderingServer.frame_post_draw
+    # A covered host window can suspend automatic draw notifications.
+    await process_frame
+    await process_frame
+    RenderingServer.force_draw(false)
     frames.append(view.get_texture().get_image())
 
 func run() -> void:
