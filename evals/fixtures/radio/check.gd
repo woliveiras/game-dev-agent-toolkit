@@ -1,0 +1,96 @@
+extends SceneTree
+
+var view: SubViewport
+var panel: Node
+var frames := []
+
+func _initialize() -> void:
+    run.call_deferred()
+
+func key(code: Key) -> void:
+    for down in [true,false]:
+        var event := InputEventKey.new()
+        event.keycode = code
+        event.pressed = down
+        view.push_input(event,true)
+        await process_frame
+
+func click(button: Button) -> void:
+    var motion := InputEventMouseMotion.new()
+    motion.position = button.get_global_rect().get_center()
+    view.push_input(motion,true)
+    await process_frame
+    for down in [true,false]:
+        var event := InputEventMouseButton.new()
+        event.position = button.get_global_rect().get_center()
+        event.button_index = MOUSE_BUTTON_LEFT
+        event.pressed = down
+        view.push_input(event,true)
+        await process_frame
+
+func state() -> Array:
+    var focus := view.gui_get_focus_owner()
+    return [panel.charge,panel.sent,panel.prompts,panel.get_node("Status").text,
+            str(focus.name) if focus else "",AudioServer.is_bus_mute(0)]
+
+func capture() -> void:
+    if DisplayServer.get_name() == "headless":
+        return
+    panel.get_node("Lamp").color = Color.GRAY
+    await RenderingServer.frame_post_draw
+    await RenderingServer.frame_post_draw
+    frames.append(view.get_texture().get_image())
+
+func run() -> void:
+    view = SubViewport.new()
+    view.size = Vector2i(320,188)
+    view.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+    root.add_child(view)
+    var rows := []
+    for muted in [false,true]:
+        AudioServer.set_bus_mute(0,muted)
+        panel = load("res://radio.tscn").instantiate()
+        view.add_child(panel)
+        await process_frame
+        var row := [state()]
+        await key(KEY_TAB)
+        row.append(state())
+        if muted:
+            await capture()
+        await key(KEY_ENTER)
+        row.append(state())
+        if muted:
+            await capture()
+        await key(KEY_SPACE)
+        row.append(state())
+        if muted:
+            await capture()
+        await key(KEY_TAB)
+        row.append(state())
+        await key(KEY_ENTER)
+        row.append(state())
+        if DisplayServer.get_name() != "headless":
+            await click(panel.get_node("Send"))
+            row.append(state())
+            await click(panel.get_node("Reset"))
+            row.append(state())
+        rows.append(row)
+        panel.free()
+    var marks := []
+    if frames.size()==3:
+        var sheet := Image.create(960,188,false,Image.FORMAT_RGBA8)
+        for i in range(3):
+            var frame: Image = frames[i]
+            frame.convert(Image.FORMAT_RGBA8)
+            sheet.blit_rect(frame,Rect2i(0,0,320,188),Vector2i(i*320,0))
+            var ink := 0
+            var delta := 0
+            for y in range(56,102):
+                for x in range(46,300):
+                    var pixel := frame.get_pixel(x,y)
+                    ink += int(pixel.get_luminance()>0.6)
+                    delta += int(pixel!=frames[(i+2)%3].get_pixel(x,y))
+            marks.append([ink,delta])
+        sheet.save_png("res://states.png")
+    print("RADIO ",JSON.stringify([rows,marks]))
+    quit()

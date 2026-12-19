@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://radio.gd" id="1"]
+
+[node name="Radio" type="Control"]
+script = ExtResource("1")
+
+[node name="Panel" type="ColorRect" parent="."]
+offset_right = 320.0
+offset_bottom = 188.0
+color = Color(0.055, 0.09, 0.15, 1)
+
+[node name="Title" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 18.0
+theme_override_colors/font_color = Color(0.6, 0.8, 1, 1)
+text = "FIELD RADIO"
+
+[node name="Lamp" type="ColorRect" parent="."]
+offset_left = 20.0
+offset_top = 72.0
+offset_right = 34.0
+offset_bottom = 86.0
+
+[node name="Status" type="Label" parent="."]
+offset_left = 46.0
+offset_top = 56.0
+offset_right = 300.0
+offset_bottom = 102.0
+theme_override_font_sizes/font_size = 20
+vertical_alignment = 1
+
+[node name="Send" type="Button" parent="."]
+offset_left = 20.0
+offset_top = 120.0
+offset_right = 154.0
+offset_bottom = 168.0
+text = "Send"
+
+[node name="Reset" type="Button" parent="."]
+offset_left = 166.0
+offset_top = 120.0
+offset_right = 300.0
+offset_bottom = 168.0
+text = "Reset"
+
+[node name="Tone" type="AudioStreamPlayer" parent="."]
+volume_db = -25.0
