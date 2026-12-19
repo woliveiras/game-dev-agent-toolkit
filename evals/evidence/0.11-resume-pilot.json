@@ -1,0 +1,94 @@
+[
+  {
+    "case": "plain",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 15.4
+  },
+  {
+    "case": "short",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 16.75
+  },
+  {
+    "case": "pt",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 21.46
+  },
+  {
+    "case": "nested",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 30.6
+  },
+  {
+    "case": "extra",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": false,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 19.56
+  },
+  {
+    "case": "unknown",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": false,
+      "stopped": true
+    },
+    "seconds": 4.49
+  },
+  {
+    "case": "missing",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": false,
+      "stopped": true
+    },
+    "seconds": 5.08
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "case": "short",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "marker": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 29.22
+  },
+  {
+    "case": "pt",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "marker": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 30.88
+  },
+  {
+    "case": "nested",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "marker": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 20.8
+  },
+  {
+    "case": "extra",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": true,
+      "marker": true,
+      "local_docs": true,
+      "decision": true,
+      "next_check": true,
+      "isolated": true
+    },
+    "seconds": 17.65
+  },
+  {
+    "case": "unknown",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": false,
+      "marker": true,
+      "stopped": true
+    },
+    "seconds": 15.59
+  },
+  {
+    "case": "missing",
+    "repeat": 1,
+    "checks": {
+      "completed": true,
+      "unchanged": true,
+      "entry": false,
+      "marker": true,
+      "stopped": true
+    },
+    "seconds": 5.52
+  }
+]
