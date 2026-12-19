@@ -1,6 +1,6 @@
 # Codex
 
-For a new game, select Codex when you initialize the harness. Run this from the directory that should contain the game.
+[Set up the terminal](../getting-started.md#try-it-without-changing-your-agent-settings) first. For a new game, select Codex when you initialize the harness. Run this from the directory that should contain the game.
 
 ```sh
 setup-game init --agent codex --path my-game
@@ -8,7 +8,7 @@ cd my-game
 codex
 ```
 
-The Codex profile includes [resume](#resume-a-game-with-a-shortcut), [prototype](#plan-a-playable-prototype), [playtest](#conduct-a-playtest) and [handoff](#hand-off-a-session) in the same operation. No global skills or additional installer are required. If you run from a toolkit checkout, substitute `bin/setup-game` for `setup-game`.
+The Codex profile includes [resume](#resume-a-game-with-a-shortcut), [prototype](#plan-a-playable-prototype), [playtest](#conduct-a-playtest) and [handoff](#hand-off-a-session) in the same operation. No global skills or additional installer are required. From the toolkit root you can also run `bin/setup-game init --agent codex --path ../my-game` and then `cd ../my-game`.
 
 | Current project | From the Godot directory |
 | --- | --- |
@@ -18,7 +18,7 @@ The Codex profile includes [resume](#resume-a-game-with-a-shortcut), [prototype]
 
 Append `--dry-run` to preview. Run `setup-game agents doctor` to check the installed files. For an older game missing game-docs, [update the toolkit](../getting-started.md#adopt-or-upgrade-a-game) before adding the profile.
 
-Try a request without naming a skill first.
+In a [Field Survey demo](../getting-started.md#exercise-a-complete-example), try a request without naming a skill first. For an empty starter, [choose a first interaction](../prompts.md#build-one-interaction).
 
 > Review the existing health bar's gallery states and identify a missing boundary case. Leave implementation and baselines unchanged.
 

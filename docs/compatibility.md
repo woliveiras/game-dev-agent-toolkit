@@ -1,6 +1,6 @@
 # Agent compatibility
 
-The default game includes `AGENTS.md` and five [Agent Skills](https://agentskills.io/specification) under `.agents/skills/`. Profiles add project instructions or session shortcuts. All share the same core skills, game commands and acceptance criteria. You can [get started](getting-started.md) without a global installation.
+The default game includes `AGENTS.md` and five [Agent Skills](https://agentskills.io/specification) under `.agents/skills/`. Profiles add project instructions or session shortcuts. All share the same core skills, game commands and acceptance criteria. You can [get started](getting-started.md) without a global installation. The profile guides assume `setup-game` is on PATH. [Set it for one terminal](getting-started.md#try-it-without-changing-your-agent-settings) before moving into the game directory.
 
 | Workflow | Profile | Project entry point | Evidence level |
 | --- | --- | --- | --- |

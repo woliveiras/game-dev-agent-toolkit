@@ -22,7 +22,7 @@ In Godot, import the game's `project.godot`, open the project and run it with **
 
 ## 3. Preserve a decision
 
-> Keep the workshop untimed because the player should have time to explore. Two parts is an experiment. Review this session and update our handoff. Keep the failed restart test visible until it passes.
+> Keep the workshop untimed because the player should have time to explore. Two parts is an experiment. Review this session and update our handoff. If restart failed, keep that failure visible until a new check passes. If it was never tested, mark it as unverified.
 
 The [memory skill](../skills/game-docs/SKILL.md) follows the game's existing design entry point. For a new game it starts with `docs/game-design.md` once there is a decision to preserve. Keep the file and relevant sources in your project's version control. The installer never generates a placeholder design or manages that file. Keep private details out of shared records.
 
@@ -52,4 +52,4 @@ Run `./game-dev quality-gate`. Review the individual checks and evidence under `
 
 ## Updating an existing installation
 
-Use a checkout containing the five skills. From the game run `setup-game update --dry-run`, resolve conflicts, then run `setup-game update` and `setup-game agents doctor`. If you also use personal links, repeat `bin/setup-game install --dry-run` and `bin/setup-game install` from the checkout. Project-local skills work without the personal links. A project with custom instructions should keep its design pointer outside managed markers.
+Follow the [upgrade and recovery steps](getting-started.md#update-a-managed-game) from the game directory using the intended toolkit revision. Keep your design pointer outside managed markers.
