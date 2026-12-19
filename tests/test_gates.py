@@ -157,6 +157,41 @@ class QualityGatesTests(unittest.TestCase):
         self.save_catalog()
         self.gate("validate-assets")  # A fully static clip can omit the pose contract.
 
+    def test_macos_without_active_display_blocks_before_import(self):
+        import visual
+        from types import SimpleNamespace
+        run = SimpleNamespace(policy=json.loads((self.game / "tools/validation.json").read_text()),
+                              catalog=self.catalog, args=SimpleNamespace(case="courier-move", duration=1, fps=2),
+                              do_import=lambda: self.fail("Started Godot without a display"))
+        with patch.dict(os.environ, GAME_DEV_NO_DISPLAY="0"), patch("platform.system", return_value="Darwin"), \
+                patch("ctypes.CDLL") as library:
+            library.return_value.CGGetActiveDisplayList.return_value = 0
+            for operation in (lambda: visual.visual_gate(run, None, True),
+                              lambda: visual.visual_gate(run, None),
+                              lambda: visual.capture_sequence(run)):
+                with self.assertRaisesRegex(Blocked, "graphical display"):
+                    operation()
+
+    def test_macos_display_access_depends_on_actual_probe(self):
+        import visual
+
+        def active(limit, displays, count):
+            count._obj.value = 1
+            return 0
+
+        with patch.dict(os.environ, GAME_DEV_NO_DISPLAY="0", CODEX_SANDBOX="seatbelt"), \
+                patch("platform.system", return_value="Darwin"), patch("ctypes.CDLL") as library:
+            probe = library.return_value.CGGetActiveDisplayList
+            probe.side_effect = active
+            visual.require_display()
+            probe.side_effect = None
+            probe.return_value = 1001
+            with self.assertRaisesRegex(Blocked, "1001"):
+                visual.require_display()
+            library.side_effect = OSError("unavailable")
+            with self.assertRaisesRegex(Blocked, "CoreGraphics"):
+                visual.require_display()
+
     def test_display_preflight_precedes_editor_import(self):
         env = dict(os.environ, GAME_DEV_NO_DISPLAY="1", GODOT_BIN=str(self.game / "absent-editor"))
         for command in ("test-visual", "screenshots"):

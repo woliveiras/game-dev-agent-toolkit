@@ -143,4 +143,5 @@ An update replaces unchanged managed files. A local edit survives if the upstrea
 - **Conflicting file** — inspect the reported path. Preserve team instructions outside managed markers. For an edited managed block, follow the [merge procedure](#resolve-a-conflict). A new pointer with ambiguous markers requires manual reconciliation before adding the profile.
 - **Missing skill or reference** — restore the intended file from version control. An update can preserve a local deletion. Rerun `agents doctor` and open the file in the agent.
 - **Agent ignores instructions** — confirm the game root, repository trust and file permissions. Use the universal prompt to request an explicit read. A successful file check cannot prove the agent followed a rule.
+- **No active graphical display** — a sandbox may have no access to the desktop. [Repeat the capture in a graphical session](validation.md#visual-evidence-and-baseline-approval) and check the new result before using any existing images.
 - **Blocked gate** — inspect the report and supply the named capability. A headless run cannot establish rendered appearance or audio quality.

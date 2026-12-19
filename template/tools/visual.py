@@ -40,6 +40,23 @@ def require_display():
     if (os.environ.get("GAME_DEV_NO_DISPLAY") == "1"
             or (platform.system() == "Linux" and not any(os.environ.get(k) for k in ("DISPLAY", "WAYLAND_DISPLAY")))):
         raise Blocked("Capture requires a graphical display. A virtual display is supported.")
+    if platform.system() == "Darwin":
+        # AppKit can abort before Godot writes a log when the process has no display.
+        import ctypes
+        try:
+            graphics = ctypes.CDLL("/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics")
+            active = graphics.CGGetActiveDisplayList
+        except (OSError, AttributeError) as exc:
+            raise Blocked("CoreGraphics is unavailable. Cannot check graphical display access.") from exc
+        active.argtypes = [ctypes.c_uint32, ctypes.POINTER(ctypes.c_uint32), ctypes.POINTER(ctypes.c_uint32)]
+        active.restype = ctypes.c_int32
+        count = ctypes.c_uint32()
+        status = active(0, None, ctypes.byref(count))
+        if status:
+            raise Blocked(f"CoreGraphics could not query graphical displays (error {status}).")
+        if not count.value:
+            raise Blocked("No active graphical display is visible to this process on macOS. "
+                          "Retry the same command in a graphical session with display access.")
 
 
 def capture_sequence(run):
