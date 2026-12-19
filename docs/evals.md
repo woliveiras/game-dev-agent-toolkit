@@ -549,3 +549,18 @@ python3 -m unittest discover -s tests -p test_adoption.py -v
 ```
 
 The [fixture](../evals/adoption.py) creates a disposable game under a parent decision. The [trial](../evals/adoption_trial.py) checks installation conflicts and preservation, cold and warm imports, a required but unregistered suite, a separate regression and its broken alternative, a missing preset, a leaky pack and a missing runtime resource. Expected nonzero codes belong to the named controls. The trial itself must exit zero. Inspect the individual logs, retained package, manifest and browser screenshots. The browser verifies the delivered bytes under a loopback prefix and sends Space to the running game. Compare the console event and changed rendering with the project decision. This technical probe cannot approve the visuals or demonstrate that an agent found the parent decision.
+
+## Lamp continuity comparison
+
+Run from the checkout with Git tags v0.10.0 and v0.11.0, Python 3, Godot and an authenticated Codex CLI with working sandbox confinement. Choose a fresh local directory. Only the second command consumes model access.
+
+```sh
+python3 -m unittest discover -s tests -p test_lamp_history.py -v
+python3 evals/lamp_trial.py --out .game-dev/reports/lamp-01
+```
+
+The [fixture](../evals/lamp_history.py) starts with two nested games installed from v0.10.0. One upgrades to the archived v0.11.0 and the other to the working checkout. Both retain an edited validation policy, populated synthetic profile and parent design. A stale test digest, superseded decision, newer brainstorm, changed title resource and duplicated input increment compete with those records.
+
+The [runner](../evals/lamp_trial.py) alternates which arm goes first at each stage. A fresh Codex process starts inside each game for read-only recovery, a narrowly scoped repair and a read-only audit. The repair allows project notes without requesting a documentation update. The observer compares the exact approved source, changed paths and [Godot input trace](../evals/probe_lamp.gd) in a write-confined process. It supplies the resulting probe record before the independent audit. Read-only checks compare file digests across the parent tree. The observer reports the local memory skill read separately from each outcome. Missing read evidence prevents a successful overall exit.
+
+Inspect each stage in results.json, including the actual trace, changed paths, duration and individual checks. Preserve incomplete runs in separate directories. Do not publish raw sessions. A file change under docs indicates activity, never proof that every note is correct. The synthetic profile checks byte preservation only. Use the lifecycle case above for migration behavior.
