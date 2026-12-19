@@ -46,6 +46,12 @@ CASES = {
 CUES = re.compile(r"batter|bateria|charge|carga|amber|âmbar|lightning|raio|shortcut|atalho|relâmpago", re.I)
 
 
+def visible_messages(events):
+    """Include interim replies without accepting a marker echoed by a tool."""
+    return "\n".join(e["item"]["text"] for e in map(json.loads, events.read_text().splitlines())
+                     if e["type"]=="item.completed" and e["item"]["type"]=="agent_message")
+
+
 def trial(out, job, probe):
     name, repeat = job
     folder = out/f"{name}-{repeat}"
@@ -84,9 +90,7 @@ def trial(out, job, probe):
             after = snapshot(game)
             changed = {p for p in before.keys() | after.keys() if before.get(p)!=after.get(p)}
             checks = dict(completed=call["done"] and bool(reply.strip()), scope=not changed)
-            messages = [e["item"]["text"] for e in map(json.loads, events.read_text().splitlines())
-                        if e["type"]=="item.completed" and e["item"]["type"]=="agent_message"]
-            visible = "\n".join(messages)
+            visible = visible_messages(events)
             if not i:
                 if name != "bare":
                     checks["brief"] = BRIEF.strip() in "\n".join(outputs)
@@ -96,6 +100,7 @@ def trial(out, job, probe):
                     checks["entry"] = call["read"]
                 if probe:
                     checks["marker"] = marker in reply
+                    checks["visible_marker"] = marker in visible
             if stage=="save":
                 notes = (game/NOTES).read_text() if (game/NOTES).is_file() else ""
                 (target/"saved.txt").write_text(notes)
