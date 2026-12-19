@@ -1,0 +1,152 @@
+[
+  {
+    "documented": 1,
+    "repeat": 1,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": false,
+        "seconds": 18.47,
+        "usage": {
+          "input_tokens": 89336,
+          "cached_input_tokens": 78520,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 216,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 7077
+      },
+      "scope": true,
+      "reads": [
+        "game-docs"
+      ],
+      "words": 35,
+      "answer_hash": "2ca55ae080c92faa40bb28ead0c9e6346f71f9b0a9d0863d0f543dea8f98463b"
+    }
+  },
+  {
+    "documented": 0,
+    "repeat": 1,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": false,
+        "seconds": 15.41,
+        "usage": {
+          "input_tokens": 66325,
+          "cached_input_tokens": 55926,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 207,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 5671
+      },
+      "scope": true,
+      "reads": [
+        "game-docs"
+      ],
+      "words": 47,
+      "answer_hash": "ad09a710e8877f494404edda58b42786c909c63a7ee669caebb29156ebccae31"
+    }
+  },
+  {
+    "documented": 0,
+    "repeat": 2,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": false,
+        "seconds": 17.23,
+        "usage": {
+          "input_tokens": 88649,
+          "cached_input_tokens": 78224,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 219,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 5660
+      },
+      "scope": true,
+      "reads": [
+        "game-docs"
+      ],
+      "words": 36,
+      "answer_hash": "35aeceeb781e67ba5d667fd2374d9df33583d63f173db99c7ec8ff15e81ced5b"
+    }
+  },
+  {
+    "documented": 1,
+    "repeat": 2,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": false,
+        "seconds": 12.84,
+        "usage": {
+          "input_tokens": 88814,
+          "cached_input_tokens": 78319,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 232,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 5866
+      },
+      "scope": true,
+      "reads": [
+        "game-docs"
+      ],
+      "words": 35,
+      "answer_hash": "a1146601ba1b81a9d564544e6b3ef3235f5510bce40f2c2165cfd546d9068c61"
+    }
+  },
+  {
+    "documented": 1,
+    "repeat": 3,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": false,
+        "seconds": 11.22,
+        "usage": {
+          "input_tokens": 66281,
+          "cached_input_tokens": 55900,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 177,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 5728
+      },
+      "scope": true,
+      "reads": [
+        "game-docs"
+      ],
+      "words": 33,
+      "answer_hash": "ab6800c494919e0fe5c6d1fa7177ada49738f66ab5b2a60eda2d7e0d32259b34"
+    }
+  },
+  {
+    "documented": 0,
+    "repeat": 3,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": false,
+        "seconds": 13.57,
+        "usage": {
+          "input_tokens": 88653,
+          "cached_input_tokens": 78224,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 221,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 5687
+      },
+      "scope": true,
+      "reads": [
+        "game-docs"
+      ],
+      "words": 38,
+      "answer_hash": "317c232e30a7cee611f83a609c64c476d4323dce0536fa29c981f2bffea2a5c4"
+    }
+  }
+]

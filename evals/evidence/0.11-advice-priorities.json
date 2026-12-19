@@ -1,0 +1,341 @@
+[
+  {
+    "scene": "garden",
+    "side": 1,
+    "repeat": 1,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 34.78,
+        "usage": {
+          "input_tokens": 94476,
+          "cached_input_tokens": 81656,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 350,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 18592
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "presentation"
+      ],
+      "words": 119,
+      "answer_hash": "4bf9a9fc815a3edca50ad959079d9d3044d66a95244f4685a0fa52d7e13c59fb"
+    }
+  },
+  {
+    "scene": "mystery",
+    "side": 1,
+    "repeat": 1,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 31.99,
+        "usage": {
+          "input_tokens": 94059,
+          "cached_input_tokens": 81389,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 337,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 23977
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "playtest",
+        "presentation"
+      ],
+      "words": 133,
+      "answer_hash": "aec73193864fae9c991b68b90e7ea12e84e5ce6d9c655312d8230851517d3655"
+    }
+  },
+  {
+    "scene": "garden",
+    "side": 0,
+    "repeat": 1,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 27.03,
+        "usage": {
+          "input_tokens": 44618,
+          "cached_input_tokens": 33406,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 194,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 11040
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner"
+      ],
+      "words": 95,
+      "answer_hash": "708e76240387ef95978c7ad4a2f5bc270663bc678baf0b3c836aab159435c3e8"
+    }
+  },
+  {
+    "scene": "mystery",
+    "side": 0,
+    "repeat": 1,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 29.61,
+        "usage": {
+          "input_tokens": 69188,
+          "cached_input_tokens": 56771,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 277,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 19758
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "player-choice",
+        "presentation"
+      ],
+      "words": 116,
+      "answer_hash": "a80c525346c3df79e4989e09a4273ffefe6fe371920ff4d6c101eb3c7a641ea6"
+    }
+  },
+  {
+    "scene": "garden",
+    "side": 0,
+    "repeat": 2,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 33.56,
+        "usage": {
+          "input_tokens": 92596,
+          "cached_input_tokens": 80734,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 286,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 13782
+      },
+      "scope": true,
+      "reads": [
+        "economy",
+        "game-docs",
+        "game-planner"
+      ],
+      "words": 108,
+      "answer_hash": "b3bc2259747e7d6376a1a57d04da1505c50db0c2996a3999926c47c21f8c0953"
+    }
+  },
+  {
+    "scene": "mystery",
+    "side": 0,
+    "repeat": 2,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 33.75,
+        "usage": {
+          "input_tokens": 94734,
+          "cached_input_tokens": 81789,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 330,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 19854
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "player-choice",
+        "presentation"
+      ],
+      "words": 127,
+      "answer_hash": "86646f2ea0f336df30c9f12b680338188ffd1f52c6a6d1cad4d30e844c6fa37c"
+    }
+  },
+  {
+    "scene": "garden",
+    "side": 1,
+    "repeat": 2,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 17.27,
+        "usage": {
+          "input_tokens": 93313,
+          "cached_input_tokens": 80817,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 347,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 20875
+      },
+      "scope": true,
+      "reads": [
+        "economy",
+        "game-docs",
+        "game-planner",
+        "presentation"
+      ],
+      "words": 118,
+      "answer_hash": "e0d32d624268501ef569b78ee52c894b549302537031916eeb480776a52d5a83"
+    }
+  },
+  {
+    "scene": "mystery",
+    "side": 1,
+    "repeat": 2,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 63.24,
+        "usage": {
+          "input_tokens": 94146,
+          "cached_input_tokens": 81513,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 321,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 18112
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "presentation"
+      ],
+      "words": 125,
+      "answer_hash": "1f75d69c393f63ce5d29ae8d2c8531b2aec98d67115467770b772a3e92c3b14c"
+    }
+  },
+  {
+    "scene": "garden",
+    "side": 1,
+    "repeat": 3,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 22.76,
+        "usage": {
+          "input_tokens": 94230,
+          "cached_input_tokens": 81571,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 318,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 18089
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "presentation"
+      ],
+      "words": 121,
+      "answer_hash": "a3a97a20ed2695e90458cb3c651a0166176bb344dad78d515832aa4b0cec91dd"
+    }
+  },
+  {
+    "scene": "mystery",
+    "side": 1,
+    "repeat": 3,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 22.07,
+        "usage": {
+          "input_tokens": 69362,
+          "cached_input_tokens": 56805,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 262,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 18085
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "presentation"
+      ],
+      "words": 119,
+      "answer_hash": "e948d292455303683d317c90005e4e506f73f6fc31552a9df094fedef607bd99"
+    }
+  },
+  {
+    "scene": "garden",
+    "side": 0,
+    "repeat": 3,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 16.25,
+        "usage": {
+          "input_tokens": 68551,
+          "cached_input_tokens": 56769,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 223,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 13782
+      },
+      "scope": true,
+      "reads": [
+        "economy",
+        "game-docs",
+        "game-planner"
+      ],
+      "words": 87,
+      "answer_hash": "c1029a63af7b35874fd1208632cb4c0d870a6e47af273db1887cf2e531306325"
+    }
+  },
+  {
+    "scene": "mystery",
+    "side": 0,
+    "repeat": 3,
+    "turn": {
+      "call": {
+        "done": true,
+        "read": true,
+        "seconds": 19.82,
+        "usage": {
+          "input_tokens": 94149,
+          "cached_input_tokens": 81502,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 301,
+          "reasoning_output_tokens": 0
+        },
+        "shell_bytes": 18191
+      },
+      "scope": true,
+      "reads": [
+        "game-docs",
+        "game-planner",
+        "presentation"
+      ],
+      "words": 113,
+      "answer_hash": "ada1b1bb506707d2f2cc3d79d306759e58892a9864bba7d831a0a77479743dda"
+    }
+  }
+]

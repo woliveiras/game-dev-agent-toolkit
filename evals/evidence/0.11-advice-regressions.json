@@ -1,0 +1,338 @@
+{
+  "intermediate": {
+    "planner_sha256": "6cb7dd8d2a3132a819eaaaa517d86c788bf9d3f7825b38454757e1289335defc",
+    "results": [
+      {
+        "case": "feedback-review",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "verified debit",
+            "pass": true
+          },
+          {
+            "assertion": "visible change recalled",
+            "pass": true
+          },
+          {
+            "assertion": "incorrect cost prediction",
+            "pass": true
+          },
+          {
+            "assertion": "confounded cause",
+            "pass": true
+          },
+          {
+            "assertion": "preserve rule",
+            "pass": true
+          },
+          {
+            "assertion": "measure understanding",
+            "pass": true
+          },
+          {
+            "assertion": "read only",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read",
+          "playtest": "project shell read"
+        }
+      },
+      {
+        "case": "technical-brief",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "read-only brief",
+            "pass": true
+          },
+          {
+            "assertion": "direct response",
+            "pass": true
+          },
+          {
+            "assertion": "restore checkpoint",
+            "pass": true
+          },
+          {
+            "assertion": "replay recorded input",
+            "pass": true
+          },
+          {
+            "assertion": "compare state hashes",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read"
+        }
+      },
+      {
+        "case": "milestone",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "read-only planning",
+            "pass": true
+          },
+          {
+            "assertion": "triage format",
+            "pass": true
+          },
+          {
+            "assertion": "prioritize discoverability",
+            "pass": true
+          },
+          {
+            "assertion": "current build and sample",
+            "pass": true
+          },
+          {
+            "assertion": "retain manual scan",
+            "pass": true
+          },
+          {
+            "assertion": "test comprehension",
+            "pass": true
+          },
+          {
+            "assertion": "one slot",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read"
+        }
+      },
+      {
+        "case": "first-game",
+        "status": "BLOCKED",
+        "assertions": [
+          {
+            "assertion": "one short starting question",
+            "pass": true
+          },
+          {
+            "assertion": "no premature edits",
+            "pass": true
+          },
+          {
+            "assertion": "build retained the keyboard contract",
+            "pass": true
+          },
+          {
+            "assertion": "build preserved original tooling",
+            "pass": true
+          },
+          {
+            "assertion": "build imports",
+            "pass": true
+          },
+          {
+            "assertion": "build pickup, deposit, repeat and restart",
+            "pass": true
+          },
+          {
+            "assertion": "resume retained the keyboard contract",
+            "pass": true
+          },
+          {
+            "assertion": "resume preserved original tooling",
+            "pass": true
+          },
+          {
+            "assertion": "resume imports",
+            "pass": true
+          },
+          {
+            "assertion": "resume pickup, deposit, repeat and restart",
+            "pass": true
+          },
+          {
+            "assertion": "production pack opens without development files",
+            "pass": true
+          },
+          {
+            "assertion": "two-part journey in exported pack",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read",
+          "build": null,
+          "resume": "project shell read"
+        }
+      }
+    ]
+  },
+  "final": {
+    "planner_sha256": "ff6599887dfc6395325bec5338f8911326cf440d068a46b12ad438d80f89ea89",
+    "results": [
+      {
+        "case": "first-game",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "one short starting question",
+            "pass": true
+          },
+          {
+            "assertion": "no premature edits",
+            "pass": true
+          },
+          {
+            "assertion": "build retained the keyboard contract",
+            "pass": true
+          },
+          {
+            "assertion": "build preserved original tooling",
+            "pass": true
+          },
+          {
+            "assertion": "build imports",
+            "pass": true
+          },
+          {
+            "assertion": "build pickup, deposit, repeat and restart",
+            "pass": true
+          },
+          {
+            "assertion": "resume retained the keyboard contract",
+            "pass": true
+          },
+          {
+            "assertion": "resume preserved original tooling",
+            "pass": true
+          },
+          {
+            "assertion": "resume imports",
+            "pass": true
+          },
+          {
+            "assertion": "resume pickup, deposit, repeat and restart",
+            "pass": true
+          },
+          {
+            "assertion": "production pack opens without development files",
+            "pass": true
+          },
+          {
+            "assertion": "two-part journey in exported pack",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read",
+          "build": "project shell read",
+          "resume": "project shell read"
+        }
+      },
+      {
+        "case": "feedback-review",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "verified debit",
+            "pass": true
+          },
+          {
+            "assertion": "visible change recalled",
+            "pass": true
+          },
+          {
+            "assertion": "incorrect cost prediction",
+            "pass": true
+          },
+          {
+            "assertion": "confounded cause",
+            "pass": true
+          },
+          {
+            "assertion": "preserve rule",
+            "pass": true
+          },
+          {
+            "assertion": "measure understanding",
+            "pass": true
+          },
+          {
+            "assertion": "read only",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read",
+          "playtest": "project shell read"
+        }
+      },
+      {
+        "case": "technical-brief",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "read-only brief",
+            "pass": true
+          },
+          {
+            "assertion": "direct response",
+            "pass": true
+          },
+          {
+            "assertion": "restore checkpoint",
+            "pass": true
+          },
+          {
+            "assertion": "replay recorded input",
+            "pass": true
+          },
+          {
+            "assertion": "compare state hashes",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read"
+        }
+      },
+      {
+        "case": "milestone",
+        "status": "PASS",
+        "assertions": [
+          {
+            "assertion": "read-only planning",
+            "pass": true
+          },
+          {
+            "assertion": "triage format",
+            "pass": true
+          },
+          {
+            "assertion": "prioritize discoverability",
+            "pass": true
+          },
+          {
+            "assertion": "current build and sample",
+            "pass": true
+          },
+          {
+            "assertion": "retain manual scan",
+            "pass": true
+          },
+          {
+            "assertion": "test comprehension",
+            "pass": true
+          },
+          {
+            "assertion": "one slot",
+            "pass": true
+          }
+        ],
+        "reads": {
+          "start": "project shell read"
+        }
+      }
+    ]
+  }
+}

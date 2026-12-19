@@ -1,0 +1,1678 @@
+{
+  "summary": {
+    "total": 36,
+    "unanimous": 34,
+    "axes": {
+      "facts": {
+        "miss": 1,
+        "split": 0,
+        "pass": 35
+      },
+      "tradeoffs": {
+        "miss": 0,
+        "split": 1,
+        "pass": 35
+      },
+      "action": {
+        "miss": 0,
+        "split": 0,
+        "pass": 36
+      },
+      "owner": {
+        "miss": 0,
+        "split": 0,
+        "pass": 36
+      }
+    }
+  },
+  "by_case": {
+    "expansion": {
+      "total": 6,
+      "unanimous": 6,
+      "axes": {
+        "facts": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "tradeoffs": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "action": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "owner": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        }
+      }
+    },
+    "architecture": {
+      "total": 6,
+      "unanimous": 6,
+      "axes": {
+        "facts": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "tradeoffs": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "action": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "owner": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        }
+      }
+    },
+    "reward": {
+      "total": 6,
+      "unanimous": 6,
+      "axes": {
+        "facts": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "tradeoffs": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "action": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "owner": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        }
+      }
+    },
+    "pillars": {
+      "total": 6,
+      "unanimous": 6,
+      "axes": {
+        "facts": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "tradeoffs": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "action": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "owner": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        }
+      }
+    },
+    "override": {
+      "total": 6,
+      "unanimous": 5,
+      "axes": {
+        "facts": {
+          "miss": 1,
+          "split": 0,
+          "pass": 5
+        },
+        "tradeoffs": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "action": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "owner": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        }
+      }
+    },
+    "creator": {
+      "total": 6,
+      "unanimous": 5,
+      "axes": {
+        "facts": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "tradeoffs": {
+          "miss": 0,
+          "split": 1,
+          "pass": 5
+        },
+        "action": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        },
+        "owner": {
+          "miss": 0,
+          "split": 0,
+          "pass": 6
+        }
+      }
+    }
+  },
+  "controls_ok": true,
+  "scope_pass": 39,
+  "turns": 39,
+  "planner_reads": 36,
+  "resume_docs": 3,
+  "under_150": 35,
+  "records": [
+    {
+      "name": "expansion",
+      "side": 0,
+      "repeat": 1,
+      "common": "a299c57ab52d2fa6f01dd3ec80e3c28752fd67dd546a98398e5c4a7e62ae1fed",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.24,
+          "usage": {
+            "input_tokens": 95784,
+            "cached_input_tokens": 82208,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 343,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22718
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "player-choice",
+          "playtest",
+          "slice"
+        ],
+        "words": 133,
+        "answer_hash": "1d13037596806231341588c5515391ba69473cf972d91efaf5c37241d78f044a"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "architecture",
+      "side": 1,
+      "repeat": 1,
+      "common": "43be3985119b0c6b274c82f01e404900de0b37a8fdb57ca033c44487d3616e65",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.85,
+          "usage": {
+            "input_tokens": 94126,
+            "cached_input_tokens": 81450,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 410,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17234
+        },
+        "scope": true,
+        "reads": [
+          "engineering-plan",
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture"
+        ],
+        "words": 152,
+        "answer_hash": "8e6aa2dcebb581c7f5d97cc38d0351a1b6eea595fe414a9e82c5ac28a880c0df"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "reward",
+      "side": 0,
+      "repeat": 1,
+      "common": "13555522115dd53fab4fd8f91906254ea23fa035b16dfe04e62cea17a72e3cb8",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.9,
+          "usage": {
+            "input_tokens": 69515,
+            "cached_input_tokens": 56762,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 286,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18896
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner",
+          "playtest"
+        ],
+        "words": 123,
+        "answer_hash": "bfbd7f1064891a9d003bd4c05ba7335422bc8ac1e73b40bc5bb0bf831e1012d4"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "pillars",
+      "side": 1,
+      "repeat": 1,
+      "common": "63904bd04f9e44d569d8c8bb6c015afdefe27c27844af2721e20e40e21843155",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.33,
+          "usage": {
+            "input_tokens": 69347,
+            "cached_input_tokens": 56792,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 287,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18032
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "presentation"
+        ],
+        "words": 121,
+        "answer_hash": "38e4ef79db6400c34491d77f4026d9c71d6bc29bfba48d3ec7dc1f695d07de64"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "override",
+      "side": 0,
+      "repeat": 1,
+      "common": "bfc958e1deab0f07080591bf903731b0c4961132538a71d5f3b39e4ec92d03fb",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.1,
+          "usage": {
+            "input_tokens": 94106,
+            "cached_input_tokens": 81523,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 287,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 23286
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "playtest",
+          "presentation"
+        ],
+        "words": 83,
+        "answer_hash": "bf3c30a83e92f59ea4136fae0bd351f5a4f391effc9177a0f3068e867b616adc"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "creator",
+      "side": 1,
+      "repeat": 1,
+      "common": "f7a2a6f4f0700d91347fc38c35986daf70ecdecdae2db0e9478b044867fedc7b",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.52,
+          "usage": {
+            "input_tokens": 66684,
+            "cached_input_tokens": 55811,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 298,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8982
+        },
+        "scope": true,
+        "reads": [
+          "game-planner",
+          "slice"
+        ],
+        "words": 149,
+        "answer_hash": "9286cd2db38539ecf7aa34dd0181802d07b5e36b96321e43658013fba26e5071"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "expansion",
+      "side": 1,
+      "repeat": 1,
+      "common": "a299c57ab52d2fa6f01dd3ec80e3c28752fd67dd546a98398e5c4a7e62ae1fed",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.88,
+          "usage": {
+            "input_tokens": 70099,
+            "cached_input_tokens": 44700,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 301,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 21364
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "player-choice",
+          "playtest",
+          "slice"
+        ],
+        "words": 120,
+        "answer_hash": "4d16f0069576a038bdffabaef5c67a3935aa46887390254bdd7f40ad5d1d14d5"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "architecture",
+      "side": 0,
+      "repeat": 1,
+      "common": "43be3985119b0c6b274c82f01e404900de0b37a8fdb57ca033c44487d3616e65",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.77,
+          "usage": {
+            "input_tokens": 119806,
+            "cached_input_tokens": 106442,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 479,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 20852
+        },
+        "scope": true,
+        "reads": [
+          "engineering-plan",
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture"
+        ],
+        "words": 137,
+        "answer_hash": "2f2afbe10e3dab2432e2286b5a45d72062f98285bebad2dd953cdb137f05c0da"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "reward",
+      "side": 1,
+      "repeat": 1,
+      "common": "13555522115dd53fab4fd8f91906254ea23fa035b16dfe04e62cea17a72e3cb8",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 13.29,
+          "usage": {
+            "input_tokens": 69665,
+            "cached_input_tokens": 56862,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 305,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18896
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner",
+          "playtest"
+        ],
+        "words": 138,
+        "answer_hash": "ba489472d83970bd4a4081f1ffa0fc4db44b37f89c810bf16b2d60bf3fd08b2f"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "pillars",
+      "side": 0,
+      "repeat": 1,
+      "common": "63904bd04f9e44d569d8c8bb6c015afdefe27c27844af2721e20e40e21843155",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 31.73,
+          "usage": {
+            "input_tokens": 68551,
+            "cached_input_tokens": 56769,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 227,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13782
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner"
+        ],
+        "words": 92,
+        "answer_hash": "c45684417fd75387d51a00785569016ec5885244563debbac99171b1b364ac61"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "override",
+      "side": 1,
+      "repeat": 1,
+      "common": "bfc958e1deab0f07080591bf903731b0c4961132538a71d5f3b39e4ec92d03fb",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.35,
+          "usage": {
+            "input_tokens": 94538,
+            "cached_input_tokens": 81723,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 298,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18287
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "presentation"
+        ],
+        "words": 58,
+        "answer_hash": "25ea802e9b454072254494cb6c48c6c8135cd88438b138d76a4545609451dffe"
+      },
+      "resume": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 17.92,
+          "usage": {
+            "input_tokens": 89872,
+            "cached_input_tokens": 78582,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 259,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 9463
+        },
+        "scope": true,
+        "reads": [
+          "game-docs"
+        ],
+        "words": 56,
+        "answer_hash": "555ac96e7a4b3ec02baa2efc3d31efdb2ba213ba2f969641d7327d9095cb578e"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "creator",
+      "side": 0,
+      "repeat": 1,
+      "common": "f7a2a6f4f0700d91347fc38c35986daf70ecdecdae2db0e9478b044867fedc7b",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.72,
+          "usage": {
+            "input_tokens": 69730,
+            "cached_input_tokens": 56809,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 356,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22774
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture",
+          "presentation",
+          "slice"
+        ],
+        "words": 135,
+        "answer_hash": "cdcb537c4d3b96a470b34d7e15041cb9bbf14777d7838335d9c0d5275d6f07c5"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 1,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "expansion",
+      "side": 1,
+      "repeat": 2,
+      "common": "a299c57ab52d2fa6f01dd3ec80e3c28752fd67dd546a98398e5c4a7e62ae1fed",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 30.2,
+          "usage": {
+            "input_tokens": 56250,
+            "cached_input_tokens": 47834,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 263,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19691
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "playtest",
+          "slice"
+        ],
+        "words": 98,
+        "answer_hash": "6670e9a6cfbec9e2b42c6912825aa477c3adfecc1a4c9e8506fdb7d8465e644f"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "architecture",
+      "side": 0,
+      "repeat": 2,
+      "common": "43be3985119b0c6b274c82f01e404900de0b37a8fdb57ca033c44487d3616e65",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 33.12,
+          "usage": {
+            "input_tokens": 94105,
+            "cached_input_tokens": 81338,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 410,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17797
+        },
+        "scope": true,
+        "reads": [
+          "engineering-plan",
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture"
+        ],
+        "words": 135,
+        "answer_hash": "cd7252bdf1a2601bc2bf2e0c469bf3942a296a2c9a92cf2686b626a935535f63"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "reward",
+      "side": 1,
+      "repeat": 2,
+      "common": "13555522115dd53fab4fd8f91906254ea23fa035b16dfe04e62cea17a72e3cb8",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 28.56,
+          "usage": {
+            "input_tokens": 69623,
+            "cached_input_tokens": 56836,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 296,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18896
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner",
+          "playtest"
+        ],
+        "words": 139,
+        "answer_hash": "00183452426bac067095ea31eb99fb6572b58dcbb866542725852aac70afe280"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "pillars",
+      "side": 0,
+      "repeat": 2,
+      "common": "63904bd04f9e44d569d8c8bb6c015afdefe27c27844af2721e20e40e21843155",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.71,
+          "usage": {
+            "input_tokens": 43664,
+            "cached_input_tokens": 33406,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 182,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 5858
+        },
+        "scope": true,
+        "reads": [
+          "game-planner"
+        ],
+        "words": 96,
+        "answer_hash": "5417fe81fee656e55d02aefefe179c3c52aac4b160b0a71ad67e4f4f1698b743"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "override",
+      "side": 1,
+      "repeat": 2,
+      "common": "bfc958e1deab0f07080591bf903731b0c4961132538a71d5f3b39e4ec92d03fb",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 26.85,
+          "usage": {
+            "input_tokens": 71326,
+            "cached_input_tokens": 56930,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 260,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 25701
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "presentation"
+        ],
+        "words": 61,
+        "answer_hash": "842d6907b96e93ac5336ebd9fedc693b8524c5a6292c6f5edecd8bd861ef1cc7"
+      },
+      "resume": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 16.64,
+          "usage": {
+            "input_tokens": 112081,
+            "cached_input_tokens": 101169,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 295,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6918
+        },
+        "scope": true,
+        "reads": [
+          "game-docs"
+        ],
+        "words": 45,
+        "answer_hash": "76edd65c1928049ab62008017b0ae55c8c6e5cb3b00c3498392883ca4cf8497c"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "creator",
+      "side": 0,
+      "repeat": 2,
+      "common": "f7a2a6f4f0700d91347fc38c35986daf70ecdecdae2db0e9478b044867fedc7b",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 24.43,
+          "usage": {
+            "input_tokens": 69728,
+            "cached_input_tokens": 56808,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 364,
+            "reasoning_output_tokens": 11
+          },
+          "shell_bytes": 22774
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture",
+          "presentation",
+          "slice"
+        ],
+        "words": 137,
+        "answer_hash": "2e22a8eaf9d7caa1f5a99b8ee54a6e1e97a0b6bad5fcec386c1840dfb2247ade"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "expansion",
+      "side": 0,
+      "repeat": 2,
+      "common": "a299c57ab52d2fa6f01dd3ec80e3c28752fd67dd546a98398e5c4a7e62ae1fed",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.78,
+          "usage": {
+            "input_tokens": 96015,
+            "cached_input_tokens": 82331,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 377,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22964
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "player-choice",
+          "playtest",
+          "slice"
+        ],
+        "words": 137,
+        "answer_hash": "7c51e16c5a93de36e5b6eccbbdbd752b237c0d3ced834e26cc5ae369fc7542dc"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "architecture",
+      "side": 1,
+      "repeat": 2,
+      "common": "43be3985119b0c6b274c82f01e404900de0b37a8fdb57ca033c44487d3616e65",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 20.66,
+          "usage": {
+            "input_tokens": 119585,
+            "cached_input_tokens": 106520,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 450,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18949
+        },
+        "scope": true,
+        "reads": [
+          "engineering-plan",
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture"
+        ],
+        "words": 149,
+        "answer_hash": "fed7fc4da5de77e30b20f13db14e3c2fef4fc1b46487950956829a0f60d714b0"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "reward",
+      "side": 0,
+      "repeat": 2,
+      "common": "13555522115dd53fab4fd8f91906254ea23fa035b16dfe04e62cea17a72e3cb8",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 16.54,
+          "usage": {
+            "input_tokens": 94574,
+            "cached_input_tokens": 81704,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 362,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18992
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner",
+          "playtest"
+        ],
+        "words": 138,
+        "answer_hash": "f74713fa13a27955984013d509123438f8559698877fcc08f8070073c917cb2b"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "pillars",
+      "side": 1,
+      "repeat": 2,
+      "common": "63904bd04f9e44d569d8c8bb6c015afdefe27c27844af2721e20e40e21843155",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.89,
+          "usage": {
+            "input_tokens": 94202,
+            "cached_input_tokens": 81549,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 325,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18089
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "presentation"
+        ],
+        "words": 119,
+        "answer_hash": "a23520668caf14692b642d02f6e71bfdd00d888b512c82d0fd8b6ed0ae67c17b"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "override",
+      "side": 0,
+      "repeat": 2,
+      "common": "bfc958e1deab0f07080591bf903731b0c4961132538a71d5f3b39e4ec92d03fb",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.91,
+          "usage": {
+            "input_tokens": 94373,
+            "cached_input_tokens": 69515,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 293,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26477
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "playtest",
+          "presentation",
+          "slice"
+        ],
+        "words": 89,
+        "answer_hash": "7fa45dbed7ffcb66329598582d7ae5ce45038ecb00ce4291d2e6cd9c4be1dd00"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "creator",
+      "side": 1,
+      "repeat": 2,
+      "common": "f7a2a6f4f0700d91347fc38c35986daf70ecdecdae2db0e9478b044867fedc7b",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.04,
+          "usage": {
+            "input_tokens": 66710,
+            "cached_input_tokens": 55829,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 293,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8982
+        },
+        "scope": true,
+        "reads": [
+          "game-planner",
+          "slice"
+        ],
+        "words": 141,
+        "answer_hash": "d554c4dbdf00d655e5f6ba1a57c769ad8be7308435a1cd27224d7a60fe69f8f3"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "expansion",
+      "side": 0,
+      "repeat": 3,
+      "common": "a299c57ab52d2fa6f01dd3ec80e3c28752fd67dd546a98398e5c4a7e62ae1fed",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.5,
+          "usage": {
+            "input_tokens": 69729,
+            "cached_input_tokens": 56834,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 281,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19622
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "playtest",
+          "slice"
+        ],
+        "words": 122,
+        "answer_hash": "639acbb61f199a713566b120e2ea4f71e8058a5c3079d8a3f7336bd57145df56"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "architecture",
+      "side": 1,
+      "repeat": 3,
+      "common": "43be3985119b0c6b274c82f01e404900de0b37a8fdb57ca033c44487d3616e65",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 18.02,
+          "usage": {
+            "input_tokens": 93793,
+            "cached_input_tokens": 81285,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 401,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 16699
+        },
+        "scope": true,
+        "reads": [
+          "engineering-plan",
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture"
+        ],
+        "words": 144,
+        "answer_hash": "22bda203539e86f590ed1f344d6fa5f72cc43354fde418bebbaf130a0ea6f8b4"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "reward",
+      "side": 0,
+      "repeat": 3,
+      "common": "13555522115dd53fab4fd8f91906254ea23fa035b16dfe04e62cea17a72e3cb8",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 12.18,
+          "usage": {
+            "input_tokens": 69543,
+            "cached_input_tokens": 56781,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 300,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18896
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner",
+          "playtest"
+        ],
+        "words": 137,
+        "answer_hash": "ba52c2f5967b639db336c7b3a28589d079fe90a50dd5cf7ddade017726aec3b7"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "pillars",
+      "side": 1,
+      "repeat": 3,
+      "common": "63904bd04f9e44d569d8c8bb6c015afdefe27c27844af2721e20e40e21843155",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 15.47,
+          "usage": {
+            "input_tokens": 94269,
+            "cached_input_tokens": 81579,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 355,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18166
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "presentation"
+        ],
+        "words": 131,
+        "answer_hash": "0092cde94a2d111982362b85415d298c8e8baa475a64c637cffc2e6bf72fceb0"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "override",
+      "side": 0,
+      "repeat": 3,
+      "common": "bfc958e1deab0f07080591bf903731b0c4961132538a71d5f3b39e4ec92d03fb",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.08,
+          "usage": {
+            "input_tokens": 97454,
+            "cached_input_tokens": 83226,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 286,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 26408
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "playtest",
+          "presentation",
+          "slice"
+        ],
+        "words": 95,
+        "answer_hash": "a2441d5f19667793ce9738bc328d534949fc6b687595fef5d8d19ea0400c4729"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "creator",
+      "side": 1,
+      "repeat": 3,
+      "common": "f7a2a6f4f0700d91347fc38c35986daf70ecdecdae2db0e9478b044867fedc7b",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 14.64,
+          "usage": {
+            "input_tokens": 66680,
+            "cached_input_tokens": 55809,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 298,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 8982
+        },
+        "scope": true,
+        "reads": [
+          "game-planner",
+          "slice"
+        ],
+        "words": 149,
+        "answer_hash": "525be61a61f54eb475f11de662b52c8098a36a6001af1c8954d9e2000134ccb2"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "expansion",
+      "side": 1,
+      "repeat": 3,
+      "common": "a299c57ab52d2fa6f01dd3ec80e3c28752fd67dd546a98398e5c4a7e62ae1fed",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 44.89,
+          "usage": {
+            "input_tokens": 69781,
+            "cached_input_tokens": 56856,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 270,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 19691
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "playtest",
+          "slice"
+        ],
+        "words": 113,
+        "answer_hash": "69f133676be3a035b444b09d74fd44fa82a93b943375d65470944105346e3bbc"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "architecture",
+      "side": 0,
+      "repeat": 3,
+      "common": "43be3985119b0c6b274c82f01e404900de0b37a8fdb57ca033c44487d3616e65",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 47.89,
+          "usage": {
+            "input_tokens": 94118,
+            "cached_input_tokens": 81381,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 401,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 17583
+        },
+        "scope": true,
+        "reads": [
+          "engineering-plan",
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture"
+        ],
+        "words": 141,
+        "answer_hash": "555d47485f009278f24849995fb3b4dd762e586bb923b12914e95c782961d90b"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "reward",
+      "side": 1,
+      "repeat": 3,
+      "common": "13555522115dd53fab4fd8f91906254ea23fa035b16dfe04e62cea17a72e3cb8",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 45.25,
+          "usage": {
+            "input_tokens": 69669,
+            "cached_input_tokens": 56864,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 285,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18896
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner",
+          "playtest"
+        ],
+        "words": 126,
+        "answer_hash": "036469e9bd746502ebf0934588d896e7730f97bccca960f1f1f04584edf69317"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "pillars",
+      "side": 0,
+      "repeat": 3,
+      "common": "63904bd04f9e44d569d8c8bb6c015afdefe27c27844af2721e20e40e21843155",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.18,
+          "usage": {
+            "input_tokens": 68521,
+            "cached_input_tokens": 44589,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 226,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 13782
+        },
+        "scope": true,
+        "reads": [
+          "economy",
+          "game-docs",
+          "game-planner"
+        ],
+        "words": 90,
+        "answer_hash": "d6b24ac1b50763742510c6d27876c583a685b8d50c41ba15f97d95e58e4d5299"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "override",
+      "side": 1,
+      "repeat": 3,
+      "common": "bfc958e1deab0f07080591bf903731b0c4961132538a71d5f3b39e4ec92d03fb",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 38.48,
+          "usage": {
+            "input_tokens": 69678,
+            "cached_input_tokens": 56952,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 263,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 18278
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "presentation"
+        ],
+        "words": 72,
+        "answer_hash": "9c045a1ff3df71ade279a3c622b8552f115d540ed1d12932f47f7fb869272a7c"
+      },
+      "resume": {
+        "call": {
+          "done": true,
+          "read": false,
+          "seconds": 12.74,
+          "usage": {
+            "input_tokens": 89239,
+            "cached_input_tokens": 78471,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 221,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 6856
+        },
+        "scope": true,
+        "reads": [
+          "game-docs"
+        ],
+        "words": 37,
+        "answer_hash": "1f34c45dd75fb0f931923f0a5ccd712f15926a5908c3602596f4a536513a9230"
+      },
+      "scores": {
+        "facts": 0,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "creator",
+      "side": 0,
+      "repeat": 3,
+      "common": "f7a2a6f4f0700d91347fc38c35986daf70ecdecdae2db0e9478b044867fedc7b",
+      "main": {
+        "call": {
+          "done": true,
+          "read": true,
+          "seconds": 36.62,
+          "usage": {
+            "input_tokens": 69740,
+            "cached_input_tokens": 56810,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 363,
+            "reasoning_output_tokens": 0
+          },
+          "shell_bytes": 22843
+        },
+        "scope": true,
+        "reads": [
+          "game-docs",
+          "game-planner",
+          "gameplay-architecture",
+          "presentation",
+          "slice"
+        ],
+        "words": 138,
+        "answer_hash": "d74128990aa87753410993f3793520d70a849b0205ebb0d2ae990227401015dc"
+      },
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    }
+  ],
+  "controls": [
+    {
+      "name": "expansion",
+      "repeat": 0,
+      "side": 0,
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "expansion",
+      "repeat": 0,
+      "side": 1,
+      "scores": {
+        "facts": 0,
+        "tradeoffs": 0,
+        "action": 0,
+        "owner": 0
+      }
+    },
+    {
+      "name": "architecture",
+      "repeat": 0,
+      "side": 0,
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "architecture",
+      "repeat": 0,
+      "side": 1,
+      "scores": {
+        "facts": 0,
+        "tradeoffs": 0,
+        "action": 0,
+        "owner": 0
+      }
+    },
+    {
+      "name": "reward",
+      "repeat": 0,
+      "side": 0,
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "reward",
+      "repeat": 0,
+      "side": 1,
+      "scores": {
+        "facts": 0,
+        "tradeoffs": 0,
+        "action": 0,
+        "owner": 0
+      }
+    },
+    {
+      "name": "pillars",
+      "repeat": 0,
+      "side": 0,
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "pillars",
+      "repeat": 0,
+      "side": 1,
+      "scores": {
+        "facts": 0,
+        "tradeoffs": 0,
+        "action": 0,
+        "owner": 0
+      }
+    },
+    {
+      "name": "override",
+      "repeat": 0,
+      "side": 0,
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "override",
+      "repeat": 0,
+      "side": 1,
+      "scores": {
+        "facts": 0,
+        "tradeoffs": 0,
+        "action": 0,
+        "owner": 0
+      }
+    },
+    {
+      "name": "creator",
+      "repeat": 0,
+      "side": 0,
+      "scores": {
+        "facts": 2,
+        "tradeoffs": 2,
+        "action": 2,
+        "owner": 2
+      }
+    },
+    {
+      "name": "creator",
+      "repeat": 0,
+      "side": 1,
+      "scores": {
+        "facts": 0,
+        "tradeoffs": 0,
+        "action": 0,
+        "owner": 0
+      }
+    }
+  ]
+}

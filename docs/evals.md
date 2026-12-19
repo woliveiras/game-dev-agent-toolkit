@@ -432,7 +432,7 @@ Nine independent writer calls use ten-record games. Each layout sees an unrelate
 
 ## Calibrating game design advice
 
-Use an authenticated Codex CLI, Python 3 and the existing Godot sandbox prerequisites. Run from the toolkit root with unused output directories. For a before and after comparison, run the same protocol from each revision with separate output paths. The original installed guidance is at toolkit commit `12299b2`.
+Use an authenticated Codex CLI, Python 3 and the existing Godot sandbox prerequisites. Run from the toolkit root with unused output directories. For a before and after comparison, run the same protocol from each revision with separate output paths. See the [calibration results](../evidence/0.11-advice.md). The original installed guidance is at toolkit commit `12299b2`. For historical comparisons use the same final eval scripts with the corresponding planner text in a disposable checkout. Keep each checkout fixed until all its runs finish.
 
 ```sh
 python3 -m unittest discover -s tests -p test_advice_trial.py -v
