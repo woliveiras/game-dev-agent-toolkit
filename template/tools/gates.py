@@ -115,11 +115,22 @@ class Run:
         if mode in ("components", "integration") and len(skipped) == 1 and "HARNESS_CHECKS " not in text:
             result.status = "SKIPPED"
             result.items.extend(skipped)
+            suite = "unit" if mode == "components" else "integration"
+            if suite in self.args.require_tests:
+                result.record("BLOCKED", f"Required suite tests/{suite}.gd did not run.")
+            result.items.append("Run any standalone project tests separately.")
+            for script in sorted((self.root / "tests").glob("*.gd")):
+                if script.name not in {"run.gd", "harness.gd"} and not script.is_symlink() and script.is_file():
+                    if re.search(rb"(?m)^extends[ \t]+SceneTree\b", script.read_bytes()[:4096]):
+                        result.items.append(f"Possible standalone entry point (not run): tests/{script.name}")
             return
         counts = re.findall(r"^HARNESS_CHECKS (\d+)$", text, re.MULTILINE)
         if len(counts) != 1 or int(counts[0]) < 1:
             raise EngineError(f"No completed assertions for {mode}.")
         result.items.append(f"{mode}: {counts[0]} native checks")
+        suite = {"components": "unit", "integration": "integration"}.get(mode)
+        if suite in self.args.require_tests and f"HARNESS_SUITE {suite}" not in text.splitlines():
+            result.record("BLOCKED", f"Required suite tests/{suite}.gd did not report assertions.")
 
     def production(self, result):
         policy = self.policy
@@ -282,10 +293,15 @@ def main(argv=None):
     parser.add_argument("--game-version")
     parser.add_argument("--preset", help="Existing production export preset.")
     parser.add_argument("--export-filename", help="Filename expected by the target, such as index.html.")
+    parser.add_argument("--require-tests", action="append", default=[], choices=("unit", "integration"),
+                        help="Block if the selected registered suite skips. Repeat for both.")
     parser.add_argument("--timeout", type=int, default=120, help="Maximum seconds per non-interactive Godot process.")
     parser.add_argument("--duration", type=float, default=1, help="Sequence duration in seconds")
     parser.add_argument("--fps", type=int, default=30, help="Sequence frames per second")
     args = parser.parse_args(argv)
+    for suite in args.require_tests:
+        if (3 if suite == "unit" else 4) not in COMMANDS.get(args.command, ()):
+            parser.error(f"{args.command} does not run {suite} tests.")
     if args.timeout <= 0 or (args.case and args.command not in ("approve-baseline", "screenshots", "test-visual", "capture-sequence")):
         parser.error("Use a positive timeout and select cases only for visual subcommands.")
     try:

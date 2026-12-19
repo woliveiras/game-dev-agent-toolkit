@@ -15,6 +15,7 @@ class Adoption(unittest.TestCase):
         self.game = adopt(Path(tmp.name))
 
     def gate(self, *args, code=0, **env):
+        (self.game / ".game-dev/reports/latest.json").unlink(missing_ok=True)
         result = subprocess.run(["./game-dev", *args], cwd=self.game, text=True,
                                 env=dict(os.environ, **env), capture_output=True, timeout=100)
         self.assertEqual(result.returncode, code, result.stdout + result.stderr)
@@ -47,3 +48,36 @@ exit "$STATUS"
                 self.gate("health", code=1, GODOT_BIN=str(binary), STATUS=status, EXTRA=extra)
                 self.assertEqual(len((self.game / "calls").read_text().splitlines()),
                                  2 if status == "0" and not extra else 1)
+
+    def test_require_registered_suite(self):
+        (self.game / "tests/sentinel.gd").write_text("""extends SceneTree
+func _initialize() -> void:
+    FileAccess.open("res://executed", FileAccess.WRITE).store_string("unexpected")
+    quit()
+""")
+        default = self.gate("test-integration")
+        self.assertEqual(default["gates"][3]["status"], "SKIPPED")
+        blocked = self.gate("test-integration", "--require-tests", "integration", code=2)
+        self.assertEqual(blocked["gates"][3]["status"], "BLOCKED")
+        self.assertIn("tests/integration.gd", str(blocked["gates"][3]["items"]))
+        self.assertIn("legacy.gd", str(blocked["gates"][3]["items"]))
+        self.assertFalse((self.game / "executed").exists())
+        suite = self.game / "tests/integration.gd"
+        suite.write_text('''extends RefCounted
+func run(_tree: SceneTree, check: Callable) -> void:
+    var lamp = load("res://src/main.tscn").instantiate()
+    lamp.light()
+    check.call(lamp.lit == 1, "one press")
+    lamp.free()
+''')
+        args = ("test", "--require-tests", "integration")
+        self.assertEqual(self.gate(*args)["gates"][3]["status"], "PASS")
+        self.assertEqual(self.gate(*args, "--require-tests", "unit", code=2)["gates"][2]["status"], "BLOCKED")
+        suite.write_text(suite.read_text().replace("== 1", "== 2"))
+        self.assertEqual(self.gate(*args, code=1)["gates"][3]["status"], "FAIL")
+
+    def test_gallery_counts_cannot_replace_required_unit(self):
+        stub = self.game / "stub"
+        stub.write_text('#!/bin/sh\necho HARNESS_CHECKS 5\n')
+        stub.chmod(0o755)
+        self.gate("test-unit", "--require-tests", "unit", code=2, GODOT_BIN=str(stub))

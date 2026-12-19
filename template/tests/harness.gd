@@ -73,6 +73,8 @@ func _project_suite(kind: String) -> void:
 	await suite.run(self, check)
 	if checks == previous:
 		check(false, "%s did not run any assertions" % path)
+	else:
+		print("HARNESS_SUITE ", kind)
 
 func _assets() -> void:
 	var catalog = JSON.parse_string(FileAccess.get_file_as_string(CatalogPath))

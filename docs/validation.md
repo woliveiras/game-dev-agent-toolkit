@@ -117,3 +117,19 @@ Run numbers start at zero. Optional `hud` hashes must match across samples. Perc
 ### First import with generated translations
 
 On a clean checkout Godot may read configured translations before it has imported their CSV. The gate runs one verification import only when the editor exited successfully, every error refers to a previously absent configured translation with a CSV source and the expected nonempty outputs now exist. Compare `import.log` and `import-verify.log` under the same report directory. A missing source, abort, timeout, unrelated diagnostic or failed verification remains a failure. Keep the original logs when reporting a cold start.
+
+### Adopt a game with existing tests
+
+Start from the game's instructions and current CI commands. Record which suites must run for this change. For example, a game with a standalone scene regression and a registered integration suite can use the following sequence from the game root. Replace the first command with the project's trusted invocation.
+
+```sh
+godot --headless --path . --import &&
+godot --headless --path . --script tests/legacy.gd &&
+./game-dev quality-gate --require-tests integration --preset "Trial Web" --export-filename index.html
+```
+
+Check the import log as well as the process exit code. For a targeted run use `./game-dev test --require-tests unit --require-tests integration`. Each flag requires assertions from that project's corresponding `tests/unit.gd` or `tests/integration.gd` through the harness interface above. Missing registration blocks the selected check (exit 2). A failed assertion fails it (exit 1). A command that omits the requested stage rejects the option. Gallery checks alone cannot meet this requirement. Without flags the minimal starter retains its optional stages.
+
+On a skipped suite the report may list direct `tests/*.gd` scripts declaring SceneTree near the start. Treat these as leads only. This scan cannot identify every runner. The harness never invokes those scripts automatically. Keep their results alongside the gate report, including timeouts and skipped checks. Require both the existing command and the gate to succeed before accepting the change.
+
+For a game with `src/` and `art/`, include both in `production_roots` and map `asset_roots` to the actual media directory in `tools/validation.json`. Review the catalog and register resources before claiming coverage. For an existing Web preset inspect the package first with `./game-dev production --preset "Trial Web" --export-filename index.html`. If blocked, confirm the preset name and matching templates. On a leak, inspect runtime dependencies, then exclude development-only folders such as `playgrounds/*`, `tools/*` and `tests/*` in the intended preset. Preserve unrelated filters. Repeat inspection and play the retained build on its target.

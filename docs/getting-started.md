@@ -106,7 +106,7 @@ setup-game agents doctor
 setup-game validate
 ```
 
-Keep your game's existing settings and configure its production roots and export preset in `tools/validation.json`. Exclude the [instruction files](compatibility.md) from custom exports. Adoption preserves the existing export preset. The galleries start empty. [Register your content](../template/playgrounds/README.md) and run the existing game tests alongside toolkit checks. Review missing coverage before drawing conclusions. With explicit `--demo` at adoption the sample lives under `playgrounds/demo/`.
+Keep your game's existing settings and configure its production roots and export preset in `tools/validation.json`. Exclude the [instruction files](compatibility.md) from custom exports. Adoption preserves the existing export preset. The galleries start empty. [Register your content](../template/playgrounds/README.md) and run the existing game tests alongside toolkit checks. Follow the [worked example for existing suites and export presets](validation.md#adopt-a-game-with-existing-tests) to require registered tests and run standalone checks separately. With explicit `--demo` at adoption the sample lives under `playgrounds/demo/`.
 
 ### Update a managed game
 
